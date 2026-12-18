@@ -1,0 +1,40 @@
+name: Record verified release 2.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/record-v2.yml']
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  record:
+    if: github.repository == 'CGC0526/CGC-Rules'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.10'
+      - name: Compare previous paths and current rule hashes
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse origin/stable)" = 'ebf54dc0ff6bc3c3ab19380eedfbac2d680d7f1d'
+          test "$(git rev-parse origin/verified-2.0.0)" = 'ebf54dc0ff6bc3c3ab19380eedfbac2d680d7f1d'
+          git show origin/stable:manifest.json > "$RUNNER_TEMP/verified.json"
+          echo "74b06695d400f8185a3fc44444d81e257c2f7587e1abbbaedeec48138bc38f10  $RUNNER_TEMP/verified.json" | sha256sum -c -
+          git show v1.0.0:manifest.json > "$RUNNER_TEMP/previous.json"
+          python build/compile.py
+          python tests/check.py
+          python tests/audit.py
+          python tests/independent.py
+          python tests/continuity.py --catalog --prior "$RUNNER_TEMP/previous.json"
+          python -c 'import json,sys; a,b=[json.load(open(x)) for x in sys.argv[1:]]; assert all(a[k]==b[k] for k in ["services","files","version"])' "$RUNNER_TEMP/verified.json" dist/manifest.json
+      - name: Publish verified product and catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v2.0.0 docs/catalog.csv --target ebf54dc0ff6bc3c3ab19380eedfbac2d680d7f1d --title 'CGC Rules 2.0.0' --notes '811 个单项，56 个聚合包，五端共 7823 个可订阅文件。提供固定版与稳定版链接对照。范围及已知限制见 https://github.com/CGC0526/CGC-Rules/blob/main/docs/AUDIT.md'

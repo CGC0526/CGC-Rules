@@ -65,6 +65,10 @@ class Test(unittest.TestCase):
             self.assertEqual(set(sets),set(self.s)|set(self.groups))
             for h,k in read('tests/routes.json').items():
                 self.assertEqual(next((x for x in read('profiles/order.json') if hit(sets[x],h)),None),k,(client,h))
+            refs=read('profiles/order.json')
+            for small,v,broad,_ in read('profiles/overlaps.json'):
+                self.assertTrue(hit(sets[small],v) and hit(sets[broad],v))
+                self.assertLess(refs.index(small),refs.index(broad))
             for name in self.s:
                 for t,v in sets[name]:
                     if t.startswith('IP'):continue
@@ -72,7 +76,7 @@ class Test(unittest.TestCase):
                     self.assertFalse(hit(sets[name],v+'.invalid'))
                     self.assertFalse(hit(sets[name],'bad'+v))
                     self.assertEqual(hit(sets[name],'z.'+v),t=='DOMAIN-SUFFIX')
-            for k in ['basic','enhanced','httpdns']:
+            for k in ['basic','enhanced','httpdns','ad-extended','privacy','pcdn']:
                 for v in P('overrides/protect.txt').read_text().splitlines():self.assertFalse(hit(sets[k],v),(k,v))
     def test_invalid(self):
         for x in ['..','a..com','a.com.','a_b.cn','a-.cn','-abc.org','中文.cn','user@site.io','A.io','*','1.2.3.4','a'*64+'.cn','xn--.cn']:

@@ -50,7 +50,24 @@ def load():
             records.append(dict(owner=k,type=t,value=v,options=[],source=source,version=lock['commit'] if not source.startswith('@') and source!='telegram.txt' else lock['retrieved'],status='reviewed'))
     collisions=[]
     flat=[(k,a) for k,rows in services.items() for a in rows]
-    for (k,a),(j,b) in combinations(flat,2):
+    # Suffix lookups only need the ancestors at label boundaries.
+    domain_index={}
+    networks=[]
+    for k,(typ,value) in flat:
+        if typ in (I,V):
+            networks.append((k,(typ,value)))
+            continue
+        need((typ,value) not in domain_index,('duplicate',k,typ,value))
+        domain_index[typ,value]=k
+    for (typ,value),k in domain_index.items():
+        labels=value.split('.')
+        for offset in range(0 if typ==D else 1,len(labels)):
+            parent='.'.join(labels[offset:])
+            j=domain_index.get((S,parent))
+            if j is not None:
+                need(k!=j,('redundant child',k,value,parent))
+                collisions.append([k,value,j,parent])
+    for (k,a),(j,b) in combinations(networks,2):
         if not (covers(a,b) or covers(b,a)):continue
         need(k!=j and a!=b,(k,j,a,b))
         collisions.append([k,a[1],j,b[1]] if covers(b,a) else [j,b[1],k,a[1]])
@@ -82,11 +99,12 @@ def compile_all(sha):
     for a,_,b,_ in overlaps: need(order.index(a)<order.index(b),(a,b))
     groups=read('profiles/groups.json')
     catalog=dict(services)
+    labels=read('profiles/labels.json')
     for k,members in groups.items():
         need(k not in services and re.fullmatch('[a-z0-9-]+',k) and members and len(set(members))==len(members),k)
         rows=[r for m in members for r in services[m]]
         catalog[k]=[a for a in rows if not any(covers(b,a) for b in rows if a!=b)]
-        info[k]=dict(members=members,aliases=[read('profiles/labels.json')[k]])
+        info[k]=dict(members=members,aliases=[labels[k]])
     if out.exists():shutil.rmtree(out)
     out.mkdir()
     files={}
