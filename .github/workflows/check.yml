@@ -26,4 +26,4 @@ jobs:
       - if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python build/monitor.py
       - if: github.event_name == 'pull_request' && github.head_ref == 'build/v1'
-        run: python tests/public.py
+        run: python tests/public.py stable
