@@ -1,11 +1,331 @@
 {
-"@translate":["https://translate.google.com/","https://translate.googleapis.com/"],
-"@apple":["https://support.apple.com/en-us/101555"],
-"@login":["https://accounts.google.com/","https://login.microsoftonline.com/","https://login.live.com/","https://account.apple.com/","https://appleid.apple.com/"],
-"@weixin":["https://weixin.qq.com/"],
-"@emby":["https://emby.media/support/articles/Premiere-Limits.html","https://mb3admin.com/"],
-"@copilot":["https://copilot.microsoft.com/","https://copilot.cloud.microsoft/"],
-"@journals":["https://pubs.rsna.org/","https://www.thelancet.com/","https://www.sciencedirect.com/","https://doi.org/","https://www.ajronline.org/","https://www.cnki.net/"],
-"@mail":["https://mail.google.com/","https://outlook.office.com/","https://outlook.live.com/","https://mail.qq.com/","https://mail.163.com/"],
-"@lan":["RFC1918","RFC4193","RFC6761","RFC6762","RFC8375","RFC3927","RFC4291","RFC1122"]
+  "@translate": [
+    "https://translate.google.com/",
+    "https://translate.googleapis.com/"
+  ],
+  "@apple": [
+    "https://support.apple.com/en-us/101555"
+  ],
+  "@login": [
+    "https://accounts.google.com/",
+    "https://login.microsoftonline.com/",
+    "https://login.live.com/",
+    "https://account.apple.com/",
+    "https://appleid.apple.com/"
+  ],
+  "@weixin": [
+    "https://weixin.qq.com/"
+  ],
+  "@emby": [
+    "https://emby.media/support/articles/Premiere-Limits.html",
+    "https://mb3admin.com/"
+  ],
+  "@copilot": [
+    "https://copilot.microsoft.com/",
+    "https://copilot.cloud.microsoft/"
+  ],
+  "@journals": [
+    "https://pubs.rsna.org/",
+    "https://www.thelancet.com/",
+    "https://www.sciencedirect.com/",
+    "https://doi.org/",
+    "https://www.ajronline.org/",
+    "https://www.cnki.net/"
+  ],
+  "@mail": [
+    "https://mail.google.com/",
+    "https://outlook.office.com/",
+    "https://outlook.live.com/",
+    "https://mail.qq.com/",
+    "https://mail.163.com/"
+  ],
+  "@lan": [
+    "RFC1918",
+    "RFC4193",
+    "RFC6761",
+    "RFC6762",
+    "RFC8375",
+    "RFC3927",
+    "RFC4291",
+    "RFC1122"
+  ],
+  "@apple-account": [
+    "https://support.apple.com/en-us/101555",
+    "https://appleid.cdn-apple.com/",
+    "https://idmsa.apple.com/"
+  ],
+  "@apple-pay": [
+    "https://support.apple.com/en-us/101555",
+    "https://apple-pay-gateway.apple.com/",
+    "https://apple-pay-gateway-cert.apple.com/",
+    "https://smp-paymentservices.apple.com/"
+  ],
+  "@app-store": [
+    "https://support.apple.com/en-us/101555",
+    "https://apps.apple.com/",
+    "https://itunes.apple.com/",
+    "https://buy.itunes.apple.com/",
+    "https://apps.mzstatic.com/",
+    "https://appstoreconnect.apple.com/"
+  ],
+  "@testflight": [
+    "https://support.apple.com/en-us/101555",
+    "https://testflight.apple.com/"
+  ],
+  "@apple-maps": [
+    "https://support.apple.com/en-us/101555",
+    "https://maps.apple.com/",
+    "https://mapsconnect.apple.com/"
+  ],
+  "@apple-news": [
+    "https://news.apple.com/",
+    "https://apple.news/"
+  ],
+  "@google-maps": [
+    "https://maps.google.com/",
+    "https://maps.googleapis.com/",
+    "https://maps.gstatic.com/",
+    "https://maps.google.cn/"
+  ],
+  "@google-drive": [
+    "https://drive.google.com/",
+    "https://drive.usercontent.google.com/",
+    "https://drive.googleapis.com/",
+    "https://drive.googleusercontent.com/"
+  ],
+  "@google-photos": [
+    "https://photos.google.com/",
+    "https://photoslibrary.googleapis.com/"
+  ],
+  "@google-docs": [
+    "https://docs.google.com/",
+    "https://slides.google.com/",
+    "https://sheets.google.com/",
+    "https://forms.google.com/",
+    "https://docs.googleapis.com/",
+    "https://sheets.googleapis.com/",
+    "https://slides.googleapis.com/"
+  ],
+  "@google-meet": [
+    "https://meet.google.com/"
+  ],
+  "@google-cloud": [
+    "https://cloud.google.com/",
+    "https://console.cloud.google.com/",
+    "https://storage.googleapis.com/",
+    "https://cloudresourcemanager.googleapis.com/"
+  ],
+  "@google-search": [
+    "https://www.google.com/",
+    "https://www.google.com.hk/",
+    "https://www.google.co.jp/"
+  ],
+  "@google-calendar": [
+    "https://calendar.google.com/",
+    "https://calendar.googleapis.com/"
+  ],
+  "@google-news": [
+    "https://news.google.com/"
+  ],
+  "@youtube-music": [
+    "https://music.youtube.com/"
+  ],
+  "@ms-teams": [
+    "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
+    "https://teams.microsoft.com/",
+    "https://teams.cloud.microsoft/",
+    "https://teams.live.com/",
+    "https://microsoftteams.com/"
+  ],
+  "@windows-update": [
+    "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
+    "https://download.windowsupdate.com/",
+    "https://ctldl.windowsupdate.com/",
+    "https://update.microsoft.com/",
+    "https://windowsupdate.microsoft.com/"
+  ],
+  "@vscode": [
+    "https://code.visualstudio.com/",
+    "https://update.code.visualstudio.com/",
+    "https://marketplace.visualstudio.com/"
+  ],
+  "@azure-devops": [
+    "https://dev.azure.com/",
+    "https://pkgs.dev.azure.com/"
+  ],
+  "@kimi": [
+    "https://kimi.com/",
+    "https://moonshot.cn/",
+    "https://moonshot.ai/"
+  ],
+  "@qwen": [
+    "https://chat.qwen.ai/",
+    "https://qwen.ai/",
+    "https://www.qianwen.com/",
+    "https://bailian.console.aliyun.com/",
+    "https://dashscope.aliyuncs.com/",
+    "https://dashscope-intl.aliyuncs.com/"
+  ],
+  "@zhipu": [
+    "https://chatglm.cn/",
+    "https://open.bigmodel.cn/",
+    "https://z.ai/",
+    "https://api.z.ai/",
+    "https://chat.z.ai/"
+  ],
+  "@minimax": [
+    "https://www.minimax.io/",
+    "https://api.minimax.io/",
+    "https://www.minimaxi.com/",
+    "https://hailuoai.video/"
+  ],
+  "@mistral": [
+    "https://mistral.ai/"
+  ],
+  "@cohere": [
+    "https://cohere.com/",
+    "https://cohere.ai/"
+  ],
+  "@midjourney": [
+    "https://midjourney.com/"
+  ],
+  "@suno": [
+    "https://suno.com/",
+    "https://suno.ai/"
+  ],
+  "@udio": [
+    "https://udio.com/"
+  ],
+  "@runway": [
+    "https://runwayml.com/"
+  ],
+  "@kling": [
+    "https://klingai.com/",
+    "https://app.klingai.com/",
+    "https://klingai.kuaishou.com/"
+  ],
+  "@notebooklm": [
+    "https://notebooklm.google.com/",
+    "https://notebooklm.google/"
+  ],
+  "@replit": [
+    "https://replit.com/"
+  ],
+  "@openrouter": [
+    "https://openrouter.ai/"
+  ],
+  "@ollama": [
+    "https://ollama.com/"
+  ],
+  "@pypi": [
+    "https://pypi.org/",
+    "https://files.pythonhosted.org/"
+  ],
+  "@rust-crates": [
+    "https://crates.io/"
+  ],
+  "@rsna": [
+    "https://rsna.org/"
+  ],
+  "@ajr": [
+    "https://ajronline.org/"
+  ],
+  "@lancet": [
+    "https://thelancet.com/"
+  ],
+  "@jama": [
+    "https://jamanetwork.com/"
+  ],
+  "@bmj": [
+    "https://bmj.com/"
+  ],
+  "@radiopaedia": [
+    "https://radiopaedia.org/"
+  ],
+  "@acr": [
+    "https://acr.org/"
+  ],
+  "@nccn": [
+    "https://nccn.org/"
+  ],
+  "@clinicaltrials": [
+    "https://clinicaltrials.gov/"
+  ],
+  "@cochrane": [
+    "https://cochrane.org/",
+    "https://cochranelibrary.com/"
+  ],
+  "@nature": [
+    "https://nature.com/"
+  ],
+  "@science": [
+    "https://science.org/"
+  ],
+  "@arxiv": [
+    "https://arxiv.org/"
+  ],
+  "@crossref": [
+    "https://crossref.org/"
+  ],
+  "@orcid": [
+    "https://orcid.org/"
+  ],
+  "@uptodate": [
+    "https://uptodate.com/"
+  ],
+  "@dxy": [
+    "https://dxy.cn/",
+    "https://dxy.com/"
+  ],
+  "@weibo": [
+    "https://weibo.com/",
+    "https://weibo.cn/",
+    "https://weibo.com.cn/"
+  ],
+  "@v2ex": [
+    "https://v2ex.com/"
+  ],
+  "@qqmail": [
+    "https://imap.qq.com/",
+    "https://smtp.qq.com/",
+    "https://pop.qq.com/",
+    "https://exmail.qq.com/"
+  ],
+  "@netease-mail": [
+    "https://imap.163.com/",
+    "https://smtp.163.com/",
+    "https://pop.163.com/",
+    "https://mail.126.com/",
+    "https://imap.126.com/",
+    "https://smtp.126.com/"
+  ],
+  "@netease-music": [
+    "https://music.163.com/",
+    "https://interface.music.163.com/",
+    "https://interface3.music.163.com/",
+    "https://music.126.net/"
+  ],
+  "@tencent-video": [
+    "https://v.qq.com/",
+    "https://video.qq.com/",
+    "https://vv.video.qq.com/",
+    "https://wetv.vip/"
+  ],
+  "@baidu-drive": [
+    "https://pan.baidu.com/",
+    "https://yun.baidu.com/",
+    "https://pcs.baidu.com/"
+  ],
+  "@baidu-maps": [
+    "https://map.baidu.com/",
+    "https://api.map.baidu.com/"
+  ],
+  "@wechat-pay-api": [
+    "https://api.mch.weixin.qq.com/",
+    "https://api2.mch.weixin.qq.com/"
+  ],
+  "@pcdn": [
+    "https://github.com/privacy-protection-tools/anti-AD/issues/1121",
+    "https://github.com/answerzx/bilibili-pcdn-rules/blob/main/bilibili-pcdn.list"
+  ]
 }
