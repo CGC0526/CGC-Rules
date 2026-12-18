@@ -5,6 +5,8 @@ test -z "$(git status --porcelain)"
 python build/compile.py
 python tests/check.py
 python tests/audit.py
+python tests/independent.py
+node tests/site.cjs
 python -c 'import sys;sys.path.insert(0,"build");import monitor;sys.exit(bool(monitor.monitor()))'
 export GIT_AUTHOR_NAME=CGC-Rules GIT_AUTHOR_EMAIL=CGC0526@users.noreply.github.com
 export GIT_COMMITTER_NAME=$GIT_AUTHOR_NAME GIT_COMMITTER_EMAIL=$GIT_AUTHOR_EMAIL
@@ -15,6 +17,8 @@ if git show-ref --verify --quiet refs/remotes/origin/stable; then
     parents=(-p origin/stable)
     mkdir -p .audit
     git show origin/stable:provenance.json > .audit/baseline.json
+    git show origin/stable:manifest.json > .audit/prior.json
+    python tests/continuity.py --prior .audit/prior.json
     python build/report.py .audit/baseline.json --gate
     git show origin/stable:manifest.json | python -c 'import sys,json; a=json.load(sys.stdin); b=json.load(open("dist/manifest.json")); assert a["files"].keys()<=b["files"].keys() and any(a["files"].get(k)!=v for k,v in b["files"].items() if v.get("client")) and tuple(map(int,a["version"].split(".")))<tuple(map(int,b["version"].split(".")))'
 fi

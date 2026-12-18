@@ -23,13 +23,21 @@ details{margin-top:13px;font-size:13px;line-height:1.6;color:var(--dim)}details 
 footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}#note{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#153a38;color:white;padding:12px 18px;border-radius:14px;box-shadow:0 8px 28px #0002;z-index:2}#note:empty{display:none}
 @media(max-width:670px){main{padding:15px 14px 48px}header{margin:19px 0}input{flex-basis:100%}section{padding:12px;gap:10px}select{flex:1;padding:10px 6px;font-size:14px}#category{flex:1.3}.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.tabs button{grid-column:span 2;padding:8px 2px;font-size:14px}.tabs button:nth-child(n+4){grid-column:span 3}#grid{gap:10px}article{padding:15px}.row{gap:7px}#note{width:max-content;max-width:90vw}}
 @media(prefers-color-scheme:dark){body{--bg:#0d161b;--panel:#17242b;--ink:#edf6f7;--a:#80e4c4;--line:#304047;--dim:#b1c0c7;--soft:#154139}}
-</style></head><body>
+#batch{padding:14px;margin:12px 0;border:1px solid #8885;border-radius:16px}#batch .row{margin:8px 0;flex-wrap:wrap}#batch strong{flex:1}#warn{color:#b77914}.actions{flex-wrap:wrap}#probe{min-width:0;width:100%}</style></head><body>
 <main><nav><b><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 6h18M5 14h18M5 22h18"/><path d="M10 3v6M19 11v6M13 19v6" stroke-width="4"/></svg>CGC RULES</b><a href="https://github.com/CGC0526/CGC-Rules">GitHub ↗</a></nav>
 <header><div><h1>规则检索<span id="ver"></span></h1><p id="status" role="status">正在核对发布清单…</p></div><a href="https://github.com/CGC0526/CGC-Rules/blob/main/docs/USAGE.md">导入指南与推荐组合 ↗</a></header>
 <section><div class="tabs" id="tabs" aria-label="客户端"></div>
 <div class="filters"><input id="q" type="search" placeholder="搜索应用、别名、域名或 IP 网段" aria-label="搜索规则" autocomplete="off" autocorrect="off" autocapitalize="off"><select id="category" aria-label="类别"></select><select id="fmt" aria-label="格式"></select></div>
 <small>Stable 跟随更新，Fixed 锁定当前版本。细分服务优先，聚合包与成员按需选用。</small></section>
 <div class="row" id="results"><small id="total" aria-live="polite"></small><button id="clear">清空筛选</button></div>
+<details id="batch">
+<summary>组合订阅与匹配预览 · <span id="n">0</span> 项</summary>
+<p>按加入顺序预览，使用当前客户端的完整格式。仅模拟域名和字面 IP，不查询 DNS，不推断策略。</p>
+<div id="queue"></div>
+<div class="row"><input id="probe" placeholder="域名、IPv4 或 IPv6" aria-label="待匹配地址" autocomplete="off" spellcheck="false"><button id="empty">清空组合</button></div>
+<p id="trace" aria-live="polite"></p><p id="warn"></p>
+<div class="actions"><button id="bs">复制全部 Stable</button><button id="bf">复制全部 Fixed</button></div>
+</details>
 <div id="grid"></div><button id="more" hidden>显示更多</button>
 <footer>CGC0526 · 主要为个人自用<a id="manifest">发布清单</a><a id="evidence">来源记录</a><a href="https://github.com/CGC0526/CGC-Icons">CGC Icons ↗</a><a href="https://github.com/CGC0526/CGC-Rules/issues">反馈问题 ↗</a></footer></main>
 <div id="note" role="status"></div>
@@ -114,9 +122,68 @@ function card(p,d){
  if(!v.members)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
+ const add=node('button',picked.has(k)?'移出组合':'加入组合');
+ add.onclick=()=>{if(picked.has(k))picked.delete(k);else picked.add(k);draw()};
+ actions.append(add);
+ if(v.profile)detail.append(node('div',v.profile.role+' · 业务与真机待核 · 关联不自动导入 '+v.profile.related.join('、')));
  box.append(actions,detail);return box
 }
+const picked=new Set();
+function ip(s){
+ if(/^([0-9]{1,3}\.){3}[0-9]{1,3}$/.test(s)){
+  let parts=s.split('.');
+  if(parts.every(x=>+x<256&&String(+x)===x))return [32,parts.reduce((a,x)=>a*256n+BigInt(x),0n)];
+ }
+ if(!s.includes(':')||!/^[a-f0-9:]+$/i.test(s))return;
+ let sides=s.split('::'),p=sides.map(x=>x?x.split(':'):[]);
+ if(sides.length>2)return;
+ let gap=8-p.flat().length;
+ if(sides.length===2?gap<1:gap!==0)return;
+ let words=[...p[0],...Array(gap).fill('0'),...(p[1]||[])];
+ if(words.every(x=>/^[a-f0-9]{1,4}$/i.test(x)))return [128,words.reduce((a,x)=>a*65536n+BigInt('0x'+x),0n)];
+}
+function matches(r,q,addr){
+ if(r.type==='DOMAIN')return q===r.value;
+ if(r.type==='DOMAIN-SUFFIX')return q===r.value||q.endsWith('.'+r.value);
+ if(!addr)return false;
+ const [net,len]=r.value.split('/'),base=ip(net);
+ return base&&base[0]===addr[0]&&((base[1]^addr[1])>>BigInt(addr[0]-Number(len)))===0n;
+}
+function batch(){
+ const ids=[...picked],list=$('queue'),seen=new Set(),warn=new Set(),hits=[];
+ list.replaceChildren();$('n').textContent=ids.length;
+ const q=$('probe').value.toLowerCase().trim().replace(/\.$/,''),addr=ip(q);
+ const valid=addr||(!/^[0-9.]+$/.test(q)&&q.length<=253&&q.split('.').every(x=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(x)));
+ const map=new Map(paths.filter(([,d])=>d.client===client&&['combined','classical'].includes(d.format)).map(([p,d])=>[d.id,p]));
+ for(const [i,k] of ids.entries()){
+  const line=node('div',''),up=node('button','上移'),del=node('button','移除');
+  line.className='row';up.disabled=!i;
+  up.onclick=()=>{[ids[i-1],ids[i]]=[ids[i],ids[i-1]];picked.clear();ids.forEach(x=>picked.add(x));batch()};
+  del.onclick=()=>{picked.delete(k);draw()};
+  line.append(node('strong',(i+1)+' · '+k),up,del);list.append(line);
+  const members=m.services[k].members||[k];
+  let found=false;
+  for(const id of members){
+   if(seen.has(id))warn.add('重复成员 '+id);
+   if(valid&&!found)found=rows[id].some(r=>matches(r,q,addr));
+  }
+  if(found)hits.push(k);
+  for(const id of members){
+   for(const [parent] of m.services[id].profile?.before||[])if(seen.has(parent))warn.add(parent+' 可能遮蔽 '+id);
+  }
+  members.forEach(x=>seen.add(x));
+ }
+ $('warn').textContent=[...warn].slice(0,6).join(' · ')+(warn.size>6?' … 共 '+warn.size+' 项':'');
+ $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?'所选组合未命中':'首次命中 '+hits[0]+(hits.length>1?' · 后续匹配 '+hits.slice(1).join('、'):'');
+ for(const [b,branch] of [['bs','stable'],['bf',ref]]){
+  $(b).disabled=!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
+  $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+map.get(k)).join('\n'));
+ }
+}
+$('empty').onclick=()=>{picked.clear();draw()};
+$('probe').oninput=batch;
 function draw(){
+ batch();
  const q=$('q').value.trim().toLowerCase(),key=clean(q),g=$('category').value,fmt=$('fmt').value;
  const f=fmt==='auto'?(['Stash','mihomo'].includes(client)?'classical':'combined'):fmt;
  let hits=[];
