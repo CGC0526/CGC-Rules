@@ -90,7 +90,40 @@ def formats(rows):
                 else: line=t+','+v
                 lines.append('  - "'+line+'"' if yaml else line)
             yield c,fmt,part,('payload:\n' if yaml else '')+'\n'.join(lines)+'\n'
-def compile_all(sha):
+def reduce_group(rows):
+    """Keep original order and remove only strictly covered matches."""
+    suffix={v for t,v in rows if t==S}
+    nets={ipaddress.ip_network(v) for t,v in rows if t in (I,V)}
+    for t,v in rows:
+        if t in (D,S):
+            parts=v.split('.')
+            if any('.'.join(parts[i:]) in suffix for i in range(int(t==S),len(parts))):
+                continue
+        else:
+            n=ipaddress.ip_network(v)
+            if any(n.supernet(new_prefix=i) in nets for i in range(n.prefixlen)):
+                continue
+        yield t,v
+
+def annotate(services,info,records,order,groups,overlaps):
+    roles=read('profiles/roles.json')
+    need(roles.keys()<=services.keys(),'unknown role')
+    for rank,k in enumerate(order):
+        role=roles.get(k,dict(role='服务',related=[]))
+        need(set(role['related'])<=services.keys()-{k},k)
+        info[k]['profile']=dict(**role,priority=rank,parents=[],before=[],types={},sources={},
+                                business='unverified',device='unverified')
+    for g,members in groups.items():
+        for k in members:info[k]['profile']['parents'].append(g)
+    for k,v,j,parent in overlaps:
+        info[k]['profile']['before'].append([j,v,parent])
+    for r in records:
+        a=info[r['owner']]['profile']
+        t=r['type']
+        a['types'][t]=a['types'].get(t,0)+1
+        a['sources'][r['source']]=r['version']
+
+def compile_all(sha,incremental=False):
     need(re.fullmatch('[a-f0-9]{40}',sha),sha)
     services,info,records,overlaps=load()
     need(overlaps==read('profiles/overlaps.json'),'Unreviewed intersections '+str(overlaps))
@@ -103,24 +136,64 @@ def compile_all(sha):
     for k,members in groups.items():
         need(k not in services and re.fullmatch('[a-z0-9-]+',k) and members and len(set(members))==len(members),k)
         rows=[r for m in members for r in services[m]]
-        catalog[k]=[a for a in rows if not any(covers(b,a) for b in rows if a!=b)]
+        catalog[k]=list(reduce_group(rows))
         info[k]=dict(members=members,aliases=[labels[k]])
-    if out.exists():shutil.rmtree(out)
-    out.mkdir()
+    annotate(services,info,records,order,groups,overlaps)
+    if out.exists() and not incremental:shutil.rmtree(out)
+    out.mkdir(exist_ok=True)
     files={}
     def write(p,s,**meta):
         dest=out/p;dest.parent.mkdir(exist_ok=True,parents=True)
-        dest.write_bytes(s.encode())
+        if not incremental or not dest.exists() or dest.read_bytes()!=s.encode():
+            dest.write_bytes(s.encode())
         files[p]=dict(bytes=len(s.encode()),sha256=digest(s.encode()),**meta)
+    previous={}
+    if incremental and (out/'manifest.json').exists():
+        try:
+            old=read(out/'manifest.json')
+            for path,meta in old['files'].items():
+                if 'id' in meta:previous.setdefault(meta['id'],{})[path]=meta
+        except (KeyError,TypeError,ValueError):
+            previous={}
+    compiler=digest(P(__file__).read_bytes())
+    reused=0
     for k,rows in catalog.items():
         need(rows and len(set(rows))==len(rows),k)
         info[k]['count']=len(rows)
+        key=digest((compiler+json.dumps(rows)).encode())
+        info[k]['renderKey']=key
+        if k in previous and old.get('services',{}).get(k,{}).get('renderKey')==key:
+            saved=previous[k]
+            fingerprint=digest(json.dumps(saved,sort_keys=True).encode())
+            if (fingerprint==old['services'][k].get('outputKey') and
+                all(re.fullmatch(r'[A-Za-z0-9_-]+/[a-z0-9-]+/'+re.escape(k)+r'\.(list|yaml)',p)
+                    and (out/p).is_file() and digest((out/p).read_bytes())==d['sha256']
+                    for p,d in saved.items())):
+                files.update(saved)
+                info[k]['outputKey']=fingerprint
+                reused+=1
+                continue
+        rendered={}
         for c,f,part,data in formats(rows):
-            write(f'{c}/{f}/{k}.'+('yaml' if c in ('Stash','mihomo') else 'list'),data,id=k,client=c,format=f,count=len(part))
+            path=f'{c}/{f}/{k}.'+('yaml' if c in ('Stash','mihomo') else 'list')
+            write(path,data,id=k,client=c,format=f,count=len(part))
+            rendered[path]=files[path]
+        info[k]['outputKey']=digest(json.dumps(rendered,sort_keys=True).encode())
+    if incremental:print('verified render cache hits',reused)
     for p in ('LICENSE','sources/LICENSE.v2fly','sources/lock.json','overrides/evidence.json'):
         write(p,P(p).read_text())
     write('provenance.json',json.dumps(records,ensure_ascii=False,indent=1)+'\n')
-    manifest=dict(version=P('VERSION').read_text().strip(),source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,files=files)
+    if incremental:
+        for f in out.rglob('*'):
+            if f.is_file() and f.relative_to(out).as_posix() not in files and f.name!='manifest.json':
+                f.unlink()
+    manifest=dict(schema=3,version=P('VERSION').read_text().strip(),source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,files=files)
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=1)+'\n')
     print(len(services),'services',len(records),'rules',len(groups),'groups',len(files),'files',len(overlaps),'reviewed overlaps')
-if __name__=='__main__':compile_all(sys.argv[1] if len(sys.argv)>1 else subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('sha',nargs='?')
+    parser.add_argument('--incremental',action='store_true')
+    args=parser.parse_args()
+    compile_all(args.sha or subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),args.incremental)

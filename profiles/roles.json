@@ -1,0 +1,9 @@
+{
+  "translate": {"role":"翻译接口","related":["google"]},
+  "auth": {"role":"共享身份认证","related":["google","apple","microsoft"]},
+  "apns": {"role":"系统推送","related":["apple"]},
+  "wechat-pay-api": {"role":"商户支付接口","related":["weixin"]},
+  "youtube": {"role":"音视频服务","related":["google","auth"]},
+  "openai": {"role":"AI 服务","related":[]},
+  "telegram": {"role":"消息与媒体","related":[]}
+}

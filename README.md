@@ -1,5 +1,7 @@
 # CGC Rules
 
+[3.0 架构候选与验收进度](docs/V3.md) · 下方订阅信息对应已发布基线。
+
 > **主要为个人自用**。按应用和服务整理网络分流规则，首要适配 Surge iOS。
 
 [在线检索与复制](https://cgc-rules.pristinegenet1.chatgpt.site)　/　[使用与组合](docs/USAGE.md)　/　[服务目录](docs/CATALOG.md)　/　[全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv)

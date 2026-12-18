@@ -93,4 +93,26 @@ class Test(unittest.TestCase):
                 compile_all(self.m['source'])
                 self.assertEqual(self.f,read(b.out/'manifest.json')['files'])
             finally:b.out=root
+class V3(unittest.TestCase):
+    def test_profiles(self):
+        m=read(root/'manifest.json')
+        self.assertEqual(m['schema'],3)
+        groups=read('profiles/groups.json')
+        for i,k in enumerate(read('profiles/order.json')):
+            v=m['services'][k]
+            a=v['profile']
+            self.assertEqual(i,a['priority'])
+            self.assertEqual(sum(a['types'].values()),v['count'])
+            self.assertTrue(a['sources'])
+            self.assertEqual(set(a['parents']),{g for g in groups if k in groups[g]})
+            for j,_,_ in a['before']:
+                self.assertLess(i,m['services'][j]['profile']['priority'])
+
+    def test_reduction(self):
+        from build.compile import reduce_group
+        cases=[('DOMAIN','badexample.org'),('DOMAIN','a.example.org'),('DOMAIN-SUFFIX','example.org'),
+               ('IP-CIDR','10.0.0.0/9'),('IP-CIDR','10.0.0.0/8'),
+               ('IP-CIDR6','2001:db8::/48'),('IP-CIDR6','2001:db8::/32')]
+        self.assertEqual(list(reduce_group(cases)),[cases[i] for i in (0,2,4,6)])
+
 if __name__=='__main__':unittest.main(verbosity=2)

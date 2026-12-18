@@ -14,6 +14,27 @@ def analyze(older,newer):
     return changes
 if __name__=='__main__':
     diff=analyze(read(sys.argv[1]),read('dist/provenance.json'))
+    now=read('dist/manifest.json')
+    touched={row[0] for row in diff['added']+diff['removed']}
+    prior=P(sys.argv[1]).with_name('prior.json')
+    if prior.exists():
+        old=read(prior)['services']
+        new=now['services']
+        diff['membership']={k:dict(before=old.get(k,{}).get('members',[]),after=new.get(k,{}).get('members',[]))
+            for k in sorted(set(old)|set(new)) if old.get(k,{}).get('members')!=new.get(k,{}).get('members')}
+        if diff['membership']:diff['review'].append('membership change')
+        if any(k not in new for k in old):raise SystemExit('lost published ID')
+        touched.update(diff['membership'])
+        changed_order=[k for k in old if k in new and 'profile' in old[k] and
+            old[k]['profile']['priority']!=new[k].get('profile',{}).get('priority')]
+        if changed_order:
+            diff['order']=changed_order
+            diff['review'].append('priority change')
+            touched.update(changed_order)
+    touched.update(k for k,d in now['services'].items() if touched.intersection(d.get('members',[])))
+    diff['affected']=sorted(touched)
+    diff['risk']='high' if diff['review'] else 'medium' if touched else 'low'
+    print('Risk',diff['risk'],'affected entries',len(touched))
     P('.audit').mkdir(exist_ok=True)
     P('.audit/rule-diff.json').write_text(json.dumps(diff,indent=2)+'\n')
     print('Added',len(diff['added']),'removed',len(diff['removed']),'review',diff['review'])

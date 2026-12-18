@@ -23,6 +23,7 @@ jobs:
         with:
           python-version: '3.12.10'
       - run: python build/compile.py && python tests/check.py && python tests/audit.py && python tests/independent.py
+      - run: node tests/site.cjs
       - if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
         run: |
           git fetch -q --depth=1 https://github.com/CGC0526/CGC-Rules.git stable
