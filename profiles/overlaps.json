@@ -648,6 +648,18 @@
     "google.com"
   ],
   [
+    "google-meet",
+    "meetings.googleapis.com",
+    "shared-google",
+    "googleapis.com"
+  ],
+  [
+    "google-meet",
+    "stream.meet.google.com",
+    "google",
+    "google.com"
+  ],
+  [
     "google-news",
     "news.google.com",
     "google",
@@ -871,7 +883,25 @@
   ],
   [
     "hamivideo",
+    "apl-hamivideo.cdn.hinet.net",
+    "hinet",
+    "hinet.net"
+  ],
+  [
+    "hamivideo",
     "hamivideo.hinet.net",
+    "hinet",
+    "hinet.net"
+  ],
+  [
+    "hamivideo",
+    "static-hamivideo.cdn.hinet.net",
+    "hinet",
+    "hinet.net"
+  ],
+  [
+    "hamivideo",
+    "static-hamivideo2.cdn.hinet.net",
     "hinet",
     "hinet.net"
   ],
