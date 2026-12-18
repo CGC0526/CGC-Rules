@@ -115,7 +115,7 @@ codeberg Codeberg codeberg codeberg.org codeberg.page
 coding Coding coding coding.net coding.me
 gitbook Gitbook gitbook gitbook.com gitbook.io
 docker Docker docker docker.com dockerstatic.com docker.io
-kubernetes Kubernetes kubernetes kubernetes.io
+kubernetes Kubernetes @kubernetes kubernetes.io k8s.io
 nodejs Nodejs nodejs nodejs.org
 npmjs Npmjs npmjs npmjs.com npmjs.org
 rust Rust rust rustup.rs rust-lang.org docs.rs
@@ -355,7 +355,7 @@ deezer Deezer deezer deezer.com
 tidal Tidal tidal tidal.com
 soundcloud Soundcloud soundcloud soundcloud.com soundcloud.cloud
 bandcamp Bandcamp bandcamp bandcamp.com
-lastfm Lastfm lastfm =lastfm.freetls.fastly.net
+lastfm Lastfm lastfm =lastfm.freetls.fastly.net last.fm =ws.audioscrobbler.com
 kkbox Kkbox kkbox kkbox.com kkbox.com.tw
 pocketcasts Pocketcasts pocketcasts pocketcasts.com
 musixmatch Musixmatch musixmatch musixmatch.com
@@ -385,7 +385,7 @@ mubi Mubi mubi mubi.com mubicdn.net
 catchplay Catchplay catchplay catchplay.com
 litv Litv litv litv.tv
 viu Viu viu viu.com viu.tv
-hamivideo Hamivideo hamivideo =hamivideo.hinet.net
+hamivideo Hamivideo @hamivideo =hamivideo.hinet.net =apl-hamivideo.cdn.hinet.net =static-hamivideo.cdn.hinet.net =static-hamivideo2.cdn.hinet.net
 mytvsuper Mytvsuper mytvsuper mytvsuper.com
 tvb Tvb tvb tvb.com tvb.com.au
 kktv Kktv kktv kktv.me kktv.com.tw
@@ -530,7 +530,7 @@ konami Konami konami konami.com konami.net konami.org konami.co.jp
 zynga Zynga zynga zynga.com
 modrinth Modrinth modrinth modrinth.com
 curseforge Curseforge curseforge curseforge.com
-nexusmods Nexusmods nexusmods nexusmods.com
+nexusmods Nexusmods @nexusmods nexusmods.com =files.nexus-cdn.com
 pubg Pubg pubg pubg.com
 wargaming Wargaming wargaming wargaming.com wargaming.net
 snk Snk snk snk-corp.co.jp snkesports.com
@@ -696,7 +696,7 @@ amazontrust Amazontrust amazontrust amazontrust.com
 bitwarden Bitwarden bitwarden bitwarden.com bitwarden.net bitwarden.eu
 agilebits 1Password agilebits 1password.com 1password.ca 1password.eu 1passwordservices.com 1passwordusercontent.com 1passwordusercontent.ca 1passwordusercontent.eu agilebits.com
 lastpass Lastpass lastpass lastpass.com lastpass.eu
-haveibeenpwned Haveibeenpwned haveibeenpwned haveibeenpwned.com
+haveibeenpwned Haveibeenpwned @haveibeenpwned haveibeenpwned.com =api.pwnedpasswords.com
 hcaptcha Hcaptcha hcaptcha hcaptcha.com
 geetest Geetest geetest geetest.com =geetest.datasink.sensorsdata.cn
 eset Eset eset eset.com eset.eu eset.sk eset.systems
@@ -739,7 +739,7 @@ google-maps 谷歌地图 @google-maps =maps.google.com =maps.googleapis.com =map
 google-drive 谷歌云盘|GDrive @google-drive =drive.google.com =drive.usercontent.google.com =drive.googleapis.com =drive.googleusercontent.com
 google-photos 谷歌相册 @google-photos =photos.google.com =photoslibrary.googleapis.com
 google-docs 谷歌文档 @google-docs =docs.google.com =slides.google.com =sheets.google.com =forms.google.com =docs.googleapis.com =sheets.googleapis.com =slides.googleapis.com
-google-meet 谷歌会议 @google-meet =meet.google.com
+google-meet 谷歌会议 @google-meet =meet.google.com =meetings.googleapis.com =stream.meet.google.com =meet.turns.goog =workspace.turns.goog
 google-cloud 谷歌云|GCP @google-cloud =cloud.google.com =console.cloud.google.com =storage.googleapis.com =cloudresourcemanager.googleapis.com
 google-search 谷歌搜索 @google-search =www.google.com =www.google.com.hk =www.google.co.jp
 google-calendar 谷歌日历 @google-calendar =calendar.google.com =calendar.googleapis.com

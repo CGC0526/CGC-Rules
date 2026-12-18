@@ -107,7 +107,8 @@
     "https://slides.googleapis.com/"
   ],
   "@google-meet": [
-    "https://meet.google.com/"
+    "https://meet.google.com/",
+    "https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams"
   ],
   "@google-cloud": [
     "https://cloud.google.com/",
@@ -327,5 +328,21 @@
   "@pcdn": [
     "https://github.com/privacy-protection-tools/anti-AD/issues/1121",
     "https://github.com/answerzx/bilibili-pcdn-rules/blob/main/bilibili-pcdn.list"
+  ],
+  "@hamivideo": [
+    "https://hamivideo.hinet.net/qa.do",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/hamivideo"
+  ],
+  "@kubernetes": [
+    "https://kubernetes.io/releases/download/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/kubernetes"
+  ],
+  "@nexusmods": [
+    "https://help.nexusmods.com/article/92-im-having-download-issues-what-can-i-do",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/nexusmods"
+  ],
+  "@haveibeenpwned": [
+    "https://haveibeenpwned.com/API/v3",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/haveibeenpwned"
   ]
 }
