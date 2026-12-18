@@ -12,7 +12,7 @@ const $=s=>document.getElementById(s),root='https://raw.githubusercontent.com/CG
 let m,ref,timeout;
 async function fetchText(url){let r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();return r.text()}
 async function hash(txt){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt))),x=>x.toString(16).padStart(2,'0')).join('')}
-const top=['apple','google','microsoft','ai','onedrive','youtube','netflix','disney','telegram','tiktok','wechat','emby','academic','translate','payment','email','game','lan','basic'];
+const featured=['apple','google','microsoft','ai','onedrive','youtube','netflix','disney','telegram','tiktok','wechat','emby','academic','translate','payment','email','game','lan','basic'];
 function opts(id,list){$(id).replaceChildren(...list.map(x=>new Option(x,x)))}
 function formats(){opts('fmt',['推荐',...new Set(Object.values(m.files).filter(d=>d.client===$('client').value).map(d=>d.format))]);draw()}
 function el(tag,txt){let e=document.createElement(tag);e.textContent=txt;return e}
@@ -21,7 +21,7 @@ function draw(){
  const q=$('q').value.toLowerCase().trim(),c=$('client').value,g=$('category').value,f=$('fmt').value;
  const list=Object.entries(m.files).filter(([p,d])=>d.client===c&&d.format===(f==='推荐'?(['Stash','mihomo'].includes(c)?'classical':'combined'):f));
  const grid=$('grid');grid.replaceChildren();
- const rank=k=>top.includes(k)?top.indexOf(k):100;
+ const rank=k=>featured.includes(k)?featured.indexOf(k):100;
  for(const [p,d] of list.sort((a,b)=>rank(a[1].id)-rank(b[1].id))){
  let k=d.id,v=m.services[k],groups=Object.keys(m.services).filter(a=>m.services[a].members?.includes(k));
  if(g==='聚合组'&&!v.members||g==='单项'&&v.members||g==='专项'&&!['ads','ads-cn','ads-media','ads-extra','tracking','httpdns','basic','enhanced'].includes(k)||!['全部类别','聚合组','单项','专项'].includes(g)&&!groups.includes(g)&&k!==g)continue;

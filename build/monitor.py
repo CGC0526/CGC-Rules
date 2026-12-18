@@ -29,4 +29,9 @@ def monitor():
             verify(subprocess.check_output(['git','-C',d,'rev-parse','HEAD'],text=True).strip(),d)
     if changes:print('::warning::Review upstream diff and licensing before changing lock. Retain approved snapshots.')
     return changes
-if __name__=='__main__':monitor()
+if __name__=='__main__':
+    changes=monitor()
+    if changes and '--candidate' in sys.argv:
+        from refresh import stage
+        try:stage(repo,sha,lock)
+        except Exception as e:print('::warning::Candidate blocked, retain snapshots. Review the paths above.',type(e).__name__)
