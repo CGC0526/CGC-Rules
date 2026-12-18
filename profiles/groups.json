@@ -54,7 +54,15 @@
     "instagram",
     "facebook",
     "twitter",
-    "discord"
+    "discord",
+    "7tv",
+    "discuz",
+    "disqus",
+    "misskey",
+    "mixi",
+    "nodeseek",
+    "ok",
+    "steemit"
   ],
   "mainland": [
     "baidu",
@@ -213,7 +221,10 @@
     "ollama",
     "github-copilot",
     "comfy",
-    "deepl"
+    "deepl",
+    "aixcoder",
+    "dola",
+    "youmind"
   ],
   "devtools": [
     "github",
@@ -276,7 +287,19 @@
     "spiceworks",
     "twilio",
     "v8",
-    "ycombinator"
+    "ycombinator",
+    "chinaz",
+    "embedly",
+    "ethereum",
+    "gemfury",
+    "goproxy",
+    "habr",
+    "jiguang",
+    "jlc",
+    "localizejs",
+    "polymer",
+    "rubychina",
+    "tidelift"
   ],
   "cloud-host": [
     "aws",
@@ -300,7 +323,14 @@
     "qiniu",
     "volcengine",
     "cloudcone",
-    "netcup"
+    "netcup",
+    "anexia",
+    "bandwagonhost",
+    "capitalonline",
+    "dmit",
+    "spaceship",
+    "timeweb",
+    "xtom"
   ],
   "cdn-platform": [
     "cloudflare",
@@ -317,7 +347,9 @@
     "pagecdn",
     "staticfile",
     "brightcove",
-    "stackpath"
+    "stackpath",
+    "baishancloud",
+    "wistia"
   ],
   "mail-more": [
     "protonmail",
@@ -329,7 +361,8 @@
     "netease-mail",
     "mailweb",
     "gmail",
-    "outlook"
+    "outlook",
+    "spacemail"
   ],
   "storage": [
     "dropbox",
@@ -346,7 +379,11 @@
     "google-drive",
     "baidu-drive",
     "tonec",
-    "xunlei"
+    "xunlei",
+    "imageshack",
+    "imgbb",
+    "imgur",
+    "postimages"
   ],
   "systems": [
     "ubuntu",
@@ -374,7 +411,11 @@
     "apkpure",
     "aptoide",
     "playcover",
-    "setapp"
+    "setapp",
+    "epicbrowser",
+    "faronics",
+    "ixsystems",
+    "ubuntukylin"
   ],
   "office-tools": [
     "zoom",
@@ -405,7 +446,12 @@
     "collabora",
     "jinshuju",
     "wjx",
-    "bitrix"
+    "bitrix",
+    "intercom",
+    "intuit",
+    "myoffice-ru",
+    "slideshare",
+    "strikingly"
   ],
   "creative": [
     "adobe",
@@ -432,7 +478,13 @@
     "lumion",
     "meitu",
     "monotype",
-    "wix"
+    "wix",
+    "arphic",
+    "hanyi",
+    "linotype",
+    "morisawa",
+    "myfonts",
+    "tilda"
   ],
   "payments": [
     "alipay",
@@ -463,7 +515,14 @@
     "longbridge",
     "wechat-pay-api",
     "apple-pay",
-    "liberapay"
+    "liberapay",
+    "bitflyer",
+    "n26",
+    "otpbank",
+    "redotpay",
+    "straitsx",
+    "suishouji",
+    "taikang"
   ],
   "education": [
     "pubmed",
@@ -518,7 +577,12 @@
     "laracasts",
     "sitepoint",
     "w3schools",
-    "yuketang"
+    "yuketang",
+    "applysquare",
+    "betterexplained",
+    "egghead",
+    "hkedcity",
+    "ihuman"
   ],
   "reference": [
     "wikimedia",
@@ -533,7 +597,9 @@
     "emojipedia",
     "fandom",
     "linguee",
-    "translatewiki"
+    "translatewiki",
+    "miraheze",
+    "wikidot"
   ],
   "cn-video": [
     "bilibili",
@@ -554,7 +620,10 @@
     "bestv",
     "wasu",
     "tencent-video",
-    "yy"
+    "yy",
+    "dandanplay",
+    "fengxing",
+    "polyv"
   ],
   "audio": [
     "spotify",
@@ -626,7 +695,13 @@
     "bamtech",
     "rumble",
     "sling",
-    "streamable"
+    "streamable",
+    "ftv",
+    "globo",
+    "now",
+    "rthk",
+    "rutube",
+    "sky"
   ],
   "messaging": [
     "telegram",
@@ -657,7 +732,10 @@
     "keybase",
     "talkatone",
     "likee",
-    "livejournal"
+    "livejournal",
+    "chatango",
+    "fluxer",
+    "nicegram"
   ],
   "cn-social": [
     "xiaohongshu",
@@ -689,7 +767,9 @@
     "smzdm",
     "meipian",
     "mobile01",
-    "pixnet"
+    "pixnet",
+    "duitang",
+    "hkgolden"
   ],
   "shopping": [
     "amazon",
@@ -727,7 +807,16 @@
     "nordstrom",
     "ruten",
     "wholefoodsmarket",
-    "youzan"
+    "youzan",
+    "avito",
+    "cian",
+    "ddmaicai",
+    "gucci",
+    "louisvuitton",
+    "momo",
+    "ozon",
+    "pchome",
+    "wish"
   ],
   "travel": [
     "didi",
@@ -757,7 +846,9 @@
     "apple-maps",
     "colorfulclouds",
     "esri",
-    "weathercn"
+    "weathercn",
+    "2gis",
+    "aviasales"
   ],
   "logistics": [
     "cainiao",
@@ -772,7 +863,8 @@
     "kuaidi100",
     "fcbox",
     "800best",
-    "hongkongpost"
+    "hongkongpost",
+    "cdek"
   ],
   "gaming-games": [
     "steam",
@@ -818,7 +910,19 @@
     "gamesplanet",
     "nexon",
     "trackernetwork",
-    "wbgames"
+    "wbgames",
+    "bluearchive",
+    "bushiroad",
+    "embark",
+    "escapefromtarkov",
+    "forza",
+    "newgrounds",
+    "nikke",
+    "pandanet",
+    "projectmoon",
+    "projectsekai",
+    "vatsim",
+    "visualarts"
   ],
   "gaming-cn": [
     "mihoyo-cn",
@@ -839,7 +943,11 @@
     "xiaoheihe",
     "yostar",
     "lowiro",
-    "vgtime"
+    "vgtime",
+    "bluepoch",
+    "duowan",
+    "herogame",
+    "tiancity"
   ],
   "news-intl": [
     "bbc",
@@ -880,7 +988,16 @@
     "lifewire",
     "nationalgeographic",
     "neowin",
-    "xda"
+    "xda",
+    "9news",
+    "globalvoices",
+    "huffpost",
+    "insider",
+    "ltn",
+    "newsmax",
+    "setn",
+    "singtaonewscorp",
+    "theinitium"
   ],
   "news-cn": [
     "36kr",
@@ -892,7 +1009,9 @@
     "sohu",
     "cctv",
     "ruanmei",
-    "hketgroup"
+    "hketgroup",
+    "landian",
+    "ynet"
   ],
   "reading": [
     "medium",
@@ -959,7 +1078,8 @@
     "ubiquiti",
     "zte",
     "hpe",
-    "vmware"
+    "vmware",
+    "tongfang"
   ],
   "iot": [
     "xiaomi-iot",
@@ -985,7 +1105,14 @@
     "hurricaneelectric",
     "bitly",
     "dynu",
-    "tinyurl"
+    "tinyurl",
+    "cuttly",
+    "dslreports",
+    "isgd",
+    "rebrandly",
+    "reurl",
+    "torproject",
+    "zdns"
   ],
   "telecom": [
     "chinamobile",
@@ -1004,7 +1131,9 @@
     "hkbn",
     "giffgaff",
     "telekom",
-    "starlink"
+    "starlink",
+    "ctexcel",
+    "rostelecom"
   ],
   "security-tools": [
     "digicert",
@@ -1033,7 +1162,20 @@
     "cybertrust",
     "symantec",
     "trustwave",
-    "zscaler"
+    "zscaler",
+    "actalis",
+    "adblock",
+    "adblockplus",
+    "buypass",
+    "certum",
+    "group-ib",
+    "onekey",
+    "safepal",
+    "secom",
+    "swisssign",
+    "trustwallet",
+    "vaptcha",
+    "wisekey"
   ],
   "automotive": [
     "tesla",
@@ -1041,7 +1183,11 @@
     "volvo",
     "dongchedi",
     "bitauto",
-    "yuanbei"
+    "yuanbei",
+    "bridgestone",
+    "petrochina",
+    "sinopec",
+    "theboringcompany"
   ],
   "work-cn": [
     "51job",
@@ -1054,7 +1200,9 @@
     "aiqicha",
     "nowcoder",
     "beisen",
-    "qixin"
+    "qixin",
+    "jushuitan",
+    "zhubajie"
   ],
   "search": [
     "bing",
@@ -1064,7 +1212,8 @@
     "yahoo",
     "yandex",
     "naver",
-    "sogou"
+    "sogou",
+    "chinaso"
   ],
   "medicine": [
     "pubmed",
@@ -1099,7 +1248,10 @@
     "ieee",
     "sciencedirect",
     "nist",
-    "thomsonreuters"
+    "thomsonreuters",
+    "citizenlab",
+    "csis",
+    "neuralink"
   ],
   "ad-extended": [
     "ads",

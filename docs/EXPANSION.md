@@ -112,3 +112,163 @@
 | yuketang | 雨课堂 / RainClassroom | education | yuketang | yuketang.cn rainclassroom.com |
 | yy | YY直播 | cn-video | yy | yy.com yystatic.com |
 | zscaler | Zscaler | security-tools | zscaler | zscaler.com zscaler.net zscaler.jp zscalergov.net zscalerone.net zscalertwo.net zscalerthree.net zscalershift.com |
+
+## 第二批：品牌与服务候选（153）
+
+同一来源锁定版本，显式选择业务域名，暂不纳入有跨服务优先级冲突的共享主机。域名身份和实际业务完整性仍需进一步核实。
+
+| ID | 别名 | 组合成员 | 源文件 | 已选择覆盖 |
+|---|---|---|---|---|
+| 2gis | 2GIS | travel | 2gis | 2gis.com 2gis.ru 2gis.tech 2gis.kz 2gis.ae |
+| 7tv | 7TV | social | 7tv | 7tv.app 7tv.io |
+| 9news | NineNews | news-intl | 9news | 9news.com.au |
+| actalis | Actalis | security-tools | actalis | actalis.com actalis.it |
+| adblock | AdBlock | security-tools | adblock | getadblock.com adblockcdn.com |
+| adblockplus | AdblockPlus | security-tools | adblockplus | adblockplus.org |
+| aixcoder | aiXcoder | ai-tools | aixcoder | aixcoder.com nnthink.com |
+| anexia | Anexia | cloud-host | anexia | anexia.com anexia.at anexia-engine.com |
+| applysquare | 申请方 | education | applysquare | applysquare.com applysquare.net |
+| arphic | 文鼎字库 / Arphic | creative | arphic | arphic.com arphic.com.cn arphic.com.tw ifontcloud.com |
+| aviasales | Aviasales | travel | aviasales | aviasales.com aviasales.ru |
+| avito | Avito | shopping | avito | avito.com avito.ru avito.tech avito.st |
+| baishancloud | 白山云 | cdn-platform | baishancloud | baishan.com baishancloud.com baishancdnx.cn |
+| bandwagonhost | BandwagonHost | cloud-host | bandwagonhost | bandwagonhost.com bwhstatus.com bwh1.net bwh8.net bwh81.net bwh88.net bwh89.net |
+| betterexplained | BetterExplained | education | betterexplained | betterexplained.com |
+| bitflyer | bitFlyer | payments | bitflyer | bitflyer.com bitflyer.jp |
+| bluearchive | 蔚蓝档案 / BlueArchive | gaming-games | bluearchive | bluearchive.jp bluearchive-cn.com |
+| bluepoch | 深蓝互动 / Bluepoch | gaming-cn | bluepoch | bluepoch.com |
+| bridgestone | 普利司通 / Bridgestone | automotive | bridgestone | bridgestone.com bridgestone.cn bridgestone.com.cn bridgestone.co.jp |
+| bushiroad | Bushiroad | gaming-games | bushiroad | bushiroad.com bushiroad.co.jp bushiroadgames.com |
+| buypass | Buypass | security-tools | buypass | buypass.com buypass.no buypass.se buypass-ssl.com |
+| capitalonline | 首都在线 | cloud-host | capitalonline | capitalonline.net mirrors.yun-idc.com |
+| cdek | CDEK | logistics | cdek | cdek.ru cdek.shopping |
+| certum | Certum | security-tools | certum | certum.pl ocsp-certum.com |
+| chatango | Chatango | messaging | chatango | chatango.com |
+| chinaso | 中国搜索 | search | chinaso | chinaso.com |
+| chinaz | 站长之家 / Chinaz | devtools | chinaz | chinaz.com chinaz.net |
+| cian | Cian | shopping | cian | cian.ru cian.site ciangroup.ru |
+| citizenlab | CitizenLab | research | citizenlab | citizenlab.ca citizenlab.org |
+| csis | CSIS | research | csis | csis.org |
+| ctexcel | 中电信全球 / CTExcel | telecom | ctexcel | ctexcel.ca ctexcel.com ctexcel.com.hk ctexcel.fr ctexcel.us |
+| cuttly | Cuttly | network | cuttly | cutt.ly |
+| dandanplay | 弹弹play | cn-video | dandanplay | dandanplay.com dandanplay.net |
+| ddmaicai | 叮咚买菜 | shopping | ddmaicai | ddmaicai.net ddfresh.net ddcorp.net ddimg.mobi ddmc.mobi dduser.mobi ddxq.mobi imaicai.mobi |
+| discuz | Discuz | social | discuz | discuz.net discuz.org comsenz.com |
+| disqus | Disqus | social | disqus | disqus.com disq.us disquscdn.com disqusservice.com |
+| dmit | DMIT | cloud-host | dmit | dmit.io dmit.sh |
+| dola | Dola / Cici | ai-tools | dola | dola.com ciciai.com ciciaicdn.com |
+| dslreports | DSLReports | network | dslreports | dslreports.com broadbandreports.com dslr.net |
+| duitang | 堆糖 | cn-social | duitang | duitang.com dtstatic.com |
+| duowan | 多玩 | gaming-cn | duowan | duowan.com dwstatic.com |
+| egghead | egghead | education | egghead | egghead.io |
+| embark | EmbarkStudios | gaming-games | embark | embark-studios.com embark.games arcraiders.com reachthefinals.com |
+| embedly | Embedly | devtools | embedly | embedly.com embed.ly |
+| epicbrowser | EpicBrowser | systems | epicbrowser | epicbrowser.com |
+| escapefromtarkov | 逃离塔科夫 / EscapeFromTarkov | gaming-games | escapefromtarkov | escapefromtarkov.com tarkov.com eft-store.com |
+| ethereum | 以太坊 / Ethereum | devtools | ethereum | ethereum.org ethereum.foundation devcon.org |
+| faronics | Faronics / DeepFreeze | systems | faronics | faronics.com faronics.ca faronics.co.uk faronics.com.au faronics.tech deepfreeze.com deepfreeze.net deepfreeze.tech |
+| fengxing | 风行视频 | cn-video | fengxing | fun.tv funshion.com funshion.net fspcdn.com |
+| fluxer | Fluxer | messaging | fluxer | fluxer.app fluxer.com fluxer.dev fluxer.gg fluxerstatus.com fluxerstatic.com fluxerusercontent.com fluxer.media |
+| forza | 极限竞速 / Forza | gaming-games | forza | forza.net forzamotorsport.net forzaracingchampionship.com forzarc.com =prodforza.blob.core.windows.net |
+| ftv | 民视 / FTV | streaming | ftv | ftv.com.tw ftvnews.com.tw |
+| gemfury | Gemfury | devtools | gemfury | gemfury.com fury.io fury.co fury.dev fury.help |
+| globalvoices | GlobalVoices | news-intl | globalvoices | globalvoices.org globalvoicesonline.org |
+| globo | Globo / Globoplay | streaming | globo | globo.com globo.com.br globoplay.com globoplay.com.br g1.com.br |
+| goproxy | GoProxy | devtools | goproxy | goproxy.cn goproxy.io |
+| group-ib | Group-IB | security-tools | group-ib | group-ib.com group-ib.sg group-ib.ae gib-global.com |
+| growingio | GrowingIO | 独立 | growingio | growingio.cn growingio.com giocdn.com |
+| gucci | 古驰 / Gucci | shopping | gucci | gucci.com gucci.cn |
+| habr | Habr | devtools | habr | habr.com habrastorage.org |
+| hanyi | 汉仪字库 / HelloFont | creative | hanyi | hanyi.com hanyi.com.cn hellofont.cn hellowebfont.com =hellofontpreview.oss-cn-beijing.aliyuncs.com =hellowebfonts.oss-cn-beijing.aliyuncs.com |
+| herogame | 英雄游戏 / HeroGame | gaming-cn | herogame | herogame.com yingxiong.com |
+| hkedcity | 香港教育城 / EdCity | education | hkedcity | edcity.hk hkedcity.net hkreadingcity.net |
+| hkgolden | 香港高登 | cn-social | hkgolden | hkgolden.com hkgolden.media |
+| huffpost | HuffPost | news-intl | huffpost | huffpost.com huffingtonpost.com huffingtonpost.co.uk huffingtonpost.fr huffingtonpost.de huffingtonpost.jp |
+| ihuman | 洪恩 / iHuman | education | ihuman | ihuman.com hongen.com |
+| imageshack | ImageShack | storage | imageshack | imageshack.com imageshack.us |
+| imgbb | ImgBB | storage | imgbb | imgbb.com ibb.co simgbb.com |
+| imgur | Imgur | storage | imgur | imgur.com imgur.io imgurinc.com |
+| insider | BusinessInsider | news-intl | insider | businessinsider.com businessinsider.com.au businessinsider.de businessinsider.es businessinsider.in businessinsider.jp insider.com |
+| intercom | Intercom | office-tools | intercom | intercom.com intercom.io intercomassets.com intercomcdn.com |
+| intuit | Intuit / QuickBooks | office-tools | intuit | intuit.com intuit.ca intuit.co.uk intuit.com.au intuitcdn.net quickbooks.com quickbooks.co.uk quickbooks.com.au |
+| isgd | is.gd | network | isgd | is.gd v.gd |
+| ixsystems | TrueNAS / iXsystems | systems | ixsystems | ixsystems.com truenas.com |
+| jiguang | 极光推送 | devtools | jiguang | jiguang.cn jpush.cn jpush.io aurorapush.cn |
+| jlc | 嘉立创 / JLCPCB | devtools | jlc | jlc.com jlceda.cn jlceda.com szlcsc.com jlc-pcb.com jlc-3dp.com |
+| jushuitan | 聚水潭 | work-cn | jushuitan | jushuitan.com jushuitan.cn jushuitan.net jushuitan-inc.com |
+| landian | 蓝点网 | news-cn | landian | landian.news lancdn.com landiannews.com |
+| linotype | Linotype | creative | linotype | linotype.com |
+| localizejs | LocalizeJS | devtools | localizejs | localizejs.com localizecdn.com localizestatus.com |
+| louisvuitton | 路易威登 / LouisVuitton | shopping | louisvuitton | louisvuitton.com louisvuitton.cn |
+| ltn | 自由时报 | news-intl | ltn | ltn.com.tw |
+| miraheze | Miraheze | reference | miraheze | miraheze.org |
+| misskey | Misskey | social | misskey | misskey.io misskeyusercontent.jp |
+| mixi | mixi | social | mixi | mixi.jp mixi.net mixi.co.jp |
+| momo | momo购物 | shopping | momo | momoshop.com.tw momomall.com.tw momo.dm momo5188.com |
+| morisawa | 森泽 / Morisawa | creative | morisawa | morisawa.co.jp typesquare.com |
+| myfonts | MyFonts | creative | myfonts | myfonts.com myfonts.net |
+| myoffice-ru | MyOffice | office-tools | myoffice-ru | myoffice.ru myoffice.team |
+| n26 | N26 | payments | n26 | n26.com number26.de tech26.de |
+| neuralink | Neuralink | research | neuralink | neuralink.com |
+| newgrounds | Newgrounds | gaming-games | newgrounds | newgrounds.com ngfiles.com |
+| newsmax | Newsmax | news-intl | newsmax | newsmax.com newsmaxtv.com |
+| nicegram | Nicegram | messaging | nicegram | nicegram.app nicegram.cloud |
+| nikke | 胜利女神 / NIKKE | gaming-games | nikke | nikke-en.com nikke-kr.com nikke-jp.com nikke-sea.com nikke-de.com nikke-fr.com |
+| nodeseek | NodeSeek | social | nodeseek | nodeseek.com nodeseek.org |
+| now | NowTV | streaming | now | now.com now-tv.com now.com.hk |
+| ok | Odnoklassniki | social | ok | ok.ru okcdn.ru odnoklassniki.ru apiok.ru oktech.ru |
+| onekey | OneKey | security-tools | onekey | onekey.so onekeycn.com onekey-asset.com |
+| otpbank | OTPBank | payments | otpbank | otpbank.hu otpbank.al otpbank.com.ua otpgroup.info |
+| ozon | Ozon | shopping | ozon | ozon.ru ozon.com ozon.app ozon.kz ozon.by ozon.dev ozonusercontent.com |
+| pandanet | Pandanet | gaming-games | pandanet | pandanet-igs.com |
+| pchome | PChome | shopping | pchome | pchome.com.tw pchomeec.tw pchomeonline.com.tw ecimg.tw |
+| petrochina | 中国石油 | automotive | petrochina | petrochina.com.cn cnpc.com.cn 95504.net |
+| polymer | Polymer | devtools | polymer | polymer-project.org polymerproject.org |
+| polyv | 保利威 | cn-video | polyv | polyv.net videocc.net |
+| postimages | Postimages | storage | postimages | postimages.org postimg.cc |
+| projectmoon | ProjectMoon | gaming-games | projectmoon | projectmoon.studio limbuscompany.global limbuscompanyapi.com limbuscompanycdn.org |
+| projectsekai | 世界计划 / ProjectSekai | gaming-games | projectsekai | sekai.colorfulpalette.org pjsekai.sega.jp |
+| rebrandly | Rebrandly | network | rebrandly | rebrandly.com rb.gy |
+| redotpay | RedotPay | payments | redotpay | redotpay.com |
+| reurl | Reurl | network | reurl | reurl.cc |
+| rostelecom | Rostelecom | telecom | rostelecom | rostelecom.ru rt.ru |
+| rthk | 香港电台 / RTHK | streaming | rthk | rthk.hk etvonline.hk |
+| rubychina | RubyChina | devtools | rubychina | ruby-china.org rubyconfchina.org |
+| rutube | Rutube | streaming | rutube | rutube.ru rutubelist.ru rtbcdn.ru rutube.sport |
+| safepal | SafePal | security-tools | safepal | safepal.com isafepal.com |
+| secom | SECOM | security-tools | secom | secom.co.jp secomtrust.net managedpki.ne.jp |
+| setn | 三立新闻网 | news-intl | setn | setn.com settv.com.tw |
+| singtaonewscorp | 星岛新闻 / SingTao | news-intl | singtaonewscorp | singtao.com singtaonewscorp.com stheadline.com thestandard.com.hk |
+| sinopec | 中国石化 | automotive | sinopec | sinopec.com sinopecgroup.com sinopecnews.com.cn sinopecsales.com |
+| sky | Sky / SkySports | streaming | sky | sky.com skyassets.com skysports.com skysports.ie skysports.fr skysportsonline.com |
+| slideshare | SlideShare | office-tools | slideshare | slideshare.com slideshare.net slidesharecdn.com |
+| spacemail | Spacemail | mail-more | spacemail | spacemail.com |
+| spaceship | Spaceship | cloud-host | spaceship | spaceship.com |
+| steemit | Steemit | social | steemit | steemit.com |
+| straitsx | StraitsX | payments | straitsx | straitsx.com |
+| strikingly | Strikingly | office-tools | strikingly | strikingly.com strikinglycdn.com |
+| suishouji | 随手记 | payments | suishouji | feidee.com feidee.cn feidee.net ssjlicai.com sui.com |
+| swisssign | SwissSign | security-tools | swisssign | swisssign.com swisssign.ch swisssign.net swisssign.li swisssign-group.com swissid.ch |
+| taikang | 泰康保险 | payments | taikang | taikang.com taikanglife.com taikangzhijia.com tkhealthcare.com |
+| theboringcompany | TheBoringCompany | automotive | theboringcompany | boringcompany.com |
+| theinitium | 端传媒 | news-intl | theinitium | theinitium.com |
+| tiancity | 世纪天成 | gaming-cn | tiancity | tiancity.com tiancitycdn.com |
+| tidelift | Tidelift | devtools | tidelift | tidelift.com |
+| tilda | Tilda | creative | tilda | tilda.cc tilda.ru tilda.ws tildaapi.com tildacdn.com tildacdn.net |
+| timeweb | Timeweb | cloud-host | timeweb | timeweb.com timeweb.cloud timeweb.tech timeweb.org |
+| tongfang | 同方 / 机械革命 | hardware | tongfang | thtf.com.cn tongfangpc.com mechrevo.com |
+| torproject | TorProject | network | torproject | torproject.org |
+| trustwallet | TrustWallet | security-tools | trustwallet | trustwallet.com |
+| ubuntukylin | 优麒麟 / UbuntuKylin | systems | ubuntukylin | ubuntukylin.com |
+| vaptcha | VAPTCHA | security-tools | vaptcha | vaptcha.com vaptcha.net |
+| vatsim | VATSIM | gaming-games | vatsim | vatsim.net vatsim.dev vatsim.uk vatprc.net vatsim.me vatsim.com.br |
+| visualarts | VisualArts | gaming-games | visualarts | visual-arts.jp visualarts.gr.jp heaven-burns-red.com |
+| wikidot | Wikidot | reference | wikidot | wikidot.com wdfiles.com |
+| wisekey | WISeKey | security-tools | wisekey | wisekey.com wiseid.com wisekey.com.hk |
+| wish | Wish | shopping | wish | wish.com |
+| wistia | Wistia | cdn-platform | wistia | wistia.com wistia.net |
+| xtom | xTom | cloud-host | xtom | xtom.com xtom.de xtom.hk xtom.jp xtom.sg xtom.us xtom.au xtom.nl xtom.ee |
+| ynet | 北青网 | news-cn | ynet | ynet.com ynet.cn ynet.com.cn |
+| youmind | YouMind | ai-tools | youmind | youmind.ai youmind.com youmind.site |
+| zdns | ZDNS | network | zdns | zdns.cn zdns.net.cn zdns.org.cn zdnscloud.com zdnscloud.cn |
+| zhubajie | 猪八戒网 | work-cn | zhubajie | zhubajie.com zbj.com zbjdev.com zbjimg.com |
