@@ -102,7 +102,7 @@ def compile_all(sha):
     for p in ('LICENSE','sources/LICENSE.v2fly','sources/lock.json','overrides/evidence.json'):
         write(p,P(p).read_text())
     write('provenance.json',json.dumps(records,ensure_ascii=False,indent=1)+'\n')
-    manifest=dict(version='1.0.0-rc.1',source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,files=files)
+    manifest=dict(version=P('VERSION').read_text().strip(),source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,files=files)
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=1)+'\n')
     print(len(services),'services',len(records),'rules',len(groups),'groups',len(files),'files',len(overlaps),'reviewed overlaps')
 if __name__=='__main__':compile_all(sys.argv[1] if len(sys.argv)>1 else subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
