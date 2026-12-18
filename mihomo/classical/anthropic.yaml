@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN-SUFFIX,anthropic.com"
+  - "DOMAIN-SUFFIX,claude.ai"
+  - "DOMAIN-SUFFIX,claudeusercontent.com"
+  - "DOMAIN-SUFFIX,claude.com"
+  - "DOMAIN-SUFFIX,claude.app"

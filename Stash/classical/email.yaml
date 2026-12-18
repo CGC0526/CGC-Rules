@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,gmail.com"
+  - "DOMAIN,mail.google.com"
+  - "DOMAIN,outlook.office.com"
+  - "DOMAIN,outlook.live.com"
+  - "DOMAIN,mail.qq.com"
+  - "DOMAIN,mail.163.com"
+  - "DOMAIN-SUFFIX,outlook.com"
+  - "DOMAIN-SUFFIX,hotmail.com"
+  - "DOMAIN-SUFFIX,outlook.cn"

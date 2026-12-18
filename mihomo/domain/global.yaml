@@ -1,0 +1,11 @@
+payload:
+  - "+.amazon.com"
+  - "+.amazon.co.jp"
+  - "+.amazon.co.uk"
+  - "+.github.com"
+  - "+.githubassets.com"
+  - "+.githubusercontent.com"
+  - "+.ghcr.io"
+  - "+.zoom.us"
+  - "+.zoom.com"
+  - "+.zoom.com.cn"

@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN,httpdns-api.aliyuncs.com"
+  - "DOMAIN,httpdns.alicdn.com"
+  - "DOMAIN,httpdns.baidu.com"
+  - "DOMAIN,httpdns.baidubce.com"
+  - "DOMAIN,httpdns.huaweicloud.com"
+  - "DOMAIN,httpdns.bilivideo.com"
+  - "DOMAIN,httpdns.zhihu.com"

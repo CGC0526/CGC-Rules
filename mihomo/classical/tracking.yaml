@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,google-analytics.com"
+  - "DOMAIN-SUFFIX,googleanalytics.com"
+  - "DOMAIN,analytics.google.com"

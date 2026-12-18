@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN-SUFFIX,speedtest.net"
+  - "DOMAIN-SUFFIX,speedtestcustom.com"
+  - "DOMAIN-SUFFIX,ookla.com"
+  - "DOMAIN-SUFFIX,ooklaserver.net"
+  - "DOMAIN-SUFFIX,cdnst.net"

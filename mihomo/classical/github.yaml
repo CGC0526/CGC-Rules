@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN-SUFFIX,github.com"
+  - "DOMAIN-SUFFIX,githubassets.com"
+  - "DOMAIN-SUFFIX,githubusercontent.com"
+  - "DOMAIN-SUFFIX,ghcr.io"

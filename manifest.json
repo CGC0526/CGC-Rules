@@ -1,0 +1,6658 @@
+{
+ "files": {
+  "LICENSE": {
+   "bytes": 1064,
+   "sha256": "19841a815356927cf1cf2bd758afb0f842ee58557ace982363bdb83cc4abee42"
+  },
+  "Loon/combined/academic.list": {
+   "bytes": 415,
+   "client": "Loon",
+   "count": 16,
+   "format": "combined",
+   "id": "academic",
+   "sha256": "2394ad54491a50c6374f6d75f7a5c6eea36770033d02946f95d68e6167cc4495"
+  },
+  "Loon/combined/ads-cn.list": {
+   "bytes": 68,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "ads-cn",
+   "sha256": "4f06b2c149b3685ed39a139ec3485b84717dc45a183de9cf9a6d04733abc34ae"
+  },
+  "Loon/combined/ads-extra.list": {
+   "bytes": 101,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "ads-extra",
+   "sha256": "696aad92a003d208898a6d47e8b1813029b4d6e1c27a130778ddcb17831e02c2"
+  },
+  "Loon/combined/ads-media.list": {
+   "bytes": 43,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "ads-media",
+   "sha256": "4effbdb22c95c177205fbddf4d357bd22e1d05fb94355a24970c68bc672f6f9e"
+  },
+  "Loon/combined/ads.list": {
+   "bytes": 27,
+   "client": "Loon",
+   "count": 1,
+   "format": "combined",
+   "id": "ads",
+   "sha256": "ad3c87167c243facd6b54f524d11461e3efa5fd07688d28b3f49239f275531e3"
+  },
+  "Loon/combined/ai.list": {
+   "bytes": 513,
+   "client": "Loon",
+   "count": 17,
+   "format": "combined",
+   "id": "ai",
+   "sha256": "37727fa02587c12dcd768fdb2c669b5c38c5adc7102e277a93697222d8883f4c"
+  },
+  "Loon/combined/alipay.list": {
+   "bytes": 138,
+   "client": "Loon",
+   "count": 5,
+   "format": "combined",
+   "id": "alipay",
+   "sha256": "bdfed2b097243f9c36fee7b2b110d5b336dacdb8df18cd3fd977e50a2875df97"
+  },
+  "Loon/combined/amazon.list": {
+   "bytes": 79,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "amazon",
+   "sha256": "9114f969b50f4d461d22c2b42aff141a644b264a8847095037922b7a8043615b"
+  },
+  "Loon/combined/anthropic.list": {
+   "bytes": 138,
+   "client": "Loon",
+   "count": 5,
+   "format": "combined",
+   "id": "anthropic",
+   "sha256": "effe9c29e47bd80326f3841fcbcaa8be13353aa719f4b313d1ad0c5f9fb2d09f"
+  },
+  "Loon/combined/apns.list": {
+   "bytes": 29,
+   "client": "Loon",
+   "count": 1,
+   "format": "combined",
+   "id": "apns",
+   "sha256": "4d5332b5a4e18f76c88e5991db61d9fa5dd8ace58462f36d0d47ddc63ef7abdd"
+  },
+  "Loon/combined/apple-suite.list": {
+   "bytes": 224,
+   "client": "Loon",
+   "count": 8,
+   "format": "combined",
+   "id": "apple-suite",
+   "sha256": "ca739e90af8c9534ce11650d0b202a19f6b4e9b02d95b22595d39a3f2b9675db"
+  },
+  "Loon/combined/apple-update.list": {
+   "bytes": 217,
+   "client": "Loon",
+   "count": 7,
+   "format": "combined",
+   "id": "apple-update",
+   "sha256": "dfe23f52e0dc73e891d53e583024ccf5c775b7aff4e4573f6689ccd616912710"
+  },
+  "Loon/combined/apple.list": {
+   "bytes": 102,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "apple",
+   "sha256": "e350c9bcac8bb3f92e27677c319c23f1f0ee63c537f43ab1fb0a42ef2aed86ca"
+  },
+  "Loon/combined/auth.list": {
+   "bytes": 132,
+   "client": "Loon",
+   "count": 5,
+   "format": "combined",
+   "id": "auth",
+   "sha256": "f3c9fc4ee0827ef1dc803e500e077f254c44f024e5c5c5e593515b60f86cfd15"
+  },
+  "Loon/combined/baidu.list": {
+   "bytes": 78,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "baidu",
+   "sha256": "fdbafd6157ec37637f2282f936c9d45ec5a04e46b31f7f8e32e4e7db292596bd"
+  },
+  "Loon/combined/basic.list": {
+   "bytes": 138,
+   "client": "Loon",
+   "count": 6,
+   "format": "combined",
+   "id": "basic",
+   "sha256": "232c55be481fdc01de3a31b03275bc61bf611132eacdcdb18a681c6d80bb89a6"
+  },
+  "Loon/combined/bilibili.list": {
+   "bytes": 48,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "bilibili",
+   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+  },
+  "Loon/combined/cloud.list": {
+   "bytes": 408,
+   "client": "Loon",
+   "count": 14,
+   "format": "combined",
+   "id": "cloud",
+   "sha256": "356fd19579a78f6042ef051830b666f60abccef1efc75ef74709e072669a427d"
+  },
+  "Loon/combined/copilot.list": {
+   "bytes": 60,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "copilot",
+   "sha256": "068128c8444b2c66c0bc328487cabe598fe748731b412129044dd2bb8774137c"
+  },
+  "Loon/combined/discord.list": {
+   "bytes": 109,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "discord",
+   "sha256": "c6fb998f18309aef4a6fde7682236276664f99df6cc5f98ef43f1db2fe384db6"
+  },
+  "Loon/combined/disney.list": {
+   "bytes": 84,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "disney",
+   "sha256": "d956fd555c9f3ab433b6c1e3c4f1bd51bc074b09223a38ccf370901bd7d06131"
+  },
+  "Loon/combined/douyin.list": {
+   "bytes": 109,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "douyin",
+   "sha256": "7b1f4c52b06db107c3e8408c9787adb30d806a69a8a9a99be3b18143599b9fbb"
+  },
+  "Loon/combined/dropbox.list": {
+   "bytes": 92,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "dropbox",
+   "sha256": "f89b52f72ed0903eb861ca03461518bf7d8ad18f7fd14330f61cc54d28f7c660"
+  },
+  "Loon/combined/elsevier.list": {
+   "bytes": 135,
+   "client": "Loon",
+   "count": 5,
+   "format": "combined",
+   "id": "elsevier",
+   "sha256": "80297b0d3bd69ab153472e37b51c0f0a53b12e30fe88a9c190ba03729a311823"
+  },
+  "Loon/combined/email.list": {
+   "bytes": 213,
+   "client": "Loon",
+   "count": 9,
+   "format": "combined",
+   "id": "email",
+   "sha256": "56fdc6480fee1b2ff7c2057366c6f6479d0989de15c7b2214c5a1d63c01a8abe"
+  },
+  "Loon/combined/emby.list": {
+   "bytes": 52,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "emby",
+   "sha256": "ab3a432c821b05ee59fc917cb90984c66b8e2da1a9b383ab476d9c9f5eff417d"
+  },
+  "Loon/combined/enhanced.list": {
+   "bytes": 336,
+   "client": "Loon",
+   "count": 12,
+   "format": "combined",
+   "id": "enhanced",
+   "sha256": "b22716ec27d138dd118676ffffcf61ac78b479ff9fa9b07aaa6e8c90c9ab496d"
+  },
+  "Loon/combined/epicgames.list": {
+   "bytes": 114,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "epicgames",
+   "sha256": "9b00f648d1adbeee654133132c44082be61d6ded7d30d1092237e0b3660fbe7e"
+  },
+  "Loon/combined/facebook.list": {
+   "bytes": 51,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "facebook",
+   "sha256": "7307cdf5e4ccbc57d021ea3f41a6fdbfa992a806b588760f7794e46e359b09ee"
+  },
+  "Loon/combined/game.list": {
+   "bytes": 564,
+   "client": "Loon",
+   "count": 19,
+   "format": "combined",
+   "id": "game",
+   "sha256": "210380df6f386fca7cf010e30b45c3f1466ff105d0f2ebf504b6279d20161f9d"
+  },
+  "Loon/combined/gemini.list": {
+   "bytes": 203,
+   "client": "Loon",
+   "count": 6,
+   "format": "combined",
+   "id": "gemini",
+   "sha256": "07125a3917bd30d9a9eb543ee3cd11da854cb41df3345b78c6b6d7730aa848bb"
+  },
+  "Loon/combined/github.list": {
+   "bytes": 114,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "github",
+   "sha256": "7dd8e95a44fca4bfb317e0146b0f8ded73cd9ff3160062f1c575f3b017e8f38d"
+  },
+  "Loon/combined/global.list": {
+   "bytes": 264,
+   "client": "Loon",
+   "count": 10,
+   "format": "combined",
+   "id": "global",
+   "sha256": "5a5c547e08b7502fe228b5b3895de1dda52c487d22e3937465db7f88b223e11e"
+  },
+  "Loon/combined/gmail.list": {
+   "bytes": 24,
+   "client": "Loon",
+   "count": 1,
+   "format": "combined",
+   "id": "gmail",
+   "sha256": "3fac67cc4cd6c0fd5b919a28b20288823a7bdf821bb895dc70ee6cd1a73fc7d4"
+  },
+  "Loon/combined/google-suite.list": {
+   "bytes": 439,
+   "client": "Loon",
+   "count": 16,
+   "format": "combined",
+   "id": "google-suite",
+   "sha256": "c8f5603ef1aed96385561eba026ec731e465674d1854d4165f18284f7ed86d90"
+  },
+  "Loon/combined/google.list": {
+   "bytes": 135,
+   "client": "Loon",
+   "count": 5,
+   "format": "combined",
+   "id": "google",
+   "sha256": "9dc608c42e4ab586e609dfc2dcb8501d6621376b9c8cc55e6a4df007b2105860"
+  },
+  "Loon/combined/httpdns.list": {
+   "bytes": 196,
+   "client": "Loon",
+   "count": 7,
+   "format": "combined",
+   "id": "httpdns",
+   "sha256": "5ebf66de73233006dc33766dc231ba1b888ed28b76029dc2c50fcc9dc91f6e05"
+  },
+  "Loon/combined/huawei.list": {
+   "bytes": 49,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "huawei",
+   "sha256": "259585d99152b42ed3e4876f4237855915c1b94ac6a44511d741a114bd221a45"
+  },
+  "Loon/combined/hulu.list": {
+   "bytes": 48,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "hulu",
+   "sha256": "a62510ad7a3758400175697cff90d27fc454b025bfddeb444271b17287b2a2e4"
+  },
+  "Loon/combined/icloud.list": {
+   "bytes": 122,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "icloud",
+   "sha256": "54057efefb0b99fafb4b931a643b16b07b28fc010c2e62bd8b2ac2b1b5a36518"
+  },
+  "Loon/combined/instagram.list": {
+   "bytes": 59,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "instagram",
+   "sha256": "b85425b4b7f938f44c7076b387a85c948671ed3869f8a41e4767e0e23dcfb4f1"
+  },
+  "Loon/combined/iqiyi.list": {
+   "bytes": 100,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "iqiyi",
+   "sha256": "fa20ffb6fec1c59f4bb2bd9c55c84873bd068548d668e26338a272986b46bdee"
+  },
+  "Loon/combined/jd.list": {
+   "bytes": 69,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "jd",
+   "sha256": "566cf38b2f7b1f3eb84b822bb28489a1f5368290f1b5ad567a44d2ca54377777"
+  },
+  "Loon/combined/journals.list": {
+   "bytes": 135,
+   "client": "Loon",
+   "count": 6,
+   "format": "combined",
+   "id": "journals",
+   "sha256": "61b41ebc6c1486cacb32a8a38822162173dfdc2dae05968a0c929cb90839ac3e"
+  },
+  "Loon/combined/lan.list": {
+   "bytes": 222,
+   "client": "Loon",
+   "count": 11,
+   "format": "combined",
+   "id": "lan",
+   "sha256": "a3da093335a9d4866d6b3c046c8aa756bb349983f8fa379608b7e6993389ce41"
+  },
+  "Loon/combined/mailweb.list": {
+   "bytes": 112,
+   "client": "Loon",
+   "count": 5,
+   "format": "combined",
+   "id": "mailweb",
+   "sha256": "69417c2685ecf8fff4d147cd1b4a558b1aae7f004781d876e38fd26d41289ce9"
+  },
+  "Loon/combined/mainland.list": {
+   "bytes": 415,
+   "client": "Loon",
+   "count": 17,
+   "format": "combined",
+   "id": "mainland",
+   "sha256": "4d99451948e2d6c63206ae69990d0307c3d510a5b3f5db19ac603f1f2d3bd759"
+  },
+  "Loon/combined/media-cn.list": {
+   "bytes": 257,
+   "client": "Loon",
+   "count": 10,
+   "format": "combined",
+   "id": "media-cn",
+   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+  },
+  "Loon/combined/media-global.list": {
+   "bytes": 880,
+   "client": "Loon",
+   "count": 32,
+   "format": "combined",
+   "id": "media-global",
+   "sha256": "9853d8e5b306281bc738b30a201e92a7a4694b54188ed483535b9335553f419b"
+  },
+  "Loon/combined/microsoft-suite.list": {
+   "bytes": 375,
+   "client": "Loon",
+   "count": 14,
+   "format": "combined",
+   "id": "microsoft-suite",
+   "sha256": "5452df99d0e1eb62e71d445f870168183d92a14934ce394dcc3729d1b91a4977"
+  },
+  "Loon/combined/microsoft.list": {
+   "bytes": 167,
+   "client": "Loon",
+   "count": 6,
+   "format": "combined",
+   "id": "microsoft",
+   "sha256": "e4018775c9a7775ad07ebdb221de3db9c3557ccaacd828c73b5dc48ccce5cbe1"
+  },
+  "Loon/combined/netflix.list": {
+   "bytes": 212,
+   "client": "Loon",
+   "count": 8,
+   "format": "combined",
+   "id": "netflix",
+   "sha256": "262cd8f8092fd06bdf2e661d9f99756739a78fe660ab26b83ee2796fbb4b091a"
+  },
+  "Loon/combined/nintendo.list": {
+   "bytes": 113,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "nintendo",
+   "sha256": "6b6cdf0f83128e6c1c68190f57f3d03bed82b306f57a8d2a4619da38adc6f017"
+  },
+  "Loon/combined/onedrive.list": {
+   "bytes": 194,
+   "client": "Loon",
+   "count": 7,
+   "format": "combined",
+   "id": "onedrive",
+   "sha256": "a835717203d72976b1bdef5a86cc63d0857cd8cd07e15941ecac581e984ce5f5"
+  },
+  "Loon/combined/openai.list": {
+   "bytes": 112,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "openai",
+   "sha256": "cb32cf118506be2e1b8f41923fdd4c7555b356a73694e9d62b3d468b74c748a5"
+  },
+  "Loon/combined/outlook.list": {
+   "bytes": 77,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "outlook",
+   "sha256": "6a6158ec2d91b8d4c732d91a14f89eb30a932af484115e84f013894dc9660507"
+  },
+  "Loon/combined/payment.list": {
+   "bytes": 246,
+   "client": "Loon",
+   "count": 9,
+   "format": "combined",
+   "id": "payment",
+   "sha256": "f36ced59f49f8ca02ba609a7cfdb61bae1ebca7bf42b3a91078af8cc161efdf1"
+  },
+  "Loon/combined/paypal.list": {
+   "bytes": 81,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "paypal",
+   "sha256": "48479736ccde671679867948aa4e120ad181e91a454ef5cf44bc41a693ccac3b"
+  },
+  "Loon/combined/playstation.list": {
+   "bytes": 97,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "playstation",
+   "sha256": "e16afd37fbc28bfd76cae197b184717f932471e2d6c9262c398fa55a21e43a6a"
+  },
+  "Loon/combined/pubmed.list": {
+   "bytes": 54,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "pubmed",
+   "sha256": "64d7f8e286d62b6af1da81108bc1905bd0264c3cb895831a55504e44c09027e8"
+  },
+  "Loon/combined/shared-google.list": {
+   "bytes": 91,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "shared-google",
+   "sha256": "7016f7b0149f3deabd93b45f7cf2c67be91de7d3223001a6e13aeb098142669c"
+  },
+  "Loon/combined/social.list": {
+   "bytes": 1046,
+   "client": "Loon",
+   "count": 41,
+   "format": "combined",
+   "id": "social",
+   "sha256": "88484826277e7a69e5b1ca2c31fdeaa385610c182019fff7c2020bad9f278a0d"
+  },
+  "Loon/combined/speedtest.list": {
+   "bytes": 140,
+   "client": "Loon",
+   "count": 5,
+   "format": "combined",
+   "id": "speedtest",
+   "sha256": "fa1fb88fc6effdb2813997fdbf5f47ff2209658fbd7b79ee658bbcd451fa9311"
+  },
+  "Loon/combined/spotify.list": {
+   "bytes": 77,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "spotify",
+   "sha256": "f92dca934ae143e133714496042cc6168290a1890e2f8fc5062c7d87a6a39a08"
+  },
+  "Loon/combined/springer.list": {
+   "bytes": 91,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "springer",
+   "sha256": "73aa12195f1076a125ab6786bc915a44b550fa7be7a6d51fbeca4b78bcea1b13"
+  },
+  "Loon/combined/steam.list": {
+   "bytes": 240,
+   "client": "Loon",
+   "count": 8,
+   "format": "combined",
+   "id": "steam",
+   "sha256": "39b2ad73a69cbf3f685b91c58a098f6c97c904e8e070b972944b2dd27e66646b"
+  },
+  "Loon/combined/taobao.list": {
+   "bytes": 102,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "taobao",
+   "sha256": "f52c473defd7fa78338ff3c890ca7affb8482e540199decefdc3347f0d35c5d2"
+  },
+  "Loon/combined/telegram.list": {
+   "bytes": 530,
+   "client": "Loon",
+   "count": 21,
+   "format": "combined",
+   "id": "telegram",
+   "sha256": "77b7275ed3fb52ba3d9146d6afc803be2a152a90bf625095357d68a64d796752"
+  },
+  "Loon/combined/tiktok.list": {
+   "bytes": 170,
+   "client": "Loon",
+   "count": 6,
+   "format": "combined",
+   "id": "tiktok",
+   "sha256": "ae1f46ee13133e7068ff3d567ccd367272ee4850e43b032d7c6444a0547e3069"
+  },
+  "Loon/combined/tracking.list": {
+   "bytes": 97,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "tracking",
+   "sha256": "d8ea806d286723c5b0b98571c31702770b5d1df4234f47b1449b160689959c98"
+  },
+  "Loon/combined/translate.list": {
+   "bytes": 60,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "translate",
+   "sha256": "5bf56ccfd78e7c013e39df24439d37efb2b7334732e3bf82413d16a0d7459d49"
+  },
+  "Loon/combined/twitch.list": {
+   "bytes": 76,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "twitch",
+   "sha256": "f854513cbf3a8ba574ca7c8e2e90e1001380cede856e454e668ff1363c698d82"
+  },
+  "Loon/combined/twitter.list": {
+   "bytes": 89,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "twitter",
+   "sha256": "56aad8048d9044414162ceec8d643ac0510f5ab7490a52f6da7190b6e02c2ab3"
+  },
+  "Loon/combined/wechat.list": {
+   "bytes": 106,
+   "client": "Loon",
+   "count": 4,
+   "format": "combined",
+   "id": "wechat",
+   "sha256": "5c60c3979a830d6e69c6d899debacb38641c30e8b37394df936d2ac88c587b6c"
+  },
+  "Loon/combined/wechatpay.list": {
+   "bytes": 27,
+   "client": "Loon",
+   "count": 1,
+   "format": "combined",
+   "id": "wechatpay",
+   "sha256": "e5637577cfc0c493ff6bad5fe7f0f1a5ba0d45773dc8e23d6ce589015943c665"
+  },
+  "Loon/combined/weixin.list": {
+   "bytes": 28,
+   "client": "Loon",
+   "count": 1,
+   "format": "combined",
+   "id": "weixin",
+   "sha256": "72a2ae96575494f795a90c81f38bd3832358b6e5112d7eca4b91e8121da6f370"
+  },
+  "Loon/combined/whatsapp.list": {
+   "bytes": 74,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "whatsapp",
+   "sha256": "0a790e1599dafc9a24955ef2dac61916bf426a89de820f6a739a928060ef164f"
+  },
+  "Loon/combined/xiaomi.list": {
+   "bytes": 69,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "xiaomi",
+   "sha256": "ff850ebd7e69070a325f641365119ea9bd1c6a23948b2c52526b07471ad30fb0"
+  },
+  "Loon/combined/youtube.list": {
+   "bytes": 213,
+   "client": "Loon",
+   "count": 7,
+   "format": "combined",
+   "id": "youtube",
+   "sha256": "521ab91b041d1fe05ec89945d62462fdce73f63baa9e9b990de136e5a017e396"
+  },
+  "Loon/combined/zhihu.list": {
+   "bytes": 48,
+   "client": "Loon",
+   "count": 2,
+   "format": "combined",
+   "id": "zhihu",
+   "sha256": "651d54f806e645282eebf31ff3c14c5fc51764eba0bc97d7d25971d19515f25b"
+  },
+  "Loon/combined/zoom.list": {
+   "bytes": 71,
+   "client": "Loon",
+   "count": 3,
+   "format": "combined",
+   "id": "zoom",
+   "sha256": "7eabe92c49eb94da58906a90046ff4cc9693fc07fc6f531dbce9e9346c2ee801"
+  },
+  "Loon/ip/lan.list": {
+   "bytes": 161,
+   "client": "Loon",
+   "count": 8,
+   "format": "ip",
+   "id": "lan",
+   "sha256": "99e7f81acc02f0e8d6c67e59b50a7190fec0c58e823e761bb76b969551024fb6"
+  },
+  "Loon/ip/social.list": {
+   "bytes": 344,
+   "client": "Loon",
+   "count": 14,
+   "format": "ip",
+   "id": "social",
+   "sha256": "a8ce6f7b1396bb86e7efc4a6659dfa8e2a6bc9c8d6546941aef1e725d6e3b36a"
+  },
+  "Loon/ip/telegram.list": {
+   "bytes": 344,
+   "client": "Loon",
+   "count": 14,
+   "format": "ip",
+   "id": "telegram",
+   "sha256": "a8ce6f7b1396bb86e7efc4a6659dfa8e2a6bc9c8d6546941aef1e725d6e3b36a"
+  },
+  "Loon/non-ip/lan.list": {
+   "bytes": 61,
+   "client": "Loon",
+   "count": 3,
+   "format": "non-ip",
+   "id": "lan",
+   "sha256": "9ffecc0630111847ff069f58139db7e1919cf9f4b59dc52d7cdfe717e5358ca6"
+  },
+  "Loon/non-ip/social.list": {
+   "bytes": 702,
+   "client": "Loon",
+   "count": 27,
+   "format": "non-ip",
+   "id": "social",
+   "sha256": "4a480b821fa5acb38d37c32fbf045f36553ea81ed8f975df96d80dbd459e33a0"
+  },
+  "Loon/non-ip/telegram.list": {
+   "bytes": 186,
+   "client": "Loon",
+   "count": 7,
+   "format": "non-ip",
+   "id": "telegram",
+   "sha256": "2a3d21e8d04a725824e8bff5dd499679f50ff91d7833f4f508cab2a74ba9fc78"
+  },
+  "Shadowrocket/combined/academic.list": {
+   "bytes": 415,
+   "client": "Shadowrocket",
+   "count": 16,
+   "format": "combined",
+   "id": "academic",
+   "sha256": "2394ad54491a50c6374f6d75f7a5c6eea36770033d02946f95d68e6167cc4495"
+  },
+  "Shadowrocket/combined/ads-cn.list": {
+   "bytes": 68,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "ads-cn",
+   "sha256": "4f06b2c149b3685ed39a139ec3485b84717dc45a183de9cf9a6d04733abc34ae"
+  },
+  "Shadowrocket/combined/ads-extra.list": {
+   "bytes": 101,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "ads-extra",
+   "sha256": "696aad92a003d208898a6d47e8b1813029b4d6e1c27a130778ddcb17831e02c2"
+  },
+  "Shadowrocket/combined/ads-media.list": {
+   "bytes": 43,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "ads-media",
+   "sha256": "4effbdb22c95c177205fbddf4d357bd22e1d05fb94355a24970c68bc672f6f9e"
+  },
+  "Shadowrocket/combined/ads.list": {
+   "bytes": 27,
+   "client": "Shadowrocket",
+   "count": 1,
+   "format": "combined",
+   "id": "ads",
+   "sha256": "ad3c87167c243facd6b54f524d11461e3efa5fd07688d28b3f49239f275531e3"
+  },
+  "Shadowrocket/combined/ai.list": {
+   "bytes": 513,
+   "client": "Shadowrocket",
+   "count": 17,
+   "format": "combined",
+   "id": "ai",
+   "sha256": "37727fa02587c12dcd768fdb2c669b5c38c5adc7102e277a93697222d8883f4c"
+  },
+  "Shadowrocket/combined/alipay.list": {
+   "bytes": 138,
+   "client": "Shadowrocket",
+   "count": 5,
+   "format": "combined",
+   "id": "alipay",
+   "sha256": "bdfed2b097243f9c36fee7b2b110d5b336dacdb8df18cd3fd977e50a2875df97"
+  },
+  "Shadowrocket/combined/amazon.list": {
+   "bytes": 79,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "amazon",
+   "sha256": "9114f969b50f4d461d22c2b42aff141a644b264a8847095037922b7a8043615b"
+  },
+  "Shadowrocket/combined/anthropic.list": {
+   "bytes": 138,
+   "client": "Shadowrocket",
+   "count": 5,
+   "format": "combined",
+   "id": "anthropic",
+   "sha256": "effe9c29e47bd80326f3841fcbcaa8be13353aa719f4b313d1ad0c5f9fb2d09f"
+  },
+  "Shadowrocket/combined/apns.list": {
+   "bytes": 29,
+   "client": "Shadowrocket",
+   "count": 1,
+   "format": "combined",
+   "id": "apns",
+   "sha256": "4d5332b5a4e18f76c88e5991db61d9fa5dd8ace58462f36d0d47ddc63ef7abdd"
+  },
+  "Shadowrocket/combined/apple-suite.list": {
+   "bytes": 224,
+   "client": "Shadowrocket",
+   "count": 8,
+   "format": "combined",
+   "id": "apple-suite",
+   "sha256": "ca739e90af8c9534ce11650d0b202a19f6b4e9b02d95b22595d39a3f2b9675db"
+  },
+  "Shadowrocket/combined/apple-update.list": {
+   "bytes": 217,
+   "client": "Shadowrocket",
+   "count": 7,
+   "format": "combined",
+   "id": "apple-update",
+   "sha256": "dfe23f52e0dc73e891d53e583024ccf5c775b7aff4e4573f6689ccd616912710"
+  },
+  "Shadowrocket/combined/apple.list": {
+   "bytes": 102,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "apple",
+   "sha256": "e350c9bcac8bb3f92e27677c319c23f1f0ee63c537f43ab1fb0a42ef2aed86ca"
+  },
+  "Shadowrocket/combined/auth.list": {
+   "bytes": 132,
+   "client": "Shadowrocket",
+   "count": 5,
+   "format": "combined",
+   "id": "auth",
+   "sha256": "f3c9fc4ee0827ef1dc803e500e077f254c44f024e5c5c5e593515b60f86cfd15"
+  },
+  "Shadowrocket/combined/baidu.list": {
+   "bytes": 78,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "baidu",
+   "sha256": "fdbafd6157ec37637f2282f936c9d45ec5a04e46b31f7f8e32e4e7db292596bd"
+  },
+  "Shadowrocket/combined/basic.list": {
+   "bytes": 138,
+   "client": "Shadowrocket",
+   "count": 6,
+   "format": "combined",
+   "id": "basic",
+   "sha256": "232c55be481fdc01de3a31b03275bc61bf611132eacdcdb18a681c6d80bb89a6"
+  },
+  "Shadowrocket/combined/bilibili.list": {
+   "bytes": 48,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "bilibili",
+   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+  },
+  "Shadowrocket/combined/cloud.list": {
+   "bytes": 408,
+   "client": "Shadowrocket",
+   "count": 14,
+   "format": "combined",
+   "id": "cloud",
+   "sha256": "356fd19579a78f6042ef051830b666f60abccef1efc75ef74709e072669a427d"
+  },
+  "Shadowrocket/combined/copilot.list": {
+   "bytes": 60,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "copilot",
+   "sha256": "068128c8444b2c66c0bc328487cabe598fe748731b412129044dd2bb8774137c"
+  },
+  "Shadowrocket/combined/discord.list": {
+   "bytes": 109,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "discord",
+   "sha256": "c6fb998f18309aef4a6fde7682236276664f99df6cc5f98ef43f1db2fe384db6"
+  },
+  "Shadowrocket/combined/disney.list": {
+   "bytes": 84,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "disney",
+   "sha256": "d956fd555c9f3ab433b6c1e3c4f1bd51bc074b09223a38ccf370901bd7d06131"
+  },
+  "Shadowrocket/combined/douyin.list": {
+   "bytes": 109,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "douyin",
+   "sha256": "7b1f4c52b06db107c3e8408c9787adb30d806a69a8a9a99be3b18143599b9fbb"
+  },
+  "Shadowrocket/combined/dropbox.list": {
+   "bytes": 92,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "dropbox",
+   "sha256": "f89b52f72ed0903eb861ca03461518bf7d8ad18f7fd14330f61cc54d28f7c660"
+  },
+  "Shadowrocket/combined/elsevier.list": {
+   "bytes": 135,
+   "client": "Shadowrocket",
+   "count": 5,
+   "format": "combined",
+   "id": "elsevier",
+   "sha256": "80297b0d3bd69ab153472e37b51c0f0a53b12e30fe88a9c190ba03729a311823"
+  },
+  "Shadowrocket/combined/email.list": {
+   "bytes": 213,
+   "client": "Shadowrocket",
+   "count": 9,
+   "format": "combined",
+   "id": "email",
+   "sha256": "56fdc6480fee1b2ff7c2057366c6f6479d0989de15c7b2214c5a1d63c01a8abe"
+  },
+  "Shadowrocket/combined/emby.list": {
+   "bytes": 52,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "emby",
+   "sha256": "ab3a432c821b05ee59fc917cb90984c66b8e2da1a9b383ab476d9c9f5eff417d"
+  },
+  "Shadowrocket/combined/enhanced.list": {
+   "bytes": 336,
+   "client": "Shadowrocket",
+   "count": 12,
+   "format": "combined",
+   "id": "enhanced",
+   "sha256": "b22716ec27d138dd118676ffffcf61ac78b479ff9fa9b07aaa6e8c90c9ab496d"
+  },
+  "Shadowrocket/combined/epicgames.list": {
+   "bytes": 114,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "epicgames",
+   "sha256": "9b00f648d1adbeee654133132c44082be61d6ded7d30d1092237e0b3660fbe7e"
+  },
+  "Shadowrocket/combined/facebook.list": {
+   "bytes": 51,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "facebook",
+   "sha256": "7307cdf5e4ccbc57d021ea3f41a6fdbfa992a806b588760f7794e46e359b09ee"
+  },
+  "Shadowrocket/combined/game.list": {
+   "bytes": 564,
+   "client": "Shadowrocket",
+   "count": 19,
+   "format": "combined",
+   "id": "game",
+   "sha256": "210380df6f386fca7cf010e30b45c3f1466ff105d0f2ebf504b6279d20161f9d"
+  },
+  "Shadowrocket/combined/gemini.list": {
+   "bytes": 203,
+   "client": "Shadowrocket",
+   "count": 6,
+   "format": "combined",
+   "id": "gemini",
+   "sha256": "07125a3917bd30d9a9eb543ee3cd11da854cb41df3345b78c6b6d7730aa848bb"
+  },
+  "Shadowrocket/combined/github.list": {
+   "bytes": 114,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "github",
+   "sha256": "7dd8e95a44fca4bfb317e0146b0f8ded73cd9ff3160062f1c575f3b017e8f38d"
+  },
+  "Shadowrocket/combined/global.list": {
+   "bytes": 264,
+   "client": "Shadowrocket",
+   "count": 10,
+   "format": "combined",
+   "id": "global",
+   "sha256": "5a5c547e08b7502fe228b5b3895de1dda52c487d22e3937465db7f88b223e11e"
+  },
+  "Shadowrocket/combined/gmail.list": {
+   "bytes": 24,
+   "client": "Shadowrocket",
+   "count": 1,
+   "format": "combined",
+   "id": "gmail",
+   "sha256": "3fac67cc4cd6c0fd5b919a28b20288823a7bdf821bb895dc70ee6cd1a73fc7d4"
+  },
+  "Shadowrocket/combined/google-suite.list": {
+   "bytes": 439,
+   "client": "Shadowrocket",
+   "count": 16,
+   "format": "combined",
+   "id": "google-suite",
+   "sha256": "c8f5603ef1aed96385561eba026ec731e465674d1854d4165f18284f7ed86d90"
+  },
+  "Shadowrocket/combined/google.list": {
+   "bytes": 135,
+   "client": "Shadowrocket",
+   "count": 5,
+   "format": "combined",
+   "id": "google",
+   "sha256": "9dc608c42e4ab586e609dfc2dcb8501d6621376b9c8cc55e6a4df007b2105860"
+  },
+  "Shadowrocket/combined/httpdns.list": {
+   "bytes": 196,
+   "client": "Shadowrocket",
+   "count": 7,
+   "format": "combined",
+   "id": "httpdns",
+   "sha256": "5ebf66de73233006dc33766dc231ba1b888ed28b76029dc2c50fcc9dc91f6e05"
+  },
+  "Shadowrocket/combined/huawei.list": {
+   "bytes": 49,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "huawei",
+   "sha256": "259585d99152b42ed3e4876f4237855915c1b94ac6a44511d741a114bd221a45"
+  },
+  "Shadowrocket/combined/hulu.list": {
+   "bytes": 48,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "hulu",
+   "sha256": "a62510ad7a3758400175697cff90d27fc454b025bfddeb444271b17287b2a2e4"
+  },
+  "Shadowrocket/combined/icloud.list": {
+   "bytes": 122,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "icloud",
+   "sha256": "54057efefb0b99fafb4b931a643b16b07b28fc010c2e62bd8b2ac2b1b5a36518"
+  },
+  "Shadowrocket/combined/instagram.list": {
+   "bytes": 59,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "instagram",
+   "sha256": "b85425b4b7f938f44c7076b387a85c948671ed3869f8a41e4767e0e23dcfb4f1"
+  },
+  "Shadowrocket/combined/iqiyi.list": {
+   "bytes": 100,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "iqiyi",
+   "sha256": "fa20ffb6fec1c59f4bb2bd9c55c84873bd068548d668e26338a272986b46bdee"
+  },
+  "Shadowrocket/combined/jd.list": {
+   "bytes": 69,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "jd",
+   "sha256": "566cf38b2f7b1f3eb84b822bb28489a1f5368290f1b5ad567a44d2ca54377777"
+  },
+  "Shadowrocket/combined/journals.list": {
+   "bytes": 135,
+   "client": "Shadowrocket",
+   "count": 6,
+   "format": "combined",
+   "id": "journals",
+   "sha256": "61b41ebc6c1486cacb32a8a38822162173dfdc2dae05968a0c929cb90839ac3e"
+  },
+  "Shadowrocket/combined/lan.list": {
+   "bytes": 222,
+   "client": "Shadowrocket",
+   "count": 11,
+   "format": "combined",
+   "id": "lan",
+   "sha256": "a3da093335a9d4866d6b3c046c8aa756bb349983f8fa379608b7e6993389ce41"
+  },
+  "Shadowrocket/combined/mailweb.list": {
+   "bytes": 112,
+   "client": "Shadowrocket",
+   "count": 5,
+   "format": "combined",
+   "id": "mailweb",
+   "sha256": "69417c2685ecf8fff4d147cd1b4a558b1aae7f004781d876e38fd26d41289ce9"
+  },
+  "Shadowrocket/combined/mainland.list": {
+   "bytes": 415,
+   "client": "Shadowrocket",
+   "count": 17,
+   "format": "combined",
+   "id": "mainland",
+   "sha256": "4d99451948e2d6c63206ae69990d0307c3d510a5b3f5db19ac603f1f2d3bd759"
+  },
+  "Shadowrocket/combined/media-cn.list": {
+   "bytes": 257,
+   "client": "Shadowrocket",
+   "count": 10,
+   "format": "combined",
+   "id": "media-cn",
+   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+  },
+  "Shadowrocket/combined/media-global.list": {
+   "bytes": 880,
+   "client": "Shadowrocket",
+   "count": 32,
+   "format": "combined",
+   "id": "media-global",
+   "sha256": "9853d8e5b306281bc738b30a201e92a7a4694b54188ed483535b9335553f419b"
+  },
+  "Shadowrocket/combined/microsoft-suite.list": {
+   "bytes": 375,
+   "client": "Shadowrocket",
+   "count": 14,
+   "format": "combined",
+   "id": "microsoft-suite",
+   "sha256": "5452df99d0e1eb62e71d445f870168183d92a14934ce394dcc3729d1b91a4977"
+  },
+  "Shadowrocket/combined/microsoft.list": {
+   "bytes": 167,
+   "client": "Shadowrocket",
+   "count": 6,
+   "format": "combined",
+   "id": "microsoft",
+   "sha256": "e4018775c9a7775ad07ebdb221de3db9c3557ccaacd828c73b5dc48ccce5cbe1"
+  },
+  "Shadowrocket/combined/netflix.list": {
+   "bytes": 212,
+   "client": "Shadowrocket",
+   "count": 8,
+   "format": "combined",
+   "id": "netflix",
+   "sha256": "262cd8f8092fd06bdf2e661d9f99756739a78fe660ab26b83ee2796fbb4b091a"
+  },
+  "Shadowrocket/combined/nintendo.list": {
+   "bytes": 113,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "nintendo",
+   "sha256": "6b6cdf0f83128e6c1c68190f57f3d03bed82b306f57a8d2a4619da38adc6f017"
+  },
+  "Shadowrocket/combined/onedrive.list": {
+   "bytes": 194,
+   "client": "Shadowrocket",
+   "count": 7,
+   "format": "combined",
+   "id": "onedrive",
+   "sha256": "a835717203d72976b1bdef5a86cc63d0857cd8cd07e15941ecac581e984ce5f5"
+  },
+  "Shadowrocket/combined/openai.list": {
+   "bytes": 112,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "openai",
+   "sha256": "cb32cf118506be2e1b8f41923fdd4c7555b356a73694e9d62b3d468b74c748a5"
+  },
+  "Shadowrocket/combined/outlook.list": {
+   "bytes": 77,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "outlook",
+   "sha256": "6a6158ec2d91b8d4c732d91a14f89eb30a932af484115e84f013894dc9660507"
+  },
+  "Shadowrocket/combined/payment.list": {
+   "bytes": 246,
+   "client": "Shadowrocket",
+   "count": 9,
+   "format": "combined",
+   "id": "payment",
+   "sha256": "f36ced59f49f8ca02ba609a7cfdb61bae1ebca7bf42b3a91078af8cc161efdf1"
+  },
+  "Shadowrocket/combined/paypal.list": {
+   "bytes": 81,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "paypal",
+   "sha256": "48479736ccde671679867948aa4e120ad181e91a454ef5cf44bc41a693ccac3b"
+  },
+  "Shadowrocket/combined/playstation.list": {
+   "bytes": 97,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "playstation",
+   "sha256": "e16afd37fbc28bfd76cae197b184717f932471e2d6c9262c398fa55a21e43a6a"
+  },
+  "Shadowrocket/combined/pubmed.list": {
+   "bytes": 54,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "pubmed",
+   "sha256": "64d7f8e286d62b6af1da81108bc1905bd0264c3cb895831a55504e44c09027e8"
+  },
+  "Shadowrocket/combined/shared-google.list": {
+   "bytes": 91,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "shared-google",
+   "sha256": "7016f7b0149f3deabd93b45f7cf2c67be91de7d3223001a6e13aeb098142669c"
+  },
+  "Shadowrocket/combined/social.list": {
+   "bytes": 1046,
+   "client": "Shadowrocket",
+   "count": 41,
+   "format": "combined",
+   "id": "social",
+   "sha256": "88484826277e7a69e5b1ca2c31fdeaa385610c182019fff7c2020bad9f278a0d"
+  },
+  "Shadowrocket/combined/speedtest.list": {
+   "bytes": 140,
+   "client": "Shadowrocket",
+   "count": 5,
+   "format": "combined",
+   "id": "speedtest",
+   "sha256": "fa1fb88fc6effdb2813997fdbf5f47ff2209658fbd7b79ee658bbcd451fa9311"
+  },
+  "Shadowrocket/combined/spotify.list": {
+   "bytes": 77,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "spotify",
+   "sha256": "f92dca934ae143e133714496042cc6168290a1890e2f8fc5062c7d87a6a39a08"
+  },
+  "Shadowrocket/combined/springer.list": {
+   "bytes": 91,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "springer",
+   "sha256": "73aa12195f1076a125ab6786bc915a44b550fa7be7a6d51fbeca4b78bcea1b13"
+  },
+  "Shadowrocket/combined/steam.list": {
+   "bytes": 240,
+   "client": "Shadowrocket",
+   "count": 8,
+   "format": "combined",
+   "id": "steam",
+   "sha256": "39b2ad73a69cbf3f685b91c58a098f6c97c904e8e070b972944b2dd27e66646b"
+  },
+  "Shadowrocket/combined/taobao.list": {
+   "bytes": 102,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "taobao",
+   "sha256": "f52c473defd7fa78338ff3c890ca7affb8482e540199decefdc3347f0d35c5d2"
+  },
+  "Shadowrocket/combined/telegram.list": {
+   "bytes": 530,
+   "client": "Shadowrocket",
+   "count": 21,
+   "format": "combined",
+   "id": "telegram",
+   "sha256": "77b7275ed3fb52ba3d9146d6afc803be2a152a90bf625095357d68a64d796752"
+  },
+  "Shadowrocket/combined/tiktok.list": {
+   "bytes": 170,
+   "client": "Shadowrocket",
+   "count": 6,
+   "format": "combined",
+   "id": "tiktok",
+   "sha256": "ae1f46ee13133e7068ff3d567ccd367272ee4850e43b032d7c6444a0547e3069"
+  },
+  "Shadowrocket/combined/tracking.list": {
+   "bytes": 97,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "tracking",
+   "sha256": "d8ea806d286723c5b0b98571c31702770b5d1df4234f47b1449b160689959c98"
+  },
+  "Shadowrocket/combined/translate.list": {
+   "bytes": 60,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "translate",
+   "sha256": "5bf56ccfd78e7c013e39df24439d37efb2b7334732e3bf82413d16a0d7459d49"
+  },
+  "Shadowrocket/combined/twitch.list": {
+   "bytes": 76,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "twitch",
+   "sha256": "f854513cbf3a8ba574ca7c8e2e90e1001380cede856e454e668ff1363c698d82"
+  },
+  "Shadowrocket/combined/twitter.list": {
+   "bytes": 89,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "twitter",
+   "sha256": "56aad8048d9044414162ceec8d643ac0510f5ab7490a52f6da7190b6e02c2ab3"
+  },
+  "Shadowrocket/combined/wechat.list": {
+   "bytes": 106,
+   "client": "Shadowrocket",
+   "count": 4,
+   "format": "combined",
+   "id": "wechat",
+   "sha256": "5c60c3979a830d6e69c6d899debacb38641c30e8b37394df936d2ac88c587b6c"
+  },
+  "Shadowrocket/combined/wechatpay.list": {
+   "bytes": 27,
+   "client": "Shadowrocket",
+   "count": 1,
+   "format": "combined",
+   "id": "wechatpay",
+   "sha256": "e5637577cfc0c493ff6bad5fe7f0f1a5ba0d45773dc8e23d6ce589015943c665"
+  },
+  "Shadowrocket/combined/weixin.list": {
+   "bytes": 28,
+   "client": "Shadowrocket",
+   "count": 1,
+   "format": "combined",
+   "id": "weixin",
+   "sha256": "72a2ae96575494f795a90c81f38bd3832358b6e5112d7eca4b91e8121da6f370"
+  },
+  "Shadowrocket/combined/whatsapp.list": {
+   "bytes": 74,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "whatsapp",
+   "sha256": "0a790e1599dafc9a24955ef2dac61916bf426a89de820f6a739a928060ef164f"
+  },
+  "Shadowrocket/combined/xiaomi.list": {
+   "bytes": 69,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "xiaomi",
+   "sha256": "ff850ebd7e69070a325f641365119ea9bd1c6a23948b2c52526b07471ad30fb0"
+  },
+  "Shadowrocket/combined/youtube.list": {
+   "bytes": 213,
+   "client": "Shadowrocket",
+   "count": 7,
+   "format": "combined",
+   "id": "youtube",
+   "sha256": "521ab91b041d1fe05ec89945d62462fdce73f63baa9e9b990de136e5a017e396"
+  },
+  "Shadowrocket/combined/zhihu.list": {
+   "bytes": 48,
+   "client": "Shadowrocket",
+   "count": 2,
+   "format": "combined",
+   "id": "zhihu",
+   "sha256": "651d54f806e645282eebf31ff3c14c5fc51764eba0bc97d7d25971d19515f25b"
+  },
+  "Shadowrocket/combined/zoom.list": {
+   "bytes": 71,
+   "client": "Shadowrocket",
+   "count": 3,
+   "format": "combined",
+   "id": "zoom",
+   "sha256": "7eabe92c49eb94da58906a90046ff4cc9693fc07fc6f531dbce9e9346c2ee801"
+  },
+  "Stash/classical/academic.yaml": {
+   "bytes": 520,
+   "client": "Stash",
+   "count": 16,
+   "format": "classical",
+   "id": "academic",
+   "sha256": "a6434c48ccf420b8109ba76dfcd8a1ba78631bbc9e3a9cce78eac8b4809c5a7d"
+  },
+  "Stash/classical/ads-cn.yaml": {
+   "bytes": 95,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "ads-cn",
+   "sha256": "37beaf789e6fa0aff99060c06b3d4f7796be88d1f6f4e1262b5adcd62869a2aa"
+  },
+  "Stash/classical/ads-extra.yaml": {
+   "bytes": 128,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "ads-extra",
+   "sha256": "1e97445d7fb6d2a2b8722b66916bdeb36a7a9016a801c2057182d9b77f300e9d"
+  },
+  "Stash/classical/ads-media.yaml": {
+   "bytes": 64,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "ads-media",
+   "sha256": "96d121f518864443939d9022a72864c030d0affeda8ef013eb081a2c88288f53"
+  },
+  "Stash/classical/ads.yaml": {
+   "bytes": 42,
+   "client": "Stash",
+   "count": 1,
+   "format": "classical",
+   "id": "ads",
+   "sha256": "4185dbfd8938aa516c63d9ac3a03f3286abf2c60f9afdbee335c72ce9ff86fac"
+  },
+  "Stash/classical/ai.yaml": {
+   "bytes": 624,
+   "client": "Stash",
+   "count": 17,
+   "format": "classical",
+   "id": "ai",
+   "sha256": "ac16160b78712a06b9eb515d3c3893379486f52c7c195c8b9adc6f3225492a0d"
+  },
+  "Stash/classical/alipay.yaml": {
+   "bytes": 177,
+   "client": "Stash",
+   "count": 5,
+   "format": "classical",
+   "id": "alipay",
+   "sha256": "ce19253761a8f70c98dd35f0ee7d8b06ff5168366f2369f72825044ce7ae90f0"
+  },
+  "Stash/classical/amazon.yaml": {
+   "bytes": 106,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "amazon",
+   "sha256": "050141c754f280c5388b5d6fb9db28e8292483d33a003db2a096818fe2023e80"
+  },
+  "Stash/classical/anthropic.yaml": {
+   "bytes": 177,
+   "client": "Stash",
+   "count": 5,
+   "format": "classical",
+   "id": "anthropic",
+   "sha256": "6c5959fbf7eee86e4f01838cc3f55264a424f9fac46080267b8b5ac417fc9e68"
+  },
+  "Stash/classical/apns.yaml": {
+   "bytes": 44,
+   "client": "Stash",
+   "count": 1,
+   "format": "classical",
+   "id": "apns",
+   "sha256": "286d4a0da2440b6ae098bd06d5f1d3bbd08bfbdf90da4505340414887e88c2c7"
+  },
+  "Stash/classical/apple-suite.yaml": {
+   "bytes": 281,
+   "client": "Stash",
+   "count": 8,
+   "format": "classical",
+   "id": "apple-suite",
+   "sha256": "3f0c29aa991211fc05582d1ca19bffd4583409a963bfeafa11015741d4e9a3f9"
+  },
+  "Stash/classical/apple-update.yaml": {
+   "bytes": 268,
+   "client": "Stash",
+   "count": 7,
+   "format": "classical",
+   "id": "apple-update",
+   "sha256": "157f0790221237bfb0a618d25eb026365f252b4a8a98471f5c983e6f60e0b0e8"
+  },
+  "Stash/classical/apple.yaml": {
+   "bytes": 135,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "apple",
+   "sha256": "78e1e36e7403208454ab190d6dc0be3c450afde7b78541d2e4504108c42c4e4f"
+  },
+  "Stash/classical/auth.yaml": {
+   "bytes": 171,
+   "client": "Stash",
+   "count": 5,
+   "format": "classical",
+   "id": "auth",
+   "sha256": "6447594d58ccbe96bb4703f24cfd103f9cba954d35089f28675f328a6115f11f"
+  },
+  "Stash/classical/baidu.yaml": {
+   "bytes": 105,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "baidu",
+   "sha256": "da17495149970b0a2cec4170b71f69c24ac399d9b82d9c1d044fe2dd7939e2e1"
+  },
+  "Stash/classical/basic.yaml": {
+   "bytes": 183,
+   "client": "Stash",
+   "count": 6,
+   "format": "classical",
+   "id": "basic",
+   "sha256": "01cfb89c02d48ddcd551b79e2de20fe5077ddd1469116d8f11201bfbc3a00755"
+  },
+  "Stash/classical/bilibili.yaml": {
+   "bytes": 69,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "bilibili",
+   "sha256": "b1a787758093cbcab018290c046fe4940306df83cb5cc239f2864c8c42e7530a"
+  },
+  "Stash/classical/cloud.yaml": {
+   "bytes": 501,
+   "client": "Stash",
+   "count": 14,
+   "format": "classical",
+   "id": "cloud",
+   "sha256": "db0eae47fd37c2d88c66cb56ff9e9b52330333fa908e23aec0ba810fc3807af7"
+  },
+  "Stash/classical/copilot.yaml": {
+   "bytes": 81,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "copilot",
+   "sha256": "c62b3c93b1e2c2e267908eeb73d158928d942bd25007181bdc74466df8af3a56"
+  },
+  "Stash/classical/discord.yaml": {
+   "bytes": 142,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "discord",
+   "sha256": "4f42fd9f05bc43e447e736ce84df1c2833893b2ae29914c4e3e368465405293e"
+  },
+  "Stash/classical/disney.yaml": {
+   "bytes": 111,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "disney",
+   "sha256": "52fcee5132eb709b6e398b816d9f51798a2558a745db39a61dc69af08c590e81"
+  },
+  "Stash/classical/douyin.yaml": {
+   "bytes": 142,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "douyin",
+   "sha256": "1778f85a66299889798a7c80f309414772320e75029cb02edbb7f6a8cc5fb8a3"
+  },
+  "Stash/classical/dropbox.yaml": {
+   "bytes": 119,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "dropbox",
+   "sha256": "1b758a0d6dd5cfd46877cca03d71c913ef64614866e46fc2e9d7d32a72974f00"
+  },
+  "Stash/classical/elsevier.yaml": {
+   "bytes": 174,
+   "client": "Stash",
+   "count": 5,
+   "format": "classical",
+   "id": "elsevier",
+   "sha256": "99229afa672f32bf4bfe291b6bed1ba620399a41892ab3c022e803300f4cae86"
+  },
+  "Stash/classical/email.yaml": {
+   "bytes": 276,
+   "client": "Stash",
+   "count": 9,
+   "format": "classical",
+   "id": "email",
+   "sha256": "d446af98ff16d3bf8adc034c532619e4104fc3806458018836401314bfae6bbd"
+  },
+  "Stash/classical/emby.yaml": {
+   "bytes": 73,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "emby",
+   "sha256": "dacc0c4ef64d87054be15645ce46d21e1932aea00d147284728313a194559f50"
+  },
+  "Stash/classical/enhanced.yaml": {
+   "bytes": 417,
+   "client": "Stash",
+   "count": 12,
+   "format": "classical",
+   "id": "enhanced",
+   "sha256": "deeaf62a116209bd17aaf44a60e0bafce5902755738171b08d90d9c60fdaf1ef"
+  },
+  "Stash/classical/epicgames.yaml": {
+   "bytes": 147,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "epicgames",
+   "sha256": "d2566987be55cbcd83074e52e2d88b3baa5562fd4ca923af391fe2b6176d0d4a"
+  },
+  "Stash/classical/facebook.yaml": {
+   "bytes": 72,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "facebook",
+   "sha256": "d2a5fb7465260944b05e247390a52a2cab67da83321e089f5b8510baf4a02aad"
+  },
+  "Stash/classical/game.yaml": {
+   "bytes": 687,
+   "client": "Stash",
+   "count": 19,
+   "format": "classical",
+   "id": "game",
+   "sha256": "b818918075ef366a11a3a149c6c4d483e494799f3c1c6812dc62d5bad9b7f65b"
+  },
+  "Stash/classical/gemini.yaml": {
+   "bytes": 248,
+   "client": "Stash",
+   "count": 6,
+   "format": "classical",
+   "id": "gemini",
+   "sha256": "aafc5ce6814f276ac1adba08b3ea50ea111dae68ffe7401190166d61ef6dc9df"
+  },
+  "Stash/classical/github.yaml": {
+   "bytes": 147,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "github",
+   "sha256": "4e1fcb55d5629614e517897be930be3077b87bede2fee5f77ed823ce50078439"
+  },
+  "Stash/classical/global.yaml": {
+   "bytes": 333,
+   "client": "Stash",
+   "count": 10,
+   "format": "classical",
+   "id": "global",
+   "sha256": "572e0aac13d9aa887b0656f6bf872511914af6bce8ff1c56bbeb40a750a20e14"
+  },
+  "Stash/classical/gmail.yaml": {
+   "bytes": 39,
+   "client": "Stash",
+   "count": 1,
+   "format": "classical",
+   "id": "gmail",
+   "sha256": "5a005c612d8268f9d6bf023d8a2900fc839c6cb78111367b52338199b6d7a018"
+  },
+  "Stash/classical/google-suite.yaml": {
+   "bytes": 544,
+   "client": "Stash",
+   "count": 16,
+   "format": "classical",
+   "id": "google-suite",
+   "sha256": "00ec29041f02211b43064821354d99e1093ab877e728d668baa8d7f11cbcdad4"
+  },
+  "Stash/classical/google.yaml": {
+   "bytes": 174,
+   "client": "Stash",
+   "count": 5,
+   "format": "classical",
+   "id": "google",
+   "sha256": "2542caf372f902cb807009ee553a1cd4f7d6f51c26d80b3597014a5e413b5618"
+  },
+  "Stash/classical/httpdns.yaml": {
+   "bytes": 247,
+   "client": "Stash",
+   "count": 7,
+   "format": "classical",
+   "id": "httpdns",
+   "sha256": "32774fb9114b8b453030a4e55bf5aa44df945020f8a97d0637101a304686b08e"
+  },
+  "Stash/classical/huawei.yaml": {
+   "bytes": 70,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "huawei",
+   "sha256": "c38814ce23171d660a9c8101588ca9a9f4a4b48d0cff7e39d16d60504fab4422"
+  },
+  "Stash/classical/hulu.yaml": {
+   "bytes": 69,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "hulu",
+   "sha256": "4676714758d9fb5a780d883425c92f40792811356e166f3345e87eb8aa5b8689"
+  },
+  "Stash/classical/icloud.yaml": {
+   "bytes": 155,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "icloud",
+   "sha256": "a1b6b84c2ba81ce24be6eb6a62a03cd62e35100474cb4af0a70bd7ab1132f828"
+  },
+  "Stash/classical/instagram.yaml": {
+   "bytes": 80,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "instagram",
+   "sha256": "371926c548d1058dc26feff94430b02c8b198ce176d12c655f38c2033eb1471c"
+  },
+  "Stash/classical/iqiyi.yaml": {
+   "bytes": 133,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "iqiyi",
+   "sha256": "84f07dc7e810fc8d905cfce32aa9dd480aa51ffc678349f0989f0aeba53139bb"
+  },
+  "Stash/classical/jd.yaml": {
+   "bytes": 96,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "jd",
+   "sha256": "ba652734e4299b6686672b93bcd3e591aef7850855b04d1a4c333710f40f962b"
+  },
+  "Stash/classical/journals.yaml": {
+   "bytes": 180,
+   "client": "Stash",
+   "count": 6,
+   "format": "classical",
+   "id": "journals",
+   "sha256": "164626ccfab296cb2353fa0ae333db2b7d31b063ca7d20b3ce1ec8f73eb6e9eb"
+  },
+  "Stash/classical/lan.yaml": {
+   "bytes": 297,
+   "client": "Stash",
+   "count": 11,
+   "format": "classical",
+   "id": "lan",
+   "sha256": "79269a78e5f84f251522ce29b537a5213838d81fa4cfd51b2cd63966d2f2fd08"
+  },
+  "Stash/classical/mailweb.yaml": {
+   "bytes": 151,
+   "client": "Stash",
+   "count": 5,
+   "format": "classical",
+   "id": "mailweb",
+   "sha256": "4159158fc648d1b57a6be3d1c2b21a6577c4de03609bce48dad8d9e4deebb184"
+  },
+  "Stash/classical/mainland.yaml": {
+   "bytes": 526,
+   "client": "Stash",
+   "count": 17,
+   "format": "classical",
+   "id": "mainland",
+   "sha256": "943d45c479e73ff50620e9c40170559ef7f77f01fbef4a29f6cb951f1a6c2262"
+  },
+  "Stash/classical/media-cn.yaml": {
+   "bytes": 326,
+   "client": "Stash",
+   "count": 10,
+   "format": "classical",
+   "id": "media-cn",
+   "sha256": "f119ee29b0e55310b82a9c5166eaf582953a27d83383d4e0da52e3e5cca9d994"
+  },
+  "Stash/classical/media-global.yaml": {
+   "bytes": 1081,
+   "client": "Stash",
+   "count": 32,
+   "format": "classical",
+   "id": "media-global",
+   "sha256": "b60b1be7726924cf77cbbfe734a3632545db89830770e4a9316c8223c5494860"
+  },
+  "Stash/classical/microsoft-suite.yaml": {
+   "bytes": 468,
+   "client": "Stash",
+   "count": 14,
+   "format": "classical",
+   "id": "microsoft-suite",
+   "sha256": "f94af5bce877f13c5ef68a03c12716cffd77419dcd0e9b7bb163787dd5aababe"
+  },
+  "Stash/classical/microsoft.yaml": {
+   "bytes": 212,
+   "client": "Stash",
+   "count": 6,
+   "format": "classical",
+   "id": "microsoft",
+   "sha256": "fc2610b910e7801daf3a2700da2060c54964eb094c6468a8f242cde7df849502"
+  },
+  "Stash/classical/netflix.yaml": {
+   "bytes": 269,
+   "client": "Stash",
+   "count": 8,
+   "format": "classical",
+   "id": "netflix",
+   "sha256": "fd4b35d6e2da12a2af72438ff09d7f9d90627c3cbc8aea3b5038f18ef0ca5164"
+  },
+  "Stash/classical/nintendo.yaml": {
+   "bytes": 146,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "nintendo",
+   "sha256": "2cd0382ea8b4915528299f2211a745617fe11b2da5c4a2b8cd3cb3225940b5ba"
+  },
+  "Stash/classical/onedrive.yaml": {
+   "bytes": 245,
+   "client": "Stash",
+   "count": 7,
+   "format": "classical",
+   "id": "onedrive",
+   "sha256": "fdd6584848e1f141dee67f7f8f8f2c8494a158d1e81e9dc81d37a7434a504d7e"
+  },
+  "Stash/classical/openai.yaml": {
+   "bytes": 145,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "openai",
+   "sha256": "b45c5709dbe105181581771b98c082e18586f87bd5bd574cc6a9fb399939c520"
+  },
+  "Stash/classical/outlook.yaml": {
+   "bytes": 104,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "outlook",
+   "sha256": "76f43f892feefe0ecbd19e7175c6272fb351029d61eaa291589a5698290418a0"
+  },
+  "Stash/classical/payment.yaml": {
+   "bytes": 309,
+   "client": "Stash",
+   "count": 9,
+   "format": "classical",
+   "id": "payment",
+   "sha256": "08390d96c6b7c304ee046c6ef6fe07fb506aa50d8a047b895d1def3b4a51bec5"
+  },
+  "Stash/classical/paypal.yaml": {
+   "bytes": 108,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "paypal",
+   "sha256": "f41217ace2720311c035be19cff930b10ec154618a616c082108de6a11bd09e4"
+  },
+  "Stash/classical/playstation.yaml": {
+   "bytes": 124,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "playstation",
+   "sha256": "63bebb6a3b92b7d655b64a4e31ae48e9b1af8c38c7f70d02299f52f9d0e4563a"
+  },
+  "Stash/classical/pubmed.yaml": {
+   "bytes": 75,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "pubmed",
+   "sha256": "bac3ac919a2a15b58f67b8092a15fa9c84567a1ae76aa646b5aaa62b0b004489"
+  },
+  "Stash/classical/shared-google.yaml": {
+   "bytes": 118,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "shared-google",
+   "sha256": "2c9547f282abbd5495c9d703f191aef569930f00ebdd0921a7e995a8e48c9272"
+  },
+  "Stash/classical/social.yaml": {
+   "bytes": 1301,
+   "client": "Stash",
+   "count": 41,
+   "format": "classical",
+   "id": "social",
+   "sha256": "c66c6e15f124172ef924c49612eb84c92104df19ab06a0ab6878f6c10b104534"
+  },
+  "Stash/classical/speedtest.yaml": {
+   "bytes": 179,
+   "client": "Stash",
+   "count": 5,
+   "format": "classical",
+   "id": "speedtest",
+   "sha256": "324c3b4d9c43ef28ea7f330169b21bae4b5d500c4925ecb13bb357e860264731"
+  },
+  "Stash/classical/spotify.yaml": {
+   "bytes": 104,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "spotify",
+   "sha256": "515338d1bc6dce934521d1848a6f09b7eda7244bb731977249b6463a541c406b"
+  },
+  "Stash/classical/springer.yaml": {
+   "bytes": 118,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "springer",
+   "sha256": "e835965aea13b70c2f1f3f3e4af899254c345a4692370cd69878d28e745ccde1"
+  },
+  "Stash/classical/steam.yaml": {
+   "bytes": 297,
+   "client": "Stash",
+   "count": 8,
+   "format": "classical",
+   "id": "steam",
+   "sha256": "8bdd79374a74443f73610193c3b2e4436cf51469389f652229fa482daddae37a"
+  },
+  "Stash/classical/taobao.yaml": {
+   "bytes": 135,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "taobao",
+   "sha256": "cf7ca19aeac8905b2c42471101951c19195c8b24feb90363ebe850d2e541b723"
+  },
+  "Stash/classical/telegram.yaml": {
+   "bytes": 665,
+   "client": "Stash",
+   "count": 21,
+   "format": "classical",
+   "id": "telegram",
+   "sha256": "0fd2b60928b08a064ac30ff67147cbd279100bdc382f8a9094a1b4ef29fc03d8"
+  },
+  "Stash/classical/tiktok.yaml": {
+   "bytes": 215,
+   "client": "Stash",
+   "count": 6,
+   "format": "classical",
+   "id": "tiktok",
+   "sha256": "876d0b9238b65bc65deeb2bb40328de308950b1a06238345f3577eea055a2a2d"
+  },
+  "Stash/classical/tracking.yaml": {
+   "bytes": 124,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "tracking",
+   "sha256": "40088dea73e0f89216e34c7824784818fbf7cee866a8fc29629023cda7cee05b"
+  },
+  "Stash/classical/translate.yaml": {
+   "bytes": 81,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "translate",
+   "sha256": "0d6017b873e26f54551c97fbf15e6764d84dd57b677d595778103868abe6c743"
+  },
+  "Stash/classical/twitch.yaml": {
+   "bytes": 103,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "twitch",
+   "sha256": "42953b7833f562ec250557dd778787c0b0584d3940aed3d08cbbdb7b5257ed02"
+  },
+  "Stash/classical/twitter.yaml": {
+   "bytes": 122,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "twitter",
+   "sha256": "5e77959a93de5ab15ee84139c7540c7b605308320b287f37f383b4975e5df90b"
+  },
+  "Stash/classical/wechat.yaml": {
+   "bytes": 139,
+   "client": "Stash",
+   "count": 4,
+   "format": "classical",
+   "id": "wechat",
+   "sha256": "7295576dcebb44980be40257caac4b0ab1617d712a18ff712bcf69459cd68400"
+  },
+  "Stash/classical/wechatpay.yaml": {
+   "bytes": 42,
+   "client": "Stash",
+   "count": 1,
+   "format": "classical",
+   "id": "wechatpay",
+   "sha256": "912cb487f322b75998abc9dd27056f4911ed2ebe5d0599fc4b0745022f7cb2a5"
+  },
+  "Stash/classical/weixin.yaml": {
+   "bytes": 43,
+   "client": "Stash",
+   "count": 1,
+   "format": "classical",
+   "id": "weixin",
+   "sha256": "67b24e3ec68c0abc75fc299144ac0fd25eb12fde21985e04312afb08783a850f"
+  },
+  "Stash/classical/whatsapp.yaml": {
+   "bytes": 101,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "whatsapp",
+   "sha256": "0af218eac9ee196820bb598b7cdec1458326ebd701feb45bf912965c5fa048df"
+  },
+  "Stash/classical/xiaomi.yaml": {
+   "bytes": 96,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "xiaomi",
+   "sha256": "67863cdf461671327c24c91d7cc9d9d143553f806e1845ef29fba681049866ec"
+  },
+  "Stash/classical/youtube.yaml": {
+   "bytes": 264,
+   "client": "Stash",
+   "count": 7,
+   "format": "classical",
+   "id": "youtube",
+   "sha256": "c83baa7e3b16e16000b6d887ee257b3c2d4842a988ce9f236d0a557bc638421c"
+  },
+  "Stash/classical/zhihu.yaml": {
+   "bytes": 69,
+   "client": "Stash",
+   "count": 2,
+   "format": "classical",
+   "id": "zhihu",
+   "sha256": "76262f3396ced54b42fb400adfea12e20df70f1218806d66b406136c8b0accd7"
+  },
+  "Stash/classical/zoom.yaml": {
+   "bytes": 98,
+   "client": "Stash",
+   "count": 3,
+   "format": "classical",
+   "id": "zoom",
+   "sha256": "6586b080fe3c1f73921f09f0665872f8c5a77313962398c2c0be8bb814642619"
+  },
+  "Stash/domain/academic.yaml": {
+   "bytes": 358,
+   "client": "Stash",
+   "count": 16,
+   "format": "domain",
+   "id": "academic",
+   "sha256": "11458f2d50402c8205fdcb89f24da3d1fa23096c19c5157ab08e25aac8e4e914"
+  },
+  "Stash/domain/ads-cn.yaml": {
+   "bytes": 74,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "ads-cn",
+   "sha256": "75aae32ac3d0c1893c9824d0961ca190536914dbff1523181690530489227c2c"
+  },
+  "Stash/domain/ads-extra.yaml": {
+   "bytes": 92,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "ads-extra",
+   "sha256": "151d2076e7890a5f3f115d8bfd0d66a718bbb016fb8899ae3dc9d6cc585acf26"
+  },
+  "Stash/domain/ads-media.yaml": {
+   "bytes": 50,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "ads-media",
+   "sha256": "4573337faa41a41d6f3336b47b9604935014fc30609bd59806990b93c06cf053"
+  },
+  "Stash/domain/ads.yaml": {
+   "bytes": 35,
+   "client": "Stash",
+   "count": 1,
+   "format": "domain",
+   "id": "ads",
+   "sha256": "aa6cdb4d946e50266cb987905a5dbb794e8ea5d14c6f30d20ea3e576a5d6456a"
+  },
+  "Stash/domain/ai.yaml": {
+   "bytes": 440,
+   "client": "Stash",
+   "count": 17,
+   "format": "domain",
+   "id": "ai",
+   "sha256": "7e9c39870708742778b15228009acd8b510139c6d0f7fe0f25a40f9616df2aca"
+  },
+  "Stash/domain/alipay.yaml": {
+   "bytes": 117,
+   "client": "Stash",
+   "count": 5,
+   "format": "domain",
+   "id": "alipay",
+   "sha256": "8a28cfd439199fbe7033c48f55cdf7e264d8595778e9578432905b63e2f548c7"
+  },
+  "Stash/domain/amazon.yaml": {
+   "bytes": 70,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "amazon",
+   "sha256": "5160d281995e1bac3441451a57e71a374ca6384f67bb478a9c6887e228ebd15d"
+  },
+  "Stash/domain/anthropic.yaml": {
+   "bytes": 117,
+   "client": "Stash",
+   "count": 5,
+   "format": "domain",
+   "id": "anthropic",
+   "sha256": "3b9f5e3b3c0cfc962eea0da414d2d59f9b46b838a75244b1deba860c8ff469b2"
+  },
+  "Stash/domain/apns.yaml": {
+   "bytes": 32,
+   "client": "Stash",
+   "count": 1,
+   "format": "domain",
+   "id": "apns",
+   "sha256": "0cdaf33e2a3721991f6b3eacbb42d68fc8c2e77d826d3461e18978bf791c8798"
+  },
+  "Stash/domain/apple-suite.yaml": {
+   "bytes": 185,
+   "client": "Stash",
+   "count": 8,
+   "format": "domain",
+   "id": "apple-suite",
+   "sha256": "ef8f26b15f7c7855dfaf7cae2d40c1bbe8895355a72be8b146ce5cfeda394552"
+  },
+  "Stash/domain/apple-update.yaml": {
+   "bytes": 184,
+   "client": "Stash",
+   "count": 7,
+   "format": "domain",
+   "id": "apple-update",
+   "sha256": "87d46a70793924301b93ee4e974368df07787d344889c64021a9232f0e451e2e"
+  },
+  "Stash/domain/apple.yaml": {
+   "bytes": 87,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "apple",
+   "sha256": "a631a83cf2cf1559b70cf01bc6f05f2d85845100d89e043b68c6c45670122ae2"
+  },
+  "Stash/domain/auth.yaml": {
+   "bytes": 136,
+   "client": "Stash",
+   "count": 5,
+   "format": "domain",
+   "id": "auth",
+   "sha256": "52b03c6190df03a14b34b2503b365fd877e9548cb89d51230379c71ca50f183b"
+  },
+  "Stash/domain/baidu.yaml": {
+   "bytes": 69,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "baidu",
+   "sha256": "4006ded33382d91c42b3c2c304ade76e2fff2c3e311f836fa12605025ecf032c"
+  },
+  "Stash/domain/basic.yaml": {
+   "bytes": 141,
+   "client": "Stash",
+   "count": 6,
+   "format": "domain",
+   "id": "basic",
+   "sha256": "df53c19ac3bbac1f36929731769608802561670a518c59a883d19586a61ee29b"
+  },
+  "Stash/domain/bilibili.yaml": {
+   "bytes": 45,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "bilibili",
+   "sha256": "14bfaee3d93aa249c025a7afd78fd437b31f0de012525446c5939ab51dceadf1"
+  },
+  "Stash/domain/cloud.yaml": {
+   "bytes": 333,
+   "client": "Stash",
+   "count": 14,
+   "format": "domain",
+   "id": "cloud",
+   "sha256": "10ee0bd4d2ac1afd17b500091fac4c46ba6f6d9927151443ab8b879c7a3d44d7"
+  },
+  "Stash/domain/copilot.yaml": {
+   "bytes": 67,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "copilot",
+   "sha256": "a34911bdee278c36a968452080593c6de7ec353b67b42b21fb00ab4142bdd0dd"
+  },
+  "Stash/domain/discord.yaml": {
+   "bytes": 94,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "discord",
+   "sha256": "aca150505be7222d9b0ee0f385b50d9fc057b8823db63c6ab45a908f679ff613"
+  },
+  "Stash/domain/disney.yaml": {
+   "bytes": 75,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "disney",
+   "sha256": "e26a959a9716e93b644863e61472d6fe5e29c1dbc79d3b5888e0e1c0bf5bd0a1"
+  },
+  "Stash/domain/douyin.yaml": {
+   "bytes": 94,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "douyin",
+   "sha256": "caaff238e20d16ca80b0df76b5d010b669ee488fd54c53b5c09cf9420096a6b7"
+  },
+  "Stash/domain/dropbox.yaml": {
+   "bytes": 83,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "dropbox",
+   "sha256": "99ab9aaba3efd5e04d658fb38f1822130bcd51bd4c028d1588870c0222645edb"
+  },
+  "Stash/domain/elsevier.yaml": {
+   "bytes": 114,
+   "client": "Stash",
+   "count": 5,
+   "format": "domain",
+   "id": "elsevier",
+   "sha256": "fe042322b3f85ac7a81270fb9aa5a9637028604b03771669b8501aee66cce6e3"
+  },
+  "Stash/domain/email.yaml": {
+   "bytes": 193,
+   "client": "Stash",
+   "count": 9,
+   "format": "domain",
+   "id": "email",
+   "sha256": "cafc4276508ccb2e488ce52f62a0120abc5e1f5dfd56ec4e64d2815f25557a79"
+  },
+  "Stash/domain/emby.yaml": {
+   "bytes": 49,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "emby",
+   "sha256": "5d00b2ce1906fac145bd4fe92ee5ab4c00642c497f0dbfcbcaa9aef82d4334c9"
+  },
+  "Stash/domain/enhanced.yaml": {
+   "bytes": 308,
+   "client": "Stash",
+   "count": 12,
+   "format": "domain",
+   "id": "enhanced",
+   "sha256": "c96de3a63109151f848873d295c24aaa0f3b346ffeeaad687dfad7dc1e3b92ee"
+  },
+  "Stash/domain/epicgames.yaml": {
+   "bytes": 99,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "epicgames",
+   "sha256": "fd7151872517c0f3d2f2bad42b194f6651ee5b4aedcaa962a8e0edc7a36e46eb"
+  },
+  "Stash/domain/facebook.yaml": {
+   "bytes": 48,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "facebook",
+   "sha256": "1cafd6f890d57a26eccb61f12ccc17dc4cedeb47651b2bfb7ba40ae6bba249aa"
+  },
+  "Stash/domain/game.yaml": {
+   "bytes": 459,
+   "client": "Stash",
+   "count": 19,
+   "format": "domain",
+   "id": "game",
+   "sha256": "a4838f54a4274b1d8cbdcb0e062807436acaf75512285b6c3a438e00a938e386"
+  },
+  "Stash/domain/gemini.yaml": {
+   "bytes": 186,
+   "client": "Stash",
+   "count": 6,
+   "format": "domain",
+   "id": "gemini",
+   "sha256": "1f35a2b644ef08f36b0b82f4b22cd86d3dcb01bdde2507fbf00c723c539845e4"
+  },
+  "Stash/domain/github.yaml": {
+   "bytes": 99,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "github",
+   "sha256": "9677c2bade18e670bf0ea6786559d4cf6776945e98b239df5ca2df53347a2199"
+  },
+  "Stash/domain/global.yaml": {
+   "bytes": 213,
+   "client": "Stash",
+   "count": 10,
+   "format": "domain",
+   "id": "global",
+   "sha256": "b96bcefb91ba76df863cc1b5f0253178c7bca1551b17e251482c1a6efc0d4afa"
+  },
+  "Stash/domain/gmail.yaml": {
+   "bytes": 27,
+   "client": "Stash",
+   "count": 1,
+   "format": "domain",
+   "id": "gmail",
+   "sha256": "32d00f6752ee91f95f17729702ded648afde038e7d9c9d0a94c83d247d5d3372"
+  },
+  "Stash/domain/google-suite.yaml": {
+   "bytes": 357,
+   "client": "Stash",
+   "count": 16,
+   "format": "domain",
+   "id": "google-suite",
+   "sha256": "7777984b3b209d3a336fbcf174e1693b8586e3a52559e364908f05f47df343d5"
+  },
+  "Stash/domain/google.yaml": {
+   "bytes": 114,
+   "client": "Stash",
+   "count": 5,
+   "format": "domain",
+   "id": "google",
+   "sha256": "a0f6a729a60c1ba6b64152f6672a00b1b1b28e6e90d98fa4c4261de9c4a2bfb5"
+  },
+  "Stash/domain/httpdns.yaml": {
+   "bytes": 198,
+   "client": "Stash",
+   "count": 7,
+   "format": "domain",
+   "id": "httpdns",
+   "sha256": "38fbc806875e57ae66833a270bfe1301baee69e032168530d8373f1122c11fcc"
+  },
+  "Stash/domain/huawei.yaml": {
+   "bytes": 46,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "huawei",
+   "sha256": "c57a6e575f1653377156e547bc2e491fb7a1b7a7bbaa91f11f3dc0422cf9d4c1"
+  },
+  "Stash/domain/hulu.yaml": {
+   "bytes": 45,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "hulu",
+   "sha256": "c8733587c09191d695e1f36ac89f7f81622272aee1d4e57d1ba667bec6ae60b1"
+  },
+  "Stash/domain/icloud.yaml": {
+   "bytes": 107,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "icloud",
+   "sha256": "8b99f4ed22938828dab3d52b9e12566b0159c7484752b28ce5422a684d2f8cea"
+  },
+  "Stash/domain/instagram.yaml": {
+   "bytes": 56,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "instagram",
+   "sha256": "79b87f0f1b6baf0c28e8ba697edb90e9a303733959380dc3d98776e3f0142a25"
+  },
+  "Stash/domain/iqiyi.yaml": {
+   "bytes": 85,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "iqiyi",
+   "sha256": "e55764e10176c8840e3394a758883337337396af28acca31b08d822db3a0afb3"
+  },
+  "Stash/domain/jd.yaml": {
+   "bytes": 60,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "jd",
+   "sha256": "dbbab17ad11589e22b9da2ee103833e7bfda63d398964135d2f1f3236f210172"
+  },
+  "Stash/domain/journals.yaml": {
+   "bytes": 138,
+   "client": "Stash",
+   "count": 6,
+   "format": "domain",
+   "id": "journals",
+   "sha256": "6a3f227d9abaca5674f38ad55334231f0a0c12a0ab8680ee0c61290a30adba96"
+  },
+  "Stash/domain/lan.yaml": {
+   "bytes": 57,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "lan",
+   "sha256": "a7aacdcf2cbcbd122e58f40957eca2b0a316f2f17cf6709127106d57bce7a9a2"
+  },
+  "Stash/domain/mailweb.yaml": {
+   "bytes": 116,
+   "client": "Stash",
+   "count": 5,
+   "format": "domain",
+   "id": "mailweb",
+   "sha256": "1b3c6276dfb0cbff1f928e8fa73fb3c38b6b551b24f26d6937dd9aa6b66a3867"
+  },
+  "Stash/domain/mainland.yaml": {
+   "bytes": 322,
+   "client": "Stash",
+   "count": 17,
+   "format": "domain",
+   "id": "mainland",
+   "sha256": "493f17a12e80310640a64ea084341f8b8c2ce462c80854679cffe732125fd5af"
+  },
+  "Stash/domain/media-cn.yaml": {
+   "bytes": 206,
+   "client": "Stash",
+   "count": 10,
+   "format": "domain",
+   "id": "media-cn",
+   "sha256": "d46211a04670534af544e2f3d4c17d9c2c8d76a1edf79a9414f11c43ce349e24"
+  },
+  "Stash/domain/media-global.yaml": {
+   "bytes": 697,
+   "client": "Stash",
+   "count": 32,
+   "format": "domain",
+   "id": "media-global",
+   "sha256": "54809c7abe8960445c9f966a8ad553b66ce8ddbe1cffc498e7123f041ed52073"
+  },
+  "Stash/domain/microsoft-suite.yaml": {
+   "bytes": 300,
+   "client": "Stash",
+   "count": 14,
+   "format": "domain",
+   "id": "microsoft-suite",
+   "sha256": "0188f71157aedfe53be37bddd3c4d558df308918da2ee83bc20c8b0f56692d44"
+  },
+  "Stash/domain/microsoft.yaml": {
+   "bytes": 140,
+   "client": "Stash",
+   "count": 6,
+   "format": "domain",
+   "id": "microsoft",
+   "sha256": "31451a4212ddbb7451d8c4f129806598643a8d9288827dfd331e11498d9d8e26"
+  },
+  "Stash/domain/netflix.yaml": {
+   "bytes": 173,
+   "client": "Stash",
+   "count": 8,
+   "format": "domain",
+   "id": "netflix",
+   "sha256": "23a2eb9a06c44142eca873cd728e7b6437e2fbc6c8ae7416e3a24bb1e6fa47a8"
+  },
+  "Stash/domain/nintendo.yaml": {
+   "bytes": 98,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "nintendo",
+   "sha256": "682755052cbbdde05b12546817a1c0a7aa28d4be78b08bbcf024760a21459f24"
+  },
+  "Stash/domain/onedrive.yaml": {
+   "bytes": 161,
+   "client": "Stash",
+   "count": 7,
+   "format": "domain",
+   "id": "onedrive",
+   "sha256": "c5832ab1c65ace134ddccb9fa8929a44b9a2199642ca2df0ac758e05fed16e01"
+  },
+  "Stash/domain/openai.yaml": {
+   "bytes": 97,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "openai",
+   "sha256": "718d20fafc99f209334099c4d653550fe9161ef4d8054f4b8786f15f7675e5b5"
+  },
+  "Stash/domain/outlook.yaml": {
+   "bytes": 68,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "outlook",
+   "sha256": "53616e468f612a5959d04ae39c07208996cb785083eed58a59ac1aff2144968d"
+  },
+  "Stash/domain/payment.yaml": {
+   "bytes": 201,
+   "client": "Stash",
+   "count": 9,
+   "format": "domain",
+   "id": "payment",
+   "sha256": "1cd28f52edd7be98ffefc93c763e3954dc38079c2390fdfde3ec8b88dbd5d1d9"
+  },
+  "Stash/domain/paypal.yaml": {
+   "bytes": 72,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "paypal",
+   "sha256": "9b0c89855276322642dbe1de21eeb0722bca9afffcfb9f066cf6ef2cb40dd34a"
+  },
+  "Stash/domain/playstation.yaml": {
+   "bytes": 88,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "playstation",
+   "sha256": "167cd3b84f8aeea02da27175c6d6e0a718a5d04ed9f8fe9da07ace9432f936e2"
+  },
+  "Stash/domain/pubmed.yaml": {
+   "bytes": 51,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "pubmed",
+   "sha256": "1495618027e24a69c67f034eb232debfee638c051af7e8748a6616162ca5b891"
+  },
+  "Stash/domain/shared-google.yaml": {
+   "bytes": 82,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "shared-google",
+   "sha256": "8c02a92cae16f28baef1f681c1e7eaae051f73813221fa6df4ac554902596d8d"
+  },
+  "Stash/domain/social.yaml": {
+   "bytes": 549,
+   "client": "Stash",
+   "count": 27,
+   "format": "domain",
+   "id": "social",
+   "sha256": "abc8f61c0e8a912b99e387e16970ae356428bae34df1e86dcc408ff1225ade59"
+  },
+  "Stash/domain/speedtest.yaml": {
+   "bytes": 119,
+   "client": "Stash",
+   "count": 5,
+   "format": "domain",
+   "id": "speedtest",
+   "sha256": "d3a5cd0f95d424b4cca15e663cb28eafcf6b6a0c5d243cd3c0c3c60c7af8b3cd"
+  },
+  "Stash/domain/spotify.yaml": {
+   "bytes": 68,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "spotify",
+   "sha256": "f4ceab23c2d91ff9be2e6bdd3f5ccadf5c8bbce62fc64f58be14c8c66d9e93d8"
+  },
+  "Stash/domain/springer.yaml": {
+   "bytes": 82,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "springer",
+   "sha256": "637e32c4f2db690adb7b4297bcd85214d18782c63294157050f8e93f7d69deee"
+  },
+  "Stash/domain/steam.yaml": {
+   "bytes": 201,
+   "client": "Stash",
+   "count": 8,
+   "format": "domain",
+   "id": "steam",
+   "sha256": "91575ba3206c2d8079d0198266e7741e1be02a04414cfa455af300609ca2d5d9"
+  },
+  "Stash/domain/taobao.yaml": {
+   "bytes": 87,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "taobao",
+   "sha256": "4f2f59d44f1ec6ca3232e8b33b0bb7d4e6f8468a5a5d2eb588362716462861c9"
+  },
+  "Stash/domain/telegram.yaml": {
+   "bytes": 153,
+   "client": "Stash",
+   "count": 7,
+   "format": "domain",
+   "id": "telegram",
+   "sha256": "d6c274283dd6d9437a9cd8bc03cf64116423230846ab02c44a249a09e8cb1687"
+  },
+  "Stash/domain/tiktok.yaml": {
+   "bytes": 143,
+   "client": "Stash",
+   "count": 6,
+   "format": "domain",
+   "id": "tiktok",
+   "sha256": "002a62aca8d58ac2054932e9d43573a0b2389afa856551ae40e0f53c3c6866eb"
+  },
+  "Stash/domain/tracking.yaml": {
+   "bytes": 93,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "tracking",
+   "sha256": "7960144311a2cf2eb2873d0f4f911662974cd2d1ae23ade00cac81690a560979"
+  },
+  "Stash/domain/translate.yaml": {
+   "bytes": 67,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "translate",
+   "sha256": "1da410c182271cf3bc1e96c4a8bf6aa8ce7394c0bcdb9b872864cb79c2b1ff38"
+  },
+  "Stash/domain/twitch.yaml": {
+   "bytes": 67,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "twitch",
+   "sha256": "64e691c6c7a998a56648c27dc6cb41abb4bde1c81eea8f4e67c116785fc2d207"
+  },
+  "Stash/domain/twitter.yaml": {
+   "bytes": 74,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "twitter",
+   "sha256": "18247b34a5afd5decfa345a27348b018577da1605ef447af914465c21c3b08e3"
+  },
+  "Stash/domain/wechat.yaml": {
+   "bytes": 91,
+   "client": "Stash",
+   "count": 4,
+   "format": "domain",
+   "id": "wechat",
+   "sha256": "edeaa4a9a2ea389e7d51a94954c0cbc11d872c0f1b05edabfc9af5bc25792bf4"
+  },
+  "Stash/domain/wechatpay.yaml": {
+   "bytes": 30,
+   "client": "Stash",
+   "count": 1,
+   "format": "domain",
+   "id": "wechatpay",
+   "sha256": "8e613ee4f128222c4829683c9ffe4662e7e55e946df66d335eabefdeceea7814"
+  },
+  "Stash/domain/weixin.yaml": {
+   "bytes": 31,
+   "client": "Stash",
+   "count": 1,
+   "format": "domain",
+   "id": "weixin",
+   "sha256": "2e5bad70118892618e5e01c292dd281dd7378ed29a1d1e2564f09e623ee88b5a"
+  },
+  "Stash/domain/whatsapp.yaml": {
+   "bytes": 65,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "whatsapp",
+   "sha256": "fd17ed23ea828692abad09d6fabca78c5c3e9d1d6feda5aa13911e61d6135c2c"
+  },
+  "Stash/domain/xiaomi.yaml": {
+   "bytes": 60,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "xiaomi",
+   "sha256": "1cb583f19e970dc11704d83fb4547d52fbbcba8ec69c178370bd1b91527e802d"
+  },
+  "Stash/domain/youtube.yaml": {
+   "bytes": 180,
+   "client": "Stash",
+   "count": 7,
+   "format": "domain",
+   "id": "youtube",
+   "sha256": "e65bac6dfd30fe9777437133e5c19a731a4f8bf938e26c57987ba055f999fb59"
+  },
+  "Stash/domain/zhihu.yaml": {
+   "bytes": 45,
+   "client": "Stash",
+   "count": 2,
+   "format": "domain",
+   "id": "zhihu",
+   "sha256": "ae9c6d4746f52e402086596019116d742ce2420823d429d6a62edb5fef553d7a"
+  },
+  "Stash/domain/zoom.yaml": {
+   "bytes": 62,
+   "client": "Stash",
+   "count": 3,
+   "format": "domain",
+   "id": "zoom",
+   "sha256": "70246d2ce3e77544d6efd4abf831f1fff54a067e29e69d65ed159aad68065182"
+  },
+  "Stash/ipcidr/lan.yaml": {
+   "bytes": 151,
+   "client": "Stash",
+   "count": 8,
+   "format": "ipcidr",
+   "id": "lan",
+   "sha256": "f2210618c4c1e97623ff9a7265f57b39e709389aa17caf8f1aac8fa58a0919d4"
+  },
+  "Stash/ipcidr/social.yaml": {
+   "bytes": 320,
+   "client": "Stash",
+   "count": 14,
+   "format": "ipcidr",
+   "id": "social",
+   "sha256": "7cb59194fc9eeb0b59c6f18ad03bc4c832ddcabb66c52d892a705ab1d74b5ad8"
+  },
+  "Stash/ipcidr/telegram.yaml": {
+   "bytes": 320,
+   "client": "Stash",
+   "count": 14,
+   "format": "ipcidr",
+   "id": "telegram",
+   "sha256": "7cb59194fc9eeb0b59c6f18ad03bc4c832ddcabb66c52d892a705ab1d74b5ad8"
+  },
+  "Surge/combined/academic.list": {
+   "bytes": 415,
+   "client": "Surge",
+   "count": 16,
+   "format": "combined",
+   "id": "academic",
+   "sha256": "2394ad54491a50c6374f6d75f7a5c6eea36770033d02946f95d68e6167cc4495"
+  },
+  "Surge/combined/ads-cn.list": {
+   "bytes": 68,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "ads-cn",
+   "sha256": "4f06b2c149b3685ed39a139ec3485b84717dc45a183de9cf9a6d04733abc34ae"
+  },
+  "Surge/combined/ads-extra.list": {
+   "bytes": 101,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "ads-extra",
+   "sha256": "696aad92a003d208898a6d47e8b1813029b4d6e1c27a130778ddcb17831e02c2"
+  },
+  "Surge/combined/ads-media.list": {
+   "bytes": 43,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "ads-media",
+   "sha256": "4effbdb22c95c177205fbddf4d357bd22e1d05fb94355a24970c68bc672f6f9e"
+  },
+  "Surge/combined/ads.list": {
+   "bytes": 27,
+   "client": "Surge",
+   "count": 1,
+   "format": "combined",
+   "id": "ads",
+   "sha256": "ad3c87167c243facd6b54f524d11461e3efa5fd07688d28b3f49239f275531e3"
+  },
+  "Surge/combined/ai.list": {
+   "bytes": 513,
+   "client": "Surge",
+   "count": 17,
+   "format": "combined",
+   "id": "ai",
+   "sha256": "37727fa02587c12dcd768fdb2c669b5c38c5adc7102e277a93697222d8883f4c"
+  },
+  "Surge/combined/alipay.list": {
+   "bytes": 138,
+   "client": "Surge",
+   "count": 5,
+   "format": "combined",
+   "id": "alipay",
+   "sha256": "bdfed2b097243f9c36fee7b2b110d5b336dacdb8df18cd3fd977e50a2875df97"
+  },
+  "Surge/combined/amazon.list": {
+   "bytes": 79,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "amazon",
+   "sha256": "9114f969b50f4d461d22c2b42aff141a644b264a8847095037922b7a8043615b"
+  },
+  "Surge/combined/anthropic.list": {
+   "bytes": 138,
+   "client": "Surge",
+   "count": 5,
+   "format": "combined",
+   "id": "anthropic",
+   "sha256": "effe9c29e47bd80326f3841fcbcaa8be13353aa719f4b313d1ad0c5f9fb2d09f"
+  },
+  "Surge/combined/apns.list": {
+   "bytes": 29,
+   "client": "Surge",
+   "count": 1,
+   "format": "combined",
+   "id": "apns",
+   "sha256": "4d5332b5a4e18f76c88e5991db61d9fa5dd8ace58462f36d0d47ddc63ef7abdd"
+  },
+  "Surge/combined/apple-suite.list": {
+   "bytes": 224,
+   "client": "Surge",
+   "count": 8,
+   "format": "combined",
+   "id": "apple-suite",
+   "sha256": "ca739e90af8c9534ce11650d0b202a19f6b4e9b02d95b22595d39a3f2b9675db"
+  },
+  "Surge/combined/apple-update.list": {
+   "bytes": 217,
+   "client": "Surge",
+   "count": 7,
+   "format": "combined",
+   "id": "apple-update",
+   "sha256": "dfe23f52e0dc73e891d53e583024ccf5c775b7aff4e4573f6689ccd616912710"
+  },
+  "Surge/combined/apple.list": {
+   "bytes": 102,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "apple",
+   "sha256": "e350c9bcac8bb3f92e27677c319c23f1f0ee63c537f43ab1fb0a42ef2aed86ca"
+  },
+  "Surge/combined/auth.list": {
+   "bytes": 132,
+   "client": "Surge",
+   "count": 5,
+   "format": "combined",
+   "id": "auth",
+   "sha256": "f3c9fc4ee0827ef1dc803e500e077f254c44f024e5c5c5e593515b60f86cfd15"
+  },
+  "Surge/combined/baidu.list": {
+   "bytes": 78,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "baidu",
+   "sha256": "fdbafd6157ec37637f2282f936c9d45ec5a04e46b31f7f8e32e4e7db292596bd"
+  },
+  "Surge/combined/basic.list": {
+   "bytes": 138,
+   "client": "Surge",
+   "count": 6,
+   "format": "combined",
+   "id": "basic",
+   "sha256": "232c55be481fdc01de3a31b03275bc61bf611132eacdcdb18a681c6d80bb89a6"
+  },
+  "Surge/combined/bilibili.list": {
+   "bytes": 48,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "bilibili",
+   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+  },
+  "Surge/combined/cloud.list": {
+   "bytes": 408,
+   "client": "Surge",
+   "count": 14,
+   "format": "combined",
+   "id": "cloud",
+   "sha256": "356fd19579a78f6042ef051830b666f60abccef1efc75ef74709e072669a427d"
+  },
+  "Surge/combined/copilot.list": {
+   "bytes": 60,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "copilot",
+   "sha256": "068128c8444b2c66c0bc328487cabe598fe748731b412129044dd2bb8774137c"
+  },
+  "Surge/combined/discord.list": {
+   "bytes": 109,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "discord",
+   "sha256": "c6fb998f18309aef4a6fde7682236276664f99df6cc5f98ef43f1db2fe384db6"
+  },
+  "Surge/combined/disney.list": {
+   "bytes": 84,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "disney",
+   "sha256": "d956fd555c9f3ab433b6c1e3c4f1bd51bc074b09223a38ccf370901bd7d06131"
+  },
+  "Surge/combined/douyin.list": {
+   "bytes": 109,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "douyin",
+   "sha256": "7b1f4c52b06db107c3e8408c9787adb30d806a69a8a9a99be3b18143599b9fbb"
+  },
+  "Surge/combined/dropbox.list": {
+   "bytes": 92,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "dropbox",
+   "sha256": "f89b52f72ed0903eb861ca03461518bf7d8ad18f7fd14330f61cc54d28f7c660"
+  },
+  "Surge/combined/elsevier.list": {
+   "bytes": 135,
+   "client": "Surge",
+   "count": 5,
+   "format": "combined",
+   "id": "elsevier",
+   "sha256": "80297b0d3bd69ab153472e37b51c0f0a53b12e30fe88a9c190ba03729a311823"
+  },
+  "Surge/combined/email.list": {
+   "bytes": 213,
+   "client": "Surge",
+   "count": 9,
+   "format": "combined",
+   "id": "email",
+   "sha256": "56fdc6480fee1b2ff7c2057366c6f6479d0989de15c7b2214c5a1d63c01a8abe"
+  },
+  "Surge/combined/emby.list": {
+   "bytes": 52,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "emby",
+   "sha256": "ab3a432c821b05ee59fc917cb90984c66b8e2da1a9b383ab476d9c9f5eff417d"
+  },
+  "Surge/combined/enhanced.list": {
+   "bytes": 336,
+   "client": "Surge",
+   "count": 12,
+   "format": "combined",
+   "id": "enhanced",
+   "sha256": "b22716ec27d138dd118676ffffcf61ac78b479ff9fa9b07aaa6e8c90c9ab496d"
+  },
+  "Surge/combined/epicgames.list": {
+   "bytes": 114,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "epicgames",
+   "sha256": "9b00f648d1adbeee654133132c44082be61d6ded7d30d1092237e0b3660fbe7e"
+  },
+  "Surge/combined/facebook.list": {
+   "bytes": 51,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "facebook",
+   "sha256": "7307cdf5e4ccbc57d021ea3f41a6fdbfa992a806b588760f7794e46e359b09ee"
+  },
+  "Surge/combined/game.list": {
+   "bytes": 564,
+   "client": "Surge",
+   "count": 19,
+   "format": "combined",
+   "id": "game",
+   "sha256": "210380df6f386fca7cf010e30b45c3f1466ff105d0f2ebf504b6279d20161f9d"
+  },
+  "Surge/combined/gemini.list": {
+   "bytes": 203,
+   "client": "Surge",
+   "count": 6,
+   "format": "combined",
+   "id": "gemini",
+   "sha256": "07125a3917bd30d9a9eb543ee3cd11da854cb41df3345b78c6b6d7730aa848bb"
+  },
+  "Surge/combined/github.list": {
+   "bytes": 114,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "github",
+   "sha256": "7dd8e95a44fca4bfb317e0146b0f8ded73cd9ff3160062f1c575f3b017e8f38d"
+  },
+  "Surge/combined/global.list": {
+   "bytes": 264,
+   "client": "Surge",
+   "count": 10,
+   "format": "combined",
+   "id": "global",
+   "sha256": "5a5c547e08b7502fe228b5b3895de1dda52c487d22e3937465db7f88b223e11e"
+  },
+  "Surge/combined/gmail.list": {
+   "bytes": 24,
+   "client": "Surge",
+   "count": 1,
+   "format": "combined",
+   "id": "gmail",
+   "sha256": "3fac67cc4cd6c0fd5b919a28b20288823a7bdf821bb895dc70ee6cd1a73fc7d4"
+  },
+  "Surge/combined/google-suite.list": {
+   "bytes": 439,
+   "client": "Surge",
+   "count": 16,
+   "format": "combined",
+   "id": "google-suite",
+   "sha256": "c8f5603ef1aed96385561eba026ec731e465674d1854d4165f18284f7ed86d90"
+  },
+  "Surge/combined/google.list": {
+   "bytes": 135,
+   "client": "Surge",
+   "count": 5,
+   "format": "combined",
+   "id": "google",
+   "sha256": "9dc608c42e4ab586e609dfc2dcb8501d6621376b9c8cc55e6a4df007b2105860"
+  },
+  "Surge/combined/httpdns.list": {
+   "bytes": 196,
+   "client": "Surge",
+   "count": 7,
+   "format": "combined",
+   "id": "httpdns",
+   "sha256": "5ebf66de73233006dc33766dc231ba1b888ed28b76029dc2c50fcc9dc91f6e05"
+  },
+  "Surge/combined/huawei.list": {
+   "bytes": 49,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "huawei",
+   "sha256": "259585d99152b42ed3e4876f4237855915c1b94ac6a44511d741a114bd221a45"
+  },
+  "Surge/combined/hulu.list": {
+   "bytes": 48,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "hulu",
+   "sha256": "a62510ad7a3758400175697cff90d27fc454b025bfddeb444271b17287b2a2e4"
+  },
+  "Surge/combined/icloud.list": {
+   "bytes": 122,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "icloud",
+   "sha256": "54057efefb0b99fafb4b931a643b16b07b28fc010c2e62bd8b2ac2b1b5a36518"
+  },
+  "Surge/combined/instagram.list": {
+   "bytes": 59,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "instagram",
+   "sha256": "b85425b4b7f938f44c7076b387a85c948671ed3869f8a41e4767e0e23dcfb4f1"
+  },
+  "Surge/combined/iqiyi.list": {
+   "bytes": 100,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "iqiyi",
+   "sha256": "fa20ffb6fec1c59f4bb2bd9c55c84873bd068548d668e26338a272986b46bdee"
+  },
+  "Surge/combined/jd.list": {
+   "bytes": 69,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "jd",
+   "sha256": "566cf38b2f7b1f3eb84b822bb28489a1f5368290f1b5ad567a44d2ca54377777"
+  },
+  "Surge/combined/journals.list": {
+   "bytes": 135,
+   "client": "Surge",
+   "count": 6,
+   "format": "combined",
+   "id": "journals",
+   "sha256": "61b41ebc6c1486cacb32a8a38822162173dfdc2dae05968a0c929cb90839ac3e"
+  },
+  "Surge/combined/lan.list": {
+   "bytes": 222,
+   "client": "Surge",
+   "count": 11,
+   "format": "combined",
+   "id": "lan",
+   "sha256": "a3da093335a9d4866d6b3c046c8aa756bb349983f8fa379608b7e6993389ce41"
+  },
+  "Surge/combined/mailweb.list": {
+   "bytes": 112,
+   "client": "Surge",
+   "count": 5,
+   "format": "combined",
+   "id": "mailweb",
+   "sha256": "69417c2685ecf8fff4d147cd1b4a558b1aae7f004781d876e38fd26d41289ce9"
+  },
+  "Surge/combined/mainland.list": {
+   "bytes": 415,
+   "client": "Surge",
+   "count": 17,
+   "format": "combined",
+   "id": "mainland",
+   "sha256": "4d99451948e2d6c63206ae69990d0307c3d510a5b3f5db19ac603f1f2d3bd759"
+  },
+  "Surge/combined/media-cn.list": {
+   "bytes": 257,
+   "client": "Surge",
+   "count": 10,
+   "format": "combined",
+   "id": "media-cn",
+   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+  },
+  "Surge/combined/media-global.list": {
+   "bytes": 880,
+   "client": "Surge",
+   "count": 32,
+   "format": "combined",
+   "id": "media-global",
+   "sha256": "9853d8e5b306281bc738b30a201e92a7a4694b54188ed483535b9335553f419b"
+  },
+  "Surge/combined/microsoft-suite.list": {
+   "bytes": 375,
+   "client": "Surge",
+   "count": 14,
+   "format": "combined",
+   "id": "microsoft-suite",
+   "sha256": "5452df99d0e1eb62e71d445f870168183d92a14934ce394dcc3729d1b91a4977"
+  },
+  "Surge/combined/microsoft.list": {
+   "bytes": 167,
+   "client": "Surge",
+   "count": 6,
+   "format": "combined",
+   "id": "microsoft",
+   "sha256": "e4018775c9a7775ad07ebdb221de3db9c3557ccaacd828c73b5dc48ccce5cbe1"
+  },
+  "Surge/combined/netflix.list": {
+   "bytes": 212,
+   "client": "Surge",
+   "count": 8,
+   "format": "combined",
+   "id": "netflix",
+   "sha256": "262cd8f8092fd06bdf2e661d9f99756739a78fe660ab26b83ee2796fbb4b091a"
+  },
+  "Surge/combined/nintendo.list": {
+   "bytes": 113,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "nintendo",
+   "sha256": "6b6cdf0f83128e6c1c68190f57f3d03bed82b306f57a8d2a4619da38adc6f017"
+  },
+  "Surge/combined/onedrive.list": {
+   "bytes": 194,
+   "client": "Surge",
+   "count": 7,
+   "format": "combined",
+   "id": "onedrive",
+   "sha256": "a835717203d72976b1bdef5a86cc63d0857cd8cd07e15941ecac581e984ce5f5"
+  },
+  "Surge/combined/openai.list": {
+   "bytes": 112,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "openai",
+   "sha256": "cb32cf118506be2e1b8f41923fdd4c7555b356a73694e9d62b3d468b74c748a5"
+  },
+  "Surge/combined/outlook.list": {
+   "bytes": 77,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "outlook",
+   "sha256": "6a6158ec2d91b8d4c732d91a14f89eb30a932af484115e84f013894dc9660507"
+  },
+  "Surge/combined/payment.list": {
+   "bytes": 246,
+   "client": "Surge",
+   "count": 9,
+   "format": "combined",
+   "id": "payment",
+   "sha256": "f36ced59f49f8ca02ba609a7cfdb61bae1ebca7bf42b3a91078af8cc161efdf1"
+  },
+  "Surge/combined/paypal.list": {
+   "bytes": 81,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "paypal",
+   "sha256": "48479736ccde671679867948aa4e120ad181e91a454ef5cf44bc41a693ccac3b"
+  },
+  "Surge/combined/playstation.list": {
+   "bytes": 97,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "playstation",
+   "sha256": "e16afd37fbc28bfd76cae197b184717f932471e2d6c9262c398fa55a21e43a6a"
+  },
+  "Surge/combined/pubmed.list": {
+   "bytes": 54,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "pubmed",
+   "sha256": "64d7f8e286d62b6af1da81108bc1905bd0264c3cb895831a55504e44c09027e8"
+  },
+  "Surge/combined/shared-google.list": {
+   "bytes": 91,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "shared-google",
+   "sha256": "7016f7b0149f3deabd93b45f7cf2c67be91de7d3223001a6e13aeb098142669c"
+  },
+  "Surge/combined/social.list": {
+   "bytes": 1046,
+   "client": "Surge",
+   "count": 41,
+   "format": "combined",
+   "id": "social",
+   "sha256": "88484826277e7a69e5b1ca2c31fdeaa385610c182019fff7c2020bad9f278a0d"
+  },
+  "Surge/combined/speedtest.list": {
+   "bytes": 140,
+   "client": "Surge",
+   "count": 5,
+   "format": "combined",
+   "id": "speedtest",
+   "sha256": "fa1fb88fc6effdb2813997fdbf5f47ff2209658fbd7b79ee658bbcd451fa9311"
+  },
+  "Surge/combined/spotify.list": {
+   "bytes": 77,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "spotify",
+   "sha256": "f92dca934ae143e133714496042cc6168290a1890e2f8fc5062c7d87a6a39a08"
+  },
+  "Surge/combined/springer.list": {
+   "bytes": 91,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "springer",
+   "sha256": "73aa12195f1076a125ab6786bc915a44b550fa7be7a6d51fbeca4b78bcea1b13"
+  },
+  "Surge/combined/steam.list": {
+   "bytes": 240,
+   "client": "Surge",
+   "count": 8,
+   "format": "combined",
+   "id": "steam",
+   "sha256": "39b2ad73a69cbf3f685b91c58a098f6c97c904e8e070b972944b2dd27e66646b"
+  },
+  "Surge/combined/taobao.list": {
+   "bytes": 102,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "taobao",
+   "sha256": "f52c473defd7fa78338ff3c890ca7affb8482e540199decefdc3347f0d35c5d2"
+  },
+  "Surge/combined/telegram.list": {
+   "bytes": 530,
+   "client": "Surge",
+   "count": 21,
+   "format": "combined",
+   "id": "telegram",
+   "sha256": "77b7275ed3fb52ba3d9146d6afc803be2a152a90bf625095357d68a64d796752"
+  },
+  "Surge/combined/tiktok.list": {
+   "bytes": 170,
+   "client": "Surge",
+   "count": 6,
+   "format": "combined",
+   "id": "tiktok",
+   "sha256": "ae1f46ee13133e7068ff3d567ccd367272ee4850e43b032d7c6444a0547e3069"
+  },
+  "Surge/combined/tracking.list": {
+   "bytes": 97,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "tracking",
+   "sha256": "d8ea806d286723c5b0b98571c31702770b5d1df4234f47b1449b160689959c98"
+  },
+  "Surge/combined/translate.list": {
+   "bytes": 60,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "translate",
+   "sha256": "5bf56ccfd78e7c013e39df24439d37efb2b7334732e3bf82413d16a0d7459d49"
+  },
+  "Surge/combined/twitch.list": {
+   "bytes": 76,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "twitch",
+   "sha256": "f854513cbf3a8ba574ca7c8e2e90e1001380cede856e454e668ff1363c698d82"
+  },
+  "Surge/combined/twitter.list": {
+   "bytes": 89,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "twitter",
+   "sha256": "56aad8048d9044414162ceec8d643ac0510f5ab7490a52f6da7190b6e02c2ab3"
+  },
+  "Surge/combined/wechat.list": {
+   "bytes": 106,
+   "client": "Surge",
+   "count": 4,
+   "format": "combined",
+   "id": "wechat",
+   "sha256": "5c60c3979a830d6e69c6d899debacb38641c30e8b37394df936d2ac88c587b6c"
+  },
+  "Surge/combined/wechatpay.list": {
+   "bytes": 27,
+   "client": "Surge",
+   "count": 1,
+   "format": "combined",
+   "id": "wechatpay",
+   "sha256": "e5637577cfc0c493ff6bad5fe7f0f1a5ba0d45773dc8e23d6ce589015943c665"
+  },
+  "Surge/combined/weixin.list": {
+   "bytes": 28,
+   "client": "Surge",
+   "count": 1,
+   "format": "combined",
+   "id": "weixin",
+   "sha256": "72a2ae96575494f795a90c81f38bd3832358b6e5112d7eca4b91e8121da6f370"
+  },
+  "Surge/combined/whatsapp.list": {
+   "bytes": 74,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "whatsapp",
+   "sha256": "0a790e1599dafc9a24955ef2dac61916bf426a89de820f6a739a928060ef164f"
+  },
+  "Surge/combined/xiaomi.list": {
+   "bytes": 69,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "xiaomi",
+   "sha256": "ff850ebd7e69070a325f641365119ea9bd1c6a23948b2c52526b07471ad30fb0"
+  },
+  "Surge/combined/youtube.list": {
+   "bytes": 213,
+   "client": "Surge",
+   "count": 7,
+   "format": "combined",
+   "id": "youtube",
+   "sha256": "521ab91b041d1fe05ec89945d62462fdce73f63baa9e9b990de136e5a017e396"
+  },
+  "Surge/combined/zhihu.list": {
+   "bytes": 48,
+   "client": "Surge",
+   "count": 2,
+   "format": "combined",
+   "id": "zhihu",
+   "sha256": "651d54f806e645282eebf31ff3c14c5fc51764eba0bc97d7d25971d19515f25b"
+  },
+  "Surge/combined/zoom.list": {
+   "bytes": 71,
+   "client": "Surge",
+   "count": 3,
+   "format": "combined",
+   "id": "zoom",
+   "sha256": "7eabe92c49eb94da58906a90046ff4cc9693fc07fc6f531dbce9e9346c2ee801"
+  },
+  "Surge/domain/academic.list": {
+   "bytes": 243,
+   "client": "Surge",
+   "count": 16,
+   "format": "domain",
+   "id": "academic",
+   "sha256": "ae4895a965aa3cf8c844130dfe2b8031131d0b17d3babfaab51355689e86b933"
+  },
+  "Surge/domain/ads-cn.list": {
+   "bytes": 47,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "ads-cn",
+   "sha256": "bea124759b140529f17beaeda4d210d3346a15c0434e26bb6f7c050595baf0be"
+  },
+  "Surge/domain/ads-extra.list": {
+   "bytes": 62,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "ads-extra",
+   "sha256": "c0123686040e5c99952e9258f928c7cd7ad97bdb4e20cff06f6ec8a23b75e180"
+  },
+  "Surge/domain/ads-media.list": {
+   "bytes": 29,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "ads-media",
+   "sha256": "5aa960eae3f35d41ea3ad7e1315e4e677ed96321b42fe11d2daccde80b4a2dc2"
+  },
+  "Surge/domain/ads.list": {
+   "bytes": 20,
+   "client": "Surge",
+   "count": 1,
+   "format": "domain",
+   "id": "ads",
+   "sha256": "0ea308fa2ea3e37495901a1b8531d308c54c14c9eb62d79ec8bc60f0be7a2f51"
+  },
+  "Surge/domain/ai.list": {
+   "bytes": 316,
+   "client": "Surge",
+   "count": 17,
+   "format": "domain",
+   "id": "ai",
+   "sha256": "a7e4920f6626705bf24fead2620e9ea8830e48c3ea751c5d186cfe0fac684216"
+  },
+  "Surge/domain/alipay.list": {
+   "bytes": 73,
+   "client": "Surge",
+   "count": 5,
+   "format": "domain",
+   "id": "alipay",
+   "sha256": "39e36903b61b17f9a32b035d8cc2c4c083d3acf1c0d119051ef2a775c26b5907"
+  },
+  "Surge/domain/amazon.list": {
+   "bytes": 40,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "amazon",
+   "sha256": "b7e53efcab431fd2b7fef2699bf50ff68ad7b2bd29bbfaf5186ef3fb5b067ce7"
+  },
+  "Surge/domain/anthropic.list": {
+   "bytes": 73,
+   "client": "Surge",
+   "count": 5,
+   "format": "domain",
+   "id": "anthropic",
+   "sha256": "dbdd1d9f78998b02556a477efad775e09212ed4931af6cf72edee3afeab81bc4"
+  },
+  "Surge/domain/apns.list": {
+   "bytes": 16,
+   "client": "Surge",
+   "count": 1,
+   "format": "domain",
+   "id": "apns",
+   "sha256": "e4eb7693c7522f9415a4317756e58166ac1d69f22075e6259017faf39a974972"
+  },
+  "Surge/domain/apple-suite.list": {
+   "bytes": 120,
+   "client": "Surge",
+   "count": 8,
+   "format": "domain",
+   "id": "apple-suite",
+   "sha256": "2a1f293d269aeb49dc99fbb5bdb295274065aa14a20dbcb3ed2978f3ed73fe64"
+  },
+  "Surge/domain/apple-update.list": {
+   "bytes": 126,
+   "client": "Surge",
+   "count": 7,
+   "format": "domain",
+   "id": "apple-update",
+   "sha256": "cf1a58b50b9aa2af07353399a3e981a5888a67ef25cede7cddc705250fc669b9"
+  },
+  "Surge/domain/apple.list": {
+   "bytes": 50,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "apple",
+   "sha256": "462e9c1d299ef9cd69d265e25ae0feca635add7b38a966e2cb1c93229726f0f4"
+  },
+  "Surge/domain/auth.list": {
+   "bytes": 97,
+   "client": "Surge",
+   "count": 5,
+   "format": "domain",
+   "id": "auth",
+   "sha256": "0e04e35dfee60e12613d13444734d111eeb3266f9afdd9e5749ad2db0d1180de"
+  },
+  "Surge/domain/baidu.list": {
+   "bytes": 39,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "baidu",
+   "sha256": "7b9fceda387a5eeafdf4a836e1ffaa905cdf828ee0d4f4bd0bafadb83844914b"
+  },
+  "Surge/domain/basic.list": {
+   "bytes": 96,
+   "client": "Surge",
+   "count": 6,
+   "format": "domain",
+   "id": "basic",
+   "sha256": "e2fa6f99f4efb32c3332b1e26f8b82350bcda26fa6e675d28c63ec2f1b2befe8"
+  },
+  "Surge/domain/bilibili.list": {
+   "bytes": 22,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "bilibili",
+   "sha256": "163b01088619df35ea60316e65db4c2d86de555075a4b19c62bd9d814c3eadb4"
+  },
+  "Surge/domain/cloud.list": {
+   "bytes": 226,
+   "client": "Surge",
+   "count": 14,
+   "format": "domain",
+   "id": "cloud",
+   "sha256": "1de6f6528667d343bee89dedd9ed7ea2c749fb13c51de73c7b3688c4a5c2d4cc"
+  },
+  "Surge/domain/copilot.list": {
+   "bytes": 46,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "copilot",
+   "sha256": "2ed6606665130fca4ccce3c2bc8d6791dc36927286e31a3da9c5c3ebb1b3d686"
+  },
+  "Surge/domain/discord.list": {
+   "bytes": 57,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "discord",
+   "sha256": "f5261c4424e465d3be695ebf0492c3e568a0329d3d0b65d006ec48eddf3dac4b"
+  },
+  "Surge/domain/disney.list": {
+   "bytes": 45,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "disney",
+   "sha256": "af14b33191cd490f67d630d3c7c3f820e636c46604945185abf9734a3b7ad9b6"
+  },
+  "Surge/domain/douyin.list": {
+   "bytes": 57,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "douyin",
+   "sha256": "483899b1062fed7e29914e94a20ebd10d2226bdc6c23c92c8d2fcb08f2e51688"
+  },
+  "Surge/domain/dropbox.list": {
+   "bytes": 53,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "dropbox",
+   "sha256": "39152924685cb2fb7a1eb5619e0fb6acf180b54d6e7369844e80aa046a7a2ccd"
+  },
+  "Surge/domain/elsevier.list": {
+   "bytes": 70,
+   "client": "Surge",
+   "count": 5,
+   "format": "domain",
+   "id": "elsevier",
+   "sha256": "2221bd898d7d4a753b2e321cac41d1c5badf81c4aa9a11b7d8cf65a6c57afaa0"
+  },
+  "Surge/domain/email.list": {
+   "bytes": 126,
+   "client": "Surge",
+   "count": 9,
+   "format": "domain",
+   "id": "email",
+   "sha256": "30d872a7aa106da103a2cf106dcf58aaff4f7fdfc5f2f7c3f5d6abb3e3f01b62"
+  },
+  "Surge/domain/emby.list": {
+   "bytes": 26,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "emby",
+   "sha256": "b1f3efa060572feddd5fedf9610ae09ec19105e52b453f1c20df3102aa94571b"
+  },
+  "Surge/domain/enhanced.list": {
+   "bytes": 222,
+   "client": "Surge",
+   "count": 12,
+   "format": "domain",
+   "id": "enhanced",
+   "sha256": "3ac38fa4f0ec8d8e0369a994bca34764e0e55ff027eee3cd7298275e662e297e"
+  },
+  "Surge/domain/epicgames.list": {
+   "bytes": 62,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "epicgames",
+   "sha256": "b7db53c284c0f7952676a06fcecd2891557240402c98411193221e413ff2eefd"
+  },
+  "Surge/domain/facebook.list": {
+   "bytes": 25,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "facebook",
+   "sha256": "a32d314873a424579d133a33144857bd5e5d3beff19f8f2e58bcb085bc395f57"
+  },
+  "Surge/domain/game.list": {
+   "bytes": 317,
+   "client": "Surge",
+   "count": 19,
+   "format": "domain",
+   "id": "game",
+   "sha256": "8f52878e3de86abd12b84fb05f86733357f088ce27bcd93e1d888a3279fe775b"
+  },
+  "Surge/domain/gemini.list": {
+   "bytes": 137,
+   "client": "Surge",
+   "count": 6,
+   "format": "domain",
+   "id": "gemini",
+   "sha256": "b80faf4d6b9652d7e690edfaacfff691f1f70da63ded36dcfdf027e9925a817a"
+  },
+  "Surge/domain/github.list": {
+   "bytes": 62,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "github",
+   "sha256": "16745b647b089041a7cf37db0cfde894ff51b32ad2a63683e5c66d6e7bf5f8d8"
+  },
+  "Surge/domain/global.list": {
+   "bytes": 134,
+   "client": "Surge",
+   "count": 10,
+   "format": "domain",
+   "id": "global",
+   "sha256": "d855bf94399986a77a2f84f382b5602e6e2913d03aef274a099d1245935d884b"
+  },
+  "Surge/domain/gmail.list": {
+   "bytes": 11,
+   "client": "Surge",
+   "count": 1,
+   "format": "domain",
+   "id": "gmail",
+   "sha256": "b0b9bcae7cf25f6350e419c6b3c2135ffb56cf99e0a02acc19814643a49131fa"
+  },
+  "Surge/domain/google-suite.list": {
+   "bytes": 237,
+   "client": "Surge",
+   "count": 16,
+   "format": "domain",
+   "id": "google-suite",
+   "sha256": "0318d35ff05f4f4a91eb124c6719333aeedfde3dd6a6b759449faddb89d3a186"
+  },
+  "Surge/domain/google.list": {
+   "bytes": 70,
+   "client": "Surge",
+   "count": 5,
+   "format": "domain",
+   "id": "google",
+   "sha256": "4a59a80f6861ac34e4959a4b9468122e18c5b04bc616b36de24a2132f982ff55"
+  },
+  "Surge/domain/httpdns.list": {
+   "bytes": 147,
+   "client": "Surge",
+   "count": 7,
+   "format": "domain",
+   "id": "httpdns",
+   "sha256": "c96fb4464e641eae112f1ed1cb0f7c5a477264bd39340b5d0b76df02df482cb2"
+  },
+  "Surge/domain/huawei.list": {
+   "bytes": 23,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "huawei",
+   "sha256": "765ca4c469bb38add82d7db49803a0d22cd08c2b60a7f8e4ad23fa1957930249"
+  },
+  "Surge/domain/hulu.list": {
+   "bytes": 22,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "hulu",
+   "sha256": "2b70514b978726f9536fa7cf7c501226a4e1877b6035208ae9fe9bea4d9d895c"
+  },
+  "Surge/domain/icloud.list": {
+   "bytes": 70,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "icloud",
+   "sha256": "6ea2da0f9717e387b215e2f28a45c40c8d0b233e5a3eb08e62342bf8f91e43e0"
+  },
+  "Surge/domain/instagram.list": {
+   "bytes": 33,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "instagram",
+   "sha256": "5cb363e8d00c19283108750378d05ff0454d91129a6dd78b0218620ab53b84fc"
+  },
+  "Surge/domain/iqiyi.list": {
+   "bytes": 48,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "iqiyi",
+   "sha256": "a7c384d412b979f776d2d6b3e3b9e7527da5393db2703f0ef17a9c7a62e9b0a3"
+  },
+  "Surge/domain/jd.list": {
+   "bytes": 30,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "jd",
+   "sha256": "9f3716ec62d9d9c84aaf1f173e121b53a42025d1b83341150b2f61477166c2d7"
+  },
+  "Surge/domain/journals.list": {
+   "bytes": 93,
+   "client": "Surge",
+   "count": 6,
+   "format": "domain",
+   "id": "journals",
+   "sha256": "7282f2ce07ec9e89d051fb2011059ae94644f12008ce77625083984b2a7bbbb6"
+  },
+  "Surge/domain/lan.list": {
+   "bytes": 28,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "lan",
+   "sha256": "47779151ebc2091729f3a053fa0f1afc2490e42bf4058546b3957decc9c9512a"
+  },
+  "Surge/domain/mailweb.list": {
+   "bytes": 77,
+   "client": "Surge",
+   "count": 5,
+   "format": "domain",
+   "id": "mailweb",
+   "sha256": "470b79949ba05393effb326be345678c3fbeb78bac2d3a822870c04cf7e66485"
+  },
+  "Surge/domain/mainland.list": {
+   "bytes": 194,
+   "client": "Surge",
+   "count": 17,
+   "format": "domain",
+   "id": "mainland",
+   "sha256": "b15ff95d94d4cff9f72c2ad168ef3ce34aa290d5f40a1be5bae2b36e8ad6d195"
+  },
+  "Surge/domain/media-cn.list": {
+   "bytes": 127,
+   "client": "Surge",
+   "count": 10,
+   "format": "domain",
+   "id": "media-cn",
+   "sha256": "b57918ac05367908710886e996c0636e6949de049e9a5cf84de83fcee14b5e04"
+  },
+  "Surge/domain/media-global.list": {
+   "bytes": 464,
+   "client": "Surge",
+   "count": 32,
+   "format": "domain",
+   "id": "media-global",
+   "sha256": "1cb95b6e6837cf9460c056b8d477f4f40df050faa58f92853259c1a487d4a1a6"
+  },
+  "Surge/domain/microsoft-suite.list": {
+   "bytes": 193,
+   "client": "Surge",
+   "count": 14,
+   "format": "domain",
+   "id": "microsoft-suite",
+   "sha256": "5b9fa5eeb34a042429aa9f3fff7680207ae94701758042a1332faf60fe17b3e4"
+  },
+  "Surge/domain/microsoft.list": {
+   "bytes": 89,
+   "client": "Surge",
+   "count": 6,
+   "format": "domain",
+   "id": "microsoft",
+   "sha256": "2ee70e7387a14970f97b41e021511a5b98db22ca1c0c3be472fe1e5240a38855"
+  },
+  "Surge/domain/netflix.list": {
+   "bytes": 108,
+   "client": "Surge",
+   "count": 8,
+   "format": "domain",
+   "id": "netflix",
+   "sha256": "5f29deb491737f219ef25a11d25cdabc4ffc048231e40a55ed6dd4f329930961"
+  },
+  "Surge/domain/nintendo.list": {
+   "bytes": 61,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "nintendo",
+   "sha256": "5c9b168a4d7736239d292fc389ffa091606075eeaf634b396bd37ab2caea88e2"
+  },
+  "Surge/domain/onedrive.list": {
+   "bytes": 103,
+   "client": "Surge",
+   "count": 7,
+   "format": "domain",
+   "id": "onedrive",
+   "sha256": "beff5db1562c5ed42c97031cf990ea0e59f93dd939894af034009edc19bcf1a7"
+  },
+  "Surge/domain/openai.list": {
+   "bytes": 60,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "openai",
+   "sha256": "faf9b148a620ca68118e0beb97573c30d422905ee8305d41e050b3563a3e5723"
+  },
+  "Surge/domain/outlook.list": {
+   "bytes": 38,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "outlook",
+   "sha256": "18c76c4929198763f4ec5502b3d102cb125e3893bfae05cc0df4502e665a835b"
+  },
+  "Surge/domain/payment.list": {
+   "bytes": 129,
+   "client": "Surge",
+   "count": 9,
+   "format": "domain",
+   "id": "payment",
+   "sha256": "5d423348c1fcf9a34288e9bff506a3dc5725372b9516186392d51310dc3de486"
+  },
+  "Surge/domain/paypal.list": {
+   "bytes": 42,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "paypal",
+   "sha256": "e0cc7ea700c94443b63d320c20b503afa95e8dc67882e02df2f9c8fb40f77b7e"
+  },
+  "Surge/domain/playstation.list": {
+   "bytes": 58,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "playstation",
+   "sha256": "ced69418eeaa3dd5a83d17e0772ce20a04191f569bf77fda090de203d5a33517"
+  },
+  "Surge/domain/pubmed.list": {
+   "bytes": 28,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "pubmed",
+   "sha256": "f40b1caa70067d6d3ae5f116df0c9c95a3703f57686d38d627d2106d9cd05a06"
+  },
+  "Surge/domain/shared-google.list": {
+   "bytes": 52,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "shared-google",
+   "sha256": "02cc6e8d78414e627f8d9b8399eac5982411e0ebce54a902d6b31c670c18025a"
+  },
+  "Surge/domain/social.list": {
+   "bytes": 351,
+   "client": "Surge",
+   "count": 27,
+   "format": "domain",
+   "id": "social",
+   "sha256": "73379bcf4b94b28cd0b9095e8e3148758d39f5117dfbbcb03e3d0d97c84bd9d3"
+  },
+  "Surge/domain/speedtest.list": {
+   "bytes": 75,
+   "client": "Surge",
+   "count": 5,
+   "format": "domain",
+   "id": "speedtest",
+   "sha256": "f1bab8ddde3d40a96db2ef351c22c7bc90e9c1467b546d651f92710e921e69f8"
+  },
+  "Surge/domain/spotify.list": {
+   "bytes": 38,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "spotify",
+   "sha256": "f28b6b4225ae86fa75dfc66a14fe722a892e4710aacc308e4ca2964db2e40c84"
+  },
+  "Surge/domain/springer.list": {
+   "bytes": 52,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "springer",
+   "sha256": "1bb468022e8993b8d7323cbd684f50da7659151625a9480ac2d42a87094622aa"
+  },
+  "Surge/domain/steam.list": {
+   "bytes": 136,
+   "client": "Surge",
+   "count": 8,
+   "format": "domain",
+   "id": "steam",
+   "sha256": "c5d6fec7429d547c95c61945c57f79a49db28ea96935e6df87533a2bba13e392"
+  },
+  "Surge/domain/taobao.list": {
+   "bytes": 50,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "taobao",
+   "sha256": "72881191f099a6ba7916c7f042d8869f276a1b901845e537e9b81c2252ded82d"
+  },
+  "Surge/domain/telegram.list": {
+   "bytes": 95,
+   "client": "Surge",
+   "count": 7,
+   "format": "domain",
+   "id": "telegram",
+   "sha256": "f9f0c9bfdcb1dd542f579adce7f82cd41a5ebb0b4eba8f99852bd0384faffb14"
+  },
+  "Surge/domain/tiktok.list": {
+   "bytes": 92,
+   "client": "Surge",
+   "count": 6,
+   "format": "domain",
+   "id": "tiktok",
+   "sha256": "5ec5d74f99b4b88a25ea7684b88f6621a24c6bb046006599e5e8ecaa61927f13"
+  },
+  "Surge/domain/tracking.list": {
+   "bytes": 64,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "tracking",
+   "sha256": "49ffe7f3df17b43f53fc9aeae188b16d66dcd7c61c6788320a8b7f89376e2b8d"
+  },
+  "Surge/domain/translate.list": {
+   "bytes": 46,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "translate",
+   "sha256": "d5a66b0b284f61f49743e240c5c9c557528429eac7f3650b618a970942a3bafb"
+  },
+  "Surge/domain/twitch.list": {
+   "bytes": 37,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "twitch",
+   "sha256": "d37bae16322a5d628f5ab74c41cc25329be96abc7b144b804b0666c8fdbbe949"
+  },
+  "Surge/domain/twitter.list": {
+   "bytes": 37,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "twitter",
+   "sha256": "053001209bbbed1e2b79580d2b79937c968dfb33de63d32f751bc4323812e673"
+  },
+  "Surge/domain/wechat.list": {
+   "bytes": 54,
+   "client": "Surge",
+   "count": 4,
+   "format": "domain",
+   "id": "wechat",
+   "sha256": "d9ad6dbe700e1d50893867a493e8d30f7f25e38aecbf924e32511ae153b55594"
+  },
+  "Surge/domain/wechatpay.list": {
+   "bytes": 14,
+   "client": "Surge",
+   "count": 1,
+   "format": "domain",
+   "id": "wechatpay",
+   "sha256": "70831411b7bca10f78028ff0b9a78d354c4c0b2ee71245f6ff91ff350efa7ed9"
+  },
+  "Surge/domain/weixin.list": {
+   "bytes": 15,
+   "client": "Surge",
+   "count": 1,
+   "format": "domain",
+   "id": "weixin",
+   "sha256": "7ef6ccd7f203f6fab74d91aae4188f61bd7d33cfd1ce92ebf3beb37922be463f"
+  },
+  "Surge/domain/whatsapp.list": {
+   "bytes": 35,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "whatsapp",
+   "sha256": "71775375a0bfc9dca247c800f00ca8a692df176fb7cc06dec870c24585436e9d"
+  },
+  "Surge/domain/xiaomi.list": {
+   "bytes": 30,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "xiaomi",
+   "sha256": "af470401be7b3cd44edd3cad884f75b7edd596610c62649122a793c9af92d3ce"
+  },
+  "Surge/domain/youtube.list": {
+   "bytes": 122,
+   "client": "Surge",
+   "count": 7,
+   "format": "domain",
+   "id": "youtube",
+   "sha256": "00393b4d54e88962aec4db0594d8f3477c1cb441fd543570f5fa288059e003e9"
+  },
+  "Surge/domain/zhihu.list": {
+   "bytes": 22,
+   "client": "Surge",
+   "count": 2,
+   "format": "domain",
+   "id": "zhihu",
+   "sha256": "e61c4abd056503b937acf4661ef200b2af13a0ca0559f06da2a0b43a7eb5e789"
+  },
+  "Surge/domain/zoom.list": {
+   "bytes": 32,
+   "client": "Surge",
+   "count": 3,
+   "format": "domain",
+   "id": "zoom",
+   "sha256": "6e0a2af4b57ff47ae01fb0fd7242a8f7022839a26ee0d7ab3025760f0a53d0c4"
+  },
+  "Surge/ip/lan.list": {
+   "bytes": 161,
+   "client": "Surge",
+   "count": 8,
+   "format": "ip",
+   "id": "lan",
+   "sha256": "99e7f81acc02f0e8d6c67e59b50a7190fec0c58e823e761bb76b969551024fb6"
+  },
+  "Surge/ip/social.list": {
+   "bytes": 344,
+   "client": "Surge",
+   "count": 14,
+   "format": "ip",
+   "id": "social",
+   "sha256": "a8ce6f7b1396bb86e7efc4a6659dfa8e2a6bc9c8d6546941aef1e725d6e3b36a"
+  },
+  "Surge/ip/telegram.list": {
+   "bytes": 344,
+   "client": "Surge",
+   "count": 14,
+   "format": "ip",
+   "id": "telegram",
+   "sha256": "a8ce6f7b1396bb86e7efc4a6659dfa8e2a6bc9c8d6546941aef1e725d6e3b36a"
+  },
+  "Surge/non-ip/academic.list": {
+   "bytes": 415,
+   "client": "Surge",
+   "count": 16,
+   "format": "non-ip",
+   "id": "academic",
+   "sha256": "2394ad54491a50c6374f6d75f7a5c6eea36770033d02946f95d68e6167cc4495"
+  },
+  "Surge/non-ip/ads-cn.list": {
+   "bytes": 68,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "ads-cn",
+   "sha256": "4f06b2c149b3685ed39a139ec3485b84717dc45a183de9cf9a6d04733abc34ae"
+  },
+  "Surge/non-ip/ads-extra.list": {
+   "bytes": 101,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "ads-extra",
+   "sha256": "696aad92a003d208898a6d47e8b1813029b4d6e1c27a130778ddcb17831e02c2"
+  },
+  "Surge/non-ip/ads-media.list": {
+   "bytes": 43,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "ads-media",
+   "sha256": "4effbdb22c95c177205fbddf4d357bd22e1d05fb94355a24970c68bc672f6f9e"
+  },
+  "Surge/non-ip/ads.list": {
+   "bytes": 27,
+   "client": "Surge",
+   "count": 1,
+   "format": "non-ip",
+   "id": "ads",
+   "sha256": "ad3c87167c243facd6b54f524d11461e3efa5fd07688d28b3f49239f275531e3"
+  },
+  "Surge/non-ip/ai.list": {
+   "bytes": 513,
+   "client": "Surge",
+   "count": 17,
+   "format": "non-ip",
+   "id": "ai",
+   "sha256": "37727fa02587c12dcd768fdb2c669b5c38c5adc7102e277a93697222d8883f4c"
+  },
+  "Surge/non-ip/alipay.list": {
+   "bytes": 138,
+   "client": "Surge",
+   "count": 5,
+   "format": "non-ip",
+   "id": "alipay",
+   "sha256": "bdfed2b097243f9c36fee7b2b110d5b336dacdb8df18cd3fd977e50a2875df97"
+  },
+  "Surge/non-ip/amazon.list": {
+   "bytes": 79,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "amazon",
+   "sha256": "9114f969b50f4d461d22c2b42aff141a644b264a8847095037922b7a8043615b"
+  },
+  "Surge/non-ip/anthropic.list": {
+   "bytes": 138,
+   "client": "Surge",
+   "count": 5,
+   "format": "non-ip",
+   "id": "anthropic",
+   "sha256": "effe9c29e47bd80326f3841fcbcaa8be13353aa719f4b313d1ad0c5f9fb2d09f"
+  },
+  "Surge/non-ip/apns.list": {
+   "bytes": 29,
+   "client": "Surge",
+   "count": 1,
+   "format": "non-ip",
+   "id": "apns",
+   "sha256": "4d5332b5a4e18f76c88e5991db61d9fa5dd8ace58462f36d0d47ddc63ef7abdd"
+  },
+  "Surge/non-ip/apple-suite.list": {
+   "bytes": 224,
+   "client": "Surge",
+   "count": 8,
+   "format": "non-ip",
+   "id": "apple-suite",
+   "sha256": "ca739e90af8c9534ce11650d0b202a19f6b4e9b02d95b22595d39a3f2b9675db"
+  },
+  "Surge/non-ip/apple-update.list": {
+   "bytes": 217,
+   "client": "Surge",
+   "count": 7,
+   "format": "non-ip",
+   "id": "apple-update",
+   "sha256": "dfe23f52e0dc73e891d53e583024ccf5c775b7aff4e4573f6689ccd616912710"
+  },
+  "Surge/non-ip/apple.list": {
+   "bytes": 102,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "apple",
+   "sha256": "e350c9bcac8bb3f92e27677c319c23f1f0ee63c537f43ab1fb0a42ef2aed86ca"
+  },
+  "Surge/non-ip/auth.list": {
+   "bytes": 132,
+   "client": "Surge",
+   "count": 5,
+   "format": "non-ip",
+   "id": "auth",
+   "sha256": "f3c9fc4ee0827ef1dc803e500e077f254c44f024e5c5c5e593515b60f86cfd15"
+  },
+  "Surge/non-ip/baidu.list": {
+   "bytes": 78,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "baidu",
+   "sha256": "fdbafd6157ec37637f2282f936c9d45ec5a04e46b31f7f8e32e4e7db292596bd"
+  },
+  "Surge/non-ip/basic.list": {
+   "bytes": 138,
+   "client": "Surge",
+   "count": 6,
+   "format": "non-ip",
+   "id": "basic",
+   "sha256": "232c55be481fdc01de3a31b03275bc61bf611132eacdcdb18a681c6d80bb89a6"
+  },
+  "Surge/non-ip/bilibili.list": {
+   "bytes": 48,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "bilibili",
+   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+  },
+  "Surge/non-ip/cloud.list": {
+   "bytes": 408,
+   "client": "Surge",
+   "count": 14,
+   "format": "non-ip",
+   "id": "cloud",
+   "sha256": "356fd19579a78f6042ef051830b666f60abccef1efc75ef74709e072669a427d"
+  },
+  "Surge/non-ip/copilot.list": {
+   "bytes": 60,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "copilot",
+   "sha256": "068128c8444b2c66c0bc328487cabe598fe748731b412129044dd2bb8774137c"
+  },
+  "Surge/non-ip/discord.list": {
+   "bytes": 109,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "discord",
+   "sha256": "c6fb998f18309aef4a6fde7682236276664f99df6cc5f98ef43f1db2fe384db6"
+  },
+  "Surge/non-ip/disney.list": {
+   "bytes": 84,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "disney",
+   "sha256": "d956fd555c9f3ab433b6c1e3c4f1bd51bc074b09223a38ccf370901bd7d06131"
+  },
+  "Surge/non-ip/douyin.list": {
+   "bytes": 109,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "douyin",
+   "sha256": "7b1f4c52b06db107c3e8408c9787adb30d806a69a8a9a99be3b18143599b9fbb"
+  },
+  "Surge/non-ip/dropbox.list": {
+   "bytes": 92,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "dropbox",
+   "sha256": "f89b52f72ed0903eb861ca03461518bf7d8ad18f7fd14330f61cc54d28f7c660"
+  },
+  "Surge/non-ip/elsevier.list": {
+   "bytes": 135,
+   "client": "Surge",
+   "count": 5,
+   "format": "non-ip",
+   "id": "elsevier",
+   "sha256": "80297b0d3bd69ab153472e37b51c0f0a53b12e30fe88a9c190ba03729a311823"
+  },
+  "Surge/non-ip/email.list": {
+   "bytes": 213,
+   "client": "Surge",
+   "count": 9,
+   "format": "non-ip",
+   "id": "email",
+   "sha256": "56fdc6480fee1b2ff7c2057366c6f6479d0989de15c7b2214c5a1d63c01a8abe"
+  },
+  "Surge/non-ip/emby.list": {
+   "bytes": 52,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "emby",
+   "sha256": "ab3a432c821b05ee59fc917cb90984c66b8e2da1a9b383ab476d9c9f5eff417d"
+  },
+  "Surge/non-ip/enhanced.list": {
+   "bytes": 336,
+   "client": "Surge",
+   "count": 12,
+   "format": "non-ip",
+   "id": "enhanced",
+   "sha256": "b22716ec27d138dd118676ffffcf61ac78b479ff9fa9b07aaa6e8c90c9ab496d"
+  },
+  "Surge/non-ip/epicgames.list": {
+   "bytes": 114,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "epicgames",
+   "sha256": "9b00f648d1adbeee654133132c44082be61d6ded7d30d1092237e0b3660fbe7e"
+  },
+  "Surge/non-ip/facebook.list": {
+   "bytes": 51,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "facebook",
+   "sha256": "7307cdf5e4ccbc57d021ea3f41a6fdbfa992a806b588760f7794e46e359b09ee"
+  },
+  "Surge/non-ip/game.list": {
+   "bytes": 564,
+   "client": "Surge",
+   "count": 19,
+   "format": "non-ip",
+   "id": "game",
+   "sha256": "210380df6f386fca7cf010e30b45c3f1466ff105d0f2ebf504b6279d20161f9d"
+  },
+  "Surge/non-ip/gemini.list": {
+   "bytes": 203,
+   "client": "Surge",
+   "count": 6,
+   "format": "non-ip",
+   "id": "gemini",
+   "sha256": "07125a3917bd30d9a9eb543ee3cd11da854cb41df3345b78c6b6d7730aa848bb"
+  },
+  "Surge/non-ip/github.list": {
+   "bytes": 114,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "github",
+   "sha256": "7dd8e95a44fca4bfb317e0146b0f8ded73cd9ff3160062f1c575f3b017e8f38d"
+  },
+  "Surge/non-ip/global.list": {
+   "bytes": 264,
+   "client": "Surge",
+   "count": 10,
+   "format": "non-ip",
+   "id": "global",
+   "sha256": "5a5c547e08b7502fe228b5b3895de1dda52c487d22e3937465db7f88b223e11e"
+  },
+  "Surge/non-ip/gmail.list": {
+   "bytes": 24,
+   "client": "Surge",
+   "count": 1,
+   "format": "non-ip",
+   "id": "gmail",
+   "sha256": "3fac67cc4cd6c0fd5b919a28b20288823a7bdf821bb895dc70ee6cd1a73fc7d4"
+  },
+  "Surge/non-ip/google-suite.list": {
+   "bytes": 439,
+   "client": "Surge",
+   "count": 16,
+   "format": "non-ip",
+   "id": "google-suite",
+   "sha256": "c8f5603ef1aed96385561eba026ec731e465674d1854d4165f18284f7ed86d90"
+  },
+  "Surge/non-ip/google.list": {
+   "bytes": 135,
+   "client": "Surge",
+   "count": 5,
+   "format": "non-ip",
+   "id": "google",
+   "sha256": "9dc608c42e4ab586e609dfc2dcb8501d6621376b9c8cc55e6a4df007b2105860"
+  },
+  "Surge/non-ip/httpdns.list": {
+   "bytes": 196,
+   "client": "Surge",
+   "count": 7,
+   "format": "non-ip",
+   "id": "httpdns",
+   "sha256": "5ebf66de73233006dc33766dc231ba1b888ed28b76029dc2c50fcc9dc91f6e05"
+  },
+  "Surge/non-ip/huawei.list": {
+   "bytes": 49,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "huawei",
+   "sha256": "259585d99152b42ed3e4876f4237855915c1b94ac6a44511d741a114bd221a45"
+  },
+  "Surge/non-ip/hulu.list": {
+   "bytes": 48,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "hulu",
+   "sha256": "a62510ad7a3758400175697cff90d27fc454b025bfddeb444271b17287b2a2e4"
+  },
+  "Surge/non-ip/icloud.list": {
+   "bytes": 122,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "icloud",
+   "sha256": "54057efefb0b99fafb4b931a643b16b07b28fc010c2e62bd8b2ac2b1b5a36518"
+  },
+  "Surge/non-ip/instagram.list": {
+   "bytes": 59,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "instagram",
+   "sha256": "b85425b4b7f938f44c7076b387a85c948671ed3869f8a41e4767e0e23dcfb4f1"
+  },
+  "Surge/non-ip/iqiyi.list": {
+   "bytes": 100,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "iqiyi",
+   "sha256": "fa20ffb6fec1c59f4bb2bd9c55c84873bd068548d668e26338a272986b46bdee"
+  },
+  "Surge/non-ip/jd.list": {
+   "bytes": 69,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "jd",
+   "sha256": "566cf38b2f7b1f3eb84b822bb28489a1f5368290f1b5ad567a44d2ca54377777"
+  },
+  "Surge/non-ip/journals.list": {
+   "bytes": 135,
+   "client": "Surge",
+   "count": 6,
+   "format": "non-ip",
+   "id": "journals",
+   "sha256": "61b41ebc6c1486cacb32a8a38822162173dfdc2dae05968a0c929cb90839ac3e"
+  },
+  "Surge/non-ip/lan.list": {
+   "bytes": 61,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "lan",
+   "sha256": "9ffecc0630111847ff069f58139db7e1919cf9f4b59dc52d7cdfe717e5358ca6"
+  },
+  "Surge/non-ip/mailweb.list": {
+   "bytes": 112,
+   "client": "Surge",
+   "count": 5,
+   "format": "non-ip",
+   "id": "mailweb",
+   "sha256": "69417c2685ecf8fff4d147cd1b4a558b1aae7f004781d876e38fd26d41289ce9"
+  },
+  "Surge/non-ip/mainland.list": {
+   "bytes": 415,
+   "client": "Surge",
+   "count": 17,
+   "format": "non-ip",
+   "id": "mainland",
+   "sha256": "4d99451948e2d6c63206ae69990d0307c3d510a5b3f5db19ac603f1f2d3bd759"
+  },
+  "Surge/non-ip/media-cn.list": {
+   "bytes": 257,
+   "client": "Surge",
+   "count": 10,
+   "format": "non-ip",
+   "id": "media-cn",
+   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+  },
+  "Surge/non-ip/media-global.list": {
+   "bytes": 880,
+   "client": "Surge",
+   "count": 32,
+   "format": "non-ip",
+   "id": "media-global",
+   "sha256": "9853d8e5b306281bc738b30a201e92a7a4694b54188ed483535b9335553f419b"
+  },
+  "Surge/non-ip/microsoft-suite.list": {
+   "bytes": 375,
+   "client": "Surge",
+   "count": 14,
+   "format": "non-ip",
+   "id": "microsoft-suite",
+   "sha256": "5452df99d0e1eb62e71d445f870168183d92a14934ce394dcc3729d1b91a4977"
+  },
+  "Surge/non-ip/microsoft.list": {
+   "bytes": 167,
+   "client": "Surge",
+   "count": 6,
+   "format": "non-ip",
+   "id": "microsoft",
+   "sha256": "e4018775c9a7775ad07ebdb221de3db9c3557ccaacd828c73b5dc48ccce5cbe1"
+  },
+  "Surge/non-ip/netflix.list": {
+   "bytes": 212,
+   "client": "Surge",
+   "count": 8,
+   "format": "non-ip",
+   "id": "netflix",
+   "sha256": "262cd8f8092fd06bdf2e661d9f99756739a78fe660ab26b83ee2796fbb4b091a"
+  },
+  "Surge/non-ip/nintendo.list": {
+   "bytes": 113,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "nintendo",
+   "sha256": "6b6cdf0f83128e6c1c68190f57f3d03bed82b306f57a8d2a4619da38adc6f017"
+  },
+  "Surge/non-ip/onedrive.list": {
+   "bytes": 194,
+   "client": "Surge",
+   "count": 7,
+   "format": "non-ip",
+   "id": "onedrive",
+   "sha256": "a835717203d72976b1bdef5a86cc63d0857cd8cd07e15941ecac581e984ce5f5"
+  },
+  "Surge/non-ip/openai.list": {
+   "bytes": 112,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "openai",
+   "sha256": "cb32cf118506be2e1b8f41923fdd4c7555b356a73694e9d62b3d468b74c748a5"
+  },
+  "Surge/non-ip/outlook.list": {
+   "bytes": 77,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "outlook",
+   "sha256": "6a6158ec2d91b8d4c732d91a14f89eb30a932af484115e84f013894dc9660507"
+  },
+  "Surge/non-ip/payment.list": {
+   "bytes": 246,
+   "client": "Surge",
+   "count": 9,
+   "format": "non-ip",
+   "id": "payment",
+   "sha256": "f36ced59f49f8ca02ba609a7cfdb61bae1ebca7bf42b3a91078af8cc161efdf1"
+  },
+  "Surge/non-ip/paypal.list": {
+   "bytes": 81,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "paypal",
+   "sha256": "48479736ccde671679867948aa4e120ad181e91a454ef5cf44bc41a693ccac3b"
+  },
+  "Surge/non-ip/playstation.list": {
+   "bytes": 97,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "playstation",
+   "sha256": "e16afd37fbc28bfd76cae197b184717f932471e2d6c9262c398fa55a21e43a6a"
+  },
+  "Surge/non-ip/pubmed.list": {
+   "bytes": 54,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "pubmed",
+   "sha256": "64d7f8e286d62b6af1da81108bc1905bd0264c3cb895831a55504e44c09027e8"
+  },
+  "Surge/non-ip/shared-google.list": {
+   "bytes": 91,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "shared-google",
+   "sha256": "7016f7b0149f3deabd93b45f7cf2c67be91de7d3223001a6e13aeb098142669c"
+  },
+  "Surge/non-ip/social.list": {
+   "bytes": 702,
+   "client": "Surge",
+   "count": 27,
+   "format": "non-ip",
+   "id": "social",
+   "sha256": "4a480b821fa5acb38d37c32fbf045f36553ea81ed8f975df96d80dbd459e33a0"
+  },
+  "Surge/non-ip/speedtest.list": {
+   "bytes": 140,
+   "client": "Surge",
+   "count": 5,
+   "format": "non-ip",
+   "id": "speedtest",
+   "sha256": "fa1fb88fc6effdb2813997fdbf5f47ff2209658fbd7b79ee658bbcd451fa9311"
+  },
+  "Surge/non-ip/spotify.list": {
+   "bytes": 77,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "spotify",
+   "sha256": "f92dca934ae143e133714496042cc6168290a1890e2f8fc5062c7d87a6a39a08"
+  },
+  "Surge/non-ip/springer.list": {
+   "bytes": 91,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "springer",
+   "sha256": "73aa12195f1076a125ab6786bc915a44b550fa7be7a6d51fbeca4b78bcea1b13"
+  },
+  "Surge/non-ip/steam.list": {
+   "bytes": 240,
+   "client": "Surge",
+   "count": 8,
+   "format": "non-ip",
+   "id": "steam",
+   "sha256": "39b2ad73a69cbf3f685b91c58a098f6c97c904e8e070b972944b2dd27e66646b"
+  },
+  "Surge/non-ip/taobao.list": {
+   "bytes": 102,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "taobao",
+   "sha256": "f52c473defd7fa78338ff3c890ca7affb8482e540199decefdc3347f0d35c5d2"
+  },
+  "Surge/non-ip/telegram.list": {
+   "bytes": 186,
+   "client": "Surge",
+   "count": 7,
+   "format": "non-ip",
+   "id": "telegram",
+   "sha256": "2a3d21e8d04a725824e8bff5dd499679f50ff91d7833f4f508cab2a74ba9fc78"
+  },
+  "Surge/non-ip/tiktok.list": {
+   "bytes": 170,
+   "client": "Surge",
+   "count": 6,
+   "format": "non-ip",
+   "id": "tiktok",
+   "sha256": "ae1f46ee13133e7068ff3d567ccd367272ee4850e43b032d7c6444a0547e3069"
+  },
+  "Surge/non-ip/tracking.list": {
+   "bytes": 97,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "tracking",
+   "sha256": "d8ea806d286723c5b0b98571c31702770b5d1df4234f47b1449b160689959c98"
+  },
+  "Surge/non-ip/translate.list": {
+   "bytes": 60,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "translate",
+   "sha256": "5bf56ccfd78e7c013e39df24439d37efb2b7334732e3bf82413d16a0d7459d49"
+  },
+  "Surge/non-ip/twitch.list": {
+   "bytes": 76,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "twitch",
+   "sha256": "f854513cbf3a8ba574ca7c8e2e90e1001380cede856e454e668ff1363c698d82"
+  },
+  "Surge/non-ip/twitter.list": {
+   "bytes": 89,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "twitter",
+   "sha256": "56aad8048d9044414162ceec8d643ac0510f5ab7490a52f6da7190b6e02c2ab3"
+  },
+  "Surge/non-ip/wechat.list": {
+   "bytes": 106,
+   "client": "Surge",
+   "count": 4,
+   "format": "non-ip",
+   "id": "wechat",
+   "sha256": "5c60c3979a830d6e69c6d899debacb38641c30e8b37394df936d2ac88c587b6c"
+  },
+  "Surge/non-ip/wechatpay.list": {
+   "bytes": 27,
+   "client": "Surge",
+   "count": 1,
+   "format": "non-ip",
+   "id": "wechatpay",
+   "sha256": "e5637577cfc0c493ff6bad5fe7f0f1a5ba0d45773dc8e23d6ce589015943c665"
+  },
+  "Surge/non-ip/weixin.list": {
+   "bytes": 28,
+   "client": "Surge",
+   "count": 1,
+   "format": "non-ip",
+   "id": "weixin",
+   "sha256": "72a2ae96575494f795a90c81f38bd3832358b6e5112d7eca4b91e8121da6f370"
+  },
+  "Surge/non-ip/whatsapp.list": {
+   "bytes": 74,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "whatsapp",
+   "sha256": "0a790e1599dafc9a24955ef2dac61916bf426a89de820f6a739a928060ef164f"
+  },
+  "Surge/non-ip/xiaomi.list": {
+   "bytes": 69,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "xiaomi",
+   "sha256": "ff850ebd7e69070a325f641365119ea9bd1c6a23948b2c52526b07471ad30fb0"
+  },
+  "Surge/non-ip/youtube.list": {
+   "bytes": 213,
+   "client": "Surge",
+   "count": 7,
+   "format": "non-ip",
+   "id": "youtube",
+   "sha256": "521ab91b041d1fe05ec89945d62462fdce73f63baa9e9b990de136e5a017e396"
+  },
+  "Surge/non-ip/zhihu.list": {
+   "bytes": 48,
+   "client": "Surge",
+   "count": 2,
+   "format": "non-ip",
+   "id": "zhihu",
+   "sha256": "651d54f806e645282eebf31ff3c14c5fc51764eba0bc97d7d25971d19515f25b"
+  },
+  "Surge/non-ip/zoom.list": {
+   "bytes": 71,
+   "client": "Surge",
+   "count": 3,
+   "format": "non-ip",
+   "id": "zoom",
+   "sha256": "7eabe92c49eb94da58906a90046ff4cc9693fc07fc6f531dbce9e9346c2ee801"
+  },
+  "mihomo/classical/academic.yaml": {
+   "bytes": 520,
+   "client": "mihomo",
+   "count": 16,
+   "format": "classical",
+   "id": "academic",
+   "sha256": "a6434c48ccf420b8109ba76dfcd8a1ba78631bbc9e3a9cce78eac8b4809c5a7d"
+  },
+  "mihomo/classical/ads-cn.yaml": {
+   "bytes": 95,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "ads-cn",
+   "sha256": "37beaf789e6fa0aff99060c06b3d4f7796be88d1f6f4e1262b5adcd62869a2aa"
+  },
+  "mihomo/classical/ads-extra.yaml": {
+   "bytes": 128,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "ads-extra",
+   "sha256": "1e97445d7fb6d2a2b8722b66916bdeb36a7a9016a801c2057182d9b77f300e9d"
+  },
+  "mihomo/classical/ads-media.yaml": {
+   "bytes": 64,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "ads-media",
+   "sha256": "96d121f518864443939d9022a72864c030d0affeda8ef013eb081a2c88288f53"
+  },
+  "mihomo/classical/ads.yaml": {
+   "bytes": 42,
+   "client": "mihomo",
+   "count": 1,
+   "format": "classical",
+   "id": "ads",
+   "sha256": "4185dbfd8938aa516c63d9ac3a03f3286abf2c60f9afdbee335c72ce9ff86fac"
+  },
+  "mihomo/classical/ai.yaml": {
+   "bytes": 624,
+   "client": "mihomo",
+   "count": 17,
+   "format": "classical",
+   "id": "ai",
+   "sha256": "ac16160b78712a06b9eb515d3c3893379486f52c7c195c8b9adc6f3225492a0d"
+  },
+  "mihomo/classical/alipay.yaml": {
+   "bytes": 177,
+   "client": "mihomo",
+   "count": 5,
+   "format": "classical",
+   "id": "alipay",
+   "sha256": "ce19253761a8f70c98dd35f0ee7d8b06ff5168366f2369f72825044ce7ae90f0"
+  },
+  "mihomo/classical/amazon.yaml": {
+   "bytes": 106,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "amazon",
+   "sha256": "050141c754f280c5388b5d6fb9db28e8292483d33a003db2a096818fe2023e80"
+  },
+  "mihomo/classical/anthropic.yaml": {
+   "bytes": 177,
+   "client": "mihomo",
+   "count": 5,
+   "format": "classical",
+   "id": "anthropic",
+   "sha256": "6c5959fbf7eee86e4f01838cc3f55264a424f9fac46080267b8b5ac417fc9e68"
+  },
+  "mihomo/classical/apns.yaml": {
+   "bytes": 44,
+   "client": "mihomo",
+   "count": 1,
+   "format": "classical",
+   "id": "apns",
+   "sha256": "286d4a0da2440b6ae098bd06d5f1d3bbd08bfbdf90da4505340414887e88c2c7"
+  },
+  "mihomo/classical/apple-suite.yaml": {
+   "bytes": 281,
+   "client": "mihomo",
+   "count": 8,
+   "format": "classical",
+   "id": "apple-suite",
+   "sha256": "3f0c29aa991211fc05582d1ca19bffd4583409a963bfeafa11015741d4e9a3f9"
+  },
+  "mihomo/classical/apple-update.yaml": {
+   "bytes": 268,
+   "client": "mihomo",
+   "count": 7,
+   "format": "classical",
+   "id": "apple-update",
+   "sha256": "157f0790221237bfb0a618d25eb026365f252b4a8a98471f5c983e6f60e0b0e8"
+  },
+  "mihomo/classical/apple.yaml": {
+   "bytes": 135,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "apple",
+   "sha256": "78e1e36e7403208454ab190d6dc0be3c450afde7b78541d2e4504108c42c4e4f"
+  },
+  "mihomo/classical/auth.yaml": {
+   "bytes": 171,
+   "client": "mihomo",
+   "count": 5,
+   "format": "classical",
+   "id": "auth",
+   "sha256": "6447594d58ccbe96bb4703f24cfd103f9cba954d35089f28675f328a6115f11f"
+  },
+  "mihomo/classical/baidu.yaml": {
+   "bytes": 105,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "baidu",
+   "sha256": "da17495149970b0a2cec4170b71f69c24ac399d9b82d9c1d044fe2dd7939e2e1"
+  },
+  "mihomo/classical/basic.yaml": {
+   "bytes": 183,
+   "client": "mihomo",
+   "count": 6,
+   "format": "classical",
+   "id": "basic",
+   "sha256": "01cfb89c02d48ddcd551b79e2de20fe5077ddd1469116d8f11201bfbc3a00755"
+  },
+  "mihomo/classical/bilibili.yaml": {
+   "bytes": 69,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "bilibili",
+   "sha256": "b1a787758093cbcab018290c046fe4940306df83cb5cc239f2864c8c42e7530a"
+  },
+  "mihomo/classical/cloud.yaml": {
+   "bytes": 501,
+   "client": "mihomo",
+   "count": 14,
+   "format": "classical",
+   "id": "cloud",
+   "sha256": "db0eae47fd37c2d88c66cb56ff9e9b52330333fa908e23aec0ba810fc3807af7"
+  },
+  "mihomo/classical/copilot.yaml": {
+   "bytes": 81,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "copilot",
+   "sha256": "c62b3c93b1e2c2e267908eeb73d158928d942bd25007181bdc74466df8af3a56"
+  },
+  "mihomo/classical/discord.yaml": {
+   "bytes": 142,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "discord",
+   "sha256": "4f42fd9f05bc43e447e736ce84df1c2833893b2ae29914c4e3e368465405293e"
+  },
+  "mihomo/classical/disney.yaml": {
+   "bytes": 111,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "disney",
+   "sha256": "52fcee5132eb709b6e398b816d9f51798a2558a745db39a61dc69af08c590e81"
+  },
+  "mihomo/classical/douyin.yaml": {
+   "bytes": 142,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "douyin",
+   "sha256": "1778f85a66299889798a7c80f309414772320e75029cb02edbb7f6a8cc5fb8a3"
+  },
+  "mihomo/classical/dropbox.yaml": {
+   "bytes": 119,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "dropbox",
+   "sha256": "1b758a0d6dd5cfd46877cca03d71c913ef64614866e46fc2e9d7d32a72974f00"
+  },
+  "mihomo/classical/elsevier.yaml": {
+   "bytes": 174,
+   "client": "mihomo",
+   "count": 5,
+   "format": "classical",
+   "id": "elsevier",
+   "sha256": "99229afa672f32bf4bfe291b6bed1ba620399a41892ab3c022e803300f4cae86"
+  },
+  "mihomo/classical/email.yaml": {
+   "bytes": 276,
+   "client": "mihomo",
+   "count": 9,
+   "format": "classical",
+   "id": "email",
+   "sha256": "d446af98ff16d3bf8adc034c532619e4104fc3806458018836401314bfae6bbd"
+  },
+  "mihomo/classical/emby.yaml": {
+   "bytes": 73,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "emby",
+   "sha256": "dacc0c4ef64d87054be15645ce46d21e1932aea00d147284728313a194559f50"
+  },
+  "mihomo/classical/enhanced.yaml": {
+   "bytes": 417,
+   "client": "mihomo",
+   "count": 12,
+   "format": "classical",
+   "id": "enhanced",
+   "sha256": "deeaf62a116209bd17aaf44a60e0bafce5902755738171b08d90d9c60fdaf1ef"
+  },
+  "mihomo/classical/epicgames.yaml": {
+   "bytes": 147,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "epicgames",
+   "sha256": "d2566987be55cbcd83074e52e2d88b3baa5562fd4ca923af391fe2b6176d0d4a"
+  },
+  "mihomo/classical/facebook.yaml": {
+   "bytes": 72,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "facebook",
+   "sha256": "d2a5fb7465260944b05e247390a52a2cab67da83321e089f5b8510baf4a02aad"
+  },
+  "mihomo/classical/game.yaml": {
+   "bytes": 687,
+   "client": "mihomo",
+   "count": 19,
+   "format": "classical",
+   "id": "game",
+   "sha256": "b818918075ef366a11a3a149c6c4d483e494799f3c1c6812dc62d5bad9b7f65b"
+  },
+  "mihomo/classical/gemini.yaml": {
+   "bytes": 248,
+   "client": "mihomo",
+   "count": 6,
+   "format": "classical",
+   "id": "gemini",
+   "sha256": "aafc5ce6814f276ac1adba08b3ea50ea111dae68ffe7401190166d61ef6dc9df"
+  },
+  "mihomo/classical/github.yaml": {
+   "bytes": 147,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "github",
+   "sha256": "4e1fcb55d5629614e517897be930be3077b87bede2fee5f77ed823ce50078439"
+  },
+  "mihomo/classical/global.yaml": {
+   "bytes": 333,
+   "client": "mihomo",
+   "count": 10,
+   "format": "classical",
+   "id": "global",
+   "sha256": "572e0aac13d9aa887b0656f6bf872511914af6bce8ff1c56bbeb40a750a20e14"
+  },
+  "mihomo/classical/gmail.yaml": {
+   "bytes": 39,
+   "client": "mihomo",
+   "count": 1,
+   "format": "classical",
+   "id": "gmail",
+   "sha256": "5a005c612d8268f9d6bf023d8a2900fc839c6cb78111367b52338199b6d7a018"
+  },
+  "mihomo/classical/google-suite.yaml": {
+   "bytes": 544,
+   "client": "mihomo",
+   "count": 16,
+   "format": "classical",
+   "id": "google-suite",
+   "sha256": "00ec29041f02211b43064821354d99e1093ab877e728d668baa8d7f11cbcdad4"
+  },
+  "mihomo/classical/google.yaml": {
+   "bytes": 174,
+   "client": "mihomo",
+   "count": 5,
+   "format": "classical",
+   "id": "google",
+   "sha256": "2542caf372f902cb807009ee553a1cd4f7d6f51c26d80b3597014a5e413b5618"
+  },
+  "mihomo/classical/httpdns.yaml": {
+   "bytes": 247,
+   "client": "mihomo",
+   "count": 7,
+   "format": "classical",
+   "id": "httpdns",
+   "sha256": "32774fb9114b8b453030a4e55bf5aa44df945020f8a97d0637101a304686b08e"
+  },
+  "mihomo/classical/huawei.yaml": {
+   "bytes": 70,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "huawei",
+   "sha256": "c38814ce23171d660a9c8101588ca9a9f4a4b48d0cff7e39d16d60504fab4422"
+  },
+  "mihomo/classical/hulu.yaml": {
+   "bytes": 69,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "hulu",
+   "sha256": "4676714758d9fb5a780d883425c92f40792811356e166f3345e87eb8aa5b8689"
+  },
+  "mihomo/classical/icloud.yaml": {
+   "bytes": 155,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "icloud",
+   "sha256": "a1b6b84c2ba81ce24be6eb6a62a03cd62e35100474cb4af0a70bd7ab1132f828"
+  },
+  "mihomo/classical/instagram.yaml": {
+   "bytes": 80,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "instagram",
+   "sha256": "371926c548d1058dc26feff94430b02c8b198ce176d12c655f38c2033eb1471c"
+  },
+  "mihomo/classical/iqiyi.yaml": {
+   "bytes": 133,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "iqiyi",
+   "sha256": "84f07dc7e810fc8d905cfce32aa9dd480aa51ffc678349f0989f0aeba53139bb"
+  },
+  "mihomo/classical/jd.yaml": {
+   "bytes": 96,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "jd",
+   "sha256": "ba652734e4299b6686672b93bcd3e591aef7850855b04d1a4c333710f40f962b"
+  },
+  "mihomo/classical/journals.yaml": {
+   "bytes": 180,
+   "client": "mihomo",
+   "count": 6,
+   "format": "classical",
+   "id": "journals",
+   "sha256": "164626ccfab296cb2353fa0ae333db2b7d31b063ca7d20b3ce1ec8f73eb6e9eb"
+  },
+  "mihomo/classical/lan.yaml": {
+   "bytes": 297,
+   "client": "mihomo",
+   "count": 11,
+   "format": "classical",
+   "id": "lan",
+   "sha256": "79269a78e5f84f251522ce29b537a5213838d81fa4cfd51b2cd63966d2f2fd08"
+  },
+  "mihomo/classical/mailweb.yaml": {
+   "bytes": 151,
+   "client": "mihomo",
+   "count": 5,
+   "format": "classical",
+   "id": "mailweb",
+   "sha256": "4159158fc648d1b57a6be3d1c2b21a6577c4de03609bce48dad8d9e4deebb184"
+  },
+  "mihomo/classical/mainland.yaml": {
+   "bytes": 526,
+   "client": "mihomo",
+   "count": 17,
+   "format": "classical",
+   "id": "mainland",
+   "sha256": "943d45c479e73ff50620e9c40170559ef7f77f01fbef4a29f6cb951f1a6c2262"
+  },
+  "mihomo/classical/media-cn.yaml": {
+   "bytes": 326,
+   "client": "mihomo",
+   "count": 10,
+   "format": "classical",
+   "id": "media-cn",
+   "sha256": "f119ee29b0e55310b82a9c5166eaf582953a27d83383d4e0da52e3e5cca9d994"
+  },
+  "mihomo/classical/media-global.yaml": {
+   "bytes": 1081,
+   "client": "mihomo",
+   "count": 32,
+   "format": "classical",
+   "id": "media-global",
+   "sha256": "b60b1be7726924cf77cbbfe734a3632545db89830770e4a9316c8223c5494860"
+  },
+  "mihomo/classical/microsoft-suite.yaml": {
+   "bytes": 468,
+   "client": "mihomo",
+   "count": 14,
+   "format": "classical",
+   "id": "microsoft-suite",
+   "sha256": "f94af5bce877f13c5ef68a03c12716cffd77419dcd0e9b7bb163787dd5aababe"
+  },
+  "mihomo/classical/microsoft.yaml": {
+   "bytes": 212,
+   "client": "mihomo",
+   "count": 6,
+   "format": "classical",
+   "id": "microsoft",
+   "sha256": "fc2610b910e7801daf3a2700da2060c54964eb094c6468a8f242cde7df849502"
+  },
+  "mihomo/classical/netflix.yaml": {
+   "bytes": 269,
+   "client": "mihomo",
+   "count": 8,
+   "format": "classical",
+   "id": "netflix",
+   "sha256": "fd4b35d6e2da12a2af72438ff09d7f9d90627c3cbc8aea3b5038f18ef0ca5164"
+  },
+  "mihomo/classical/nintendo.yaml": {
+   "bytes": 146,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "nintendo",
+   "sha256": "2cd0382ea8b4915528299f2211a745617fe11b2da5c4a2b8cd3cb3225940b5ba"
+  },
+  "mihomo/classical/onedrive.yaml": {
+   "bytes": 245,
+   "client": "mihomo",
+   "count": 7,
+   "format": "classical",
+   "id": "onedrive",
+   "sha256": "fdd6584848e1f141dee67f7f8f8f2c8494a158d1e81e9dc81d37a7434a504d7e"
+  },
+  "mihomo/classical/openai.yaml": {
+   "bytes": 145,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "openai",
+   "sha256": "b45c5709dbe105181581771b98c082e18586f87bd5bd574cc6a9fb399939c520"
+  },
+  "mihomo/classical/outlook.yaml": {
+   "bytes": 104,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "outlook",
+   "sha256": "76f43f892feefe0ecbd19e7175c6272fb351029d61eaa291589a5698290418a0"
+  },
+  "mihomo/classical/payment.yaml": {
+   "bytes": 309,
+   "client": "mihomo",
+   "count": 9,
+   "format": "classical",
+   "id": "payment",
+   "sha256": "08390d96c6b7c304ee046c6ef6fe07fb506aa50d8a047b895d1def3b4a51bec5"
+  },
+  "mihomo/classical/paypal.yaml": {
+   "bytes": 108,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "paypal",
+   "sha256": "f41217ace2720311c035be19cff930b10ec154618a616c082108de6a11bd09e4"
+  },
+  "mihomo/classical/playstation.yaml": {
+   "bytes": 124,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "playstation",
+   "sha256": "63bebb6a3b92b7d655b64a4e31ae48e9b1af8c38c7f70d02299f52f9d0e4563a"
+  },
+  "mihomo/classical/pubmed.yaml": {
+   "bytes": 75,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "pubmed",
+   "sha256": "bac3ac919a2a15b58f67b8092a15fa9c84567a1ae76aa646b5aaa62b0b004489"
+  },
+  "mihomo/classical/shared-google.yaml": {
+   "bytes": 118,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "shared-google",
+   "sha256": "2c9547f282abbd5495c9d703f191aef569930f00ebdd0921a7e995a8e48c9272"
+  },
+  "mihomo/classical/social.yaml": {
+   "bytes": 1301,
+   "client": "mihomo",
+   "count": 41,
+   "format": "classical",
+   "id": "social",
+   "sha256": "c66c6e15f124172ef924c49612eb84c92104df19ab06a0ab6878f6c10b104534"
+  },
+  "mihomo/classical/speedtest.yaml": {
+   "bytes": 179,
+   "client": "mihomo",
+   "count": 5,
+   "format": "classical",
+   "id": "speedtest",
+   "sha256": "324c3b4d9c43ef28ea7f330169b21bae4b5d500c4925ecb13bb357e860264731"
+  },
+  "mihomo/classical/spotify.yaml": {
+   "bytes": 104,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "spotify",
+   "sha256": "515338d1bc6dce934521d1848a6f09b7eda7244bb731977249b6463a541c406b"
+  },
+  "mihomo/classical/springer.yaml": {
+   "bytes": 118,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "springer",
+   "sha256": "e835965aea13b70c2f1f3f3e4af899254c345a4692370cd69878d28e745ccde1"
+  },
+  "mihomo/classical/steam.yaml": {
+   "bytes": 297,
+   "client": "mihomo",
+   "count": 8,
+   "format": "classical",
+   "id": "steam",
+   "sha256": "8bdd79374a74443f73610193c3b2e4436cf51469389f652229fa482daddae37a"
+  },
+  "mihomo/classical/taobao.yaml": {
+   "bytes": 135,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "taobao",
+   "sha256": "cf7ca19aeac8905b2c42471101951c19195c8b24feb90363ebe850d2e541b723"
+  },
+  "mihomo/classical/telegram.yaml": {
+   "bytes": 665,
+   "client": "mihomo",
+   "count": 21,
+   "format": "classical",
+   "id": "telegram",
+   "sha256": "0fd2b60928b08a064ac30ff67147cbd279100bdc382f8a9094a1b4ef29fc03d8"
+  },
+  "mihomo/classical/tiktok.yaml": {
+   "bytes": 215,
+   "client": "mihomo",
+   "count": 6,
+   "format": "classical",
+   "id": "tiktok",
+   "sha256": "876d0b9238b65bc65deeb2bb40328de308950b1a06238345f3577eea055a2a2d"
+  },
+  "mihomo/classical/tracking.yaml": {
+   "bytes": 124,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "tracking",
+   "sha256": "40088dea73e0f89216e34c7824784818fbf7cee866a8fc29629023cda7cee05b"
+  },
+  "mihomo/classical/translate.yaml": {
+   "bytes": 81,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "translate",
+   "sha256": "0d6017b873e26f54551c97fbf15e6764d84dd57b677d595778103868abe6c743"
+  },
+  "mihomo/classical/twitch.yaml": {
+   "bytes": 103,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "twitch",
+   "sha256": "42953b7833f562ec250557dd778787c0b0584d3940aed3d08cbbdb7b5257ed02"
+  },
+  "mihomo/classical/twitter.yaml": {
+   "bytes": 122,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "twitter",
+   "sha256": "5e77959a93de5ab15ee84139c7540c7b605308320b287f37f383b4975e5df90b"
+  },
+  "mihomo/classical/wechat.yaml": {
+   "bytes": 139,
+   "client": "mihomo",
+   "count": 4,
+   "format": "classical",
+   "id": "wechat",
+   "sha256": "7295576dcebb44980be40257caac4b0ab1617d712a18ff712bcf69459cd68400"
+  },
+  "mihomo/classical/wechatpay.yaml": {
+   "bytes": 42,
+   "client": "mihomo",
+   "count": 1,
+   "format": "classical",
+   "id": "wechatpay",
+   "sha256": "912cb487f322b75998abc9dd27056f4911ed2ebe5d0599fc4b0745022f7cb2a5"
+  },
+  "mihomo/classical/weixin.yaml": {
+   "bytes": 43,
+   "client": "mihomo",
+   "count": 1,
+   "format": "classical",
+   "id": "weixin",
+   "sha256": "67b24e3ec68c0abc75fc299144ac0fd25eb12fde21985e04312afb08783a850f"
+  },
+  "mihomo/classical/whatsapp.yaml": {
+   "bytes": 101,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "whatsapp",
+   "sha256": "0af218eac9ee196820bb598b7cdec1458326ebd701feb45bf912965c5fa048df"
+  },
+  "mihomo/classical/xiaomi.yaml": {
+   "bytes": 96,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "xiaomi",
+   "sha256": "67863cdf461671327c24c91d7cc9d9d143553f806e1845ef29fba681049866ec"
+  },
+  "mihomo/classical/youtube.yaml": {
+   "bytes": 264,
+   "client": "mihomo",
+   "count": 7,
+   "format": "classical",
+   "id": "youtube",
+   "sha256": "c83baa7e3b16e16000b6d887ee257b3c2d4842a988ce9f236d0a557bc638421c"
+  },
+  "mihomo/classical/zhihu.yaml": {
+   "bytes": 69,
+   "client": "mihomo",
+   "count": 2,
+   "format": "classical",
+   "id": "zhihu",
+   "sha256": "76262f3396ced54b42fb400adfea12e20df70f1218806d66b406136c8b0accd7"
+  },
+  "mihomo/classical/zoom.yaml": {
+   "bytes": 98,
+   "client": "mihomo",
+   "count": 3,
+   "format": "classical",
+   "id": "zoom",
+   "sha256": "6586b080fe3c1f73921f09f0665872f8c5a77313962398c2c0be8bb814642619"
+  },
+  "mihomo/domain/academic.yaml": {
+   "bytes": 358,
+   "client": "mihomo",
+   "count": 16,
+   "format": "domain",
+   "id": "academic",
+   "sha256": "11458f2d50402c8205fdcb89f24da3d1fa23096c19c5157ab08e25aac8e4e914"
+  },
+  "mihomo/domain/ads-cn.yaml": {
+   "bytes": 74,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "ads-cn",
+   "sha256": "75aae32ac3d0c1893c9824d0961ca190536914dbff1523181690530489227c2c"
+  },
+  "mihomo/domain/ads-extra.yaml": {
+   "bytes": 92,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "ads-extra",
+   "sha256": "151d2076e7890a5f3f115d8bfd0d66a718bbb016fb8899ae3dc9d6cc585acf26"
+  },
+  "mihomo/domain/ads-media.yaml": {
+   "bytes": 50,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "ads-media",
+   "sha256": "4573337faa41a41d6f3336b47b9604935014fc30609bd59806990b93c06cf053"
+  },
+  "mihomo/domain/ads.yaml": {
+   "bytes": 35,
+   "client": "mihomo",
+   "count": 1,
+   "format": "domain",
+   "id": "ads",
+   "sha256": "aa6cdb4d946e50266cb987905a5dbb794e8ea5d14c6f30d20ea3e576a5d6456a"
+  },
+  "mihomo/domain/ai.yaml": {
+   "bytes": 440,
+   "client": "mihomo",
+   "count": 17,
+   "format": "domain",
+   "id": "ai",
+   "sha256": "7e9c39870708742778b15228009acd8b510139c6d0f7fe0f25a40f9616df2aca"
+  },
+  "mihomo/domain/alipay.yaml": {
+   "bytes": 117,
+   "client": "mihomo",
+   "count": 5,
+   "format": "domain",
+   "id": "alipay",
+   "sha256": "8a28cfd439199fbe7033c48f55cdf7e264d8595778e9578432905b63e2f548c7"
+  },
+  "mihomo/domain/amazon.yaml": {
+   "bytes": 70,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "amazon",
+   "sha256": "5160d281995e1bac3441451a57e71a374ca6384f67bb478a9c6887e228ebd15d"
+  },
+  "mihomo/domain/anthropic.yaml": {
+   "bytes": 117,
+   "client": "mihomo",
+   "count": 5,
+   "format": "domain",
+   "id": "anthropic",
+   "sha256": "3b9f5e3b3c0cfc962eea0da414d2d59f9b46b838a75244b1deba860c8ff469b2"
+  },
+  "mihomo/domain/apns.yaml": {
+   "bytes": 32,
+   "client": "mihomo",
+   "count": 1,
+   "format": "domain",
+   "id": "apns",
+   "sha256": "0cdaf33e2a3721991f6b3eacbb42d68fc8c2e77d826d3461e18978bf791c8798"
+  },
+  "mihomo/domain/apple-suite.yaml": {
+   "bytes": 185,
+   "client": "mihomo",
+   "count": 8,
+   "format": "domain",
+   "id": "apple-suite",
+   "sha256": "ef8f26b15f7c7855dfaf7cae2d40c1bbe8895355a72be8b146ce5cfeda394552"
+  },
+  "mihomo/domain/apple-update.yaml": {
+   "bytes": 184,
+   "client": "mihomo",
+   "count": 7,
+   "format": "domain",
+   "id": "apple-update",
+   "sha256": "87d46a70793924301b93ee4e974368df07787d344889c64021a9232f0e451e2e"
+  },
+  "mihomo/domain/apple.yaml": {
+   "bytes": 87,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "apple",
+   "sha256": "a631a83cf2cf1559b70cf01bc6f05f2d85845100d89e043b68c6c45670122ae2"
+  },
+  "mihomo/domain/auth.yaml": {
+   "bytes": 136,
+   "client": "mihomo",
+   "count": 5,
+   "format": "domain",
+   "id": "auth",
+   "sha256": "52b03c6190df03a14b34b2503b365fd877e9548cb89d51230379c71ca50f183b"
+  },
+  "mihomo/domain/baidu.yaml": {
+   "bytes": 69,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "baidu",
+   "sha256": "4006ded33382d91c42b3c2c304ade76e2fff2c3e311f836fa12605025ecf032c"
+  },
+  "mihomo/domain/basic.yaml": {
+   "bytes": 141,
+   "client": "mihomo",
+   "count": 6,
+   "format": "domain",
+   "id": "basic",
+   "sha256": "df53c19ac3bbac1f36929731769608802561670a518c59a883d19586a61ee29b"
+  },
+  "mihomo/domain/bilibili.yaml": {
+   "bytes": 45,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "bilibili",
+   "sha256": "14bfaee3d93aa249c025a7afd78fd437b31f0de012525446c5939ab51dceadf1"
+  },
+  "mihomo/domain/cloud.yaml": {
+   "bytes": 333,
+   "client": "mihomo",
+   "count": 14,
+   "format": "domain",
+   "id": "cloud",
+   "sha256": "10ee0bd4d2ac1afd17b500091fac4c46ba6f6d9927151443ab8b879c7a3d44d7"
+  },
+  "mihomo/domain/copilot.yaml": {
+   "bytes": 67,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "copilot",
+   "sha256": "a34911bdee278c36a968452080593c6de7ec353b67b42b21fb00ab4142bdd0dd"
+  },
+  "mihomo/domain/discord.yaml": {
+   "bytes": 94,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "discord",
+   "sha256": "aca150505be7222d9b0ee0f385b50d9fc057b8823db63c6ab45a908f679ff613"
+  },
+  "mihomo/domain/disney.yaml": {
+   "bytes": 75,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "disney",
+   "sha256": "e26a959a9716e93b644863e61472d6fe5e29c1dbc79d3b5888e0e1c0bf5bd0a1"
+  },
+  "mihomo/domain/douyin.yaml": {
+   "bytes": 94,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "douyin",
+   "sha256": "caaff238e20d16ca80b0df76b5d010b669ee488fd54c53b5c09cf9420096a6b7"
+  },
+  "mihomo/domain/dropbox.yaml": {
+   "bytes": 83,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "dropbox",
+   "sha256": "99ab9aaba3efd5e04d658fb38f1822130bcd51bd4c028d1588870c0222645edb"
+  },
+  "mihomo/domain/elsevier.yaml": {
+   "bytes": 114,
+   "client": "mihomo",
+   "count": 5,
+   "format": "domain",
+   "id": "elsevier",
+   "sha256": "fe042322b3f85ac7a81270fb9aa5a9637028604b03771669b8501aee66cce6e3"
+  },
+  "mihomo/domain/email.yaml": {
+   "bytes": 193,
+   "client": "mihomo",
+   "count": 9,
+   "format": "domain",
+   "id": "email",
+   "sha256": "cafc4276508ccb2e488ce52f62a0120abc5e1f5dfd56ec4e64d2815f25557a79"
+  },
+  "mihomo/domain/emby.yaml": {
+   "bytes": 49,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "emby",
+   "sha256": "5d00b2ce1906fac145bd4fe92ee5ab4c00642c497f0dbfcbcaa9aef82d4334c9"
+  },
+  "mihomo/domain/enhanced.yaml": {
+   "bytes": 308,
+   "client": "mihomo",
+   "count": 12,
+   "format": "domain",
+   "id": "enhanced",
+   "sha256": "c96de3a63109151f848873d295c24aaa0f3b346ffeeaad687dfad7dc1e3b92ee"
+  },
+  "mihomo/domain/epicgames.yaml": {
+   "bytes": 99,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "epicgames",
+   "sha256": "fd7151872517c0f3d2f2bad42b194f6651ee5b4aedcaa962a8e0edc7a36e46eb"
+  },
+  "mihomo/domain/facebook.yaml": {
+   "bytes": 48,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "facebook",
+   "sha256": "1cafd6f890d57a26eccb61f12ccc17dc4cedeb47651b2bfb7ba40ae6bba249aa"
+  },
+  "mihomo/domain/game.yaml": {
+   "bytes": 459,
+   "client": "mihomo",
+   "count": 19,
+   "format": "domain",
+   "id": "game",
+   "sha256": "a4838f54a4274b1d8cbdcb0e062807436acaf75512285b6c3a438e00a938e386"
+  },
+  "mihomo/domain/gemini.yaml": {
+   "bytes": 186,
+   "client": "mihomo",
+   "count": 6,
+   "format": "domain",
+   "id": "gemini",
+   "sha256": "1f35a2b644ef08f36b0b82f4b22cd86d3dcb01bdde2507fbf00c723c539845e4"
+  },
+  "mihomo/domain/github.yaml": {
+   "bytes": 99,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "github",
+   "sha256": "9677c2bade18e670bf0ea6786559d4cf6776945e98b239df5ca2df53347a2199"
+  },
+  "mihomo/domain/global.yaml": {
+   "bytes": 213,
+   "client": "mihomo",
+   "count": 10,
+   "format": "domain",
+   "id": "global",
+   "sha256": "b96bcefb91ba76df863cc1b5f0253178c7bca1551b17e251482c1a6efc0d4afa"
+  },
+  "mihomo/domain/gmail.yaml": {
+   "bytes": 27,
+   "client": "mihomo",
+   "count": 1,
+   "format": "domain",
+   "id": "gmail",
+   "sha256": "32d00f6752ee91f95f17729702ded648afde038e7d9c9d0a94c83d247d5d3372"
+  },
+  "mihomo/domain/google-suite.yaml": {
+   "bytes": 357,
+   "client": "mihomo",
+   "count": 16,
+   "format": "domain",
+   "id": "google-suite",
+   "sha256": "7777984b3b209d3a336fbcf174e1693b8586e3a52559e364908f05f47df343d5"
+  },
+  "mihomo/domain/google.yaml": {
+   "bytes": 114,
+   "client": "mihomo",
+   "count": 5,
+   "format": "domain",
+   "id": "google",
+   "sha256": "a0f6a729a60c1ba6b64152f6672a00b1b1b28e6e90d98fa4c4261de9c4a2bfb5"
+  },
+  "mihomo/domain/httpdns.yaml": {
+   "bytes": 198,
+   "client": "mihomo",
+   "count": 7,
+   "format": "domain",
+   "id": "httpdns",
+   "sha256": "38fbc806875e57ae66833a270bfe1301baee69e032168530d8373f1122c11fcc"
+  },
+  "mihomo/domain/huawei.yaml": {
+   "bytes": 46,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "huawei",
+   "sha256": "c57a6e575f1653377156e547bc2e491fb7a1b7a7bbaa91f11f3dc0422cf9d4c1"
+  },
+  "mihomo/domain/hulu.yaml": {
+   "bytes": 45,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "hulu",
+   "sha256": "c8733587c09191d695e1f36ac89f7f81622272aee1d4e57d1ba667bec6ae60b1"
+  },
+  "mihomo/domain/icloud.yaml": {
+   "bytes": 107,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "icloud",
+   "sha256": "8b99f4ed22938828dab3d52b9e12566b0159c7484752b28ce5422a684d2f8cea"
+  },
+  "mihomo/domain/instagram.yaml": {
+   "bytes": 56,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "instagram",
+   "sha256": "79b87f0f1b6baf0c28e8ba697edb90e9a303733959380dc3d98776e3f0142a25"
+  },
+  "mihomo/domain/iqiyi.yaml": {
+   "bytes": 85,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "iqiyi",
+   "sha256": "e55764e10176c8840e3394a758883337337396af28acca31b08d822db3a0afb3"
+  },
+  "mihomo/domain/jd.yaml": {
+   "bytes": 60,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "jd",
+   "sha256": "dbbab17ad11589e22b9da2ee103833e7bfda63d398964135d2f1f3236f210172"
+  },
+  "mihomo/domain/journals.yaml": {
+   "bytes": 138,
+   "client": "mihomo",
+   "count": 6,
+   "format": "domain",
+   "id": "journals",
+   "sha256": "6a3f227d9abaca5674f38ad55334231f0a0c12a0ab8680ee0c61290a30adba96"
+  },
+  "mihomo/domain/lan.yaml": {
+   "bytes": 57,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "lan",
+   "sha256": "a7aacdcf2cbcbd122e58f40957eca2b0a316f2f17cf6709127106d57bce7a9a2"
+  },
+  "mihomo/domain/mailweb.yaml": {
+   "bytes": 116,
+   "client": "mihomo",
+   "count": 5,
+   "format": "domain",
+   "id": "mailweb",
+   "sha256": "1b3c6276dfb0cbff1f928e8fa73fb3c38b6b551b24f26d6937dd9aa6b66a3867"
+  },
+  "mihomo/domain/mainland.yaml": {
+   "bytes": 322,
+   "client": "mihomo",
+   "count": 17,
+   "format": "domain",
+   "id": "mainland",
+   "sha256": "493f17a12e80310640a64ea084341f8b8c2ce462c80854679cffe732125fd5af"
+  },
+  "mihomo/domain/media-cn.yaml": {
+   "bytes": 206,
+   "client": "mihomo",
+   "count": 10,
+   "format": "domain",
+   "id": "media-cn",
+   "sha256": "d46211a04670534af544e2f3d4c17d9c2c8d76a1edf79a9414f11c43ce349e24"
+  },
+  "mihomo/domain/media-global.yaml": {
+   "bytes": 697,
+   "client": "mihomo",
+   "count": 32,
+   "format": "domain",
+   "id": "media-global",
+   "sha256": "54809c7abe8960445c9f966a8ad553b66ce8ddbe1cffc498e7123f041ed52073"
+  },
+  "mihomo/domain/microsoft-suite.yaml": {
+   "bytes": 300,
+   "client": "mihomo",
+   "count": 14,
+   "format": "domain",
+   "id": "microsoft-suite",
+   "sha256": "0188f71157aedfe53be37bddd3c4d558df308918da2ee83bc20c8b0f56692d44"
+  },
+  "mihomo/domain/microsoft.yaml": {
+   "bytes": 140,
+   "client": "mihomo",
+   "count": 6,
+   "format": "domain",
+   "id": "microsoft",
+   "sha256": "31451a4212ddbb7451d8c4f129806598643a8d9288827dfd331e11498d9d8e26"
+  },
+  "mihomo/domain/netflix.yaml": {
+   "bytes": 173,
+   "client": "mihomo",
+   "count": 8,
+   "format": "domain",
+   "id": "netflix",
+   "sha256": "23a2eb9a06c44142eca873cd728e7b6437e2fbc6c8ae7416e3a24bb1e6fa47a8"
+  },
+  "mihomo/domain/nintendo.yaml": {
+   "bytes": 98,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "nintendo",
+   "sha256": "682755052cbbdde05b12546817a1c0a7aa28d4be78b08bbcf024760a21459f24"
+  },
+  "mihomo/domain/onedrive.yaml": {
+   "bytes": 161,
+   "client": "mihomo",
+   "count": 7,
+   "format": "domain",
+   "id": "onedrive",
+   "sha256": "c5832ab1c65ace134ddccb9fa8929a44b9a2199642ca2df0ac758e05fed16e01"
+  },
+  "mihomo/domain/openai.yaml": {
+   "bytes": 97,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "openai",
+   "sha256": "718d20fafc99f209334099c4d653550fe9161ef4d8054f4b8786f15f7675e5b5"
+  },
+  "mihomo/domain/outlook.yaml": {
+   "bytes": 68,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "outlook",
+   "sha256": "53616e468f612a5959d04ae39c07208996cb785083eed58a59ac1aff2144968d"
+  },
+  "mihomo/domain/payment.yaml": {
+   "bytes": 201,
+   "client": "mihomo",
+   "count": 9,
+   "format": "domain",
+   "id": "payment",
+   "sha256": "1cd28f52edd7be98ffefc93c763e3954dc38079c2390fdfde3ec8b88dbd5d1d9"
+  },
+  "mihomo/domain/paypal.yaml": {
+   "bytes": 72,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "paypal",
+   "sha256": "9b0c89855276322642dbe1de21eeb0722bca9afffcfb9f066cf6ef2cb40dd34a"
+  },
+  "mihomo/domain/playstation.yaml": {
+   "bytes": 88,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "playstation",
+   "sha256": "167cd3b84f8aeea02da27175c6d6e0a718a5d04ed9f8fe9da07ace9432f936e2"
+  },
+  "mihomo/domain/pubmed.yaml": {
+   "bytes": 51,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "pubmed",
+   "sha256": "1495618027e24a69c67f034eb232debfee638c051af7e8748a6616162ca5b891"
+  },
+  "mihomo/domain/shared-google.yaml": {
+   "bytes": 82,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "shared-google",
+   "sha256": "8c02a92cae16f28baef1f681c1e7eaae051f73813221fa6df4ac554902596d8d"
+  },
+  "mihomo/domain/social.yaml": {
+   "bytes": 549,
+   "client": "mihomo",
+   "count": 27,
+   "format": "domain",
+   "id": "social",
+   "sha256": "abc8f61c0e8a912b99e387e16970ae356428bae34df1e86dcc408ff1225ade59"
+  },
+  "mihomo/domain/speedtest.yaml": {
+   "bytes": 119,
+   "client": "mihomo",
+   "count": 5,
+   "format": "domain",
+   "id": "speedtest",
+   "sha256": "d3a5cd0f95d424b4cca15e663cb28eafcf6b6a0c5d243cd3c0c3c60c7af8b3cd"
+  },
+  "mihomo/domain/spotify.yaml": {
+   "bytes": 68,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "spotify",
+   "sha256": "f4ceab23c2d91ff9be2e6bdd3f5ccadf5c8bbce62fc64f58be14c8c66d9e93d8"
+  },
+  "mihomo/domain/springer.yaml": {
+   "bytes": 82,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "springer",
+   "sha256": "637e32c4f2db690adb7b4297bcd85214d18782c63294157050f8e93f7d69deee"
+  },
+  "mihomo/domain/steam.yaml": {
+   "bytes": 201,
+   "client": "mihomo",
+   "count": 8,
+   "format": "domain",
+   "id": "steam",
+   "sha256": "91575ba3206c2d8079d0198266e7741e1be02a04414cfa455af300609ca2d5d9"
+  },
+  "mihomo/domain/taobao.yaml": {
+   "bytes": 87,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "taobao",
+   "sha256": "4f2f59d44f1ec6ca3232e8b33b0bb7d4e6f8468a5a5d2eb588362716462861c9"
+  },
+  "mihomo/domain/telegram.yaml": {
+   "bytes": 153,
+   "client": "mihomo",
+   "count": 7,
+   "format": "domain",
+   "id": "telegram",
+   "sha256": "d6c274283dd6d9437a9cd8bc03cf64116423230846ab02c44a249a09e8cb1687"
+  },
+  "mihomo/domain/tiktok.yaml": {
+   "bytes": 143,
+   "client": "mihomo",
+   "count": 6,
+   "format": "domain",
+   "id": "tiktok",
+   "sha256": "002a62aca8d58ac2054932e9d43573a0b2389afa856551ae40e0f53c3c6866eb"
+  },
+  "mihomo/domain/tracking.yaml": {
+   "bytes": 93,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "tracking",
+   "sha256": "7960144311a2cf2eb2873d0f4f911662974cd2d1ae23ade00cac81690a560979"
+  },
+  "mihomo/domain/translate.yaml": {
+   "bytes": 67,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "translate",
+   "sha256": "1da410c182271cf3bc1e96c4a8bf6aa8ce7394c0bcdb9b872864cb79c2b1ff38"
+  },
+  "mihomo/domain/twitch.yaml": {
+   "bytes": 67,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "twitch",
+   "sha256": "64e691c6c7a998a56648c27dc6cb41abb4bde1c81eea8f4e67c116785fc2d207"
+  },
+  "mihomo/domain/twitter.yaml": {
+   "bytes": 74,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "twitter",
+   "sha256": "18247b34a5afd5decfa345a27348b018577da1605ef447af914465c21c3b08e3"
+  },
+  "mihomo/domain/wechat.yaml": {
+   "bytes": 91,
+   "client": "mihomo",
+   "count": 4,
+   "format": "domain",
+   "id": "wechat",
+   "sha256": "edeaa4a9a2ea389e7d51a94954c0cbc11d872c0f1b05edabfc9af5bc25792bf4"
+  },
+  "mihomo/domain/wechatpay.yaml": {
+   "bytes": 30,
+   "client": "mihomo",
+   "count": 1,
+   "format": "domain",
+   "id": "wechatpay",
+   "sha256": "8e613ee4f128222c4829683c9ffe4662e7e55e946df66d335eabefdeceea7814"
+  },
+  "mihomo/domain/weixin.yaml": {
+   "bytes": 31,
+   "client": "mihomo",
+   "count": 1,
+   "format": "domain",
+   "id": "weixin",
+   "sha256": "2e5bad70118892618e5e01c292dd281dd7378ed29a1d1e2564f09e623ee88b5a"
+  },
+  "mihomo/domain/whatsapp.yaml": {
+   "bytes": 65,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "whatsapp",
+   "sha256": "fd17ed23ea828692abad09d6fabca78c5c3e9d1d6feda5aa13911e61d6135c2c"
+  },
+  "mihomo/domain/xiaomi.yaml": {
+   "bytes": 60,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "xiaomi",
+   "sha256": "1cb583f19e970dc11704d83fb4547d52fbbcba8ec69c178370bd1b91527e802d"
+  },
+  "mihomo/domain/youtube.yaml": {
+   "bytes": 180,
+   "client": "mihomo",
+   "count": 7,
+   "format": "domain",
+   "id": "youtube",
+   "sha256": "e65bac6dfd30fe9777437133e5c19a731a4f8bf938e26c57987ba055f999fb59"
+  },
+  "mihomo/domain/zhihu.yaml": {
+   "bytes": 45,
+   "client": "mihomo",
+   "count": 2,
+   "format": "domain",
+   "id": "zhihu",
+   "sha256": "ae9c6d4746f52e402086596019116d742ce2420823d429d6a62edb5fef553d7a"
+  },
+  "mihomo/domain/zoom.yaml": {
+   "bytes": 62,
+   "client": "mihomo",
+   "count": 3,
+   "format": "domain",
+   "id": "zoom",
+   "sha256": "70246d2ce3e77544d6efd4abf831f1fff54a067e29e69d65ed159aad68065182"
+  },
+  "mihomo/ipcidr/lan.yaml": {
+   "bytes": 151,
+   "client": "mihomo",
+   "count": 8,
+   "format": "ipcidr",
+   "id": "lan",
+   "sha256": "f2210618c4c1e97623ff9a7265f57b39e709389aa17caf8f1aac8fa58a0919d4"
+  },
+  "mihomo/ipcidr/social.yaml": {
+   "bytes": 320,
+   "client": "mihomo",
+   "count": 14,
+   "format": "ipcidr",
+   "id": "social",
+   "sha256": "7cb59194fc9eeb0b59c6f18ad03bc4c832ddcabb66c52d892a705ab1d74b5ad8"
+  },
+  "mihomo/ipcidr/telegram.yaml": {
+   "bytes": 320,
+   "client": "mihomo",
+   "count": 14,
+   "format": "ipcidr",
+   "id": "telegram",
+   "sha256": "7cb59194fc9eeb0b59c6f18ad03bc4c832ddcabb66c52d892a705ab1d74b5ad8"
+  },
+  "overrides/evidence.json": {
+   "bytes": 925,
+   "sha256": "b002134a0793a257a38c5b39d0ab9359b390f001bfba9b4609ee778237c15ca8"
+  },
+  "provenance.json": {
+   "bytes": 52624,
+   "sha256": "d8e0ee3b64deb9fb76b57692c3c1880eef720a2e4b04c26278552f99d139c4d8"
+  },
+  "sources/LICENSE.v2fly": {
+   "bytes": 1067,
+   "sha256": "b9d84a22870d3f21c91a4c6e410c9cc51d00902f5233ad0c84011479244bf7d2"
+  },
+  "sources/lock.json": {
+   "bytes": 4861,
+   "sha256": "92e5d8232afb1e0b378e4230da4507add13e117cc3cf60c08d30dd344df87b49"
+  }
+ },
+ "generated": "2026-12-18T15:32:31.716886+00:00",
+ "services": {
+  "academic": {
+   "aliases": [
+    "学术"
+   ],
+   "count": 16,
+   "members": [
+    "pubmed",
+    "journals",
+    "springer",
+    "elsevier"
+   ]
+  },
+  "ads": {
+   "aliases": [
+    "基础广告"
+   ],
+   "count": 1,
+   "source": "google"
+  },
+  "ads-cn": {
+   "aliases": [
+    "国内广告"
+   ],
+   "count": 3,
+   "source": "baidu"
+  },
+  "ads-extra": {
+   "aliases": [
+    "增强广告"
+   ],
+   "count": 3,
+   "source": "google"
+  },
+  "ads-media": {
+   "aliases": [
+    "媒体广告"
+   ],
+   "count": 2,
+   "source": "iqiyi"
+  },
+  "ai": {
+   "aliases": [
+    "人工智能"
+   ],
+   "count": 17,
+   "members": [
+    "openai",
+    "anthropic",
+    "gemini",
+    "copilot"
+   ]
+  },
+  "alipay": {
+   "aliases": [
+    "支付宝"
+   ],
+   "count": 5,
+   "source": "alibaba"
+  },
+  "amazon": {
+   "aliases": [
+    "亚马逊"
+   ],
+   "count": 3,
+   "source": "amazon"
+  },
+  "anthropic": {
+   "aliases": [
+    "Claude"
+   ],
+   "count": 5,
+   "source": "anthropic"
+  },
+  "apns": {
+   "aliases": [
+    "苹果推送",
+    "ApplePush"
+   ],
+   "count": 1,
+   "source": "@apple"
+  },
+  "apple": {
+   "aliases": [
+    "苹果"
+   ],
+   "count": 4,
+   "source": "apple"
+  },
+  "apple-suite": {
+   "aliases": [
+    "苹果组合"
+   ],
+   "count": 8,
+   "members": [
+    "apple",
+    "icloud",
+    "apns",
+    "apple-update"
+   ]
+  },
+  "apple-update": {
+   "aliases": [
+    "苹果更新"
+   ],
+   "count": 7,
+   "source": "apple-update"
+  },
+  "auth": {
+   "aliases": [
+    "身份认证",
+    "Login"
+   ],
+   "count": 5,
+   "source": "@login"
+  },
+  "baidu": {
+   "aliases": [
+    "百度"
+   ],
+   "count": 3,
+   "source": "baidu"
+  },
+  "basic": {
+   "aliases": [
+    "基础拦截"
+   ],
+   "count": 6,
+   "members": [
+    "ads",
+    "ads-cn",
+    "ads-media"
+   ]
+  },
+  "bilibili": {
+   "aliases": [
+    "哔哩哔哩",
+    "B站"
+   ],
+   "count": 2,
+   "source": "bilibili"
+  },
+  "cloud": {
+   "aliases": [
+    "云存储"
+   ],
+   "count": 14,
+   "members": [
+    "onedrive",
+    "icloud",
+    "dropbox"
+   ]
+  },
+  "copilot": {
+   "aliases": [
+    "微软助手"
+   ],
+   "count": 2,
+   "source": "@copilot"
+  },
+  "discord": {
+   "aliases": [
+    "社群"
+   ],
+   "count": 4,
+   "source": "discord"
+  },
+  "disney": {
+   "aliases": [
+    "迪士尼",
+    "Disney+"
+   ],
+   "count": 3,
+   "source": "disney"
+  },
+  "douyin": {
+   "aliases": [
+    "抖音"
+   ],
+   "count": 4,
+   "source": "douyin"
+  },
+  "dropbox": {
+   "aliases": [
+    "云存储"
+   ],
+   "count": 3,
+   "source": "dropbox"
+  },
+  "elsevier": {
+   "aliases": [
+    "爱思唯尔"
+   ],
+   "count": 5,
+   "source": "elsevier"
+  },
+  "email": {
+   "aliases": [
+    "邮箱"
+   ],
+   "count": 9,
+   "members": [
+    "gmail",
+    "mailweb",
+    "outlook"
+   ]
+  },
+  "emby": {
+   "aliases": [
+    "媒体服务器"
+   ],
+   "count": 2,
+   "source": "@emby"
+  },
+  "enhanced": {
+   "aliases": [
+    "增强拦截"
+   ],
+   "count": 12,
+   "members": [
+    "ads",
+    "ads-cn",
+    "ads-media",
+    "ads-extra",
+    "tracking"
+   ]
+  },
+  "epicgames": {
+   "aliases": [
+    "堡垒之夜",
+    "Epic"
+   ],
+   "count": 4,
+   "source": "epicgames"
+  },
+  "facebook": {
+   "aliases": [
+    "脸书"
+   ],
+   "count": 2,
+   "source": "facebook"
+  },
+  "game": {
+   "aliases": [
+    "游戏"
+   ],
+   "count": 19,
+   "members": [
+    "steam",
+    "epicgames",
+    "playstation",
+    "nintendo"
+   ]
+  },
+  "gemini": {
+   "aliases": [
+    "谷歌AI",
+    "DeepMind"
+   ],
+   "count": 6,
+   "source": "google-deepmind"
+  },
+  "github": {
+   "aliases": [
+    "代码托管"
+   ],
+   "count": 4,
+   "source": "github"
+  },
+  "global": {
+   "aliases": [
+    "海外精选"
+   ],
+   "count": 10,
+   "members": [
+    "amazon",
+    "github",
+    "zoom"
+   ]
+  },
+  "gmail": {
+   "aliases": [
+    "谷歌邮箱"
+   ],
+   "count": 1,
+   "source": "google"
+  },
+  "google": {
+   "aliases": [
+    "谷歌"
+   ],
+   "count": 5,
+   "source": "google"
+  },
+  "google-suite": {
+   "aliases": [
+    "谷歌组合"
+   ],
+   "count": 16,
+   "members": [
+    "google",
+    "shared-google",
+    "gmail",
+    "youtube",
+    "gemini",
+    "translate"
+   ]
+  },
+  "httpdns": {
+   "aliases": [
+    "专项解析"
+   ],
+   "count": 7,
+   "source": "category-httpdns-cn"
+  },
+  "huawei": {
+   "aliases": [
+    "华为"
+   ],
+   "count": 2,
+   "source": "huawei"
+  },
+  "hulu": {
+   "aliases": [
+    "葫芦"
+   ],
+   "count": 2,
+   "source": "hulu"
+  },
+  "icloud": {
+   "aliases": [
+    "苹果云盘"
+   ],
+   "count": 4,
+   "source": "icloud"
+  },
+  "instagram": {
+   "aliases": [
+    "照片",
+    "IG"
+   ],
+   "count": 2,
+   "source": "instagram"
+  },
+  "iqiyi": {
+   "aliases": [
+    "爱奇艺"
+   ],
+   "count": 4,
+   "source": "iqiyi"
+  },
+  "jd": {
+   "aliases": [
+    "京东"
+   ],
+   "count": 3,
+   "source": "jd"
+  },
+  "journals": {
+   "aliases": [
+    "期刊",
+    "Radiology"
+   ],
+   "count": 6,
+   "source": "@journals"
+  },
+  "lan": {
+   "aliases": [
+    "内网",
+    "Local"
+   ],
+   "count": 11,
+   "source": "@lan"
+  },
+  "mailweb": {
+   "aliases": [
+    "网页邮箱"
+   ],
+   "count": 5,
+   "source": "@mail"
+  },
+  "mainland": {
+   "aliases": [
+    "国内精选"
+   ],
+   "count": 17,
+   "members": [
+    "baidu",
+    "taobao",
+    "jd",
+    "zhihu",
+    "xiaomi",
+    "huawei"
+   ]
+  },
+  "media-cn": {
+   "aliases": [
+    "国内媒体"
+   ],
+   "count": 10,
+   "members": [
+    "bilibili",
+    "iqiyi",
+    "douyin"
+   ]
+  },
+  "media-global": {
+   "aliases": [
+    "海外媒体"
+   ],
+   "count": 32,
+   "members": [
+    "youtube",
+    "netflix",
+    "disney",
+    "spotify",
+    "twitch",
+    "hulu",
+    "tiktok"
+   ]
+  },
+  "microsoft": {
+   "aliases": [
+    "微软"
+   ],
+   "count": 6,
+   "source": "microsoft"
+  },
+  "microsoft-suite": {
+   "aliases": [
+    "微软组合"
+   ],
+   "count": 14,
+   "members": [
+    "microsoft",
+    "onedrive",
+    "outlook"
+   ]
+  },
+  "netflix": {
+   "aliases": [
+    "奈飞",
+    "网飞"
+   ],
+   "count": 8,
+   "source": "netflix"
+  },
+  "nintendo": {
+   "aliases": [
+    "任天堂",
+    "Switch"
+   ],
+   "count": 4,
+   "source": "nintendo"
+  },
+  "onedrive": {
+   "aliases": [
+    "微软云盘"
+   ],
+   "count": 7,
+   "source": "onedrive"
+  },
+  "openai": {
+   "aliases": [
+    "ChatGPT",
+    "GPT"
+   ],
+   "count": 4,
+   "source": "openai"
+  },
+  "outlook": {
+   "aliases": [
+    "微软邮箱"
+   ],
+   "count": 3,
+   "source": "microsoft"
+  },
+  "payment": {
+   "aliases": [
+    "支付"
+   ],
+   "count": 9,
+   "members": [
+    "alipay",
+    "paypal",
+    "wechatpay"
+   ]
+  },
+  "paypal": {
+   "aliases": [
+    "贝宝"
+   ],
+   "count": 3,
+   "source": "paypal"
+  },
+  "playstation": {
+   "aliases": [
+    "索尼",
+    "PSN"
+   ],
+   "count": 3,
+   "source": "playstation"
+  },
+  "pubmed": {
+   "aliases": [
+    "医学文献",
+    "NCBI"
+   ],
+   "count": 2,
+   "source": "category-scholar-!cn"
+  },
+  "shared-google": {
+   "aliases": [
+    "共享服务",
+    "GoogleCDN"
+   ],
+   "count": 3,
+   "source": "google"
+  },
+  "social": {
+   "aliases": [
+    "社交"
+   ],
+   "count": 41,
+   "members": [
+    "wechat",
+    "weixin",
+    "telegram",
+    "whatsapp",
+    "instagram",
+    "facebook",
+    "twitter",
+    "discord"
+   ]
+  },
+  "speedtest": {
+   "aliases": [
+    "测速",
+    "Ookla"
+   ],
+   "count": 5,
+   "source": "ookla-speedtest"
+  },
+  "spotify": {
+   "aliases": [
+    "声破天"
+   ],
+   "count": 3,
+   "source": "spotify"
+  },
+  "springer": {
+   "aliases": [
+    "施普林格"
+   ],
+   "count": 3,
+   "source": "springer"
+  },
+  "steam": {
+   "aliases": [
+    "电玩",
+    "Valve"
+   ],
+   "count": 8,
+   "source": "steam"
+  },
+  "taobao": {
+   "aliases": [
+    "淘宝",
+    "天猫"
+   ],
+   "count": 4,
+   "source": "alibaba"
+  },
+  "telegram": {
+   "aliases": [
+    "电报",
+    "TG"
+   ],
+   "count": 21,
+   "source": "telegram"
+  },
+  "tiktok": {
+   "aliases": [
+    "国际抖音"
+   ],
+   "count": 6,
+   "source": "tiktok"
+  },
+  "tracking": {
+   "aliases": [
+    "追踪",
+    "Privacy"
+   ],
+   "count": 3,
+   "source": "google"
+  },
+  "translate": {
+   "aliases": [
+    "翻译",
+    "GoogleTranslate"
+   ],
+   "count": 2,
+   "source": "@translate"
+  },
+  "twitch": {
+   "aliases": [
+    "直播"
+   ],
+   "count": 3,
+   "source": "twitch"
+  },
+  "twitter": {
+   "aliases": [
+    "推特",
+    "X"
+   ],
+   "count": 4,
+   "source": "twitter"
+  },
+  "wechat": {
+   "aliases": [
+    "微信"
+   ],
+   "count": 4,
+   "source": "tencent"
+  },
+  "wechatpay": {
+   "aliases": [
+    "微信支付",
+    "WeixinPay"
+   ],
+   "count": 1,
+   "source": "tencent"
+  },
+  "weixin": {
+   "aliases": [
+    "微信接口"
+   ],
+   "count": 1,
+   "source": "@weixin"
+  },
+  "whatsapp": {
+   "aliases": [
+    "瓦次普"
+   ],
+   "count": 3,
+   "source": "whatsapp"
+  },
+  "xiaomi": {
+   "aliases": [
+    "小米",
+    "MIUI"
+   ],
+   "count": 3,
+   "source": "xiaomi"
+  },
+  "youtube": {
+   "aliases": [
+    "油管",
+    "YT"
+   ],
+   "count": 7,
+   "source": "youtube"
+  },
+  "zhihu": {
+   "aliases": [
+    "知乎"
+   ],
+   "count": 2,
+   "source": "zhihu"
+  },
+  "zoom": {
+   "aliases": [
+    "视频会议"
+   ],
+   "count": 3,
+   "source": "zoom"
+  }
+ },
+ "source": "9c3241e8fd50ba63f4db0ce9489a3b6d03309124",
+ "version": "1.0.0"
+}

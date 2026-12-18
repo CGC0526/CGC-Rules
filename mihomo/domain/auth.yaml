@@ -1,0 +1,6 @@
+payload:
+  - "accounts.google.com"
+  - "login.microsoftonline.com"
+  - "login.live.com"
+  - "account.apple.com"
+  - "appleid.apple.com"

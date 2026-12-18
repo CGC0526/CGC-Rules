@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,googleapis.com"
+  - "DOMAIN-SUFFIX,gstatic.com"
+  - "DOMAIN-SUFFIX,googleusercontent.com"
