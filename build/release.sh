@@ -13,7 +13,10 @@ v=$(cat VERSION)
 parents=()
 if git show-ref --verify --quiet refs/remotes/origin/stable; then
     parents=(-p origin/stable)
-    git show origin/stable:manifest.json | python -c 'import sys,json; a=json.load(sys.stdin); b=json.load(open("dist/manifest.json")); assert a["files"].keys()<=b["files"].keys() and a["files"]!=b["files"] and tuple(map(int,a["version"].split(".")))<tuple(map(int,b["version"].split(".")))'
+    mkdir -p .audit
+    git show origin/stable:provenance.json > .audit/baseline.json
+    python build/report.py .audit/baseline.json --gate
+    git show origin/stable:manifest.json | python -c 'import sys,json; a=json.load(sys.stdin); b=json.load(open("dist/manifest.json")); assert a["files"].keys()<=b["files"].keys() and any(a["files"].get(k)!=v for k,v in b["files"].items() if v.get("client")) and tuple(map(int,a["version"].split(".")))<tuple(map(int,b["version"].split(".")))'
 fi
 idx=$(mktemp -d)
 trap 'rm -rf "$idx"' EXIT
@@ -24,6 +27,17 @@ unset GIT_INDEX_FILE
 obj=$(git commit-tree "$tree" "${parents[@]}" -m "CGC Rules $v")
 git push origin "$obj:refs/heads/candidate-$v"
 python build/verify.py "$obj"
-git push origin "$obj:refs/tags/v$v"
+git push origin "$obj:refs/heads/verified-$v"
 git push origin "$obj:refs/heads/stable"
-python build/verify.py stable
+for delay in 0 90 240; do
+    sleep "$delay"
+    if python build/verify.py stable; then
+        git push origin "$obj:refs/tags/v$v"
+        python build/index.py "$obj"
+        python tests/continuity.py --catalog
+        gh release create "v$v" --verify-tag --title "CGC Rules $v" --notes "Fixed https://raw.githubusercontent.com/CGC0526/CGC-Rules/$obj/manifest.json" docs/catalog.csv
+        exit 0
+    fi
+done
+echo 'Stable readback failed. Keep using the previous Fixed until reviewed.' >&2
+exit 1

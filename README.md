@@ -2,9 +2,9 @@
 
 > **主要为个人自用**。按应用和服务整理网络分流规则，首要适配 Surge iOS。
 
-[在线检索与复制](https://cgc-rules.pristinegenet1.chatgpt.site)　/　[使用与组合](docs/USAGE.md)　/　[服务目录](docs/CATALOG.md)　/　[全部链接 CSV](docs/catalog.csv)
+[在线检索与复制](https://cgc-rules.pristinegenet1.chatgpt.site)　/　[使用与组合](docs/USAGE.md)　/　[服务目录](docs/CATALOG.md)　/　[全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv)
 
-**1.0.0**　·　65 个单项　·　16 个组合　·　5 类客户端
+**2.0.0**　·　811 个单项　·　56 个组合　·　5 类客户端
 
 | 客户端 | 建议入口 |
 |---|---|
@@ -14,9 +14,11 @@
 | Shadowrocket | [兼容列表，待实机复核](https://github.com/CGC0526/CGC-Rules/tree/stable/Shadowrocket/combined) |
 | mihomo | [YAML](https://github.com/CGC0526/CGC-Rules/tree/stable/mihomo) |
 
-优先使用检索页复制原始文件地址。Stable 跟随最新验收批次，Fixed 固定至提交。先放细分规则，再放平台通用规则。广告和追踪按需添加。地域组只涵盖部分服务。
+检索页支持中英文别名和域名反查。可先试 [Apple 生态](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/apple-family.list)、[AI 工具](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/ai-tools.list) 或 [医学影像](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/medicine.list) 的 Surge 组合地址。
 
-[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [1.0.0 固定清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/e2d7c0ff05f378b4ba15060b03072479fab1cfb6/manifest.json) · [验收](docs/AUDIT.md) · [版本边界](docs/COMPATIBILITY.md)
+Stable 跟随最新验收批次，Fixed 固定至提交。先放细分规则，再放平台通用规则。广告和追踪按需添加。地域组只涵盖部分服务。请注意 [单规则项目的覆盖边界](docs/DEPTH.md)。
+
+[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [2.0.0 固定清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/ebf54dc0ff6bc3c3ab19380eedfbac2d680d7f1d/manifest.json) · [验收](docs/AUDIT.md) · [版本边界](docs/COMPATIBILITY.md)
 
 [架构](ARCHITECTURE.md) · [设计标准](DESIGN-STANDARD.md) · [维护](MAINTENANCE.md) · [发布与回退](RELEASE.md) · [交接](HANDOFF.md)
 

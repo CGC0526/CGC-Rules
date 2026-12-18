@@ -23,3 +23,15 @@ git push origin "$next:refs/heads/rollback-$next"
 # 在源码目录用已核对的历史克隆回读 next，全部通过后再执行下一行
 git push origin "$next:refs/heads/stable"
 ```
+
+## 2.0 及以后
+
+基准参见 [HANDOFF](HANDOFF.md)。发布前工作流需要所有者确认已审查的 main 完整提交。先跑独立只读测试和路径存续审计，再由独立的写入作业创建 candidate。Fixed 通过后先保留 verified 分支，再更新 stable。允许 CDN 延迟后重试回读。稳定地址确认通过才打标签和创建 GitHub Release。变更必须至少涉及一个有效订阅文件。服务退出会阻止自动发布。若已发布部分分支且中途失败，应读回现有提交并从失败环节继续，禁止移动旧版本或用未核实的重建替代。2.0 的首次发布核验分别保存在 verify-v2 和 check-stable-v2 工作流。
+
+新版站点静态目录可用以下方式从已验收的独立发布克隆生成。最后一个参数是可选 CGC-Icons 公共索引，缺失时使用文本图标。保留站点 ID 与公开访问策略。不得回写图标仓库。
+
+```sh
+python web/prepare.py /path/to/verified-tree "$GOOD" /path/to/site/dist /path/to/Apps.json
+```
+
+用该版本的正式 manifest 执行 build/index.py 和 build/depth.py，刷新 main 的静态目录及报告。GitHub Release 另附固定批次的 CSV。后续自动发布不能替代对 main 文档和站点备用文件的复核。

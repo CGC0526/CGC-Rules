@@ -8,7 +8,7 @@
 | [Loon](https://apps.apple.com/us/app/id1373567447) | 3.5.4 / 3.5.5 (1029) | [订阅](https://nsloon.app/docs/Rule/sub_rule/) | 默认 combined，混合集另有拆分。[通配](https://nsloon.app/docs/Rule/) 1008+ 不纳入 |
 | [Stash](https://apps.apple.com/us/app/id1596063349) | 5.1.0 / 5.2.0 (1386) | [YAML](https://stash.wiki/rules/rule-set) | domain、ipcidr 和 classical。未构建 MRS |
 | [Shadowrocket](https://apps.apple.com/us/app/id932747118) | 商店检索见 2.2.93 / 公告参考 2.2.94 (3544) | 独立 combined | 现行 TF 与完整官方语法未确认。四种行的实际导入尤其 IPv6 均待测 |
-| [mihomo](https://wiki.metacubex.one/config/rule-providers/content/) | 内核规范，无统一 iOS 版本 | YAML 三类 | 不保证任意旧 Clash 或外壳，需记录内核号 |
+| [mihomo](https://wiki.metacubex.one/config/rule-providers/content/) | Linux v1.19.35 已加载 1738 份，无统一 iOS 版本 | YAML 三类 | 不保证任意旧 Clash 或外壳，需记录内核号 |
 
 ## 映射表
 
