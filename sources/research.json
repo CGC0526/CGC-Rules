@@ -1,0 +1,290 @@
+[
+  {
+    "repo": "SukkaW/Surge",
+    "commit": "4e354535da5f65ece23e562b2cbe07b15b2ce7dc",
+    "archived": false,
+    "readmeBlob": "b48a72e6d9699d45f1c8116f0d98787fc94e1889",
+    "licenseBlob": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+    "licenseHeader": "GNU AFFERO GENERAL PUBLIC LICENSE Version 3, 19 November 2007 Copyright (C) 2007 Free",
+    "references": [
+      "SukkaLab/ruleset.skk.moe",
+      "felixonmars/dnsmasq-china-list",
+      "misakaio/chnroutes2",
+      "gaoyifan/china-operator-ip",
+      "sponsors/SukkaW"
+    ]
+  },
+  {
+    "repo": "blackmatrix7/ios_rule_script",
+    "commit": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+    "archived": true,
+    "readmeBlob": "ca61b7558a2d500716265e0c3ae076e77ed82524",
+    "licenseBlob": "d159169d1050894d3ea3b98e1c965c4058208fe1",
+    "licenseHeader": "GNU GENERAL PUBLIC LICENSE Version 2, June 1991 Copyright (C) 1989, 1991 Free Softwar",
+    "references": []
+  },
+  {
+    "repo": "luestr/ShuntRules",
+    "commit": "b158d826765c9343505b3cbea9c40f51df5155e7",
+    "archived": false,
+    "readmeBlob": "e82c9820c07dad733496b3297f6a52a09d8edc89",
+    "licenseHeader": "待核",
+    "references": [
+      "blackmatrix7/ios_rule_script"
+    ]
+  },
+  {
+    "repo": "luestr/ProxyResource",
+    "commit": "b7f70ce6ed207a2225851f0a2827675a3a538fe3",
+    "archived": false,
+    "readmeBlob": "d9188c918c1b8401235846f0caaa88de99e2bb43",
+    "licenseBlob": "baee873b679e36a4123c83b8a29e0fb17fad14eb",
+    "licenseHeader": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Creative Comm",
+    "references": []
+  },
+  {
+    "repo": "Loon0x00/LoonLiteRules",
+    "commit": "184bd13b7398dcb30ca3475a2751aef1bf080a77",
+    "archived": false,
+    "readmeBlob": "61f8ff3dae005a3412425ddf97ad94e3a139d11b",
+    "licenseHeader": "待核",
+    "references": [
+      "blackmatrix7/ios_rule_script"
+    ]
+  },
+  {
+    "repo": "Repcz/Tool",
+    "commit": "9a6c692f5e139a414959365d080f4c6365761a9f",
+    "archived": false,
+    "readmeBlob": "bd70a16de3802a88fe569d428ebb1eff316204a3",
+    "licenseBlob": "e699e00dad80121a6f0267f3f3c9450480b309a1",
+    "licenseHeader": "MIT License Copyright (c) 2024 Repcz Permission is hereby granted, free of charge, to",
+    "references": []
+  },
+  {
+    "repo": "dler-io/Rules",
+    "commit": "162708a7919a2c73506a09b0f59919d35d10bbed",
+    "archived": false,
+    "licenseHeader": "待核",
+    "references": []
+  },
+  {
+    "repo": "ACL4SSR/ACL4SSR",
+    "commit": "01a41f92463f6386676138b85c161e7998c0c495",
+    "archived": false,
+    "readmeBlob": "1a4d7cbff2347f2ebc8133cc941791beff005eaf",
+    "licenseHeader": "待核",
+    "references": [
+      "CareyWang/sub-web",
+      "tindy2013/subconverter",
+      "neko-dev/neohosts",
+      "googlehosts/hosts"
+    ]
+  },
+  {
+    "repo": "Loyalsoldier/surge-rules",
+    "commit": "ec30a2501c64a3f8925c9203b7df1332f510f609",
+    "archived": false,
+    "readmeBlob": "d42f146fc33a7b5310a5504989bd92d1faf56785",
+    "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "licenseHeader": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software F",
+    "references": [
+      "Loyalsoldier/v2ray-rules-dat",
+      "v2fly/domain-list-community",
+      "felixonmars/dnsmasq-china-list",
+      "17mon/china_ip_list",
+      "Loyalsoldier/geoip"
+    ]
+  },
+  {
+    "repo": "Loyalsoldier/clash-rules",
+    "commit": "a3e81203072fad94597cae674260f3f19d55ee10",
+    "archived": false,
+    "readmeBlob": "a7f33531b3a504157a92807a9420246157b8ac8b",
+    "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "licenseHeader": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software F",
+    "references": [
+      "Dreamacro/clash",
+      "mihomo-party-org/clash-party",
+      "clash-verge-rev/clash-verge-rev",
+      "KaringX/clashmi",
+      "MetaCubeX/ClashMetaForAndroid",
+      "vernesong/OpenClash",
+      "Loyalsoldier/v2ray-rules-dat",
+      "v2fly/domain-list-community",
+      "felixonmars/dnsmasq-china-list",
+      "17mon/china_ip_list",
+      "MetaCubeX/mihomo",
+      "Loyalsoldier/geoip"
+    ]
+  },
+  {
+    "repo": "xkww3n/Rules",
+    "commit": "9f4104ed11cbcffc4b7e73375da6587db3425af5",
+    "archived": false,
+    "readmeBlob": "ec5669674cee4817765eb00325194be7107a8b4e",
+    "licenseBlob": "85db0554219ddc61c10ff4107192cdfb0bcb0266",
+    "licenseHeader": "MIT License Copyright (c) 2023 xkww3n Permission is hereby granted, free of charge, t",
+    "references": []
+  },
+  {
+    "repo": "QuixoticHeart/rule-set",
+    "commit": "e5eb1b5aa5817129e8e0e9f4635c1577dc2e4afc",
+    "archived": false,
+    "readmeBlob": "8ac467367954ac441b1fbb5da23e525d4322ba84",
+    "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "licenseHeader": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software F",
+    "references": [
+      "MetaCubeX/meta-rules-dat",
+      "Cats-Team/AdRules",
+      "uselibrary/PCDN",
+      "LOWERTOP/Shadowrocket-First",
+      "VirgilClyne/GetSomeFries",
+      "SunsetMkt/anti-ip-attribution",
+      "SukkaW/Surge",
+      "ConnersHua/RuleGo",
+      "ACL4SSR/ACL4SSR",
+      "felixonmars/dnsmasq-china-list",
+      "Elysian-Realme/FuGfConfig",
+      "NobyDa/geoip"
+    ]
+  },
+  {
+    "repo": "Aethersailor/Custom_OpenClash_Rules",
+    "commit": "b7836b925cc674892a6cb45b400bf770d111c129",
+    "archived": false,
+    "readmeBlob": "41ffc80e3b8288d4fb2b0d20345923a15e5832d5",
+    "licenseHeader": "待核",
+    "references": [
+      "vernesong/OpenClash",
+      "Aethersailor/Rule-Bot-Client",
+      "MetaCubeX/mihomo",
+      "vernesong/mihomo",
+      "ACL4SSR/ACL4SSR",
+      "Giveupmoon/OpenClash_Overwrite",
+      "blackmatrix7/ios_rule_script",
+      "v2fly/domain-list-community",
+      "DNSCrypt/dnscrypt-resolvers",
+      "Aethersailor/SubConverter-Extended",
+      "Aethersailor/subconverter",
+      "Aethersailor/Rule-Bot"
+    ]
+  },
+  {
+    "repo": "MetaCubeX/meta-rules-dat",
+    "commit": "d5c07fe6e90ce163e73b52e74e03965cf03b9f3a",
+    "archived": false,
+    "readmeBlob": "24c011301f45c51f4c1184aa2d30b408a7efd0e7",
+    "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "licenseHeader": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software F",
+    "references": [
+      "Loyalsoldier/v2ray-rules-dat",
+      "blackmatrix7/ios_rule_script",
+      "MetaCubeX/geo",
+      "Loyalsoldier/geoip",
+      "v2fly/domain-list-community",
+      "Loyalsoldier/domain-list-custom",
+      "felixonmars/dnsmasq-china-list",
+      "gfwlist/gfwlist",
+      "cokebar/gfwlist2dnsmasq",
+      "Loyalsoldier/cn-blocked-domain",
+      "crazy-max/WindowsSpyBlocker"
+    ]
+  },
+  {
+    "repo": "v2fly/domain-list-community",
+    "commit": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+    "archived": false,
+    "readmeBlob": "a59a4d66944176858424cab58003ec91f479f7cf",
+    "licenseBlob": "1f086538ba3a1d26f46ec44cfda12c2a0c4753a6",
+    "licenseHeader": "MIT License Copyright (c) 2018-2019 V2Ray Permission is hereby granted, free of charg",
+    "references": [
+      "v2fly/domain-list-community.git",
+      "v2fly/v2ray-core"
+    ]
+  },
+  {
+    "repo": "v2fly/geoip",
+    "commit": "dcb3001639b418c8cacbfb9a8b9422db12839cb7",
+    "archived": false,
+    "readmeBlob": "97e9d7a34f1ab3abc7e39f7476eb1a88addf07de",
+    "licenseBlob": "cc3e2459dc5c46f1936b6e3b54137099063818e0",
+    "licenseHeader": "Attribution-ShareAlike 4.0 International ============================================",
+    "references": [
+      "v2fly/geoip.git"
+    ]
+  },
+  {
+    "repo": "Loyalsoldier/v2ray-rules-dat",
+    "commit": "186f503ea5b368a227e8d153bde51b20d39f8112",
+    "archived": false,
+    "readmeBlob": "7c9ed2fc5131d80be12b2a5f3e5365d6debd48c9",
+    "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "licenseHeader": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software F",
+    "references": [
+      "v2fly/v2ray-core",
+      "XTLS/Xray-core",
+      "MetaCubeX/mihomo",
+      "apernet/hysteria",
+      "p4gefau1t/trojan-go",
+      "eycorsican/leaf",
+      "Loyalsoldier/geoip",
+      "gaoyifan/china-operator-ip",
+      "v2fly/domain-list-community",
+      "felixonmars/dnsmasq-china-list",
+      "gfwlist/gfwlist",
+      "cokebar/gfwlist2dnsmasq"
+    ]
+  },
+  {
+    "repo": "Cats-Team/AdRules",
+    "commit": "cb42312b97b3ecc34b8f745921f36848da810501",
+    "archived": false,
+    "readmeBlob": "de4eefccca128fd466212c82cd3d2f295c502b38",
+    "licenseBlob": "52fcf2e236367058336ab33ff102b34e64559fce",
+    "licenseHeader": "Copyright (C) 2026 by Cats-Team Permission to use, copy, modify, and/or distribute th",
+    "references": []
+  },
+  {
+    "repo": "privacy-protection-tools/anti-AD",
+    "commit": "b351862e46929a1e72549b94460ab46b752d7abf",
+    "archived": false,
+    "readmeBlob": "a7d3a4074264fdc257d0d07c78b0d2841f1c17e0",
+    "licenseBlob": "c02c8faea3869a2229df6a5122d41cd2cd6316fa",
+    "licenseHeader": "MIT License Copyright (c) 2017-2019 gently Permission is hereby granted, free of char",
+    "references": [
+      "AdguardTeam/AdGuardHome",
+      "TG-Twilight/AWAvenue-Ads-Rule",
+      "v2fly/domain-list-community",
+      "AdguardTeam/AdguardFilters",
+      "notracking/hosts-blocklists-scripts",
+      "neoFelhz/neohosts",
+      "vokins/yhosts",
+      "cjx82630/cjxlist",
+      "ACL4SSR/ACL4SSR",
+      "banbendalao/ADgk",
+      "jdlingyu/ad-wars",
+      "hoshsadiq/adblock-nocoin-list"
+    ]
+  },
+  {
+    "repo": "hagezi/dns-blocklists",
+    "commit": "0f12f0e31a52918b48223d4c702b477cf81ec2ae",
+    "archived": false,
+    "readmeBlob": "5a7b135e1c0e459247882b9530fc752d5108a063",
+    "licenseBlob": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "licenseHeader": "GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007 Copyright (C) 2007 Free Software F",
+    "references": [
+      "hagezi/dns-blocklists-legacy",
+      "gorhill/uBlock",
+      "Cebeerre/dnsblocklists",
+      "0xERR0R/blocky",
+      "lynxthecat/adblock-lean",
+      "yokoffing/filterlists",
+      "yokoffing/Control-D-Config",
+      "0x11DFE/controld-hagezi-sync",
+      "hagezi/dns-servers",
+      "DNSBunker/CTI"
+    ]
+  }
+]

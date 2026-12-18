@@ -1,0 +1,65 @@
+translate 翻译|GoogleTranslate @translate =translate.googleapis.com =translate.google.com
+apns 苹果推送|ApplePush @apple push.apple.com
+auth 身份认证|Login @login =accounts.google.com =login.microsoftonline.com =login.live.com =account.apple.com =appleid.apple.com
+wechatpay 微信支付|WeixinPay tencent wechatpay.cn
+alipay 支付宝 alibaba alipay.com alipay.cn alipay.com.cn alipayobjects.com alipayplus.com
+paypal 贝宝 paypal paypal.com paypal.me paypalobjects.com
+wechat 微信 tencent wechat.com weixin.com servicewechat.com wxaurl.cn
+weixin 微信接口 @weixin weixin.qq.com
+emby 媒体服务器 @emby emby.media mb3admin.com
+openai ChatGPT|GPT openai openai.com chatgpt.com oaistatic.com oaiusercontent.com
+anthropic Claude anthropic anthropic.com claude.ai claudeusercontent.com claude.com claude.app
+gemini 谷歌AI|DeepMind google-deepmind gemini.google.com gemini.gstatic.com generativelanguage.googleapis.com =ai.google.dev =geminiweb-pa.clients.google.com deepmind.google
+copilot 微软助手 @copilot =copilot.microsoft.com =copilot.cloud.microsoft
+pubmed 医学文献|NCBI category-scholar-!cn ncbi.nlm.nih.gov nejm.org
+journals 期刊|Radiology @journals =pubs.rsna.org =www.thelancet.com =www.sciencedirect.com =doi.org =www.ajronline.org =www.cnki.net
+elsevier 爱思唯尔 elsevier clinicalkey.com elsevier.com scopus.com mendeley.com els-cdn.com
+springer 施普林格 springer springer.com springerlink.com springernature.com
+gmail 谷歌邮箱 google gmail.com
+mailweb 网页邮箱 @mail =mail.google.com =outlook.office.com =outlook.live.com =mail.qq.com =mail.163.com
+outlook 微软邮箱 microsoft outlook.com hotmail.com outlook.cn
+onedrive 微软云盘 onedrive 1drv.com 1drv.ms livefilestore.com onedrive.com onedrive.net onedrive.live.com storage.live.com
+icloud 苹果云盘 icloud icloud.com icloud.com.cn icloud-content.com icloud-content.com.cn
+dropbox 云存储 dropbox dropbox.com dropboxapi.com dropboxusercontent.com
+youtube 油管|YT youtube youtube.com youtube-nocookie.com googlevideo.com youtu.be youtube.googleapis.com youtubei.googleapis.com ytimg.com
+netflix 奈飞|网飞 netflix netflix.com netflix.net nflxext.com nflximg.com nflximg.net nflxso.net nflxvideo.net nflxsearch.net
+disney 迪士尼|Disney+ disney disneyplus.com disney-plus.net dssott.com
+spotify 声破天 spotify spotify.com scdn.co spotifycdn.com
+hulu 葫芦 hulu hulu.com huluim.com
+twitch 直播 twitch twitch.tv twitchcdn.net ttvnw.net
+tiktok 国际抖音 tiktok tiktok.com tiktokcdn.com tiktokcdn-us.com tiktokcdn-eu.com tiktokv.com tik-tokapi.com
+bilibili 哔哩哔哩|B站 bilibili bilibili.com b23.tv
+iqiyi 爱奇艺 iqiyi iqiyi.com iqiyipic.com qiyi.com qiyipic.com
+douyin 抖音 douyin douyin.com douyincdn.com douyinpic.com douyinvod.com
+telegram 电报|TG telegram telegram.org telegram.me t.me telegra.ph tdesktop.com telegram-cdn.org cdn-telegram.org
+whatsapp 瓦次普 whatsapp whatsapp.com whatsapp.net wa.me
+instagram 照片|IG instagram instagram.com cdninstagram.com
+facebook 脸书 facebook facebook.com fbcdn.net
+twitter 推特|X twitter twitter.com x.com twimg.com t.co
+discord 社群 discord discord.com discord.gg discordapp.com discordapp.net
+zoom 视频会议 zoom zoom.us zoom.com zoom.com.cn
+github 代码托管 github github.com githubassets.com githubusercontent.com ghcr.io
+steam 电玩|Valve steam steampowered.com steamcommunity.com steamcontent.com steamstatic.com steamusercontent.com steamserver.net steam-chat.com s.team
+epicgames 堡垒之夜|Epic epicgames epicgames.com epicgames.dev epicgamescdn.com fortnite.com
+playstation 索尼|PSN playstation playstation.com playstation.net playstationnetwork.com
+nintendo 任天堂|Switch nintendo nintendo.com nintendo.net nintendo.co.jp nintendo.com.hk
+speedtest 测速|Ookla ookla-speedtest speedtest.net speedtestcustom.com ookla.com ooklaserver.net cdnst.net
+baidu 百度 baidu baidu.com bdstatic.com baidupcs.com
+taobao 淘宝|天猫 alibaba taobao.com taobao.net tmall.com taobaocdn.com
+jd 京东 jd jd.com 360buyimg.com jd.hk
+zhihu 知乎 zhihu zhihu.com zhimg.com
+xiaomi 小米|MIUI xiaomi xiaomi.com mi.com miui.com
+huawei 华为 huawei huawei.com huawei.cn
+amazon 亚马逊 amazon amazon.com amazon.co.jp amazon.co.uk
+apple-update 苹果更新 apple-update appldnld.apple.com mesu.apple.com swcdn.apple.com swdownload.apple.com swscan.apple.com oscdn.apple.com gdmf.apple.com
+apple 苹果 apple apple.com apple.cn apple.com.cn cdn-apple.com
+google 谷歌 google google.com google.co.jp google.com.hk google.com.tw google.co.uk
+shared-google 共享服务|GoogleCDN google googleapis.com gstatic.com googleusercontent.com
+microsoft 微软 microsoft microsoft.com live.com office.com office.net microsoftonline.com windowsupdate.com
+lan 内网|Local @lan =localhost local home.arpa
+ads 基础广告 google =pagead.l.google.com
+ads-extra 增强广告 google doubleclick.net googlesyndication.com googleadservices.com
+tracking 追踪|Privacy google google-analytics.com googleanalytics.com =analytics.google.com
+httpdns 专项解析 category-httpdns-cn =httpdns-api.aliyuncs.com =httpdns.alicdn.com =httpdns.baidu.com =httpdns.baidubce.com =httpdns.huaweicloud.com =httpdns.bilivideo.com =httpdns.zhihu.com
+ads-cn 国内广告 baidu =adscdn.baidu.com =cpro.baidu.com =cbjs.baidu.com
+ads-media 媒体广告 iqiyi =ad.m.iqiyi.com =afp.iqiyi.com

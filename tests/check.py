@@ -1,0 +1,92 @@
+import sys,json,hashlib,re,ipaddress,unittest
+from pathlib import Path as P
+sys.path.insert(0,'.')
+from build.compile import load,read,net,host,formats,compile_all,digest
+root=P('dist')
+def decode(p,b):
+    lines=b.decode().splitlines()
+    c,fmt,_=p.split('/')
+    if p.endswith('.yaml'):
+        if lines.pop(0)!='payload:' or not all(x.startswith('  - "') for x in lines): raise ValueError(p)
+        lines=[json.loads(x[4:]) for x in lines]
+    out=[]
+    for line in lines:
+        if fmt=='domain':
+            prefix='.' if c=='Surge' else '+.'
+            out.append(('DOMAIN-SUFFIX',host(line[len(prefix):])) if line.startswith(prefix) else ('DOMAIN',host(line)))
+        elif fmt=='ipcidr':out.append(net(line))
+        else:
+            t,v=line.split(',')
+            if t in ('DOMAIN','DOMAIN-SUFFIX'):out.append((t,host(v)))
+            elif net(v)==(t,v):out.append((t,v))
+            else:raise ValueError(line)
+    return out
+def hit(rows,h):
+    for t,v in rows:
+        if t=='DOMAIN' and v==h:return True
+        if t=='DOMAIN-SUFFIX' and (v==h or h.endswith('.'+v)):return True
+        if t.startswith('IP-'):
+            try:
+                if ipaddress.ip_address(h) in ipaddress.ip_network(v):return True
+            except ValueError:pass
+    return False
+class Test(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.s,_,cls.rec,_=load()
+        cls.m=read(root/'manifest.json')
+        cls.f=cls.m['files']
+        cls.groups=read('profiles/groups.json')
+    def test_files(self):
+        self.assertEqual(set(self.f),{str(p.relative_to(root)) for p in root.rglob('*') if p.is_file()}-{'manifest.json'})
+        self.assertEqual(read(root/'provenance.json'),self.rec)
+        for p,d in self.f.items():
+            b=(root/p).read_bytes()
+            self.assertEqual((len(b),digest(b)),(d['bytes'],d['sha256']))
+            if 'client' not in d:continue
+            rows=decode(p,b)
+            self.assertTrue(rows)
+            self.assertEqual(len(set(rows)),len(rows))
+            self.assertEqual(len(rows),d['count'])
+            k=d['id']
+            source=[r for n in self.groups.get(k,[k]) for r in self.s[n]]
+            if d['format'] in ('domain','non-ip'):source=[r for r in source if r[0].startswith('DOMAIN')]
+            if d['format'] in ('ip','ipcidr'):source=[r for r in source if r[0].startswith('IP')]
+            self.assertLessEqual(set(rows),set(source))
+            for t,v in source:
+                if t.startswith('IP'):
+                    self.assertIn((t,v),rows)
+                else:
+                    for h in (v,'a.'+v,'fake'+v,v+'.invalid'):
+                        self.assertEqual(hit(rows,h),hit(source,h),(p,h))
+    def test_priority(self):
+        for client in ('Surge','Loon','Stash','Shadowrocket','mihomo'):
+            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical')}
+            self.assertEqual(set(sets),set(self.s)|set(self.groups))
+            for h,k in read('tests/routes.json').items():
+                self.assertEqual(next((x for x in read('profiles/order.json') if hit(sets[x],h)),None),k,(client,h))
+            for name in self.s:
+                for t,v in sets[name]:
+                    if t.startswith('IP'):continue
+                    self.assertTrue(hit(sets[name],v))
+                    self.assertFalse(hit(sets[name],v+'.invalid'))
+                    self.assertFalse(hit(sets[name],'bad'+v))
+                    self.assertEqual(hit(sets[name],'z.'+v),t=='DOMAIN-SUFFIX')
+            for k in ['basic','enhanced','httpdns']:
+                for v in P('overrides/protect.txt').read_text().splitlines():self.assertFalse(hit(sets[k],v),(k,v))
+    def test_invalid(self):
+        for x in ['..','a..com','a.com.','a_b.cn','a-.cn','-abc.org','中文.cn','user@site.io','A.io','*','1.2.3.4','a'*64+'.cn','xn--.cn']:
+            self.assertRaises(ValueError,host,x)
+        for x in ['10.0.0.1/8','10.0.0.0/33','zz::/4','fe80::1/10']:self.assertRaises(ValueError,net,x)
+        for x in ['DOMAIN-KEYWORD,google','IP-CIDR6,10.0.0.0/8','DOMAIN,test.com,REJECT','DOMAIN,*.cn']:
+            self.assertRaises(ValueError,decode,'Surge/combined/test.list',x.encode())
+    def test_rebuild(self):
+        import tempfile,os
+        import build.compile as b
+        with tempfile.TemporaryDirectory() as d:
+            b.out=P(d)/'dist'
+            try:
+                compile_all(self.m['source'])
+                self.assertEqual(self.f,read(b.out/'manifest.json')['files'])
+            finally:b.out=root
+if __name__=='__main__':unittest.main(verbosity=2)
