@@ -355,7 +355,6 @@
     "pagecdn",
     "staticfile",
     "brightcove",
-    "stackpath",
     "baishancloud",
     "wistia"
   ],
@@ -490,7 +489,6 @@
     "webflow",
     "zeplin",
     "faststone",
-    "fonts",
     "fontsinuse",
     "glyphs",
     "lumion",
@@ -499,7 +497,6 @@
     "wix",
     "arphic",
     "hanyi",
-    "linotype",
     "morisawa",
     "myfonts",
     "tilda"
@@ -919,7 +916,8 @@
     "singaporeair",
     "springairlines",
     "shenzhenair",
-    "xiamenair"
+    "xiamenair",
+    "umetrip"
   ],
   "logistics": [
     "cainiao",
@@ -938,7 +936,8 @@
     "cdek",
     "usps",
     "ups",
-    "dhl"
+    "dhl",
+    "railway95306"
   ],
   "gaming-games": [
     "steam",
@@ -1019,7 +1018,6 @@
     "lowiro",
     "vgtime",
     "bluepoch",
-    "duowan",
     "herogame",
     "tiancity"
   ],
@@ -1178,7 +1176,8 @@
     "eufy",
     "dreame",
     "ecovacs",
-    "reolink"
+    "reolink",
+    "smartthings"
   ],
   "network": [
     "speedtest",
@@ -1354,7 +1353,8 @@
     "msdmanuals",
     "mdcalc",
     "drugbank",
-    "healthline"
+    "healthline",
+    "medscape"
   ],
   "research": [
     "nature",
@@ -1405,5 +1405,70 @@
     "tracking-mi",
     "tracking-tme",
     "tracking-sohu"
+  ],
+  "banks-cn": [
+    "boc",
+    "icbc",
+    "ccb",
+    "cmb",
+    "citic",
+    "everbright",
+    "abc-bank",
+    "spdb",
+    "cib",
+    "cmbc",
+    "bankofbeijing"
+  ],
+  "banks-us": [
+    "chase",
+    "bankofamerica",
+    "wellsfargo",
+    "citi",
+    "capitalone",
+    "usbank",
+    "pnc",
+    "discover",
+    "amex"
+  ],
+  "airlines": [
+    "airchina",
+    "hainanairlines",
+    "united",
+    "aa",
+    "jetblue",
+    "southwest",
+    "alaskaair",
+    "qantas",
+    "emirates",
+    "cathay",
+    "singaporeair",
+    "springairlines",
+    "shenzhenair",
+    "xiamenair"
+  ],
+  "medical-imaging": [
+    "rsna",
+    "ajr",
+    "radiopaedia",
+    "acr",
+    "auntminnie",
+    "radiologyinfo",
+    "orthanc",
+    "ohif",
+    "mimsoftware",
+    "3dslicer"
+  ],
+  "vpn-services": [
+    "nordvpn",
+    "protonvpn",
+    "mullvad",
+    "expressvpn",
+    "surfshark",
+    "windscribe"
+  ],
+  "network-overlay": [
+    "tailscale",
+    "zerotier",
+    "netbird"
   ]
 }

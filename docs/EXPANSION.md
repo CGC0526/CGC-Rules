@@ -409,3 +409,47 @@
 | windscribe | Windscribe | network | windscribe.com | https://windscribe.com/ | VPN service that's fast, reliable, & effective  /  Windscribe |
 | zerotier | ZeroTier | network | zerotier.com | https://www.zerotier.com/ | ZeroTier  /  Software-Defined and Post-Quantum Networking |
 | netbird | NetBird | network | netbird.io | https://netbird.io/ | NetBird - Open Source Zero Trust Networking |
+
+## 最终候选源域纠偏
+
+开发分支尚未公开发布。下列三项只在候选中出现，不是正式入口；按服务存续与合并证据筛出，保持既有 811 个正式单项、全部正式路径和例外不动。
+
+- StackPath：停运公告已由原客户项目记录（https://www.drupal.org/project/stackpath），当前服务关闭证据 https://www.datacenterdynamics.com/en/news/stackpath-to-close-down-liquidate-assets/；撤回新增候选，保留锁定原文供审查。
+- Fonts.com、Linotype：官方 MyFonts 公布旧商城整合（https://www.myfonts.com/pages/closure-announcement-faq；https://www.myfonts.com/pages/about），不计作两个现行独立服务；明确的旧品牌域归入未发布的 MyFonts 候选。Fonts.net 未证实不采纳。
+- Dynu：官方明确 dynuddns.com 为客户自选动态 DNS 主机（https://www.dynu.com/DynamicDNS/IPUpdateClient/E-Lins-dynamic-DNS），移除两个宽泛的候选后缀，只保留官方网站和下载专用精确主机；客户子域反例不命中。
+- 补入铁路95306（https://ec.95306.cn/fwzn/；独立于12306）、SmartThings（https://developer.smartthings.com/docs/service-integrations/api-overview）、Medscape（https://help.medscape.com/hc/en-us/articles/5019897522061-About-Medscape-Tools-Reference）。候选净增仍为389，合计1200，三个替换均有第一方服务证据。
+
+## 品牌归属与现行入口再核验
+
+多玩游戏候选无法证实目前仍为原游戏资讯服务，且 2026 年 9 月已有原业务页面变更报告（https://www.gamersky.com/news/202609/2215872.shtml）；不凭网络失败直接认定永久退出，但暂缓这个从未发布的候选，替换为航旅纵横（https://www.umetrip.com/webStatic/about/profile.html）。正式目录与历史入口无变化。
+
+| ID | 候选范围 | 理由 | 第一方/权威来源 |
+|---|---|---|---|
+| trustwave | trustwave.com levelblue.com | 收购后官网跳转到 LevelBlue；保留旧品牌域，同一服务计数 | https://www.levelblue.com/newsroom/press-releases/levelblue-completes-acquisition-of-trustwave-to-form-the-worlds-largest-managed-security-services-provider |
+| goproxy | goproxy.cn | 明确官方运营者为七牛；另一 Go 代理未经同主体证明不混入 | https://goproxy.cn/ |
+| yuanbei | ybjk.com | 官方现用产品域；旧上游仅列 yuanbei.biz 未证实当前业务，不采纳 | https://www.ybjk.com/complaint |
+| ddmaicai | 100.me ddfresh.net imaicai.mobi ddmaicai.net ddcorp.net ddimg.mobi ddmc.mobi dduser.mobi ddxq.mobi | 官方声明100.me，其他来源明确匹配服务继续保留，待实机链路 | https://www.ddfresh.net/home/certificate |
+| discuz | discuz.vip dismall.com | 当前许可证列官方产品、社区、应用中心与代码域；不吸收旧公司和已停论坛域 | https://license.discuz.vip/ |
+| buypass | buypass.com buypass.no buypass.se | 当前数字身份服务有效，TLS/SSL 已停发且最后到期，撤掉仅 SSL 旧域候选 | https://www.buypass.com/the-company |
+| 9news | =9news.com.au =www.9news.com.au nine.com.au | 主品牌 App 已合并至 Nine.com.au；旧新闻入口精确匹配避免测试子域异常内容 | https://www.nineforbrands.com.au/media-release/nine-unveils-new-era-for-ninecomau/ |
+| avito | avito.ru | 主品牌身份明确，.ru 为主站；其他独立域未确认同样边界不继续扩大 | https://www.olxgroup.com/news/statement-on-avito/ |
+| jushuitan | jushuitan.com jushuitan.cn jushuitan.net jushuitan-inc.com erp321.com | 官方服务协议指明实际 ERP 业务域，不把第三方 SDK 转移 | https://app.jushuitan.com/doc/regUserAgreement.html |
+
+## 聚合包复核
+
+56 个原组合保留全部原成员与相对顺序；适用的新单项按既有功能分类补充，保留少量独立不应盲目合并的服务。新增 6 个可选专项（国内银行、美国银行与信用卡、航空公司、医学影像、商业VPN服务、虚拟组网）。集团内不同服务和跨组成员只在同策略时整体引用，不做默认策略绑定。总计62组；组合不计入1200个独立单项。
+
+| ID | 成员 |
+|---|---|
+| banks-cn | boc, icbc, ccb, cmb, citic, everbright, abc-bank, spdb, cib, cmbc, bankofbeijing |
+| banks-us | chase, bankofamerica, wellsfargo, citi, capitalone, usbank, pnc, discover, amex |
+| airlines | airchina, hainanairlines, united, aa, jetblue, southwest, alaskaair, qantas, emirates, cathay, singaporeair, springairlines, shenzhenair, xiamenair |
+| medical-imaging | rsna, ajr, radiopaedia, acr, auntminnie, radiologyinfo, orthanc, ohif, mimsoftware, 3dslicer |
+| vpn-services | nordvpn, protonvpn, mullvad, expressvpn, surfshark, windscribe |
+| network-overlay | tailscale, zerotier, netbird |
+
+## 候选验收摘要（2026-12-19）
+
+相对 2.0.0 正式版：1200 个独立单项（+389）；3489 条规范匹配（+918、−0），其中新服务864条、原39个服务加54条；原258项浅规则逐项分诊，36项实现有证据补强，137项域外线索仍需补验（并非137项已知故障），其余按证据保留。现有56个组合全部保留、36组补充382项成员；另增6个专项组合，合计62。五端订阅产物11378，清单文件11383，旧7828清单路径与867个ID全部保留。当前源锁970份，人工证据228键。
+
+[逐项第一方交叉核查](EXPANSION-SOURCE-REVIEW.md) · [逐项深度核验与待验证项](DEPTH-REVIEW.md)。本次人工证据核对日期是2026-12-19；现有 provenance 的人工来源版本字段仍按架构使用来源锁的总体快照时间，逐项核对日期以本报告为准。域名规则是可验证的匹配边界，不代表用户端全部业务链路或流量已实测。保留未证实候选，日后通过官方文档和真机反馈持续补强，避免广泛共享租户、无关品牌及不必要误分流。

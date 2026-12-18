@@ -126,7 +126,8 @@
     "https://calendar.googleapis.com/"
   ],
   "@google-news": [
-    "https://news.google.com/"
+    "https://news.google.com/",
+    "https://support.google.com/googlenews/answer/7689843?hl=en"
   ],
   "@youtube-music": [
     "https://music.youtube.com/"
@@ -565,10 +566,12 @@
     "https://www.orange.com/"
   ],
   "@homeassistant": [
-    "https://www.home-assistant.io/"
+    "https://www.home-assistant.io/",
+    "https://support.nabucasa.com/hc/en-us/articles/40947455995421-What-changes-when-Home-Assistant-Cloud-becomes-Home-Assistant-Link"
   ],
   "@tuya": [
-    "https://www.tuya.com/"
+    "https://www.tuya.com/",
+    "https://developer.tuya.com/en/docs/iot/api-request?id=Ka4a8uuo1j4t4"
   ],
   "@aqara": [
     "https://www.aqara.com/"
@@ -734,5 +737,99 @@
   ],
   "@netbird": [
     "https://netbird.io/"
+  ],
+  "@zoom": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/zoom",
+    "https://support.zoom.com/hc/ja/article?id=zm_kb&sysparm_article=KB0060548",
+    "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063568"
+  ],
+  "@khanacademy": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/khanacademy",
+    "https://support.khanacademy.org/hc/en-us/articles/203580580-Which-sites-domains-do-I-need-to-allow-so-my-students-can-access-all-of-Khan-Academy"
+  ],
+  "@curseforge": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/curseforge",
+    "https://support.curseforge.com/support/solutions/articles/9000284625-supported-html-tags-css-for-project-descriptions"
+  ],
+  "@zendesk": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/zendesk",
+    "https://support.zendesk.com/hc/en-us/articles/4408842860186-Configuring-your-firewall-for-use-with-Zendesk"
+  ],
+  "@pocketcasts": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/pocketcasts",
+    "https://support.pocketcasts.com/knowledge-base/sharing-podcasts-and-episodes/"
+  ],
+  "@dailymotion": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/dailymotion",
+    "https://developers.dailymotion.com/docs/embed-with-oembed",
+    "https://developers.dailymotion.com/v0/reference/video-fields"
+  ],
+  "@dynu": [
+    "https://www.dynu.com/DynamicDNS/IPUpdateClient/E-Lins-dynamic-DNS",
+    "https://downloads.dynu.com/Resources/Tutorials/DynamicDNS/GettingStarted",
+    "https://www.dynu.com/"
+  ],
+  "@myfonts": [
+    "https://www.myfonts.com/pages/about",
+    "https://www.myfonts.com/pages/closure-announcement-faq",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/myfonts"
+  ],
+  "@railway95306": [
+    "https://ec.95306.cn/fwzn/",
+    "https://ec.95306.cn/download/app.html"
+  ],
+  "@smartthings": [
+    "https://developer.smartthings.com/docs/service-integrations/api-overview",
+    "https://developer.smartthings.com/"
+  ],
+  "@medscape": [
+    "https://help.medscape.com/hc/en-us/articles/5019897522061-About-Medscape-Tools-Reference",
+    "https://help.medscape.com/hc/en-us/articles/55756969511572-How-do-I-install-and-use-the-Medscape-app"
+  ],
+  "@trustwave": [
+    "https://www.levelblue.com/newsroom/press-releases/levelblue-completes-acquisition-of-trustwave-to-form-the-worlds-largest-managed-security-services-provider",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/trustwave"
+  ],
+  "@yuanbei": [
+    "https://www.ybjk.com/complaint",
+    "https://www.runbey.com/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/yuanbei"
+  ],
+  "@9news": [
+    "https://www.nineforbrands.com.au/media-release/nine-unveils-new-era-for-ninecomau/",
+    "https://www.nineforbrands.com.au/branding/9news-com-au/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/9news"
+  ],
+  "@avito": [
+    "https://www.olxgroup.com/news/statement-on-avito/",
+    "https://www.avito.ru/business",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/avito"
+  ],
+  "@buypass": [
+    "https://www.buypass.com/the-company",
+    "https://www.buypass.com/products/tls-ssl-certificates/discontinues-issuance-of-tls-ssl-certificates",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/buypass"
+  ],
+  "@ddmaicai": [
+    "https://www.ddfresh.net/home/certificate",
+    "https://www.imaicai.mobi/home/officialDecs",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/ddmaicai"
+  ],
+  "@discuz": [
+    "https://license.discuz.vip/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/discuz"
+  ],
+  "@goproxy": [
+    "https://goproxy.cn/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/goproxy"
+  ],
+  "@jushuitan": [
+    "https://app.jushuitan.com/doc/regUserAgreement.html",
+    "https://open.jushuitan.com/document/2082.html",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/jushuitan"
+  ],
+  "@umetrip": [
+    "https://www.umetrip.com/webStatic/about/profile.html",
+    "https://ume1.umetrip.com/umetrip/outDownload/app.html"
   ]
 }

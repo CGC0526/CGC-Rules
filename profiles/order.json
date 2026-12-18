@@ -841,7 +841,6 @@
   "fastlane",
   "faststone",
   "fflogs",
-  "fonts",
   "fontsinuse",
   "gaijin",
   "gamesplanet",
@@ -890,7 +889,6 @@
   "spacex",
   "starlink",
   "spiceworks",
-  "stackpath",
   "streamable",
   "symantec",
   "technogym",
@@ -956,7 +954,6 @@
   "dola",
   "dslreports",
   "duitang",
-  "duowan",
   "egghead",
   "embark",
   "embedly",
@@ -994,7 +991,6 @@
   "jlc",
   "jushuitan",
   "landian",
-  "linotype",
   "localizejs",
   "louisvuitton",
   "ltn",
@@ -1198,5 +1194,9 @@
   "surfshark",
   "windscribe",
   "zerotier",
-  "netbird"
+  "netbird",
+  "railway95306",
+  "smartthings",
+  "medscape",
+  "umetrip"
 ]

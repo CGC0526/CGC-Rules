@@ -54,5 +54,11 @@
   "medicine": "医学影像",
   "research": "科研文献",
   "ad-extended": "增强广告专项",
-  "privacy": "隐私追踪"
+  "privacy": "隐私追踪",
+  "banks-cn": "国内银行",
+  "banks-us": "美国银行与信用卡",
+  "airlines": "航空公司",
+  "medical-imaging": "医学影像与放射学",
+  "vpn-services": "商业VPN服务",
+  "network-overlay": "虚拟组网"
 }

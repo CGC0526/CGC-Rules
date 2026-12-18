@@ -37,7 +37,7 @@ instagram 照片|IG instagram instagram.com cdninstagram.com ig.me
 facebook 脸书 facebook facebook.com fbcdn.net facebook.net fb.com fb.me
 twitter 推特|X twitter twitter.com x.com twimg.com t.co twitter.jp tweetdeck.com
 discord 社群 discord discord.com discord.gg discordapp.com discordapp.net discord.media discord.dev discord.gift discord.new discord.store discordactivities.com dis.gd
-zoom 视频会议 zoom zoom.us zoom.com zoom.com.cn
+zoom 视频会议 @zoom zoom.us zoom.com zoom.com.cn zoomstatus.com zoomapp.cloud zoomonprem.com
 github 代码托管 github github.com githubassets.com githubusercontent.com ghcr.io github.dev github.blog github.community githubapp.com githubstatus.com gh.io
 steam 电玩|Valve steam steampowered.com steamcommunity.com steamcontent.com steamstatic.com steamusercontent.com steamserver.net steam-chat.com s.team steam.tv steamgames.com steamdeck.com valvesoftware.com valve.net steam-api.com
 epicgames 堡垒之夜|Epic epicgames epicgames.com epicgames.dev epicgamescdn.com fortnite.com
@@ -80,7 +80,7 @@ google-trust-services 谷歌证书 google-trust-services pki.goog
 android Android android android.com =android.googlesource.com
 firebase Firebase firebase firebase.com firebaseapp.com firebase.google.com =firebase.googleapis.com firebase.io firebase.dev
 flutter Flutter flutter flutterapp.com flutter.dev
-dart Dart dart dart.dev
+dart Dart dart dart.dev dartpad.dev
 golang Golang golang golang.com go-lang.com golang.net go-lang.net golang.org go-lang.org
 kaggle Kaggle kaggle kaggle.com kaggle.net kaggle.io
 github-copilot 编程助手 github-copilot githubcopilot.com =copilot-proxy.githubusercontent.com =copilot-workspace.githubnext.com =production-copilot-host-westus.webpubsub.azure.com =copilotprodattachments.blob.core.windows.net
@@ -130,9 +130,9 @@ scala Scala scala scala-lang.org scala-sbt.org
 jetbrains Jetbrains jetbrains jetbrains.com jetbrains.com.cn jetbrains.net jetbrains.org jetbrains.dev jetbrains.ru jetbrains.team jetbrains.cloud jetbrains.space
 jfrog Jfrog jfrog jfrog.com jfrog.org
 mongodb Mongodb mongodb mongodb.com mongodb.org
-redis Redis redis redis.io
+redis Redis redis redis.io redislabs.com
 nginx Nginx nginx nginx.com nginx.org
-hashicorp Hashicorp hashicorp hashicorp.com
+hashicorp Hashicorp hashicorp hashicorp.com nomadproject.io terraform.io vaultproject.io vagrantup.com
 grafanalabs Grafanalabs grafanalabs grafana.com grafana.net
 tailscale Tailscale tailscale tailscale.com tailscale.io
 openwrt Openwrt openwrt openwrt.org
@@ -140,7 +140,7 @@ homebrew Homebrew homebrew brew.sh
 mdn Mdn mdn mdn.allizom.net mdn.mozilla.net =mdn.mozillademos.org mdn.dev mdn.mozit.cloud
 jquery Jquery jquery jquery.com jquerymobile.com
 jsdelivr Jsdelivr jsdelivr jsdelivr.com jsdelivr.net
-bootstrap Bootstrap bootstrap bootstrapcdn.com
+bootstrap Bootstrap bootstrap bootstrapcdn.com getbootstrap.com
 fontawesome Fontawesome fontawesome fontawesome.com
 discourse Discourse discourse discourse-cdn.com discourse.org discourse.group
 electron Electron electron electronjs.org
@@ -156,7 +156,7 @@ aliyun 阿里云 aliyun aliyun.com aliyuncdn.com alidns.com alicdn.com
 alibabacloud 阿里云国际 alibabacloud alibabacloud.com alibabacloud.com.hk alibabacloud.co.in alibabacloud.com.tw alibabacloud.com.au alibabacloud.com.my alibabacloud.com.sg
 qcloud 腾讯云 qcloud qcloud.com myqcloud.com qcloudcos.cn qcloudns.com
 huaweicloud 华为云 huaweicloud huaweicloud.com huaweicloudlive.com huaweicloud.cn
-digitalocean Digitalocean digitalocean digitalocean.com
+digitalocean Digitalocean digitalocean digitalocean.com do.co
 vultr Vultr vultr vultr.com
 hetzner Hetzner hetzner hetzner.com hetzner.de hetzner-cloud.de hetzner.cloud hetzner.social hetzner.company
 heroku Heroku heroku heroku.com herokuapp.com herokucdn.com heroku-app.com heroku.co heroku.me
@@ -229,7 +229,7 @@ atlassian Atlassian atlassian atlassian.com atlassian.net atlassian-dev.net
 canva Canva canva canva.com
 figma Figma figma figma.com
 framer Framer framer framer.com framerstatic.com framer.website
-zendesk Zendesk zendesk zendesk.com
+zendesk Zendesk @zendesk zendesk.com =static.zdassets.com
 salesforce Salesforce salesforce salesforce.com salesforce.org
 teambition Teambition teambition teambition.com teambition.net
 teamviewer Teamviewer teamviewer teamviewer.com teamviewer.cn =teamviewer.com.cdn.cloudflare.net teamviewer.us
@@ -254,8 +254,8 @@ pixiv Pixiv pixiv pixiv.net pixiv.org pixiv.co.jp pixiv.me pixiv.help
 gettyimages Gettyimages gettyimages gettyimages.com gettyimages.de gettyimages.fr gettyimages.co.uk gettyimages.co.jp gettyimages.hk gettyimages.in gettyimages.ca gettyimages.ae
 flickr Flickr flickr flickr.com flickr.net
 envato Envato envato envato.com envato-static.com
-unity Unity unity unity.com
-unitychina Unitychina unitychina unitychina.cn
+unity Unity unity unity.com unity3d.com
+unitychina Unitychina unitychina unitychina.cn unity.cn
 corel Corel corel corel.com corelstore.com corel.net
 typekit Typekit typekit typekit.com typekit.net
 inshot Inshot inshot inshot.com inshotapp.com inshot.cc
@@ -265,32 +265,32 @@ unionpay 银联|云闪付 unionpay unionpay.com unionpay.net
 visa Visa visa visa.com visaplus.com visa.cn visapay.cn visa.com.cn visanet.net visa.com.co visa.com.ai visa.de
 mastercard Mastercard mastercard mastercard.com mastercardservices.com mastercard.cn mastercard.com.cn mastercard.com.co mastercard.de mastercard.fr mastercard.co.uk mastercard.co.jp
 stripe Stripe stripe stripe.com stripecdn.com stripe.dev stripe.events stripe.global stripe.network
-squareup Squareup squareup squareup.com
-wise Wise wise wise.com
+squareup Squareup squareup squareup.com sellercommunity.com
+wise Wise wise wise.com transferwise.com
 hsbc 汇丰银行 hsbc hsbc.com hsbcnet.com hsbc.net hsbc.de hsbc.fr hsbc.uk hsbc.co.uk hsbc.co.jp hsbc.com.hk
 hsbc-cn HsbcCn hsbc-cn hsbc.com.cn hsbcqh.com.cn hsbcinsurance.com.cn
-boc 中国银行 boc boc.cn
+boc 中国银行 boc boc.cn bankofchina.com
 icbc 工商银行 icbc icbc.com.cn icbc.de icbc.co.jp icbc.ae icbc.be icbc.eu icbc.lu icbc.co.id icbc.co.kr
 ccb 建设银行 ccb ccb.com ccb.cn ccb.com.cn
 cmb 招商银行 cmb cmbchina.com cmbchina.cn cmbimg.com
 pingan Pingan pingan pingan.com pingan.cn pingan.com.cn pingan.com.hk
 citic Citic citic citicbank.com ecitic.com
 everbright Everbright everbright cebbank.com ebchina.com everbright.com
-standardchartered Standardchartered standardchartered standardchartered.com
+standardchartered Standardchartered standardchartered standardchartered.com sc.com
 ibkr Ibkr ibkr ibkr.com ibkr.co.uk ibkr.com.hk ibkr.co.in ibkr.ca ibkr.eu ibkr.ie ibkr.com.au ibkr.com.sg
 schwab Schwab schwab schwab.com schwabcdn.com schwab.co.uk schwab.com.hk schwab.com.sg
 futu Futu futu futustatic.com futu.cn futu.link
 itiger Itiger itiger itiger.com
-eastmoney 东方财富 eastmoney eastmoney.com
+eastmoney 东方财富 eastmoney eastmoney.com dfcfw.com
 xueqiu 雪球 xueqiu xueqiu.com
 longbridge Longbridge longbridge longbridge.com longbridgeapp.com longbridge.cn longbridge.hk longbridge.sg longbridge.cloud longbridge.global
 cnki 中国知网 cnki cnki.com.cn cnki.net
-wanfang 万方 wanfang wanfangdata.com.cn
+wanfang 万方 wanfang wanfangdata.com.cn wf.pub
 chaoxing Chaoxing chaoxing chaoxing.com chaoxing.cc
 ieee Ieee ieee ieee.org ieee.tv ieee.ca
 doi 文献标识 doi doi.org doi.info
 sciencedirect Sciencedirect sciencedirect sciencedirect.com sciencedirectassets.com
-taylorfrancis Taylorfrancis taylorfrancis taylorfrancis.com
+taylorfrancis Taylorfrancis taylorfrancis taylorfrancis.com taylorandfrancis.com
 proquest Proquest proquest proquest.com
 clarivate Clarivate clarivate clarivate.com
 cambridge Cambridge cambridge cambridge.org
@@ -299,7 +299,7 @@ pearson Pearson pearson pearson.com pearson.com.cn pearson.fr pearson.co.jp pear
 coursera Coursera coursera coursera.org coursera.help coursera.community
 udemy Udemy udemy udemy.com udemycdn.com
 edx Edx edx edx.org
-khanacademy Khanacademy khanacademy khanacademy.org
+khanacademy Khanacademy @khanacademy khanacademy.org kastatic.org kasandbox.org
 udacity Udacity udacity udacity.com
 duolingo Duolingo duolingo duolingo.com duolingo.cn
 brilliant Brilliant brilliant brilliant.org
@@ -357,13 +357,13 @@ soundcloud Soundcloud soundcloud soundcloud.com soundcloud.cloud
 bandcamp Bandcamp bandcamp bandcamp.com
 lastfm Lastfm lastfm =lastfm.freetls.fastly.net last.fm =ws.audioscrobbler.com
 kkbox Kkbox kkbox kkbox.com kkbox.com.tw
-pocketcasts Pocketcasts pocketcasts pocketcasts.com
+pocketcasts Pocketcasts @pocketcasts pocketcasts.com pca.st
 musixmatch Musixmatch musixmatch musixmatch.com
 ximalaya 喜马拉雅 ximalaya ximalaya.com
 xiaoyuzhou 小宇宙 xiaoyuzhou xiaoyuzhoufm.com xyzfm.link xyzcdn.net
 kugou 酷狗 kugou kugou.com kugoustore.com kugou.net
 kuwo 酷我 kuwo kuwo.cn
-qingtingfm Qingtingfm qingtingfm qingtingfm.com
+qingtingfm Qingtingfm qingtingfm qingtingfm.com qingting.fm
 lizhi Lizhi lizhi lizhiinc.com lizhi.fm
 tencent-tme QQ音乐 tencent-tme qqmusic.com tencentmusic.com y.qq.com music.qq.com kg.qq.com
 hbo Hbo hbo hbo.com hbomax.com max.com hbogo.com
@@ -372,7 +372,7 @@ abema Abema abema abema-tv.com abema.io abematv.co.jp abema.tv
 niconico Niconico niconico nicovideo.jp nico.ms nimg.jp nicodic.jp nicochannel.jp
 unext Unext unext unext.jp unext.co.jp
 vimeo Vimeo vimeo vimeo.com vimeocdn.com vimeo.fr
-dailymotion Dailymotion dailymotion dailymotion.com
+dailymotion Dailymotion @dailymotion dailymotion.com dmcdn.net
 discoveryplus Discoveryplus discoveryplus discoveryplus.com
 espn Espn espn espn.com espncdn.com =espn.api.edge.bamgrid.com espn.net =espn.hb.omtrdc.net espn.co.uk
 dazn Dazn dazn dazn.com dazn-api.com daznservices.com
@@ -436,7 +436,7 @@ cnblogs Cnblogs cnblogs cnblogs.com cnblogs.vip
 csdn Csdn csdn csdn.com csdnimg.cn csdn.net.cn csdn.net
 segmentfault Segmentfault segmentfault segmentfault.com
 oschina Oschina oschina oschina.net
-okjike Okjike okjike okjike.com
+okjike Okjike okjike okjike.com jike.city ruguoapp.com
 linuxdo Linuxdo linuxdo linux.do ldstatic.com
 stage1st Stage1St stage1st stage1st.com
 cnbeta Cnbeta cnbeta cnbeta.com cnbetacdn.com cnbeta.com.tw
@@ -445,7 +445,7 @@ dcard Dcard dcard dcard.io dcard.tw dcard.cc dcard.link
 ptt Ptt ptt ptt.cc
 lihkg Lihkg lihkg lihkg.com
 bahamut Bahamut bahamut bahamut.akamaized.net bahamut.com.tw
-bangumi Bangumi bangumi bangumi.tv
+bangumi Bangumi bangumi bangumi.tv bgm.tv chii.in
 smzdm 什么值得买 smzdm smzdm.com smzdmimg.com
 ebay Ebay ebay ebay.com e-bay.com ebayimg.com ebayinc.com ebay-inc.com ebayshop.com ebaygroup.com ebaystore.com ebaystatic.com
 walmart Walmart walmart walmart.com wal-mart.com walmartimages.com walmart-content.com walmart.cn walmart.pharmacy
@@ -490,7 +490,7 @@ lianjia Lianjia lianjia lianjia.com
 ziroom Ziroom ziroom ziroom.com
 mapbox Mapbox mapbox mapbox.com mapbox.cn
 openstreetmap Openstreetmap openstreetmap openstreetmap.com openstreetmap.net openstreetmap.org
-organicmaps Organicmaps organicmaps organicmaps.app
+organicmaps Organicmaps organicmaps organicmaps.app omaps.app
 accuweather Accuweather accuweather accuweather.com
 qweather Qweather qweather qweather.com qweatherapi.com qweather.net
 moji Moji moji moji.com mojicdn.com
@@ -511,13 +511,13 @@ fcbox Fcbox fcbox fcbox.com
 hongkongpost Hongkongpost hongkongpost hongkongpost.gov.hk
 ea Ea ea ea.com =ea.tt.omtrdc.net
 ubisoft 育碧 ubisoft ubisoft.com =ubisoft.siteintercept.qualtrics.com
-rockstar Rockstar rockstar rockstargames.com
+rockstar Rockstar rockstar rockstargames.com rockstarnorth.com
 gog Gog gog gog.com =gog.qtlglb.com
 riot 拳头游戏 riot riot.com riotgames.com riot-games.com riot.net riotcdn.net riotgames.net riotgames.jp riotgames.tv riotgames.info
 garena Garena garena garena.com garena.tv garena.tw garena.my garena.ph garena.sg garena.vn garena.live garena.co.id
 blizzard 暴雪 blizzard blizzard.com =blizzard.nefficient.co.kr
 activision Activision activision activision.com
-bethesda Bethesda bethesda bethesda.net
+bethesda Bethesda bethesda bethesda.net bethesdagamestudios.com bethsoft.com
 cdprojekt Cdprojekt cdprojekt cdprojekt.com cdprojekt.red
 take-two TakeTwo take-two take2games.com
 2kgames 2Kgames 2kgames 2kgames.com
@@ -529,7 +529,7 @@ faceit Faceit faceit faceit.com faceit-cdn.net
 konami Konami konami konami.com konami.net konami.org konami.co.jp
 zynga Zynga zynga zynga.com
 modrinth Modrinth modrinth modrinth.com
-curseforge Curseforge curseforge curseforge.com
+curseforge Curseforge @curseforge curseforge.com forgecdn.net
 nexusmods Nexusmods @nexusmods nexusmods.com =files.nexus-cdn.com
 pubg Pubg pubg pubg.com
 wargaming Wargaming wargaming wargaming.com wargaming.net
@@ -559,7 +559,7 @@ nytimes Nytimes nytimes nytimes.com
 wsj Wsj wsj wsj.com wsj.net wsj.jobs
 theguardian Theguardian theguardian theguardian.com
 reuters Reuters reuters reuters.com reutersmedia.net reuters.tv
-ap Ap ap ap.org
+ap Ap ap ap.org apnews.com
 afp Afp afp afp.com
 ft Ft ft ft.com
 bloomberg Bloomberg bloomberg bloomberg.com bloomberglive.com bloombergmedia.com bloomberg.cn bloomberg.co.jp bloomberg.tv bloomberg.fm bloombergtv.mn bloomberg.co.kr
@@ -635,7 +635,7 @@ canon Canon canon canon.com canon.cn canon.com.cn canon.net canon.de canon.fr ca
 logitech Logitech logitech logitech.com logitech.com.cn logitech.io logitech.fr logitech.biz
 razer Razer razer razer.com razerapi.com razersupport.com
 panasonic Panasonic panasonic panasonic.com panasonic.cn panasonic.jp
-lg Lg lg lg.com
+lg Lg lg lg.com lge.com
 hisense Hisense hisense hisense.com
 tcl Tcl tcl tcl.com tcl.com.cn
 dji 大疆 dji dji.com dji.net dji.ink
@@ -644,7 +644,7 @@ motorola Motorola motorola motorola.com motorolanews.com motorola.net motorola.c
 westerndigital Westerndigital westerndigital westerndigital.com
 synology 群晖 synology synology.com synologydownload.com synology.cn synology.me
 qnap 威联通 qnap qnap.com qnap.com.cn qnapsupport.net
-mikrotik Mikrotik mikrotik mikrotik.com
+mikrotik Mikrotik mikrotik mikrotik.com routerboard.com
 ubiquiti Ubiquiti ubiquiti ui.com ubnt.com
 zte Zte zte zte.com.cn
 hpe Hpe hpe hpe.com
@@ -666,10 +666,10 @@ godaddy Godaddy godaddy godaddy.com godaddy.net
 gandi Gandi gandi gandi.net
 ngrok Ngrok ngrok ngrok.com ngrok.io ngrok.app ngrok.dev ngrok.pro ngrok.pizza
 hurricaneelectric Hurricaneelectric hurricaneelectric he.net
-chinamobile 中国移动 chinamobile chinamobile.com
-chinatelecom 中国电信 chinatelecom chinatelecomglobal.com chinatelecom.com.cn
-chinaunicom 中国联通 chinaunicom chinaunicom.com chinaunicomglobal.com chinaunicom.cn chinaunicom.com.cn chinaunicom.com.hk
-chinabroadnet 中国广电 chinabroadnet cbn.cn
+chinamobile 中国移动 chinamobile chinamobile.com 10086.cn
+chinatelecom 中国电信 chinatelecom chinatelecomglobal.com chinatelecom.com.cn 189.cn
+chinaunicom 中国联通 chinaunicom chinaunicom.com chinaunicomglobal.com chinaunicom.cn chinaunicom.com.cn chinaunicom.com.hk 10010.com
+chinabroadnet 中国广电 chinabroadnet cbn.cn 10099.com.cn
 chinatower Chinatower chinatower china-tower.com
 att Att att att.com att.cn att.net att.jobs
 verizon Verizon verizon verizon.com verizonmedia.com verizon.net
@@ -831,7 +831,7 @@ contentful Contentful contentful contentful.com ctfassets.net
 craigslist Craigslist craigslist craigslist.org
 cybertrust Cybertrust cybertrust cybertrust.co.jp cybertrust.ne.jp
 cygames Cygames cygames cygames.com cygames.co.jp cygames.jp
-dynu Dynu dynu dynuddns.com dynuddns.net
+dynu Dynu @dynu =www.dynu.com =downloads.dynu.com
 eduhk 香港教育大学|EdUHK eduhk eduhk.hk eduhk.edu.hk
 eneba Eneba eneba eneba.com eneba.games
 esri Esri|ArcGIS esri esri.com arcgis.com arcgisonline.com
@@ -840,7 +840,6 @@ fanfiction FanFiction fanfiction fanfiction.net
 fastlane Fastlane fastlane fastlane.ci fastlane.tools
 faststone FastStone faststone faststone.org
 fflogs FFLogs|RPGLogs fflogs fflogs.com rpglogs.com rpglogs.cn
-fonts Fonts.com fonts fonts.com fonts.net
 fontsinuse FontsInUse fontsinuse fontsinuse.com
 gaijin Gaijin|WarThunder gaijin gaijin.net gaijinent.com warthunder.com wtmobile.com crossout.net enlisted.net
 gamesplanet Gamesplanet gamesplanet gamesplanet.com gpstatic.com
@@ -889,7 +888,6 @@ softether SoftEtherVPN softether softether.org softether-download.com
 spacex SpaceX spacex spacex.com
 starlink Starlink spacex starlink.com
 spiceworks Spiceworks spiceworks spiceworks.com spiceworksstatic.com
-stackpath StackPath stackpath stackpath.com stackpath.dev
 streamable Streamable streamable streamable.com
 symantec Symantec symantec symantec.com symantecliveupdate.com
 technogym Technogym technogym technogym.com
@@ -898,7 +896,7 @@ tinyurl TinyURL tinyurl tinyurl.com
 tonec IDM|InternetDownloadManager tonec internetdownloadmanager.com registeridm.com tonec.com
 trackernetwork TrackerNetwork trackernetwork thetrackernetwork.com tracker.gg tracker.network
 translatewiki TranslateWiki translatewiki translatewiki.net translatewiki.org
-trustwave Trustwave trustwave trustwave.com
+trustwave Trustwave|LevelBlue @trustwave trustwave.com levelblue.com
 twilio Twilio twilio twilio.com twilio.jp
 v8 V8 v8 v8.dev v8project.org
 vgtime 游戏时光|VGtime vgtime vgtime.com
@@ -911,13 +909,13 @@ xda XDA xda xda-developers.com xdaforums.com xda-cdn.com xdaimages.com
 xunlei 迅雷|Xunlei xunlei xunlei.com thunderurl.com thundercdn.com
 ycombinator YCombinator ycombinator ycombinator.com startupschool.org
 youzan 有赞 youzan youzan.com youzanyun.com yzcdn.cn koudaitong.com
-yuanbei 元贝驾考 yuanbei yuanbei.biz
+yuanbei 元贝驾考 @yuanbei ybjk.com
 yuketang 雨课堂|RainClassroom yuketang yuketang.cn rainclassroom.com
 yy YY直播 yy yy.com yystatic.com
 zscaler Zscaler zscaler zscaler.com zscaler.net zscaler.jp zscalergov.net zscalerone.net zscalertwo.net zscalerthree.net zscalershift.com
 2gis 2GIS 2gis 2gis.com 2gis.ru 2gis.tech 2gis.kz 2gis.ae
 7tv 7TV 7tv 7tv.app 7tv.io
-9news NineNews 9news 9news.com.au
+9news NineNews|Nine @9news =9news.com.au =www.9news.com.au nine.com.au
 actalis Actalis actalis actalis.com actalis.it
 adblock AdBlock adblock getadblock.com adblockcdn.com
 adblockplus AdblockPlus adblockplus adblockplus.org
@@ -926,7 +924,7 @@ anexia Anexia anexia anexia.com anexia.at anexia-engine.com
 applysquare 申请方 applysquare applysquare.com applysquare.net
 arphic 文鼎字库|Arphic arphic arphic.com arphic.com.cn arphic.com.tw ifontcloud.com
 aviasales Aviasales aviasales aviasales.com aviasales.ru
-avito Avito avito avito.com avito.ru avito.tech avito.st
+avito Avito @avito avito.ru
 baishancloud 白山云 baishancloud baishan.com baishancloud.com baishancdnx.cn
 bandwagonhost BandwagonHost bandwagonhost bandwagonhost.com bwhstatus.com bwh1.net bwh8.net bwh81.net bwh88.net bwh89.net
 betterexplained BetterExplained betterexplained betterexplained.com
@@ -935,7 +933,7 @@ bluearchive 蔚蓝档案|BlueArchive bluearchive bluearchive.jp bluearchive-cn.c
 bluepoch 深蓝互动|Bluepoch bluepoch bluepoch.com
 bridgestone 普利司通|Bridgestone bridgestone bridgestone.com bridgestone.cn bridgestone.com.cn bridgestone.co.jp
 bushiroad Bushiroad bushiroad bushiroad.com bushiroad.co.jp bushiroadgames.com
-buypass Buypass buypass buypass.com buypass.no buypass.se buypass-ssl.com
+buypass Buypass @buypass buypass.com buypass.no buypass.se
 capitalonline 首都在线 capitalonline capitalonline.net mirrors.yun-idc.com
 cdek CDEK cdek cdek.ru cdek.shopping
 certum Certum certum certum.pl ocsp-certum.com
@@ -948,14 +946,13 @@ csis CSIS csis csis.org
 ctexcel 中电信全球|CTExcel ctexcel ctexcel.ca ctexcel.com ctexcel.com.hk ctexcel.fr ctexcel.us
 cuttly Cuttly cuttly cutt.ly
 dandanplay 弹弹play dandanplay dandanplay.com dandanplay.net
-ddmaicai 叮咚买菜 ddmaicai ddmaicai.net ddfresh.net ddcorp.net ddimg.mobi ddmc.mobi dduser.mobi ddxq.mobi imaicai.mobi
-discuz Discuz discuz discuz.net discuz.org comsenz.com
+ddmaicai 叮咚买菜 @ddmaicai 100.me ddfresh.net imaicai.mobi ddmaicai.net ddcorp.net ddimg.mobi ddmc.mobi dduser.mobi ddxq.mobi
+discuz Discuz @discuz discuz.vip dismall.com
 disqus Disqus disqus disqus.com disq.us disquscdn.com disqusservice.com
 dmit DMIT dmit dmit.io dmit.sh
 dola Dola|Cici dola dola.com ciciai.com ciciaicdn.com
 dslreports DSLReports dslreports dslreports.com broadbandreports.com dslr.net
 duitang 堆糖 duitang duitang.com dtstatic.com
-duowan 多玩 duowan duowan.com dwstatic.com
 egghead egghead egghead egghead.io
 embark EmbarkStudios embark embark-studios.com embark.games arcraiders.com reachthefinals.com
 embedly Embedly embedly embedly.com embed.ly
@@ -970,7 +967,7 @@ ftv 民视|FTV ftv ftv.com.tw ftvnews.com.tw
 gemfury Gemfury gemfury gemfury.com fury.io fury.co fury.dev fury.help
 globalvoices GlobalVoices globalvoices globalvoices.org globalvoicesonline.org
 globo Globo|Globoplay globo globo.com globo.com.br globoplay.com globoplay.com.br g1.com.br
-goproxy GoProxy goproxy goproxy.cn goproxy.io
+goproxy GoProxyCN|七牛Go代理 @goproxy goproxy.cn
 group-ib Group-IB group-ib group-ib.com group-ib.sg group-ib.ae gib-global.com
 growingio GrowingIO growingio growingio.cn growingio.com giocdn.com
 gucci 古驰|Gucci gucci gucci.com gucci.cn
@@ -991,9 +988,8 @@ isgd is.gd isgd is.gd v.gd
 ixsystems TrueNAS|iXsystems ixsystems ixsystems.com truenas.com
 jiguang 极光推送 jiguang jiguang.cn jpush.cn jpush.io aurorapush.cn
 jlc 嘉立创|JLCPCB jlc jlc.com jlceda.cn jlceda.com szlcsc.com jlc-pcb.com jlc-3dp.com
-jushuitan 聚水潭 jushuitan jushuitan.com jushuitan.cn jushuitan.net jushuitan-inc.com
+jushuitan 聚水潭 @jushuitan jushuitan.com jushuitan.cn jushuitan.net jushuitan-inc.com erp321.com
 landian 蓝点网 landian landian.news lancdn.com landiannews.com
-linotype Linotype linotype linotype.com
 localizejs LocalizeJS localizejs localizejs.com localizecdn.com localizestatus.com
 louisvuitton 路易威登|LouisVuitton louisvuitton louisvuitton.com louisvuitton.cn
 ltn 自由时报 ltn ltn.com.tw
@@ -1002,7 +998,7 @@ misskey Misskey misskey misskey.io misskeyusercontent.jp
 mixi mixi mixi mixi.jp mixi.net mixi.co.jp
 momo momo购物 momo momoshop.com.tw momomall.com.tw momo.dm momo5188.com
 morisawa 森泽|Morisawa morisawa morisawa.co.jp typesquare.com
-myfonts MyFonts myfonts myfonts.com myfonts.net
+myfonts MyFonts|Fonts.com|Linotype @myfonts myfonts.com myfonts.net fonts.com linotype.com
 myoffice-ru MyOffice myoffice-ru myoffice.ru myoffice.team
 n26 N26 n26 n26.com number26.de tech26.de
 neuralink Neuralink neuralink neuralink.com
@@ -1141,8 +1137,8 @@ rogers Rogers @rogers rogers.com
 bell Bell @bell bell.ca
 telus Telus @telus telus.com
 orange Orange @orange orange.com
-homeassistant HomeAssistant @homeassistant home-assistant.io
-tuya 涂鸦智能|Tuya @tuya tuya.com
+homeassistant HomeAssistant @homeassistant home-assistant.io =account.nabucasa.com
+tuya 涂鸦智能|Tuya @tuya tuya.com =openapi.tuyacn.com =openapi.tuyaus.com =openapi-ueaz.tuyaus.com =openapi.tuyaeu.com =openapi-weaz.tuyaeu.com =openapi.tuyain.com =openapi-sg.iotbing.com
 aqara Aqara @aqara aqara.com
 ring Ring @ring ring.com
 arlo Arlo @arlo arlo.com
@@ -1198,3 +1194,7 @@ surfshark Surfshark @surfshark surfshark.com
 windscribe Windscribe @windscribe windscribe.com
 zerotier ZeroTier @zerotier zerotier.com
 netbird NetBird @netbird netbird.io
+railway95306 铁路95306 @railway95306 95306.cn
+smartthings SmartThings @smartthings smartthings.com
+medscape Medscape @medscape medscape.com
+umetrip 航旅纵横 @umetrip umetrip.com
