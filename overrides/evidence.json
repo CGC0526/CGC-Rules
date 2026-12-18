@@ -344,5 +344,395 @@
   "@haveibeenpwned": [
     "https://haveibeenpwned.com/API/v3",
     "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/haveibeenpwned"
+  ],
+  "@railway12306": [
+    "https://www.12306.cn/"
+  ],
+  "@lyft": [
+    "https://www.lyft.com/"
+  ],
+  "@doordash": [
+    "https://www.doordash.com/"
+  ],
+  "@instacart": [
+    "https://www.instacart.com/"
+  ],
+  "@usps": [
+    "https://www.usps.com/"
+  ],
+  "@ups": [
+    "https://www.ups.com/"
+  ],
+  "@dhl": [
+    "https://www.dhl.com/"
+  ],
+  "@amtrak": [
+    "https://www.amtrak.com/"
+  ],
+  "@united": [
+    "https://www.united.com/"
+  ],
+  "@aa": [
+    "https://www.aa.com/"
+  ],
+  "@jetblue": [
+    "https://www.jetblue.com/"
+  ],
+  "@southwest": [
+    "https://www.southwest.com/"
+  ],
+  "@alaskaair": [
+    "https://www.alaskaair.com/"
+  ],
+  "@hilton": [
+    "https://www.hilton.com/"
+  ],
+  "@marriott": [
+    "https://www.marriott.com/"
+  ],
+  "@hyatt": [
+    "https://www.hyatt.com/"
+  ],
+  "@ihg": [
+    "https://www.ihg.com/"
+  ],
+  "@expedia": [
+    "https://www.expedia.com/"
+  ],
+  "@hotelscom": [
+    "https://www.hotels.com/"
+  ],
+  "@tripadvisor": [
+    "https://www.tripadvisor.com/"
+  ],
+  "@skyscanner": [
+    "https://www.skyscanner.net/"
+  ],
+  "@qantas": [
+    "https://www.qantas.com/"
+  ],
+  "@emirates": [
+    "https://www.emirates.com/"
+  ],
+  "@cathay": [
+    "https://www.cathaypacific.com/"
+  ],
+  "@singaporeair": [
+    "https://www.singaporeair.com/"
+  ],
+  "@springairlines": [
+    "https://www.ch.com/"
+  ],
+  "@shenzhenair": [
+    "https://www.shenzhenair.com/"
+  ],
+  "@xiamenair": [
+    "https://www.xiamenair.com/"
+  ],
+  "@abc-bank": [
+    "https://www.abchina.com/"
+  ],
+  "@spdb": [
+    "https://www.spdb.com.cn/"
+  ],
+  "@cib": [
+    "https://www.cib.com.cn/"
+  ],
+  "@cmbc": [
+    "https://www.cmbc.com.cn/"
+  ],
+  "@bankofbeijing": [
+    "https://www.bankofbeijing.com.cn/"
+  ],
+  "@chase": [
+    "https://www.chase.com/"
+  ],
+  "@bankofamerica": [
+    "https://www.bankofamerica.com/"
+  ],
+  "@wellsfargo": [
+    "https://www.wellsfargo.com/"
+  ],
+  "@citi": [
+    "https://www.citi.com/"
+  ],
+  "@capitalone": [
+    "https://www.capitalone.com/"
+  ],
+  "@amex": [
+    "https://www.americanexpress.com/"
+  ],
+  "@discover": [
+    "https://www.discover.com/"
+  ],
+  "@usbank": [
+    "https://www.usbank.com/"
+  ],
+  "@pnc": [
+    "https://www.pnc.com/"
+  ],
+  "@fidelity": [
+    "https://www.fidelity.com/"
+  ],
+  "@vanguard": [
+    "https://www.vanguard.com/"
+  ],
+  "@robinhood": [
+    "https://www.robinhood.com/"
+  ],
+  "@wealthfront": [
+    "https://www.wealthfront.com/"
+  ],
+  "@webull": [
+    "https://www.webull.com/"
+  ],
+  "@coinbase": [
+    "https://www.coinbase.com/"
+  ],
+  "@revolut": [
+    "https://www.revolut.com/"
+  ],
+  "@klarna": [
+    "https://www.klarna.com/"
+  ],
+  "@affirm": [
+    "https://www.affirm.com/"
+  ],
+  "@venmo": [
+    "https://venmo.com/"
+  ],
+  "@cashapp": [
+    "https://cash.app/"
+  ],
+  "@zelle": [
+    "https://www.zellepay.com/"
+  ],
+  "@westernunion": [
+    "https://www.westernunion.com/"
+  ],
+  "@moneygram": [
+    "https://www.moneygram.com/"
+  ],
+  "@tmobile": [
+    "https://www.t-mobile.com/"
+  ],
+  "@xfinity": [
+    "https://www.xfinity.com/"
+  ],
+  "@spectrum": [
+    "https://www.spectrum.com/"
+  ],
+  "@mintmobile": [
+    "https://www.mintmobile.com/"
+  ],
+  "@visible": [
+    "https://www.visible.com/"
+  ],
+  "@usmobile": [
+    "https://www.usmobile.com/"
+  ],
+  "@boostmobile": [
+    "https://www.boostmobile.com/"
+  ],
+  "@telstra": [
+    "https://www.telstra.com.au/"
+  ],
+  "@singtel": [
+    "https://www.singtel.com/"
+  ],
+  "@m1": [
+    "https://www.m1.com.sg/"
+  ],
+  "@o2": [
+    "https://www.o2.co.uk/"
+  ],
+  "@ee": [
+    "https://ee.co.uk/"
+  ],
+  "@three": [
+    "https://www.three.co.uk/"
+  ],
+  "@rogers": [
+    "https://www.rogers.com/"
+  ],
+  "@bell": [
+    "https://www.bell.ca/"
+  ],
+  "@telus": [
+    "https://www.telus.com/"
+  ],
+  "@orange": [
+    "https://www.orange.com/"
+  ],
+  "@homeassistant": [
+    "https://www.home-assistant.io/"
+  ],
+  "@tuya": [
+    "https://www.tuya.com/"
+  ],
+  "@aqara": [
+    "https://www.aqara.com/"
+  ],
+  "@ring": [
+    "https://ring.com/"
+  ],
+  "@arlo": [
+    "https://www.arlo.com/"
+  ],
+  "@ecobee": [
+    "https://www.ecobee.com/"
+  ],
+  "@wyze": [
+    "https://www.wyze.com/"
+  ],
+  "@switchbot": [
+    "https://www.switch-bot.com/"
+  ],
+  "@eufy": [
+    "https://www.eufy.com/"
+  ],
+  "@dreame": [
+    "https://www.dreametech.com/"
+  ],
+  "@ecovacs": [
+    "https://www.ecovacs.com/"
+  ],
+  "@reolink": [
+    "https://reolink.com/"
+  ],
+  "@dynamed": [
+    "https://www.dynamed.com/"
+  ],
+  "@auntminnie": [
+    "https://www.auntminnie.com/"
+  ],
+  "@radiologyinfo": [
+    "https://www.radiologyinfo.org/"
+  ],
+  "@orthanc": [
+    "https://www.orthanc-server.com/"
+  ],
+  "@ohif": [
+    "https://ohif.org/"
+  ],
+  "@mimsoftware": [
+    "https://www.mimsoftware.com/"
+  ],
+  "@3dslicer": [
+    "https://www.slicer.org/"
+  ],
+  "@mayoclinic": [
+    "https://www.mayoclinic.org/"
+  ],
+  "@clevelandclinic": [
+    "https://my.clevelandclinic.org/"
+  ],
+  "@msdmanuals": [
+    "https://www.msdmanuals.com/"
+  ],
+  "@mdcalc": [
+    "https://www.mdcalc.com/"
+  ],
+  "@drugbank": [
+    "https://go.drugbank.com/"
+  ],
+  "@healthline": [
+    "https://www.healthline.com/"
+  ],
+  "@lmarena": [
+    "https://lmarena.ai/"
+  ],
+  "@consensus": [
+    "https://consensus.app/"
+  ],
+  "@scite": [
+    "https://scite.ai/"
+  ],
+  "@elicit": [
+    "https://elicit.com/"
+  ],
+  "@researchgate": [
+    "https://www.researchgate.net/"
+  ],
+  "@openalex": [
+    "https://openalex.org/"
+  ],
+  "@dryad": [
+    "https://datadryad.org/"
+  ],
+  "@metabase": [
+    "https://www.metabase.com/"
+  ],
+  "@supabase": [
+    "https://supabase.com/"
+  ],
+  "@railway": [
+    "https://railway.com/"
+  ],
+  "@render": [
+    "https://render.com/"
+  ],
+  "@neon": [
+    "https://neon.tech/"
+  ],
+  "@turso": [
+    "https://turso.tech/"
+  ],
+  "@linear": [
+    "https://linear.app/"
+  ],
+  "@clickup": [
+    "https://clickup.com/"
+  ],
+  "@airtable": [
+    "https://www.airtable.com/"
+  ],
+  "@monday": [
+    "https://monday.com/"
+  ],
+  "@asana": [
+    "https://asana.com/"
+  ],
+  "@miro": [
+    "https://miro.com/"
+  ],
+  "@obsidian": [
+    "https://obsidian.md/"
+  ],
+  "@craft": [
+    "https://www.craft.do/"
+  ],
+  "@todoist": [
+    "https://todoist.com/"
+  ],
+  "@ticktick": [
+    "https://ticktick.com/"
+  ],
+  "@readwise": [
+    "https://readwise.io/"
+  ],
+  "@wallabag": [
+    "https://wallabag.org/"
+  ],
+  "@protonvpn": [
+    "https://protonvpn.com/"
+  ],
+  "@mullvad": [
+    "https://mullvad.net/"
+  ],
+  "@expressvpn": [
+    "https://www.expressvpn.com/"
+  ],
+  "@surfshark": [
+    "https://surfshark.com/"
+  ],
+  "@windscribe": [
+    "https://windscribe.com/"
+  ],
+  "@zerotier": [
+    "https://www.zerotier.com/"
+  ],
+  "@netbird": [
+    "https://netbird.io/"
   ]
 }

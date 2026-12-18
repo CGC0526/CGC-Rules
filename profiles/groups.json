@@ -224,7 +224,9 @@
     "deepl",
     "aixcoder",
     "dola",
-    "youmind"
+    "youmind",
+    "lmarena",
+    "consensus"
   ],
   "devtools": [
     "github",
@@ -299,7 +301,9 @@
     "localizejs",
     "polymer",
     "rubychina",
-    "tidelift"
+    "tidelift",
+    "metabase",
+    "turso"
   ],
   "cloud-host": [
     "aws",
@@ -330,7 +334,11 @@
     "dmit",
     "spaceship",
     "timeweb",
-    "xtom"
+    "xtom",
+    "supabase",
+    "railway",
+    "render",
+    "neon"
   ],
   "cdn-platform": [
     "cloudflare",
@@ -451,7 +459,17 @@
     "intuit",
     "myoffice-ru",
     "slideshare",
-    "strikingly"
+    "strikingly",
+    "linear",
+    "clickup",
+    "airtable",
+    "monday",
+    "asana",
+    "miro",
+    "obsidian",
+    "craft",
+    "todoist",
+    "ticktick"
   ],
   "creative": [
     "adobe",
@@ -522,7 +540,35 @@
     "redotpay",
     "straitsx",
     "suishouji",
-    "taikang"
+    "taikang",
+    "abc-bank",
+    "spdb",
+    "cib",
+    "cmbc",
+    "bankofbeijing",
+    "chase",
+    "bankofamerica",
+    "wellsfargo",
+    "citi",
+    "capitalone",
+    "amex",
+    "discover",
+    "usbank",
+    "pnc",
+    "fidelity",
+    "vanguard",
+    "robinhood",
+    "wealthfront",
+    "webull",
+    "coinbase",
+    "revolut",
+    "klarna",
+    "affirm",
+    "venmo",
+    "cashapp",
+    "zelle",
+    "westernunion",
+    "moneygram"
   ],
   "education": [
     "pubmed",
@@ -816,7 +862,9 @@
     "momo",
     "ozon",
     "pchome",
-    "wish"
+    "wish",
+    "doordash",
+    "instacart"
   ],
   "travel": [
     "didi",
@@ -848,7 +896,30 @@
     "esri",
     "weathercn",
     "2gis",
-    "aviasales"
+    "aviasales",
+    "railway12306",
+    "lyft",
+    "amtrak",
+    "united",
+    "aa",
+    "jetblue",
+    "southwest",
+    "alaskaair",
+    "hilton",
+    "marriott",
+    "hyatt",
+    "ihg",
+    "expedia",
+    "hotelscom",
+    "tripadvisor",
+    "skyscanner",
+    "qantas",
+    "emirates",
+    "cathay",
+    "singaporeair",
+    "springairlines",
+    "shenzhenair",
+    "xiamenair"
   ],
   "logistics": [
     "cainiao",
@@ -864,7 +935,10 @@
     "fcbox",
     "800best",
     "hongkongpost",
-    "cdek"
+    "cdek",
+    "usps",
+    "ups",
+    "dhl"
   ],
   "gaming-games": [
     "steam",
@@ -1035,7 +1109,9 @@
     "buymeacoffee",
     "fanfiction",
     "harpercollins",
-    "marvel"
+    "marvel",
+    "readwise",
+    "wallabag"
   ],
   "hardware": [
     "apple",
@@ -1090,7 +1166,19 @@
     "gree",
     "espressif",
     "narwal",
-    "blurams"
+    "blurams",
+    "homeassistant",
+    "tuya",
+    "aqara",
+    "ring",
+    "arlo",
+    "ecobee",
+    "wyze",
+    "switchbot",
+    "eufy",
+    "dreame",
+    "ecovacs",
+    "reolink"
   ],
   "network": [
     "speedtest",
@@ -1112,7 +1200,14 @@
     "rebrandly",
     "reurl",
     "torproject",
-    "zdns"
+    "zdns",
+    "protonvpn",
+    "mullvad",
+    "expressvpn",
+    "surfshark",
+    "windscribe",
+    "zerotier",
+    "netbird"
   ],
   "telecom": [
     "chinamobile",
@@ -1133,7 +1228,24 @@
     "telekom",
     "starlink",
     "ctexcel",
-    "rostelecom"
+    "rostelecom",
+    "tmobile",
+    "xfinity",
+    "spectrum",
+    "mintmobile",
+    "visible",
+    "usmobile",
+    "boostmobile",
+    "telstra",
+    "singtel",
+    "m1",
+    "o2",
+    "ee",
+    "three",
+    "rogers",
+    "bell",
+    "telus",
+    "orange"
   ],
   "security-tools": [
     "digicert",
@@ -1229,7 +1341,20 @@
     "clinicaltrials",
     "cochrane",
     "uptodate",
-    "dxy"
+    "dxy",
+    "dynamed",
+    "auntminnie",
+    "radiologyinfo",
+    "orthanc",
+    "ohif",
+    "mimsoftware",
+    "3dslicer",
+    "mayoclinic",
+    "clevelandclinic",
+    "msdmanuals",
+    "mdcalc",
+    "drugbank",
+    "healthline"
   ],
   "research": [
     "nature",
@@ -1251,7 +1376,12 @@
     "thomsonreuters",
     "citizenlab",
     "csis",
-    "neuralink"
+    "neuralink",
+    "scite",
+    "elicit",
+    "researchgate",
+    "openalex",
+    "dryad"
   ],
   "ad-extended": [
     "ads",

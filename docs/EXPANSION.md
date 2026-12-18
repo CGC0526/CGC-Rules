@@ -272,3 +272,140 @@
 | youmind | YouMind | ai-tools | youmind | youmind.ai youmind.com youmind.site |
 | zdns | ZDNS | network | zdns | zdns.cn zdns.net.cn zdns.org.cn zdnscloud.com zdnscloud.cn |
 | zhubajie | 猪八戒网 | work-cn | zhubajie | zhubajie.com zbj.com zbjdev.com zbjimg.com |
+
+## 第三批：主流服务（130）
+
+逐项打开服务的第一方公开网站，核对品牌、服务主体与主页用途；只收录已明确的品牌根域，不将 CAPTCHA、无可识别内容、域名失效或无法访问当作证据。品牌明确但需要 JavaScript 的页面以其明确的页面标题为身份佐证，不视为实际 App 交通验证。网站和专属子域匹配，跨域 SDK、第三方 CDN、共享托管租户、登录和媒体外部主机未证实则不纳入。企业网站与各个市场实际 App 的完整链路仍需逐项补强。
+
+| ID | 别名 | 聚合包 | 选择域 | 第一方证据 | 核对页面 |
+|---|---|---|---|---|---|
+| railway12306 | 铁路12306 | travel | 12306.cn | https://www.12306.cn/ | 中国铁路12306网站 |
+| lyft | Lyft | travel | lyft.com | https://www.lyft.com/ | Ride or drive with Lyft |
+| doordash | DoorDash | shopping | doordash.com | https://www.doordash.com/ | DoorDash: Food, Grocery and Retail - Fast Same Day Delivery |
+| instacart | Instacart | shopping | instacart.com | https://www.instacart.com/ | Instacart  /  Grocery Delivery or Pickup from Local Stores Near You |
+| usps | USPS | logistics | usps.com | https://www.usps.com/ | Welcome  /  USPS |
+| ups | UPS | logistics | ups.com | https://www.ups.com/ | UPS Global Shipping and Logistics Solutions  /  Ship and Track Online  /  UPS - United States |
+| dhl | DHL | logistics | dhl.com | https://www.dhl.com/ | DHL Home – Globale Logistik und internationaler Versand Schweiz |
+| amtrak | Amtrak | travel | amtrak.com | https://www.amtrak.com/ | Train Tickets, Schedules & Routes  /  Amtrak |
+| united | UnitedAirlines | travel | united.com | https://www.united.com/ | www.united.com |
+| aa | AmericanAirlines | travel | aa.com | https://www.aa.com/ | American Airlines - Airline tickets and low fares at aa.com |
+| jetblue | JetBlue | travel | jetblue.com | https://www.jetblue.com/ | Flights & travel deals  /  Book here for low fares  /  JetBlue |
+| southwest | Southwest | travel | southwest.com | https://www.southwest.com/ | Southwest Airlines  /  Airline Tickets and Low Fares |
+| alaskaair | AlaskaAirlines | travel | alaskaair.com | https://www.alaskaair.com/ | Alaska Airlines - Flight Deals and Cheap Airline Tickets - Book Today |
+| hilton | Hilton | travel | hilton.com | https://www.hilton.com/ | Hotels by Hilton - Book the Best Rates Across All Brands |
+| marriott | Marriott | travel | marriott.com | https://www.marriott.com/ | Marriott Bonvoy Hotels  /  Book Directly & Get Exclusive Rates |
+| hyatt | Hyatt | travel | hyatt.com | https://www.hyatt.com/ | www.hyatt.com |
+| ihg | IHG | travel | ihg.com | https://www.ihg.com/ | IHG Hotels & Resorts®  /  Book Direct for Exclusive Hotel Deals |
+| expedia | Expedia | travel | expedia.com | https://www.expedia.com/ | Expedia Travel: Vacation Homes, Hotels, Car Rentals, Flights & More |
+| hotelscom | Hotels.com | travel | hotels.com | https://www.hotels.com/ | Hotels.com - Deals & Discounts for Hotel Reservations from Luxury Hotels to Budget Accommodations |
+| tripadvisor | Tripadvisor | travel | tripadvisor.com | https://www.tripadvisor.com/ | Tripadvisor: Over a billion reviews & contributions for Hotels, Attractions, Restaurants, and more |
+| skyscanner | Skyscanner | travel | skyscanner.net | https://www.skyscanner.net/ | Compare Cheap Flights & Book Airline Tickets to Everywhere  /  Skyscanner |
+| qantas | Qantas | travel | qantas.com | https://www.qantas.com/ | Fly with the Spirit of Australia  /  Qantas AU |
+| emirates | Emirates | travel | emirates.com | https://www.emirates.com/ | Emirates  /  Fly Better |
+| cathay | CathayPacific | travel | cathaypacific.com | https://www.cathaypacific.com/ | Book flights & elevate your life  /  Cathay US |
+| singaporeair | SingaporeAirlines | travel | singaporeair.com | https://www.singaporeair.com/ | Singapore Airlines Official Website  /  Book International Flight Tickets  /  Singapore Airlines |
+| springairlines | 春秋航空 | travel | ch.com | https://www.ch.com/ | 飞机票查询_国内国际打折特价机票预订 /  / 春秋航空官网 |
+| shenzhenair | 深圳航空 | travel | shenzhenair.com | https://www.shenzhenair.com/ | 深圳航空官网-机票查询_航班查询_机票预订_特价打折机票 |
+| xiamenair | 厦门航空 | travel | xiamenair.com | https://www.xiamenair.com/ | Xiamen Airlines |
+| abc-bank | 中国农业银行 | payments | abchina.com | https://www.abchina.com/ | 中国农业银行 |
+| spdb | 浦发银行 | payments | spdb.com.cn | https://www.spdb.com.cn/ | 浦发银行｜数智金融 由此开始 |
+| cib | 兴业银行 | payments | cib.com.cn | https://www.cib.com.cn/ | 兴业银行官方网站 |
+| cmbc | 中国民生银行 | payments | cmbc.com.cn | https://www.cmbc.com.cn/ | 中国民生银行- |
+| bankofbeijing | 北京银行 | payments | bankofbeijing.com.cn | https://www.bankofbeijing.com.cn/ | 北京银行官网 |
+| chase | Chase | payments | chase.com | https://www.chase.com/ | Credit Card, Mortgage, Banking, Auto  /  Chase Online  /  Chase.com |
+| bankofamerica | BankOfAmerica | payments | bankofamerica.com | https://www.bankofamerica.com/ | Bank of America - Banking, Credit Cards, Loans and Merrill Investing |
+| wellsfargo | WellsFargo | payments | wellsfargo.com | https://www.wellsfargo.com/ | Wells Fargo Bank  /  Financial Services & Online Banking |
+| citi | Citi | payments | citi.com | https://www.citi.com/ | Online Banking, Mortgages, Personal Loans, Investing  /  Citi.com |
+| capitalone | CapitalOne | payments | capitalone.com | https://www.capitalone.com/ | Capital One  /  Credit Cards, Checking, Savings & Auto Loans |
+| amex | AmericanExpress | payments | americanexpress.com | https://www.americanexpress.com/ | American Express Credit Cards, Rewards & Banking |
+| discover | Discover | payments | discover.com | https://www.discover.com/ | Discover - Personal Banking, Credit Cards & Loans |
+| usbank | USBank | payments | usbank.com | https://www.usbank.com/ | Personal Banking, Credit Cards, Loans & Investing  /  U.S. Bank |
+| pnc | PNC | payments | pnc.com | https://www.pnc.com/ | PNC Personal Banking |
+| fidelity | Fidelity | payments | fidelity.com | https://www.fidelity.com/ | Fidelity International Usage Agreement |
+| vanguard | Vanguard | payments | vanguard.com | https://www.vanguard.com/ | Mutual funds, IRAs, ETFs, 401(k) plans, and more  /  Vanguard |
+| robinhood | Robinhood | payments | robinhood.com | https://www.robinhood.com/ | Robinhood: 24/5 Commission-Free Stock Trading & Investing |
+| wealthfront | Wealthfront | payments | wealthfront.com | https://www.wealthfront.com/ | Money works better here  /  Wealthfront |
+| webull | Webull | payments | webull.com | https://www.webull.com/ | Invest Confidently with Webull - Stocks, Options, ETFs |
+| coinbase | Coinbase | payments | coinbase.com | https://www.coinbase.com/ | Coinbase Australia - Buy & Sell Bitcoin, Ethereum, and more with trust |
+| revolut | Revolut | payments | revolut.com | https://www.revolut.com/ | Banking & Beyond  /  Revolut United Kingdom |
+| klarna | Klarna | payments | klarna.com | https://www.klarna.com/ | Klarna International  /  Safe & easy-to-use payment solutions |
+| affirm | Affirm | payments | affirm.com | https://www.affirm.com/ | Affirm  /  Pay over time with flexible payment plans and no fees |
+| venmo | Venmo | payments | venmo.com | https://venmo.com/ | Pay Friends  /  Payments App  /  Venmo |
+| cashapp | CashApp | payments | cash.app | https://cash.app/ | Send, Receive, Invest, & Manage Your Money with Cash App |
+| zelle | Zelle | payments | zellepay.com | https://www.zellepay.com/ | Zelle®  /  Send and receive money directly to and from your bank account |
+| westernunion | WesternUnion | payments | westernunion.com | https://www.westernunion.com/ | Western Union: Send & Receive Money in South Korea |
+| moneygram | MoneyGram | payments | moneygram.com | https://www.moneygram.com/ | Send International Money Transfers Online from Belgium  /  MoneyGram |
+| tmobile | T-Mobile | telecom | t-mobile.com | https://www.t-mobile.com/ | T-Mobile® Official Site  /  Best 5G Network & Unlimited Data Plans |
+| xfinity | Xfinity | telecom | xfinity.com | https://www.xfinity.com/ | Xfinity - Internet, WiFi, Mobile, TV and Streaming |
+| spectrum | Spectrum | telecom | spectrum.com | https://www.spectrum.com/ | Spectrum Internet, TV, Mobile & Home Phone  /  Official Site |
+| mintmobile | MintMobile | telecom | mintmobile.com | https://www.mintmobile.com/ | Mint Mobile  /  Wireless that's Easy, Online, $15 Bucks a Month |
+| visible | Visible | telecom | visible.com | https://www.visible.com/ | Visible Wireless - Unlimited 5G starting at $19/mo for one year |
+| usmobile | USMobile | telecom | usmobile.com | https://www.usmobile.com/ | US Mobile  /  The Super Carrier. Multi-Network Phone Plans |
+| boostmobile | BoostMobile | telecom | boostmobile.com | https://www.boostmobile.com/ | Phone Plans & Best New Phones  /  Boost Mobile |
+| telstra | Telstra | telecom | telstra.com.au | https://www.telstra.com.au/ | Telstra  /  Mobile Phones, Plans, NBN, Home Internet, Accessories & more |
+| singtel | Singtel | telecom | singtel.com | https://www.singtel.com/ | Singtel: Mobile, Fibre Broadband and TV services provider |
+| m1 | M1 | telecom | m1.com.sg | https://www.m1.com.sg/ | M1 Singapore  /  Mobiles, Phone Plans, Fibre Broadband 📱  /  M1 |
+| o2 | O2 | telecom | o2.co.uk | https://www.o2.co.uk/ | O2 - Essential For Living |
+| ee | EE | telecom | ee.co.uk | https://ee.co.uk/ | EE  /  The UK's Best Mobile Network, Broadband & Tech Deals |
+| three | Three | telecom | three.co.uk | https://www.three.co.uk/ | Three  /  Phones, Broadband & SIM Only deals |
+| rogers | Rogers | telecom | rogers.com | https://www.rogers.com/ | Mobile, Internet, TV, Home Monitoring, Home phone - Rogers |
+| bell | Bell | telecom | bell.ca | https://www.bell.ca/ | Bell  /  Wireless, Internet and TV Service Provider in Canada |
+| telus | Telus | telecom | telus.com | https://www.telus.com/ | TELUS Boxing Week Sale  /  Boxing Week Phone Plans & Internet Deals |
+| orange | Orange | telecom | orange.com | https://www.orange.com/ | Homepage  /  Corporate Website of Orange |
+| homeassistant | HomeAssistant | iot | home-assistant.io | https://www.home-assistant.io/ | Home Assistant |
+| tuya | 涂鸦智能 / Tuya | iot | tuya.com | https://www.tuya.com/ | Tuya Global AIoT Platform  /  Smart Device IoT Solutions |
+| aqara | Aqara | iot | aqara.com | https://www.aqara.com/ | Aqara - Smart Home Automation Devices for Better Living |
+| ring | Ring | iot | ring.com | https://ring.com/ | Home Security Systems - Cameras, Alarms, Doorbells  /  Ring |
+| arlo | Arlo | iot | arlo.com | https://www.arlo.com/ | Arlo — Smart Home Security: Cameras, Video Doorbells & Floodlights |
+| ecobee | ecobee | iot | ecobee.com | https://www.ecobee.com/ | Smart Thermostats & Smart Home Devices  /  ecobee |
+| wyze | Wyze | iot | wyze.com | https://www.wyze.com/ | Wyze  /  Smart Home Security Cameras & Devices |
+| switchbot | SwitchBot | iot | switch-bot.com | https://www.switch-bot.com/ | SwitchBot Official Website - Your Simple Switch to a Smart Home – SwitchBot International |
+| eufy | Eufy | iot | eufy.com | https://www.eufy.com/ | eufy - Built with Care  /  Home Security System & Robovacs - eufy US |
+| dreame | 追觅 / Dreame | iot | dreametech.com | https://www.dreametech.com/ | Dreame US Official Site  /  Robot Vacuums, Smart Home Cleaning & Tech |
+| ecovacs | 科沃斯 / Ecovacs | iot | ecovacs.com | https://www.ecovacs.com/ | Innovative Home Robotics Brand  /  Created for Ease - ECOVACS US |
+| reolink | Reolink | iot | reolink.com | https://reolink.com/ | Reolink Camera's en Beveiligingssystemen in Nederland |
+| dynamed | DynaMed | medicine | dynamed.com | https://www.dynamed.com/ | DynaMed |
+| auntminnie | AuntMinnie | medicine | auntminnie.com | https://www.auntminnie.com/ | AuntMinnie |
+| radiologyinfo | RadiologyInfo | medicine | radiologyinfo.org | https://www.radiologyinfo.org/ | The Radiology Information Resource for Patients  /  Radiologyinfo.org |
+| orthanc | Orthanc | medicine | orthanc-server.com | https://www.orthanc-server.com/ | Orthanc - DICOM Server |
+| ohif | OHIF | medicine | ohif.org | https://ohif.org/ | Open Health Imaging Foundation |
+| mimsoftware | MIMSoftware | medicine | mimsoftware.com | https://www.mimsoftware.com/ | MIM Software Support - MIM Software Inc. |
+| 3dslicer | 3DSlicer | medicine | slicer.org | https://www.slicer.org/ | 3D Slicer image computing platform  /  3D Slicer |
+| mayoclinic | MayoClinic | medicine | mayoclinic.org | https://www.mayoclinic.org/ | The world's best hospital - Mayo Clinic |
+| clevelandclinic | ClevelandClinic | medicine | my.clevelandclinic.org | https://my.clevelandclinic.org/ | Cleveland Clinic: Every Life Deserves World Class Care |
+| msdmanuals | 默沙东诊疗手册 / MSDManuals | medicine | msdmanuals.com | https://www.msdmanuals.com/ | The Trusted Provider of Medical Information since 1899 |
+| mdcalc | MDCalc | medicine | mdcalc.com | https://www.mdcalc.com/ | MDCalc - Medical calculators, equations, scores, and guidelines |
+| drugbank | DrugBank | medicine | go.drugbank.com | https://go.drugbank.com/ | DrugBank  /  Drug, Target & Trial Intelligence for Biopharma |
+| healthline | Healthline | medicine | healthline.com | https://www.healthline.com/ | Healthline: Medical information and health advice you can trust. |
+| lmarena | LMArena | ai-tools | lmarena.ai | https://lmarena.ai/ | Arena AI: The Official AI Ranking & LLM Leaderboard |
+| consensus | Consensus | ai-tools | consensus.app | https://consensus.app/ | Consensus: AI for Research |
+| scite | Scite | research | scite.ai | https://scite.ai/ | AI for Research  /  Scite |
+| elicit | Elicit | research | elicit.com | https://elicit.com/ | Elicit — AI for research & strategy |
+| researchgate | ResearchGate | research | researchgate.net | https://www.researchgate.net/ | ResearchGate  /  Find and share research |
+| openalex | OpenAlex | research | openalex.org | https://openalex.org/ | OpenAlex: The open catalog to the global research system |
+| dryad | Dryad | research | datadryad.org | https://datadryad.org/ | Dryad  /  Publish and preserve your data |
+| metabase | Metabase | devtools | metabase.com | https://www.metabase.com/ | Open source AI analytics you can verify  /  Metabase |
+| supabase | Supabase | cloud-host | supabase.com | https://supabase.com/ | Supabase  /  The Postgres Development Platform |
+| railway | Railway | cloud-host | railway.com | https://railway.com/ | Railway  /  The all-in-one intelligent cloud provider |
+| render | Render | cloud-host | render.com | https://render.com/ | Render  /  The cloud for builders |
+| neon | Neon | cloud-host | neon.tech | https://neon.tech/ | Neon — Postgres backends for apps and agents |
+| turso | Turso | devtools | turso.tech | https://turso.tech/ | Turso - Millions of Databases. One Architecture. |
+| linear | Linear | office-tools | linear.app | https://linear.app/ | linear.app |
+| clickup | ClickUp | office-tools | clickup.com | https://clickup.com/ | ClickUp™  /  Maximize productivity • Software, AI, and humans converge |
+| airtable | Airtable | office-tools | airtable.com | https://www.airtable.com/ | Airtable: Build Enterprise-ready AI Workflows, Apps & Agents  /  Airtable |
+| monday | Monday | office-tools | monday.com | https://monday.com/ | The AI Workspace for People & Agents  /  monday.com |
+| asana | Asana | office-tools | asana.com | https://asana.com/ | Asana: AI Project Management Software & Agentic Workflows |
+| miro | Miro | office-tools | miro.com | https://miro.com/ | AI Innovation Workspace  /  Miro |
+| obsidian | Obsidian | office-tools | obsidian.md | https://obsidian.md/ | Obsidian - Sharpen your thinking |
+| craft | Craft | office-tools | craft.do | https://www.craft.do/ | Craft — Productivity App for Notes, Tasks, and Docs |
+| todoist | Todoist | office-tools | todoist.com | https://todoist.com/ | Todoist  /  A To-Do List to Organize Your Work & Life |
+| ticktick | TickTick | office-tools | ticktick.com | https://ticktick.com/ | TickTick: A To-Do List and Calendar to keep you organized |
+| readwise | Readwise | reading | readwise.io | https://readwise.io/ | Readwise: Get the most out of what you read |
+| wallabag | Wallabag | reading | wallabag.org | https://wallabag.org/ | Save the web, freely  /  wallabag: a self hostable application for saving web pages |
+| protonvpn | ProtonVPN | network | protonvpn.com | https://protonvpn.com/ | The best VPN for speed and security |
+| mullvad | Mullvad | network | mullvad.net | https://mullvad.net/ | Mullvad VPN - Privacy is for the people |
+| expressvpn | ExpressVPN | network | expressvpn.com | https://www.expressvpn.com/ | ExpressVPN: Best VPN Service for Speed & Privacy in 2026 |
+| surfshark | Surfshark | network | surfshark.com | https://surfshark.com/ | Surfshark: identity & scam protection, antivirus, VPN |
+| windscribe | Windscribe | network | windscribe.com | https://windscribe.com/ | VPN service that's fast, reliable, & effective  /  Windscribe |
+| zerotier | ZeroTier | network | zerotier.com | https://www.zerotier.com/ | ZeroTier  /  Software-Defined and Post-Quantum Networking |
+| netbird | NetBird | network | netbird.io | https://netbird.io/ | NetBird - Open Source Zero Trust Networking |
