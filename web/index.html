@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CGC Rules · 规则检索</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#142635;font:15px/1.6 system-ui,sans-serif;--a:#006a61;--soft:#e1f2ed;--panel:white;--line:#dce4e8;--dim:#516375}main{max-width:1120px;margin:auto;padding:24px 5% 80px}nav,header,section,article>div,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,header,article>div{justify-content:space-between}nav{padding-bottom:18px;border-bottom:1px solid var(--line)}b{letter-spacing:.06em}a{color:var(--a);text-decoration:none}a:hover{text-decoration:underline}h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.045em;margin:30px 0 2px}p,small,footer{color:var(--dim);margin:0}small{font-size:13px}section{margin:20px 0 14px;gap:8px}input,select,button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);padding:10px 13px;border-radius:10px;min-width:0}input{flex:1;min-width:180px}button,select{cursor:pointer}button:hover,button:focus,input:focus{border-color:var(--a)}button{padding:7px 11px;font-size:14px;color:var(--a)}button:first-child{background:var(--a);color:var(--panel);border-color:transparent}aside{padding:12px 16px;background:var(--soft);color:var(--a);border-radius:12px;margin-top:22px;font-size:14px}aside a{font-weight:650;margin-right:12px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(278px,100%),1fr));gap:12px;margin:12px 0 30px}article{padding:17px 18px;background:var(--panel);border-radius:16px;border:1px solid var(--line);overflow-wrap:anywhere}article p{font-size:13px;margin:8px 0 14px}strong{font-size:19px}em{font:600 13px monospace;color:var(--a);background:var(--soft);padding:3px 8px;border-radius:7px}details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:var(--dim)}details a{display:block;font:12px/1.55 monospace;margin:8px 0}#note{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);color:white;background:#123538;padding:12px;border-radius:12px}#note:empty{display:none}@media(max-width:620px){input{flex-basis:100%}select{flex:1;font-size:14px;padding:10px 5px}main{padding-top:16px}input{font-size:16px}}@media(prefers-color-scheme:dark){body{background:#10181e;color:#ebf2f5;--a:#76dec6;--panel:#19252e;--dim:#adbdc7;--soft:#1d3838;--line:#2e3c46}}
+</style>
+<main><nav><b>CGC / RULES</b><a href="https://github.com/CGC0526/CGC-Rules">GitHub ↗</a></nav>
+<header><div><h1>规则检索</h1><p id="status">正在校验发布清单…</p></div><small>主要为个人自用</small></header>
+<aside><a href="https://github.com/CGC0526/CGC-Rules/blob/main/docs/USAGE.md">精简与完整组合 ↗</a>先放细分服务，再放通用规则。专项拦截请按需启用。</aside>
+<section><input id="q" type="search" placeholder="搜索名称、别名或分类…" aria-label="搜索规则"><select id="client" aria-label="客户端"><option>Surge</option><option>Loon</option><option>Stash</option><option>Shadowrocket</option><option>mihomo</option></select><select id="category" aria-label="类别"></select><select id="fmt" aria-label="格式"></select></section>
+<small id="total"></small><div id="grid"></div><footer>CGC0526 · <a id="manifest">发布清单</a><a id="evidence">来源记录</a><a href="https://github.com/CGC0526/CGC-Rules/issues">反馈问题 ↗</a></footer></main><div id="note" role="status"></div>
+<script>
+const $=s=>document.getElementById(s),root='https://raw.githubusercontent.com/CGC0526/CGC-Rules/',initial='e2d7c0ff05f378b4ba15060b03072479fab1cfb6',sha='d62abdb9063274cfbf66915b8d6da0a11cd483b60ea4ecfae11ffa4951f0488f';
+let m,ref,timeout;
+async function fetchText(url){let r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();return r.text()}
+async function hash(txt){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt))),x=>x.toString(16).padStart(2,'0')).join('')}
+const featured=['apple','google','microsoft','ai','onedrive','youtube','netflix','disney','telegram','tiktok','wechat','emby','academic','translate','payment','email','game','lan','basic'];
+function opts(id,list){$(id).replaceChildren(...list.map(x=>new Option(x,x)))}
+function formats(){opts('fmt',['推荐',...new Set(Object.values(m.files).filter(d=>d.client===$('client').value).map(d=>d.format))]);draw()}
+function el(tag,txt){let e=document.createElement(tag);e.textContent=txt;return e}
+async function copy(url){try{await navigator.clipboard.writeText(url);$('note').textContent='已复制链接';clearTimeout(timeout);timeout=setTimeout(()=>$('note').textContent='',1600)}catch{prompt('复制规则地址',url)}}
+function draw(){
+ const q=$('q').value.toLowerCase().trim(),c=$('client').value,g=$('category').value,f=$('fmt').value;
+ const list=Object.entries(m.files).filter(([p,d])=>d.client===c&&d.format===(f==='推荐'?(['Stash','mihomo'].includes(c)?'classical':'combined'):f));
+ const grid=$('grid');grid.replaceChildren();
+ const rank=k=>featured.includes(k)?featured.indexOf(k):100;
+ for(const [p,d] of list.sort((a,b)=>rank(a[1].id)-rank(b[1].id))){
+ let k=d.id,v=m.services[k],groups=Object.keys(m.services).filter(a=>m.services[a].members?.includes(k));
+ if(g==='聚合组'&&!v.members||g==='单项'&&v.members||g==='专项'&&!['ads','ads-cn','ads-media','ads-extra','tracking','httpdns','basic','enhanced'].includes(k)||!['全部类别','聚合组','单项','专项'].includes(g)&&!groups.includes(g)&&k!==g)continue;
+ if(![k,...v.aliases,...groups,...(v.members||[]),...groups.flatMap(a=>m.services[a].aliases)].join(' ').toLowerCase().includes(q))continue;
+ let card=el('article',''),head=el('div',''),buttons=el('div',''),details=el('details','');
+ head.append(el('strong',k),el('em',d.count+' 条'));card.append(head,el('small',v.aliases.join(' · ')));
+ let source=v.members?'聚合 '+v.members.length+' 项':v.source.startsWith('@')?'人工审校':'v2fly / '+v.source;
+ card.append(el('p',d.format+'　·　'+source+(['telegram','social'].includes(k)&&d.format!=='domain'&&d.format!=='non-ip'?' + Telegram IP':'')));
+ details.append(el('summary','地址与校验值'));
+ for(let [name,branch] of [['复制 Stable','stable'],['复制 Fixed',ref]]){
+ let url=root+branch+'/'+p,b=el('button',name),a=el('a',url);b.onclick=()=>copy(url);a.href=url;buttons.append(b);details.append(a)}
+ details.append(el('small','SHA-256 '+d.sha256));card.append(buttons,details);grid.append(card)}
+ $('total').textContent=grid.children.length?grid.children.length+' 项 · '+c:'没有匹配项，请调整类别或格式'}
+async function start(){
+ let raw,warning='';
+ try{
+ let live=await fetchText(root+'stable/manifest.json');
+ ref=initial;
+ if(await hash(live)!==sha){
+ let meta=JSON.parse(await fetchText('https://api.github.com/repos/CGC0526/CGC-Rules/commits/stable'));
+ ref=meta.sha;if(!/^[a-f0-9]{40}$/.test(ref)||live!==await fetchText(root+ref+'/manifest.json'))throw Error()}
+ let a=JSON.parse(live);if(!a.version||!a.generated||!a.services||!a.files||!Object.keys(a.files).length||!Object.keys(a.files).every(p=>/^[a-zA-Z0-9._/-]+$/.test(p)&&!p.includes('..')&&/^[a-f0-9]{64}$/.test(a.files[p].sha256)&&(!a.files[p].id||a.services[a.files[p].id]?.aliases?.length)))throw Error();
+ raw=live;try{localStorage.setItem('approved',JSON.stringify({ref,raw,h:await hash(raw)}))}catch{}
+ }catch{warning='缓存版本，建议复制 Fixed · ';try{let a=JSON.parse(localStorage.getItem('approved'));if(!/^[a-f0-9]{40}$/.test(a.ref)||a.h!==await hash(a.raw))throw Error();ref=a.ref;raw=a.raw}catch{ref=initial;raw=await fetchText('./fallback.json');if(await hash(raw)!==sha)throw Error()}}
+ m=JSON.parse(raw);$('status').textContent=warning+'v'+m.version+' · '+Object.keys(m.services).length+' 项 · '+new Date(m.generated).toLocaleDateString('zh-CN');
+ $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';
+ opts('category',['全部类别','聚合组','单项','专项',...Object.keys(m.services).filter(k=>m.services[k].members)]);
+ $('q').oninput=draw;$('category').onchange=draw;$('client').onchange=formats;$('fmt').onchange=draw;formats()}
+start().catch(()=>$('status').textContent='清单校验失败，请从 GitHub 核对固定版本。')
+</script></html>

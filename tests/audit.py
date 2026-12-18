@@ -1,0 +1,22 @@
+import subprocess,re,json,hashlib,sys
+from pathlib import Path as P
+from collections import Counter
+def require(v,m):
+    if not v:raise ValueError(m)
+patterns=rb'(?i)(?:-----BEGIN (?:[A-Z]+ )?PRIVATE KEY|gh[pousr]_[a-z0-9]{32,}|github_pat_[a-z0-9_]{40,}|(?:ss|vmess|trojan|vless)://[^\s]{8,}|[?&](?:access_token|token|password|api_key)=[^\s]{5,}|https?://[^/\s]+:[^/\s]+@)'
+for name in subprocess.check_output(['git','ls-files','-z']).decode().split('\0'):
+    if not name:continue
+    require(not name.endswith(('.conf','.key','.pem','.env','.p12')),name)
+    require(not re.search(patterns,P(name).read_bytes()),name)
+m=json.loads(P('dist/manifest.json').read_text())
+for p in P('dist').rglob('*'):
+    if p.is_file():require(not re.search(patterns,p.read_bytes()),p)
+for k,obj in m['services'].items():
+    entries=[d for d in m['files'].values() if d.get('id')==k]
+    for client in ['Loon','Surge','Shadowrocket','Stash','mihomo']:
+        part={x['format']:x['count'] for x in entries if x['client']==client}
+        require(part.get('classical',part.get('combined'))==obj['count'],(client,k))
+        if client in ('Stash','mihomo','Surge'):
+            require(part.get('domain',0)+part.get('ipcidr',part.get('ip',0))==obj['count'],(client,k))
+        if client=='Surge':require(part['domain']==part['non-ip'],k)
+print('Inventory and sensitive-pattern tests passed')

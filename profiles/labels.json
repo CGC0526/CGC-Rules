@@ -1,0 +1,18 @@
+{
+  "payment": "支付",
+  "ai": "人工智能",
+  "academic": "学术",
+  "email": "邮箱",
+  "cloud": "云存储",
+  "media-cn": "国内媒体",
+  "media-global": "海外媒体",
+  "game": "游戏",
+  "social": "社交",
+  "mainland": "国内精选",
+  "global": "海外精选",
+  "apple-suite": "苹果组合",
+  "google-suite": "谷歌组合",
+  "microsoft-suite": "微软组合",
+  "basic": "基础拦截",
+  "enhanced": "增强拦截"
+}

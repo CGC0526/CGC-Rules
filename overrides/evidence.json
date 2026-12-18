@@ -1,0 +1,11 @@
+{
+"@translate":["https://translate.google.com/","https://translate.googleapis.com/"],
+"@apple":["https://support.apple.com/en-us/101555"],
+"@login":["https://accounts.google.com/","https://login.microsoftonline.com/","https://login.live.com/","https://account.apple.com/","https://appleid.apple.com/"],
+"@weixin":["https://weixin.qq.com/"],
+"@emby":["https://emby.media/support/articles/Premiere-Limits.html","https://mb3admin.com/"],
+"@copilot":["https://copilot.microsoft.com/","https://copilot.cloud.microsoft/"],
+"@journals":["https://pubs.rsna.org/","https://www.thelancet.com/","https://www.sciencedirect.com/","https://doi.org/","https://www.ajronline.org/","https://www.cnki.net/"],
+"@mail":["https://mail.google.com/","https://outlook.office.com/","https://outlook.live.com/","https://mail.qq.com/","https://mail.163.com/"],
+"@lan":["RFC1918","RFC4193","RFC6761","RFC6762","RFC8375","RFC3927","RFC4291","RFC1122"]
+}
