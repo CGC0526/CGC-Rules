@@ -1,0 +1,7 @@
+payload:
+  - "+.stripe.com"
+  - "+.stripecdn.com"
+  - "+.stripe.dev"
+  - "+.stripe.events"
+  - "+.stripe.global"
+  - "+.stripe.network"

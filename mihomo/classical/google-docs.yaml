@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN,docs.google.com"
+  - "DOMAIN,slides.google.com"
+  - "DOMAIN,sheets.google.com"
+  - "DOMAIN,forms.google.com"
+  - "DOMAIN,docs.googleapis.com"
+  - "DOMAIN,sheets.googleapis.com"
+  - "DOMAIN,slides.googleapis.com"

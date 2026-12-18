@@ -7,4 +7,7 @@ payload:
   - "+.paypal.com"
   - "+.paypal.me"
   - "+.paypalobjects.com"
+  - "+.paypal.com.cn"
+  - "+.paypal.jp"
+  - "+.paypal.com.hk"
   - "+.wechatpay.cn"

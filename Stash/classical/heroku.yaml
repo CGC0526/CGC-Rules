@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN-SUFFIX,heroku.com"
+  - "DOMAIN-SUFFIX,herokuapp.com"
+  - "DOMAIN-SUFFIX,herokucdn.com"
+  - "DOMAIN-SUFFIX,heroku-app.com"
+  - "DOMAIN-SUFFIX,heroku.co"
+  - "DOMAIN-SUFFIX,heroku.me"

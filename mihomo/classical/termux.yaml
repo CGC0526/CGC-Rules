@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,termux.com"
+  - "DOMAIN-SUFFIX,termux.org"
+  - "DOMAIN-SUFFIX,termux.dev"

@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,intel.com"
+  - "DOMAIN-SUFFIX,intelstore.com"
+  - "DOMAIN-SUFFIX,intel.cn"
+  - "DOMAIN-SUFFIX,intel.com.cn"
+  - "DOMAIN-SUFFIX,intel.io"
+  - "DOMAIN-SUFFIX,intel.co"
+  - "DOMAIN-SUFFIX,intel.com.co"
+  - "DOMAIN-SUFFIX,intel.ai"
+  - "DOMAIN-SUFFIX,intel.dev"

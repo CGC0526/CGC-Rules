@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,code.visualstudio.com"
+  - "DOMAIN,update.code.visualstudio.com"
+  - "DOMAIN,marketplace.visualstudio.com"

@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN-SUFFIX,cisco.com"
+  - "DOMAIN-SUFFIX,ciscolive.com"
+  - "DOMAIN-SUFFIX,ciscovideo.com"
+  - "DOMAIN,cisco.evergage.com"
+  - "DOMAIN-SUFFIX,cisco.cn"
+  - "DOMAIN-SUFFIX,cisco.com.cn"
+  - "DOMAIN-SUFFIX,cisco.mobi"

@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,imap.163.com"
+  - "DOMAIN,smtp.163.com"
+  - "DOMAIN,pop.163.com"
+  - "DOMAIN,mail.126.com"
+  - "DOMAIN,imap.126.com"
+  - "DOMAIN,smtp.126.com"

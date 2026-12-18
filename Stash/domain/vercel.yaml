@@ -1,0 +1,10 @@
+payload:
+  - "+.vercel.com"
+  - "+.vercel.app"
+  - "+.vercel.dev"
+  - "+.vercel.sh"
+  - "+.vercel.pub"
+  - "+.vercel.blog"
+  - "+.vercel.live"
+  - "+.vercel.store"
+  - "+.vercel.events"

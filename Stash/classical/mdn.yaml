@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN-SUFFIX,mdn.allizom.net"
+  - "DOMAIN-SUFFIX,mdn.mozilla.net"
+  - "DOMAIN,mdn.mozillademos.org"
+  - "DOMAIN-SUFFIX,mdn.dev"
+  - "DOMAIN-SUFFIX,mdn.mozit.cloud"

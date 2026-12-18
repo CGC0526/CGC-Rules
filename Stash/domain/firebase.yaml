@@ -1,0 +1,7 @@
+payload:
+  - "+.firebase.com"
+  - "+.firebaseapp.com"
+  - "+.firebase.google.com"
+  - "firebase.googleapis.com"
+  - "+.firebase.io"
+  - "+.firebase.dev"

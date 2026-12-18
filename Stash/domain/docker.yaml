@@ -1,0 +1,4 @@
+payload:
+  - "+.docker.com"
+  - "+.dockerstatic.com"
+  - "+.docker.io"

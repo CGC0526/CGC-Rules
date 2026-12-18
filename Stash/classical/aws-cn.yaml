@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,awsapps.cn"
+  - "DOMAIN-SUFFIX,route53.cn"
+  - "DOMAIN-SUFFIX,amazonaws.com.cn"

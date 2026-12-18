@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN-SUFFIX,shopify.com"
+  - "DOMAIN-SUFFIX,shopifycdn.com"
+  - "DOMAIN-SUFFIX,shopifycloud.com"
+  - "DOMAIN-SUFFIX,shopify.dev"

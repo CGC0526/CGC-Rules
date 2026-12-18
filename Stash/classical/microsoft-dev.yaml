@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN-SUFFIX,dot.net"
+  - "DOMAIN-SUFFIX,msdn.com"
+  - "DOMAIN-SUFFIX,visualstudio.com"
+  - "DOMAIN-SUFFIX,nuget.org"

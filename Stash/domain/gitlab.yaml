@@ -1,0 +1,5 @@
+payload:
+  - "+.gitlab.com"
+  - "+.gitlab.net"
+  - "+.gitlab-static.net"
+  - "+.gitlab.io"

@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN-SUFFIX,espn.com"
+  - "DOMAIN-SUFFIX,espncdn.com"
+  - "DOMAIN,espn.api.edge.bamgrid.com"
+  - "DOMAIN-SUFFIX,espn.net"
+  - "DOMAIN,espn.hb.omtrdc.net"
+  - "DOMAIN-SUFFIX,espn.co.uk"

@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,discourse-cdn.com"
+  - "DOMAIN-SUFFIX,discourse.org"
+  - "DOMAIN-SUFFIX,discourse.group"

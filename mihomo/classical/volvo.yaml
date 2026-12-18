@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,volvo.com"
+  - "DOMAIN-SUFFIX,volvogroup.com"
+  - "DOMAIN-SUFFIX,volvo.cn"
+  - "DOMAIN-SUFFIX,volvo.com.cn"
+  - "DOMAIN-SUFFIX,volvogroup.cn"
+  - "DOMAIN-SUFFIX,volvogroup.com.cn"
+  - "DOMAIN-SUFFIX,volvogroup.de"
+  - "DOMAIN-SUFFIX,volvogroup.fr"
+  - "DOMAIN-SUFFIX,volvogroup.jp"

@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN-SUFFIX,firebase.com"
+  - "DOMAIN-SUFFIX,firebaseapp.com"
+  - "DOMAIN-SUFFIX,firebase.google.com"
+  - "DOMAIN,firebase.googleapis.com"
+  - "DOMAIN-SUFFIX,firebase.io"
+  - "DOMAIN-SUFFIX,firebase.dev"

@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,fastly.com"
+  - "DOMAIN-SUFFIX,fastly.net"
+  - "DOMAIN-SUFFIX,fastly.io"

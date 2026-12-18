@@ -1,0 +1,4 @@
+payload:
+  - "apple-pay-gateway.apple.com"
+  - "apple-pay-gateway-cert.apple.com"
+  - "smp-paymentservices.apple.com"

@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,rustup.rs"
+  - "DOMAIN-SUFFIX,rust-lang.org"
+  - "DOMAIN-SUFFIX,docs.rs"

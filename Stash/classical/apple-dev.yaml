@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN-SUFFIX,developer.apple.com"
+  - "DOMAIN-SUFFIX,devimages-cdn.apple.com"
+  - "DOMAIN-SUFFIX,devstreaming-cdn.apple.com"
+  - "DOMAIN-SUFFIX,developerservices2.apple.com"
+  - "DOMAIN-SUFFIX,webkit.org"
+  - "DOMAIN-SUFFIX,apple-cloudkit.com"

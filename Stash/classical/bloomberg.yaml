@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,bloomberg.com"
+  - "DOMAIN-SUFFIX,bloomberglive.com"
+  - "DOMAIN-SUFFIX,bloombergmedia.com"
+  - "DOMAIN-SUFFIX,bloomberg.cn"
+  - "DOMAIN-SUFFIX,bloomberg.co.jp"
+  - "DOMAIN-SUFFIX,bloomberg.tv"
+  - "DOMAIN-SUFFIX,bloomberg.fm"
+  - "DOMAIN-SUFFIX,bloombergtv.mn"
+  - "DOMAIN-SUFFIX,bloomberg.co.kr"

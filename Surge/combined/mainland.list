@@ -1,6 +1,9 @@
 DOMAIN-SUFFIX,baidu.com
 DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,baidupcs.com
+DOMAIN-SUFFIX,baidu.cn
+DOMAIN-SUFFIX,baidu.com.cn
+DOMAIN-SUFFIX,baidustatic.com
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,taobao.net
 DOMAIN-SUFFIX,tmall.com
@@ -8,6 +11,9 @@ DOMAIN-SUFFIX,taobaocdn.com
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jd.hk
+DOMAIN-SUFFIX,jd.cn
+DOMAIN-SUFFIX,jd.com.cn
+DOMAIN-SUFFIX,jdpay.com
 DOMAIN-SUFFIX,zhihu.com
 DOMAIN-SUFFIX,zhimg.com
 DOMAIN-SUFFIX,xiaomi.com

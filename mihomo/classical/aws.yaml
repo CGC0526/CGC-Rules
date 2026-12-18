@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN-SUFFIX,aws.com"
+  - "DOMAIN-SUFFIX,aws.dev"
+  - "DOMAIN-SUFFIX,amazonaws.com"
+  - "DOMAIN-SUFFIX,amazonaws.net"
+  - "DOMAIN-SUFFIX,amazoncognito.com"
+  - "DOMAIN-SUFFIX,amazonses.com"

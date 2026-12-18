@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,jetbrains.com"
+  - "DOMAIN-SUFFIX,jetbrains.com.cn"
+  - "DOMAIN-SUFFIX,jetbrains.net"
+  - "DOMAIN-SUFFIX,jetbrains.org"
+  - "DOMAIN-SUFFIX,jetbrains.dev"
+  - "DOMAIN-SUFFIX,jetbrains.ru"
+  - "DOMAIN-SUFFIX,jetbrains.team"
+  - "DOMAIN-SUFFIX,jetbrains.cloud"
+  - "DOMAIN-SUFFIX,jetbrains.space"

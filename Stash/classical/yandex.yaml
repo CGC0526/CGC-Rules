@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,yandex.com"
+  - "DOMAIN-SUFFIX,yandex.net"
+  - "DOMAIN-SUFFIX,yandexcloud.net"
+  - "DOMAIN-SUFFIX,yandex.org"
+  - "DOMAIN-SUFFIX,yandex.de"
+  - "DOMAIN-SUFFIX,yandex.fr"
+  - "DOMAIN-SUFFIX,yandex.ru"
+  - "DOMAIN-SUFFIX,yandex.com.ru"
+  - "DOMAIN-SUFFIX,yandex.net.ru"

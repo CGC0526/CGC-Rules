@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN-SUFFIX,kakao.com"
+  - "DOMAIN-SUFFIX,kakaopay.com"
+  - "DOMAIN-SUFFIX,kakaocorp.com"
+  - "DOMAIN-SUFFIX,kakaocloud.com"
+  - "DOMAIN-SUFFIX,kakaocdn.net"
+  - "DOMAIN-SUFFIX,kakao.vc"
+  - "DOMAIN-SUFFIX,kakao.co.kr"

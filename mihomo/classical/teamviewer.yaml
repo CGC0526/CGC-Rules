@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN-SUFFIX,teamviewer.com"
+  - "DOMAIN-SUFFIX,teamviewer.cn"
+  - "DOMAIN,teamviewer.com.cdn.cloudflare.net"
+  - "DOMAIN-SUFFIX,teamviewer.us"

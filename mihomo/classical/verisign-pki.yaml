@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,crl.verisign.com"
+  - "DOMAIN-SUFFIX,ocsp.verisign.com"
+  - "DOMAIN-SUFFIX,ssp-aia.verisign.com"

@@ -1,0 +1,7 @@
+payload:
+  - "+.heroku.com"
+  - "+.herokuapp.com"
+  - "+.herokucdn.com"
+  - "+.heroku-app.com"
+  - "+.heroku.co"
+  - "+.heroku.me"

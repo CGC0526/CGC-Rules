@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN-SUFFIX,att.com"
+  - "DOMAIN-SUFFIX,att.cn"
+  - "DOMAIN-SUFFIX,att.net"
+  - "DOMAIN-SUFFIX,att.jobs"

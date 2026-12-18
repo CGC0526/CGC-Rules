@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,docker.com"
+  - "DOMAIN-SUFFIX,dockerstatic.com"
+  - "DOMAIN-SUFFIX,docker.io"

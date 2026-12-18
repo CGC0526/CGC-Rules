@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,vimeo.com"
+  - "DOMAIN-SUFFIX,vimeocdn.com"
+  - "DOMAIN-SUFFIX,vimeo.fr"

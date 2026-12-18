@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,qweather.com"
+  - "DOMAIN-SUFFIX,qweatherapi.com"
+  - "DOMAIN-SUFFIX,qweather.net"

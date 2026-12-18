@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,starbucks.com"
+  - "DOMAIN-SUFFIX,starbucks.com.cn"
+  - "DOMAIN-SUFFIX,starbucks.com.co"
+  - "DOMAIN-SUFFIX,starbucks.de"
+  - "DOMAIN-SUFFIX,starbucks.fr"
+  - "DOMAIN-SUFFIX,starbucks.co.uk"
+  - "DOMAIN-SUFFIX,starbucks.co.jp"
+  - "DOMAIN-SUFFIX,starbucks.com.hk"
+  - "DOMAIN-SUFFIX,starbucks.in"

@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN-SUFFIX,golang.com"
+  - "DOMAIN-SUFFIX,go-lang.com"
+  - "DOMAIN-SUFFIX,golang.net"
+  - "DOMAIN-SUFFIX,go-lang.net"
+  - "DOMAIN-SUFFIX,golang.org"
+  - "DOMAIN-SUFFIX,go-lang.org"

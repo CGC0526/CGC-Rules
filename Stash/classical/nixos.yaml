@@ -1,0 +1,3 @@
+payload:
+  - "DOMAIN-SUFFIX,nixos.org"
+  - "DOMAIN-SUFFIX,nixos.wiki"

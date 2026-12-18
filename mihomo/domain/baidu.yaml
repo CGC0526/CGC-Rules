@@ -2,3 +2,6 @@ payload:
   - "+.baidu.com"
   - "+.bdstatic.com"
   - "+.baidupcs.com"
+  - "+.baidu.cn"
+  - "+.baidu.com.cn"
+  - "+.baidustatic.com"

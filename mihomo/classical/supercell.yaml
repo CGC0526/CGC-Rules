@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN-SUFFIX,supercell.com"
+  - "DOMAIN-SUFFIX,supercellid.com"
+  - "DOMAIN-SUFFIX,supercellgames.com"
+  - "DOMAIN-SUFFIX,supercellstore.com"
+  - "DOMAIN,supercell.zendesk.com"
+  - "DOMAIN,supercell.helpshift.com"
+  - "DOMAIN-SUFFIX,supercell.net"

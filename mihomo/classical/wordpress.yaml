@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN-SUFFIX,wordpress.com"
+  - "DOMAIN-SUFFIX,wordpress.net"
+  - "DOMAIN-SUFFIX,wordpress.org"
+  - "DOMAIN-SUFFIX,wordpress.tv"

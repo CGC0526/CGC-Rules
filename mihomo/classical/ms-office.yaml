@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,microsoft365.com"
+  - "DOMAIN-SUFFIX,office365.com"
+  - "DOMAIN-SUFFIX,office365.cn"

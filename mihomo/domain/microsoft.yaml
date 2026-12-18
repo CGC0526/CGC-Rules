@@ -5,3 +5,6 @@ payload:
   - "+.office.net"
   - "+.microsoftonline.com"
   - "+.windowsupdate.com"
+  - "+.live.net"
+  - "+.microsoftonline.cn"
+  - "+.microsoftonline-p.com"

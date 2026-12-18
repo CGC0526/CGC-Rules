@@ -6,3 +6,6 @@ payload:
   - "DOMAIN-SUFFIX,onedrive.net"
   - "DOMAIN-SUFFIX,onedrive.live.com"
   - "DOMAIN-SUFFIX,storage.live.com"
+  - "DOMAIN-SUFFIX,onedrive.eu"
+  - "DOMAIN-SUFFIX,onedrive.co.uk"
+  - "DOMAIN-SUFFIX,onedrive.org"

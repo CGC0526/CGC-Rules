@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,archlinux.org"
+  - "DOMAIN-SUFFIX,archlinux.de"
+  - "DOMAIN-SUFFIX,archlinux.page"

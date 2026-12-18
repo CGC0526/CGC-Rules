@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,ikea.com"
+  - "DOMAIN-SUFFIX,ikea.cn"
+  - "DOMAIN-SUFFIX,ikea.net"
+  - "DOMAIN-SUFFIX,ikea.de"
+  - "DOMAIN-SUFFIX,ikea.co.de"
+  - "DOMAIN-SUFFIX,ikea.com.de"
+  - "DOMAIN-SUFFIX,ikea.fr"
+  - "DOMAIN-SUFFIX,ikea.co.uk"
+  - "DOMAIN-SUFFIX,ikea.jp"

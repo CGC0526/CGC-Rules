@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN-SUFFIX,stackexchange.com"
+  - "DOMAIN-SUFFIX,sstatic.net"
+  - "DOMAIN-SUFFIX,askubuntu.com"
+  - "DOMAIN-SUFFIX,superuser.com"
+  - "DOMAIN-SUFFIX,serverfault.com"
+  - "DOMAIN-SUFFIX,stackoverflow.com"
+  - "DOMAIN-SUFFIX,stackapps.com"
+  - "DOMAIN-SUFFIX,stackauth.com"

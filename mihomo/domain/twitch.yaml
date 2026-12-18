@@ -2,3 +2,5 @@ payload:
   - "+.twitch.tv"
   - "+.twitchcdn.net"
   - "+.ttvnw.net"
+  - "+.jtvnw.net"
+  - "+.twitchsvc.net"

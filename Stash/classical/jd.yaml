@@ -2,3 +2,6 @@ payload:
   - "DOMAIN-SUFFIX,jd.com"
   - "DOMAIN-SUFFIX,360buyimg.com"
   - "DOMAIN-SUFFIX,jd.hk"
+  - "DOMAIN-SUFFIX,jd.cn"
+  - "DOMAIN-SUFFIX,jd.com.cn"
+  - "DOMAIN-SUFFIX,jdpay.com"

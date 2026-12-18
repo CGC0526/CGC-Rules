@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN-SUFFIX,hsbc.com"
+  - "DOMAIN-SUFFIX,hsbcnet.com"
+  - "DOMAIN-SUFFIX,hsbc.net"
+  - "DOMAIN-SUFFIX,hsbc.de"
+  - "DOMAIN-SUFFIX,hsbc.fr"
+  - "DOMAIN-SUFFIX,hsbc.uk"
+  - "DOMAIN-SUFFIX,hsbc.co.uk"
+  - "DOMAIN-SUFFIX,hsbc.co.jp"
+  - "DOMAIN-SUFFIX,hsbc.com.hk"
