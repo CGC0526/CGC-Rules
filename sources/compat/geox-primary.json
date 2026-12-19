@@ -474,6 +474,15 @@
         "sourceCount": 179,
         "status": "exact"
       },
+      "compat-loon-ai-non-cn": {
+        "added": 0,
+        "baselineCount": 241,
+        "name": "category-ai-!cn",
+        "removed": 0,
+        "selectorSha256": "06c1a73ab83392613122818d9fa384cebbd4ee1d41ba4dc7409b02061f1e4bc5",
+        "sourceCount": 241,
+        "status": "exact"
+      },
       "equivalent-apple-tvplus-nsza156": {
         "added": 0,
         "baselineCount": 8,
@@ -502,7 +511,7 @@
         "status": "exact"
       }
     },
-    "extractSha256": "267c6fbc4ceb634a349ac3f2c77b9b75c5fc5954c447c3ed53f2b69cac313185",
+    "extractSha256": "363bcf32de7e21a34c76799bc1eb2bfbd8ae14b6a5f3882115f3f262291773d9",
     "published": "2026-12-18T22:04:04Z",
     "release": "202612182203",
     "schema": "https://github.com/v2fly/v2ray-core/blob/master/app/router/routercommon/common.proto",
