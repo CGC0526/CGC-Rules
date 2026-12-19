@@ -1,4 +1,14 @@
-# 3.0.0 正式验收 · 2026-12-19
+# 正式验收与历史索引
+
+## 当前正式版本：v3.1.0
+
+- 源码：`f6f4a4b72eeaa7aa4b9042c3defab27eec068d44`；产物：`02af85297473b76d6b8689a28626abb02fec728b`。
+- 1300 独立服务、63 聚合包、3678 条有效规则、12287 份五端订阅、36 份 AI 索引文件，共 12328 个清单条目（另含清单本身）。
+- [正式发布](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.1.0) · [发布及签名流程](https://github.com/CGC0526/CGC-Rules/actions/runs/50428627019) · [发布前质量证据](OPTIMIZATION-V31.md) · [覆盖深度复核](DEPTH-V31.md) · [正式目录](CATALOG.md)。
+- iOS 真机导入、真实网络行为及部分性能和独立备用托管仍待实测，不把静态或内核验收等同真机验收。
+- 现用操作统一由 [交接基线](../HANDOFF.md)、[维护](../MAINTENANCE.md)、[发布](../RELEASE.md) 规定。下列旧版记录仅作历史证据，不改变 Stable、Fixed 或审批制度。
+
+# 3.0.0 正式验收（历史） · 2026-12-19
 
 [发布与签名工作流](https://github.com/CGC0526/CGC-Rules/actions/runs/50417104345) 的 review 和 publish 均通过。[正式发布](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.0.0) 于北京时间 08:23:40 完成。源提交 6b5a445a71bb0e971a27c05f9f45f4019b1b720a，产物提交 122060b62031ee6ba3d40b7be221f54ece21aaea。
 
