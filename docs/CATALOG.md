@@ -1,4 +1,4 @@
-# 服务目录 · 3.0.0
+# 服务目录 · 3.1.0
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -7,9 +7,9 @@
 | 115 | 115 | 1 | 115 |
 | 17zuoye | 17Zuoye | 3 | 17zuoye |
 | 2gis | 2GIS | 5 | 2gis |
-| 2kgames | 2Kgames | 1 | 2kgames |
+| 2kgames | 2Kgames | 2 | 2kgames |
 | 36kr | 36Kr | 2 | 36kr |
-| 3dslicer | 3DSlicer | 1 | @3dslicer |
+| 3dslicer | 3DSlicer | 2 | @3dslicer |
 | 4399 | 4399 | 7 | 4399 |
 | 51job | 51Job | 2 | 51job |
 | 58tongcheng | 58Tongcheng | 1 | 58tongcheng |
@@ -18,8 +18,9 @@
 | 9news | NineNews / Nine | 3 | @9news |
 | 9to5 | 9To5 | 2 | 9to5 |
 | aa | AmericanAirlines | 1 | @aa |
+| aapm | AAPM / 美国医学物理学家协会 | 1 | @aapm |
 | abc | Abc | 1 | abc |
-| abc-bank | 中国农业银行 | 1 | @abc-bank |
+| abc-bank | 中国农业银行 | 2 | @abc-bank |
 | abema | Abema | 4 | abema |
 | academic | 学术 | 16 | pubmed, journals, springer, elsevier |
 | accuweather | Accuweather | 1 | accuweather |
@@ -54,12 +55,12 @@
 | afp | Afp | 1 | afp |
 | agilebits | 1Password | 8 | agilebits |
 | agora | 声网 / Agora | 3 | agora |
-| ai | 人工智能 | 28 | openai, anthropic, gemini, copilot |
-| ai-tools | 人工智能 | 121 | openai, anthropic, gemini, copilot, xai, deepseek, doubao, perplexity, cursor, windsurf, huggingface, elevenlabs, groq, cerebras, poe, manus, meta-ai, jetbrains-ai, trae, xiaomi-ai, iflytek, kimi, qwen, zhipu, minimax, mistral, cohere, midjourney, suno, udio, runway, kling, notebooklm, replit, openrouter, ollama, github-copilot, comfy, deepl, aixcoder, dola, youmind, lmarena, consensus |
+| ai | 人工智能 | 29 | openai, anthropic, gemini, copilot |
+| ai-tools | AI 工具及平台 | 167 | openai, anthropic, gemini, copilot, xai, deepseek, doubao, perplexity, cursor, windsurf, huggingface, elevenlabs, groq, cerebras, poe, manus, meta-ai, jetbrains-ai, trae, xiaomi-ai, iflytek, kimi, qwen, zhipu, minimax, mistral, cohere, midjourney, suno, udio, runway, kling, notebooklm, replit, openrouter, ollama, github-copilot, comfy, deepl, aixcoder, dola, youmind, lmarena, consensus, firecrawl, tavily, exa, browserbase, togetherai, fireworksai, baseten, replicate, falai, heygen, synthesia, lovable, bolt, v0, ideogram, leonardo, krea, pika, lumaai, gamma, youcom |
 | aiqicha | Aiqicha | 3 | aiqicha |
 | airbnb | Airbnb | 9 | airbnb |
 | airchina | Airchina | 9 | airchina |
-| airlines | 航空公司 | 22 | airchina, hainanairlines, united, aa, jetblue, southwest, alaskaair, qantas, emirates, cathay, singaporeair, springairlines, shenzhenair, xiamenair |
+| airlines | 航空公司 | 26 | airchina, hainanairlines, united, aa, jetblue, southwest, alaskaair, qantas, emirates, cathay, singaporeair, springairlines, shenzhenair, xiamenair, delta, chinaeastern, chinasouthern |
 | airtable | Airtable | 1 | @airtable |
 | aixcoder | aiXcoder | 2 | aixcoder |
 | ajr | 美国放射学杂志 | 1 | @ajr |
@@ -85,6 +86,7 @@
 | anexia | Anexia | 3 | anexia |
 | anker | Anker | 2 | anker |
 | anthropic | Claude | 10 | anthropic |
+| anytype | Anytype | 1 | @anytype |
 | ap | Ap | 2 | ap |
 | apifox | Apifox | 2 | apifox |
 | apipost | Apipost | 2 | apipost |
@@ -93,19 +95,19 @@
 | apkpure | APKPure | 4 | apkpure |
 | apns | 苹果推送 / ApplePush | 1 | @apple |
 | app-store | 应用商店 / AppStore | 5 | @app-store |
-| apple | 苹果 | 11 | apple |
+| apple | 苹果 | 12 | @apple-verified |
 | apple-account | 苹果账户 / AppleID | 2 | @apple-account |
 | apple-cdn | 苹果分发 | 1 | apple |
 | apple-dev | 苹果开发者 | 6 | apple-dev |
-| apple-family | 苹果生态 | 34 | apple, apns, apple-update, icloud, apple-dev, apple-intelligence, apple-music, apple-tvplus, apple-podcasts, apple-pki, icloudprivaterelay, itunes, beats, swift, apple-account, apple-pay, app-store, testflight, apple-maps, apple-news, apple-cdn |
-| apple-intelligence | 苹果智能 / AppleIntelligence | 4 | apple-intelligence |
+| apple-family | 苹果生态 | 36 | apple, apns, apple-update, icloud, apple-dev, apple-intelligence, apple-music, apple-tvplus, apple-podcasts, apple-pki, icloudprivaterelay, itunes, beats, swift, apple-account, apple-pay, app-store, testflight, apple-maps, apple-news, apple-cdn |
+| apple-intelligence | 苹果智能 / AppleIntelligence | 5 | @apple-intelligence-verified |
 | apple-maps | 苹果地图 / AppleMaps | 2 | @apple-maps |
 | apple-music | 苹果音乐 | 3 | apple-music |
 | apple-news | 苹果新闻 | 2 | @apple-news |
 | apple-pay | 苹果支付 / ApplePay | 3 | @apple-pay |
 | apple-pki | 苹果证书 | 8 | apple-pki |
 | apple-podcasts | 苹果播客 | 2 | apple-podcasts |
-| apple-suite | 苹果组合 | 15 | apple, icloud, apns, apple-update |
+| apple-suite | 苹果组合 | 16 | apple, icloud, apns, apple-update |
 | apple-tvplus | 苹果电视 / AppleTV+ | 8 | apple-tvplus |
 | apple-update | 苹果更新 | 7 | apple-update |
 | applysquare | 申请方 | 2 | applysquare |
@@ -122,7 +124,7 @@
 | asus | 华硕 | 3 | asus |
 | atlassian | Atlassian | 3 | atlassian |
 | att | Att | 4 | att |
-| audio | 音乐播客 | 48 | spotify, deezer, tidal, soundcloud, bandcamp, lastfm, kkbox, pocketcasts, musixmatch, ximalaya, xiaoyuzhou, kugou, kuwo, qingtingfm, lizhi, tencent-tme, netease-music, youtube-music, metabrainz |
+| audio | 音乐播客 | 49 | spotify, deezer, tidal, soundcloud, bandcamp, lastfm, kkbox, pocketcasts, musixmatch, ximalaya, xiaoyuzhou, kugou, kuwo, qingtingfm, lizhi, tencent-tme, netease-music, youtube-music, metabrainz |
 | auntminnie | AuntMinnie | 1 | @auntminnie |
 | auth | 身份认证 / Login | 5 | @login |
 | autodesk | Autodesk | 9 | autodesk |
@@ -142,11 +144,20 @@
 | bandcamp | Bandcamp | 1 | bandcamp |
 | bandwagonhost | BandwagonHost | 7 | bandwagonhost |
 | bangumi | Bangumi | 3 | bangumi |
+| bankcomm | 交通银行 / BankOfCommunications | 1 | @bankcomm |
 | bankofamerica | BankOfAmerica | 1 | @bankofamerica |
 | bankofbeijing | 北京银行 | 1 | @bankofbeijing |
-| banks-cn | 国内银行 | 27 | boc, icbc, ccb, cmb, citic, everbright, abc-bank, spdb, cib, cmbc, bankofbeijing |
+| bankofchengdu | 成都银行 / BankOfChengdu | 1 | @bankofchengdu |
+| bankofchongqing | 重庆银行 / BankOfChongqing | 1 | @bankofchongqing |
+| bankofhangzhou | 杭州银行 / BankOfHangzhou | 1 | @bankofhangzhou |
+| bankofjiangsu | 江苏银行 / BankOfJiangsu | 1 | @bankofjiangsu |
+| bankofnanjing | 南京银行 / BankOfNanjing | 1 | @bankofnanjing |
+| bankofningbo | 宁波银行 / BankOfNingbo | 1 | @bankofningbo |
+| banks-cn | 国内银行 | 41 | boc, icbc, ccb, cmb, citic, everbright, abc-bank, spdb, cib, cmbc, bankofbeijing, bankcomm, psbc, hxb, cgb, shbank, bankofningbo, bankofjiangsu, bankofnanjing, bankofhangzhou, bankofchengdu, bankofchongqing, huishangbank, czbank |
 | banks-us | 美国银行与信用卡 | 9 | chase, bankofamerica, wellsfargo, citi, capitalone, usbank, pnc, discover, amex |
 | barrons | Barrons | 1 | barrons |
+| basecamp | Basecamp | 2 | @basecamp |
+| baseten | Baseten | 6 | @baseten |
 | basic | 基础拦截 | 6 | ads, ads-cn, ads-media |
 | bbc | Bbc | 5 | bbc |
 | beats | Beats | 2 | beats |
@@ -160,6 +171,7 @@
 | bilibili-cdn | 哔哩哔哩分发 | 9 | bilibili-cdn |
 | bilibili-game | 哔哩哔哩游戏 | 3 | bilibili-game |
 | bing | 必应 | 4 | bing |
+| biorxiv | bioRxiv | 1 | @biorxiv |
 | bitauto | Bitauto | 2 | bitauto |
 | bitflyer | bitFlyer | 2 | bitflyer |
 | bitly | Bitly | 3 | bitly |
@@ -177,23 +189,28 @@
 | bmw | 宝马 | 9 | bmw |
 | boc | 中国银行 | 2 | boc |
 | bohemia | BohemiaInteractive | 8 | bohemia |
+| bolt | Bolt.new | 1 | @bolt |
 | booking | Booking | 2 | booking |
 | boostmobile | BoostMobile | 1 | @boostmobile |
 | bootcdn | Bootcdn | 2 | bootcdn |
 | bootstrap | Bootstrap | 2 | bootstrap |
+| brave | Brave / BraveSearch | 1 | @brave |
 | bridgestone | 普利司通 / Bridgestone | 4 | bridgestone |
 | brightcove | Brightcove | 4 | brightcove |
 | brilliant | Brilliant | 1 | brilliant |
 | broadcom | Broadcom | 1 | broadcom |
+| browserbase | Browserbase | 1 | @browserbase |
 | bushiroad | Bushiroad | 3 | bushiroad |
 | buymeacoffee | BuyMeACoffee | 2 | buymeacoffee |
 | buypass | Buypass | 3 | @buypass |
 | c-span | C-SPAN | 2 | c-span |
 | cainiao | Cainiao | 3 | cainiao |
+| calendly | Calendly | 1 | @calendly |
 | cambridge | Cambridge | 1 | cambridge |
 | canon | Canon | 9 | canon |
 | canonical | Canonical | 1 | canonical |
-| canva | Canva | 1 | canva |
+| canva | Canva | 2 | canva |
+| capacities | Capacities | 1 | @capacities |
 | capitalone | CapitalOne | 1 | @capitalone |
 | capitalonline | 首都在线 | 2 | capitalonline |
 | cas | Cas | 3 | cas |
@@ -204,12 +221,13 @@
 | ccb | 建设银行 | 3 | ccb |
 | cctv | 央视 | 3 | cctv |
 | cdek | CDEK | 2 | cdek |
-| cdn-platform | 内容分发 | 37 | cloudflare, cloudflare-cn, cloudflare-ipfs, cloudinary, cdn77, fastly, akamai, imgix, bootcdn, wangsu, upai, pagecdn, staticfile, brightcove, baishancloud, wistia |
+| cdn-platform | 内容分发 | 38 | cloudflare, cloudflare-cn, cloudflare-ipfs, cloudinary, cdn77, fastly, akamai, imgix, bootcdn, wangsu, upai, pagecdn, staticfile, brightcove, baishancloud, wistia |
 | cdn77 | Cdn77 | 2 | cdn77 |
 | cdprojekt | Cdprojekt | 2 | cdprojekt |
 | cerebras | Cerebras | 1 | cerebras |
 | cern | Cern | 1 | cern |
 | certum | Certum | 2 | certum |
+| cgb | 广发银行 / ChinaGuangfaBank | 1 | @cgb |
 | changyou | Changyou | 1 | changyou |
 | chaoxing | Chaoxing | 2 | chaoxing |
 | chase | Chase | 1 | @chase |
@@ -217,14 +235,18 @@
 | chegg | Chegg | 2 | chegg |
 | chesscom | Chess.com | 2 | chesscom |
 | chinabroadnet | 中国广电 | 2 | chinabroadnet |
+| chinaeastern | 东方航空 / ChinaEastern | 1 | @chinaeastern |
+| chinalife | 中国人寿 / ChinaLife | 4 | @chinalife |
 | chinamobile | 中国移动 | 2 | chinamobile |
 | chinanews | Chinanews | 2 | chinanews |
 | chinapost | 中国邮政 | 4 | chinapost |
 | chinaso | 中国搜索 | 1 | chinaso |
+| chinasouthern | 南方航空 / ChinaSouthern | 1 | @chinasouthern |
 | chinatelecom | 中国电信 | 3 | chinatelecom |
-| chinatower | Chinatower | 1 | chinatower |
+| chinatower | Chinatower | 2 | chinatower |
 | chinaunicom | 中国联通 | 6 | chinaunicom |
 | chinaz | 站长之家 / Chinaz | 2 | chinaz |
+| chunyuyisheng | 春雨医生 | 1 | @chunyuyisheng |
 | cian | Cian | 3 | cian |
 | cib | 兴业银行 | 1 | @cib |
 | cisco | Cisco | 7 | cisco |
@@ -233,12 +255,12 @@
 | citizenlab | CitizenLab | 2 | citizenlab |
 | cityu-hk | CityuHk | 2 | cityu-hk |
 | ciweimao | Ciweimao | 1 | ciweimao |
-| clarivate | Clarivate | 1 | clarivate |
-| clevelandclinic | ClevelandClinic | 1 | @clevelandclinic |
+| clarivate | Clarivate / WebOfScience | 2 | clarivate |
+| clevelandclinic | ClevelandClinic | 3 | @clevelandclinic |
 | clickup | ClickUp | 1 | @clickup |
 | clinicaltrials | 临床试验 | 1 | @clinicaltrials |
-| cloud | 云存储 | 17 | onedrive, icloud, dropbox |
-| cloud-host | 云服务 | 118 | aws, aws-cn, aliyun, alibabacloud, qcloud, huaweicloud, digitalocean, vultr, hetzner, heroku, netlify, vercel, flyio, ctyun, oracle, ibm, qingcloud, ucloud, qiniu, volcengine, cloudcone, netcup, anexia, bandwagonhost, capitalonline, dmit, spaceship, timeweb, xtom, supabase, railway, render, neon |
+| cloud | 云存储 | 24 | onedrive, icloud, dropbox |
+| cloud-host | 云服务 | 125 | aws, aws-cn, aliyun, alibabacloud, qcloud, huaweicloud, digitalocean, vultr, hetzner, heroku, netlify, vercel, flyio, ctyun, oracle, ibm, qingcloud, ucloud, qiniu, volcengine, cloudcone, netcup, anexia, bandwagonhost, capitalonline, dmit, spaceship, timeweb, xtom, supabase, railway, render, neon, baseten, modal |
 | cloudcone | Cloudcone | 2 | cloudcone |
 | cloudconvert | Cloudconvert | 1 | cloudconvert |
 | cloudflare | Cloudflare | 3 | cloudflare |
@@ -250,7 +272,7 @@
 | cmb | 招商银行 | 3 | cmb |
 | cmbc | 中国民生银行 | 1 | @cmbc |
 | cn-social | 中文社区 | 84 | xiaohongshu, zhihu, douban, baidu, hupu, nga, coolapk, weibo, sina, jianshu, juejin, cnblogs, csdn, segmentfault, oschina, okjike, linuxdo, stage1st, v2ex, cnbeta, guokr, dcard, ptt, lihkg, bahamut, bangumi, smzdm, meipian, mobile01, pixnet, duitang, hkgolden |
-| cn-video | 国内影音 | 65 | bilibili, bilibili-cdn, iqiyi, youku, cctv, douyin, kuaishou, douyu, huya, acfun, pptv, hunantv, sohu, le, gitv, bestv, wasu, tencent-video, yy, dandanplay, fengxing, polyv |
+| cn-video | 国内影音 | 66 | bilibili, bilibili-cdn, iqiyi, youku, cctv, douyin, kuaishou, douyu, huya, acfun, pptv, hunantv, sohu, le, gitv, bestv, wasu, tencent-video, yy, dandanplay, fengxing, polyv |
 | cnbc | Cnbc | 1 | cnbc |
 | cnbeta | Cnbeta | 3 | cnbeta |
 | cnblogs | Cnblogs | 2 | cnblogs |
@@ -277,10 +299,12 @@
 | coupang | Coupang | 2 | coupang |
 | coursera | Coursera | 3 | coursera |
 | cowtransfer | Cowtransfer | 1 | cowtransfer |
+| cpic | 中国太保 / 太平洋保险 / CPIC | 1 | @cpic |
 | craft | Craft | 1 | @craft |
 | craigslist | Craigslist | 1 | craigslist |
-| creative | 创意设计 | 92 | adobe, autodesk, artstation, dribbble, deviantart, blender, pixiv, gettyimages, flickr, envato, unity, unitychina, corel, typekit, inshot, webflow, zeplin, faststone, fontsinuse, glyphs, lumion, meitu, monotype, wix, arphic, hanyi, morisawa, myfonts, tilda |
+| creative | 创意设计 | 115 | adobe, autodesk, artstation, dribbble, deviantart, blender, pixiv, gettyimages, flickr, envato, unity, unitychina, corel, typekit, inshot, webflow, zeplin, faststone, fontsinuse, glyphs, lumion, meitu, monotype, wix, arphic, hanyi, morisawa, myfonts, tilda, heygen, synthesia, ideogram, leonardo, krea, pika, lumaai, drawio, lucid, whimsical, descript, excalidraw, tldraw |
 | creativecommons | Creativecommons | 2 | creativecommons |
+| cricketwireless | CricketWireless / myCricket | 1 | @cricketwireless |
 | crossref | 文献检索 | 1 | @crossref |
 | csdn | Csdn | 4 | csdn |
 | csis | CSIS | 1 | csis |
@@ -293,6 +317,7 @@
 | cuttly | Cuttly | 1 | cuttly |
 | cybertrust | Cybertrust | 2 | cybertrust |
 | cygames | Cygames | 3 | cygames |
+| czbank | 浙商银行 / ChinaZheshangBank | 1 | @czbank |
 | dailymail | Dailymail | 4 | dailymail |
 | dailymotion | Dailymotion | 2 | @dailymotion |
 | dandanplay | 弹弹play | 2 | dandanplay |
@@ -308,11 +333,14 @@
 | deepseek | 深度求索 | 2 | deepseek |
 | deezer | Deezer | 1 | deezer |
 | dell | 戴尔 | 9 | dell |
+| delta | DeltaAirLines / 达美航空 | 1 | @delta |
 | deppon | Deppon | 2 | deppon |
+| descript | Descript | 1 | @descript |
 | deviantart | Deviantart | 2 | deviantart |
-| devtools | 开发工具 | 188 | github, gitlab, gitee, codeberg, coding, gitbook, docker, kubernetes, nodejs, npmjs, rust, python, linux, kernel, java, perl, ruby, haskell, scala, jetbrains, jfrog, mongodb, redis, nginx, hashicorp, grafanalabs, tailscale, openwrt, homebrew, mdn, jquery, jsdelivr, bootstrap, fontawesome, discourse, electron, freecodecamp, codeforces, readthedocs, stackexchange, sourceforge, sourcehut, vscode, pypi, rust-crates, agora, anaconda, contentful, fastlane, getui, gravatar, opencollective, pastebin, pingcap, pgyer, qt, sentry, spiceworks, twilio, v8, ycombinator, chinaz, embedly, ethereum, gemfury, goproxy, habr, jiguang, jlc, localizejs, polymer, rubychina, tidelift, metabase, turso |
+| devtools | 开发工具 | 195 | github, gitlab, gitee, codeberg, coding, gitbook, docker, kubernetes, nodejs, npmjs, rust, python, linux, kernel, java, perl, ruby, haskell, scala, jetbrains, jfrog, mongodb, redis, nginx, hashicorp, grafanalabs, tailscale, openwrt, homebrew, mdn, jquery, jsdelivr, bootstrap, fontawesome, discourse, electron, freecodecamp, codeforces, readthedocs, stackexchange, sourceforge, sourcehut, vscode, pypi, rust-crates, agora, anaconda, contentful, fastlane, getui, gravatar, opencollective, pastebin, pingcap, pgyer, qt, sentry, spiceworks, twilio, v8, ycombinator, chinaz, embedly, ethereum, gemfury, goproxy, habr, jiguang, jlc, localizejs, polymer, rubychina, tidelift, metabase, turso, firecrawl, browserbase, modal, lovable, bolt, v0 |
 | dewu | Dewu | 6 | dewu |
 | dhl | DHL | 1 | @dhl |
+| dicomstandard | DICOM / 医学数字影像标准 | 2 | @dicomstandard |
 | didi | 滴滴 | 3 | didi |
 | digicert | Digicert | 4 | digicert |
 | digitalocean | Digitalocean | 2 | digitalocean |
@@ -327,20 +355,23 @@
 | dji | 大疆 | 3 | dji |
 | dmit | DMIT | 2 | dmit |
 | dnspod | Dnspod | 6 | dnspod |
+| doaj | DOAJ / 开放获取期刊目录 | 1 | @doaj |
 | docker | Docker | 3 | docker |
 | doi | 文献标识 | 2 | doi |
 | dola | Dola / Cici | 3 | dola |
 | dongchedi | Dongchedi | 2 | dongchedi |
+| doodle | Doodle | 1 | @doodle |
 | doordash | DoorDash | 1 | @doordash |
 | douban | 豆瓣 | 2 | douban |
 | doubao | 豆包 | 3 | doubao |
 | douyin | 抖音 | 4 | douyin |
 | douyu | 斗鱼 | 4 | douyu |
 | dowjones | Dowjones | 2 | dowjones |
+| drawio | draw.io / diagrams.net | 3 | @drawio |
 | dreame | 追觅 / Dreame | 1 | @dreame |
 | dribbble | Dribbble | 1 | dribbble |
-| dropbox | 云存储 | 3 | dropbox |
-| drugbank | DrugBank | 1 | @drugbank |
+| dropbox | 云存储 | 9 | @dropbox-verified |
+| drugbank | DrugBank | 4 | @drugbank |
 | drweb | Drweb | 8 | drweb |
 | dryad | Dryad | 1 | @dryad |
 | dslreports | DSLReports | 3 | dslreports |
@@ -356,8 +387,9 @@
 | ebay | Ebay | 9 | ebay |
 | ecobee | ecobee | 1 | @ecobee |
 | economist | Economist | 2 | economist |
+| ecosia | Ecosia | 1 | @ecosia |
 | ecovacs | 科沃斯 / Ecovacs | 1 | @ecovacs |
-| education | 教育科研 | 118 | pubmed, journals, elsevier, springer, cnki, wanfang, chaoxing, ieee, doi, sciencedirect, taylorfrancis, proquest, clarivate, cambridge, oup, pearson, coursera, udemy, edx, khanacademy, udacity, duolingo, brilliant, chegg, codecademy, skillshare, masterclass, oreilly, ted, mit, hku, hkust, cuhk, cityu-hk, hkbu, polyu, imperialcollege, cas, cern, embl, zotero, xueersi, yuanfudao, zuoyebang, shanbay, hujiang, 17zuoye, eduhk, koolearn, laracasts, sitepoint, w3schools, yuketang, applysquare, betterexplained, egghead, hkedcity, ihuman |
+| education | 教育科研 | 119 | pubmed, journals, elsevier, springer, cnki, wanfang, chaoxing, ieee, doi, sciencedirect, taylorfrancis, proquest, clarivate, cambridge, oup, pearson, coursera, udemy, edx, khanacademy, udacity, duolingo, brilliant, chegg, codecademy, skillshare, masterclass, oreilly, ted, mit, hku, hkust, cuhk, cityu-hk, hkbu, polyu, imperialcollege, cas, cern, embl, zotero, xueersi, yuanfudao, zuoyebang, shanbay, hujiang, 17zuoye, eduhk, koolearn, laracasts, sitepoint, w3schools, yuketang, applysquare, betterexplained, egghead, hkedcity, ihuman |
 | eduhk | 香港教育大学 / EdUHK | 2 | eduhk |
 | edx | Edx | 1 | edx |
 | ee | EE | 1 | @ee |
@@ -367,7 +399,7 @@
 | elevenlabs | Elevenlabs | 2 | elevenlabs |
 | elicit | Elicit | 1 | @elicit |
 | elsevier | 爱思唯尔 | 5 | elsevier |
-| email | 邮箱 | 9 | gmail, mailweb, outlook |
+| email | 邮箱 | 10 | gmail, mailweb, outlook |
 | embark | EmbarkStudios | 4 | embark |
 | embedly | Embedly | 2 | embedly |
 | embl | Embl | 5 | embl |
@@ -380,20 +412,26 @@
 | envato | Envato | 2 | envato |
 | epicbrowser | EpicBrowser | 1 | epicbrowser |
 | epicgames | 堡垒之夜 / Epic | 4 | epicgames |
+| epocrates | epocrates | 1 | @epocrates |
 | escapefromtarkov | 逃离塔科夫 / EscapeFromTarkov | 3 | escapefromtarkov |
 | eset | Eset | 4 | eset |
 | espn | Espn | 6 | espn |
 | espressif | Espressif | 3 | espressif |
+| esr | 欧洲放射学会 / ESR | 1 | @esr |
 | esri | Esri / ArcGIS | 3 | esri |
 | ethereum | 以太坊 / Ethereum | 3 | ethereum |
 | eufy | Eufy | 1 | @eufy |
+| europepmc | EuropePMC | 1 | @europepmc |
 | everbright | Everbright | 3 | everbright |
 | evernote | Evernote | 1 | evernote |
+| exa | Exa | 1 | @exa |
+| excalidraw | Excalidraw | 1 | @excalidraw |
 | expedia | Expedia | 1 | @expedia |
 | expressvpn | ExpressVPN | 1 | @expressvpn |
 | f-droid | FDroid | 3 | f-droid |
 | facebook | 脸书 | 5 | facebook |
 | faceit | Faceit | 2 | faceit |
+| falai | fal / falAI | 3 | @falai |
 | familymart | Familymart | 3 | familymart |
 | fandom | Fandom | 4 | fandom |
 | fanfiction | FanFiction | 1 | fanfiction |
@@ -403,6 +441,7 @@
 | fastly | Fastly | 3 | fastly |
 | faststone | FastStone | 1 | faststone |
 | fcbox | Fcbox | 1 | fcbox |
+| fedex | FedEx / 联邦快递 | 1 | @fedex |
 | fedora | Fedora | 2 | fedora |
 | feedly | Feedly | 1 | feedly |
 | feishu | 飞书 | 9 | feishu |
@@ -410,9 +449,13 @@
 | fflogs | FFLogs / RPGLogs | 3 | fflogs |
 | fidelity | Fidelity | 1 | @fidelity |
 | figma | Figma | 1 | figma |
+| figshare | Figshare | 1 | @figshare |
 | firebase | Firebase | 6 | firebase |
+| firecrawl | Firecrawl | 1 | @firecrawl |
 | firefox | Firefox | 2 | firefox |
-| flatpak | Flatpak | 1 | flatpak |
+| fireworksai | FireworksAI | 1 | @fireworksai |
+| fitness-wellness | 运动健身 | 4 | keep, technogym |
+| flatpak | Flatpak | 2 | flatpak |
 | flickr | Flickr | 2 | flickr |
 | flowus | Flowus | 1 | flowus |
 | flutter | Flutter | 2 | flutter |
@@ -435,11 +478,13 @@
 | gamersky | Gamersky | 1 | gamersky |
 | gamesplanet | Gamesplanet | 2 | gamesplanet |
 | gaming-cn | 国内游戏 | 58 | mihoyo-cn, hoyoverse, tencent-games, bilibili-game, aligames, seasun, taptap, kurogames, hypergryph, 4399, wanmei, xd, changyou, nga, gamersky, xiaoheihe, yostar, lowiro, vgtime, bluepoch, herogame, tiancity |
-| gaming-games | 游戏平台 | 196 | steam, epicgames, nintendo, playstation, xbox, ea, ubisoft, rockstar, gog, riot, garena, blizzard, activision, bethesda, cdprojekt, take-two, 2kgames, roblox, supercell, itchio, humblebundle, faceit, konami, zynga, modrinth, curseforge, nexusmods, mojang, pubg, wargaming, snk, vrchat, osu, kick, bohemia, chesscom, cygames, eneba, fflogs, gaijin, gamesplanet, nexon, trackernetwork, wbgames, bluearchive, bushiroad, embark, escapefromtarkov, forza, newgrounds, nikke, pandanet, projectmoon, projectsekai, vatsim, visualarts |
+| gaming-games | 游戏平台 | 199 | steam, epicgames, nintendo, playstation, xbox, ea, ubisoft, rockstar, gog, riot, garena, blizzard, activision, bethesda, cdprojekt, take-two, 2kgames, roblox, supercell, itchio, humblebundle, faceit, konami, zynga, modrinth, curseforge, nexusmods, mojang, pubg, wargaming, snk, vrchat, osu, kick, bohemia, chesscom, cygames, eneba, fflogs, gaijin, gamesplanet, nexon, trackernetwork, wbgames, bluearchive, bushiroad, embark, escapefromtarkov, forza, newgrounds, nikke, pandanet, projectmoon, projectsekai, vatsim, visualarts |
+| gamma | Gamma | 1 | @gamma |
 | gandi | Gandi | 1 | gandi |
 | ganji | Ganji | 1 | ganji |
 | garena | Garena | 9 | garena |
 | geetest | Geetest | 2 | geetest |
+| geico | GEICO | 1 | @geico |
 | gemfury | Gemfury | 5 | gemfury |
 | gemini | 谷歌AI / DeepMind | 6 | google-deepmind |
 | gettyimages | Gettyimages | 9 | gettyimages |
@@ -467,8 +512,8 @@
 | google-calendar | 谷歌日历 | 2 | @google-calendar |
 | google-cloud | 谷歌云 / GCP | 4 | @google-cloud |
 | google-docs | 谷歌文档 | 7 | @google-docs |
-| google-drive | 谷歌云盘 / GDrive | 4 | @google-drive |
-| google-family | 谷歌生态 | 122 | google, shared-google, gemini, gmail, translate, youtube, google-play, google-scholar, googlefcm, google-trust-services, android, firebase, flutter, dart, golang, kaggle, google-maps, google-drive, google-photos, google-docs, google-meet, google-cloud, google-search, google-calendar, google-news, youtube-music, notebooklm |
+| google-drive | 谷歌云盘 / GDrive | 7 | @google-drive |
+| google-family | 谷歌生态 | 123 | google, shared-google, gemini, gmail, translate, youtube, google-play, google-scholar, googlefcm, google-trust-services, android, firebase, flutter, dart, golang, kaggle, google-maps, google-drive, google-photos, google-docs, google-meet, google-cloud, google-search, google-calendar, google-news, youtube-music, notebooklm |
 | google-maps | 谷歌地图 | 4 | @google-maps |
 | google-meet | 谷歌会议 | 5 | @google-meet |
 | google-news | 谷歌新闻 | 1 | @google-news |
@@ -487,24 +532,28 @@
 | groq | Groq | 1 | groq |
 | group-ib | Group-IB | 4 | group-ib |
 | growingio | GrowingIO | 3 | growingio |
+| grubhub | Grubhub | 1 | @grubhub |
+| guahao | 微医 / 挂号网 | 1 | @guahao |
 | gucci | 古驰 / Gucci | 2 | gucci |
 | guokr | Guokr | 2 | guokr |
 | habr | Habr | 2 | habr |
 | haier | 海尔 | 2 | haier |
-| hainanairlines | Hainanairlines | 1 | hainanairlines |
+| hainanairlines | Hainanairlines | 2 | hainanairlines |
 | hamivideo | Hamivideo | 4 | @hamivideo |
 | hanyi | 汉仪字库 / HelloFont | 6 | hanyi |
-| hardware | 设备厂商 | 173 | apple, huawei, xiaomi, samsung, sony, oneplus, oppo, vivo, honor, meizu, lenovo, hp, dell, asus, acer, msi, gigabyte, amd, intel, nvidia, qualcomm, broadcom, cisco, canon, logitech, razer, panasonic, lg, hisense, tcl, dji, anker, motorola, westerndigital, synology, qnap, mikrotik, ubiquiti, zte, hpe, vmware, tongfang |
+| haodf | 好大夫在线 | 1 | @haodf |
+| hardware | 设备厂商 | 174 | apple, huawei, xiaomi, samsung, sony, oneplus, oppo, vivo, honor, meizu, lenovo, hp, dell, asus, acer, msi, gigabyte, amd, intel, nvidia, qualcomm, broadcom, cisco, canon, logitech, razer, panasonic, lg, hisense, tcl, dji, anker, motorola, westerndigital, synology, qnap, mikrotik, ubiquiti, zte, hpe, vmware, tongfang |
 | harpercollins | HarperCollins | 7 | harpercollins |
 | hashicorp | Hashicorp | 5 | hashicorp |
 | haskell | Haskell | 1 | haskell |
 | haveibeenpwned | Haveibeenpwned | 2 | @haveibeenpwned |
 | hbo | Hbo | 4 | hbo |
-| hcaptcha | Hcaptcha | 1 | hcaptcha |
+| hcaptcha | Hcaptcha | 2 | @hcaptcha-verified |
 | healthline | Healthline | 1 | @healthline |
 | herogame | 英雄游戏 / HeroGame | 2 | herogame |
 | heroku | Heroku | 6 | heroku |
 | hetzner | Hetzner | 6 | hetzner |
+| heygen | HeyGen | 1 | @heygen |
 | hikvision | Hikvision | 1 | hikvision |
 | hilton | Hilton | 1 | @hilton |
 | hinet | Hinet | 1 | hinet |
@@ -514,7 +563,7 @@
 | hkedcity | 香港教育城 / EdCity | 3 | hkedcity |
 | hketgroup | Hketgroup | 1 | hketgroup |
 | hkgolden | 香港高登 | 2 | hkgolden |
-| hkt | Hkt | 1 | hkt |
+| hkt | Hkt / 香港电讯 / CSL / NETVIGATOR | 4 | hkt |
 | hku | Hku | 2 | hku |
 | hkust | Hkust | 2 | hkust |
 | hm | Hm | 2 | hm |
@@ -535,13 +584,15 @@
 | huaweicloud | 华为云 | 3 | huaweicloud |
 | huffpost | HuffPost | 6 | huffpost |
 | huggingface | Huggingface | 2 | huggingface |
+| huishangbank | 徽商银行 / HuishangBank | 1 | @huishangbank |
 | hujiang | Hujiang | 1 | hujiang |
 | hulu | 葫芦 | 2 | hulu |
 | humblebundle | Humblebundle | 1 | humblebundle |
 | hunantv | 芒果TV | 4 | hunantv |
 | hupu | 虎扑 | 2 | hupu |
 | hurricaneelectric | Hurricaneelectric | 1 | hurricaneelectric |
-| huya | 虎牙 | 1 | huya |
+| huya | 虎牙 | 2 | @huya-verified |
+| hxb | 华夏银行 / HuaxiaBank | 1 | @hxb |
 | hyatt | Hyatt | 1 | @hyatt |
 | hypergryph | Hypergryph | 4 | hypergryph |
 | ibkr | Ibkr | 9 | ibkr |
@@ -550,9 +601,10 @@
 | icloud | 苹果云盘 | 4 | icloud |
 | icloudprivaterelay | 私密转送 / PrivateRelay | 3 | icloudprivaterelay |
 | identrust | Identrust | 3 | identrust |
+| ideogram | Ideogram | 1 | @ideogram |
 | ieee | Ieee | 3 | ieee |
 | ifanr | Ifanr | 3 | ifanr |
-| iflytek | 科大讯飞 | 1 | iflytek |
+| iflytek | 科大讯飞 / 讯飞星火 / 讯飞开放平台 | 2 | iflytek |
 | ihg | IHG | 1 | @ihg |
 | ihuman | 洪恩 / iHuman | 2 | ihuman |
 | iina | Iina | 1 | iina |
@@ -573,13 +625,15 @@
 | internet-archive | InternetArchive | 3 | internet-archive |
 | intsig | Intsig | 2 | intsig |
 | intuit | Intuit / QuickBooks | 8 | intuit |
-| iot | 智能家居 | 41 | xiaomi-iot, midea, haier, hikvision, skyworth, gree, espressif, narwal, blurams, homeassistant, tuya, aqara, ring, arlo, ecobee, wyze, switchbot, eufy, dreame, ecovacs, reolink, smartthings |
+| iot | 智能家居 | 42 | xiaomi-iot, midea, haier, hikvision, skyworth, gree, espressif, narwal, blurams, homeassistant, tuya, aqara, ring, arlo, ecobee, wyze, switchbot, eufy, dreame, ecovacs, reolink, smartthings, roborock |
 | ipip | Ipip | 1 | ipip |
 | iqiyi | 爱奇艺 | 4 | iqiyi |
 | isgd | is.gd | 2 | isgd |
+| ismrm | ISMRM / 国际磁共振医学学会 | 1 | @ismrm |
 | itchio | Itchio | 2 | itchio |
 | itiger | Itiger | 1 | itiger |
 | itunes | Itunes | 3 | itunes |
+| ivpn | IVPN | 1 | @ivpn |
 | ixsystems | TrueNAS / iXsystems | 2 | ixsystems |
 | jama | 美国医学会杂志 | 1 | @jama |
 | java | Java | 2 | java |
@@ -593,6 +647,7 @@
 | jiguang | 极光推送 | 4 | jiguang |
 | jinshuju | Jinshuju | 2 | jinshuju |
 | jlc | 嘉立创 / JLCPCB | 6 | jlc |
+| jotform | Jotform | 1 | @jotform |
 | journals | 期刊 / Radiology | 6 | @journals |
 | jquery | Jquery | 2 | jquery |
 | jsdelivr | Jsdelivr | 2 | jsdelivr |
@@ -600,8 +655,10 @@
 | juejin | Juejin | 2 | juejin |
 | jushuitan | 聚水潭 | 5 | @jushuitan |
 | kaggle | Kaggle | 3 | kaggle |
+| kagi | Kagi | 1 | @kagi |
 | kakao | Kakao | 7 | kakao |
 | kaspersky | Kaspersky | 9 | kaspersky |
+| kayak | KAYAK | 1 | @kayak |
 | keep | Keep运动 | 3 | keep |
 | kernel | Kernel | 1 | kernel |
 | keybase | Keybase | 2 | keybase |
@@ -616,6 +673,7 @@
 | kodi | Kodi | 2 | kodi |
 | konami | Konami | 4 | konami |
 | koolearn | 新东方在线 / Koolearn | 3 | koolearn |
+| krea | Krea | 1 | @krea |
 | kuaidi100 | Kuaidi100 | 1 | kuaidi100 |
 | kuaikan | Kuaikan | 2 | kuaikan |
 | kuaishou | 快手 | 3 | kuaishou |
@@ -636,6 +694,8 @@
 | launchpad | Launchpad | 2 | launchpad |
 | le | Le | 1 | le |
 | lenovo | 联想 | 7 | lenovo |
+| lens | TheLens / Lens | 1 | @lens |
+| leonardo | LeonardoAI | 1 | @leonardo |
 | letsencrypt | Letsencrypt | 2 | letsencrypt |
 | lg | Lg | 2 | lg |
 | lianjia | Lianjia | 1 | lianjia |
@@ -657,17 +717,22 @@
 | lkcoffee | Lkcoffee | 1 | lkcoffee |
 | lmarena | LMArena | 1 | @lmarena |
 | localizejs | LocalizeJS | 3 | localizejs |
-| logistics | 物流快递 | 40 | cainiao, chinapost, sf-express, sto-express, yto-express, zto-express, yundaex, jtexpress, deppon, kuaidi100, fcbox, 800best, hongkongpost, cdek, usps, ups, dhl, railway95306 |
+| logistics | 物流快递 | 42 | cainiao, chinapost, sf-express, sto-express, yto-express, zto-express, yundaex, jtexpress, deppon, kuaidi100, fcbox, 800best, hongkongpost, cdek, usps, ups, dhl, railway95306, fedex |
 | logitech | Logitech | 5 | logitech |
+| logseq | Logseq | 1 | @logseq |
 | longbridge | Longbridge | 7 | longbridge |
+| loom | Loom | 2 | @loom |
 | louisvuitton | 路易威登 / LouisVuitton | 2 | louisvuitton |
+| lovable | Lovable | 1 | @lovable |
 | lowiro | Lowiro | 1 | lowiro |
 | ltn | 自由时报 | 1 | ltn |
+| lucid | Lucid / Lucidchart / Lucidspark / Lucidscale | 9 | @lucid |
+| lumaai | LumaAI | 1 | @lumaai |
 | lumion | Lumion | 2 | lumion |
 | lyft | Lyft | 1 | @lyft |
 | m1 | M1 | 1 | @m1 |
 | mafengwo | Mafengwo | 3 | mafengwo |
-| mail-more | 电子邮件 | 34 | protonmail, tutanota, zoho, mailcom, mxroute, qqmail, netease-mail, mailweb, gmail, outlook, spacemail |
+| mail-more | 电子邮件 | 35 | protonmail, tutanota, zoho, mailcom, mxroute, qqmail, netease-mail, mailweb, gmail, outlook, spacemail |
 | mailcom | Mailcom | 1 | mailcom |
 | mailweb | 网页邮箱 | 5 | @mail |
 | mainichi | Mainichi | 1 | mainichi |
@@ -685,9 +750,11 @@
 | mdn | Mdn | 5 | mdn |
 | media-cn | 国内媒体 | 10 | bilibili, iqiyi, douyin |
 | media-global | 海外媒体 | 68 | youtube, netflix, disney, spotify, twitch, hulu, tiktok |
-| medical-imaging | 医学影像与放射学 | 10 | rsna, ajr, radiopaedia, acr, auntminnie, radiologyinfo, orthanc, ohif, mimsoftware, 3dslicer |
-| medicine | 医学影像 | 33 | pubmed, journals, rsna, ajr, lancet, jama, bmj, radiopaedia, acr, nccn, clinicaltrials, cochrane, uptodate, dxy, dynamed, auntminnie, radiologyinfo, orthanc, ohif, mimsoftware, 3dslicer, mayoclinic, clevelandclinic, msdmanuals, mdcalc, drugbank, healthline, medscape |
+| medical-imaging | 医学影像与放射学 | 20 | rsna, ajr, radiopaedia, acr, auntminnie, radiologyinfo, orthanc, ohif, mimsoftware, 3dslicer, dicomstandard, esr, ismrm, snmmi, siim, aapm, radiologyassistant |
+| medicine | 医学健康与临床 | 54 | pubmed, journals, rsna, ajr, lancet, jama, bmj, radiopaedia, acr, nccn, clinicaltrials, cochrane, uptodate, dxy, dynamed, auntminnie, radiologyinfo, orthanc, ohif, mimsoftware, 3dslicer, mayoclinic, clevelandclinic, msdmanuals, mdcalc, drugbank, healthline, medscape, epocrates, webmd, europepmc, esr, ismrm, snmmi, siim, aapm, radiologyassistant, haodf, chunyuyisheng, guahao, medlive, yiigle |
 | medium | Medium | 2 | medium |
+| medlive | 医脉通 | 1 | @medlive |
+| medrxiv | medRxiv | 1 | @medrxiv |
 | medscape | Medscape | 1 | @medscape |
 | mega | Mega | 4 | mega |
 | meipian | 美篇 | 3 | meipian |
@@ -700,16 +767,17 @@
 | metabase | Metabase | 1 | @metabase |
 | metabrainz | MetaBrainz / MusicBrainz | 5 | metabrainz |
 | metacritic | Metacritic | 1 | metacritic |
-| microsoft | 微软 | 9 | microsoft |
+| microsoft | 微软 | 14 | @microsoft-verified |
 | microsoft-dev | 微软开发者 | 4 | microsoft-dev |
 | microsoft-pki | 微软证书 | 5 | microsoft-pki |
-| microsoft-suite | 微软组合 | 20 | microsoft, onedrive, outlook |
+| microsoft-suite | 微软组合 | 26 | microsoft, onedrive, outlook |
 | midea | 美的 | 3 | midea |
 | midjourney | 绘图 / MJ | 1 | @midjourney |
 | mihoyo-cn | 米哈游 | 5 | mihoyo-cn |
 | mikrotik | Mikrotik | 2 | mikrotik |
 | mimsoftware | MIMSoftware | 1 | @mimsoftware |
-| minimax | 海螺 | 4 | @minimax |
+| mindmeister | MindMeister | 1 | @mindmeister |
+| minimax | 海螺 | 7 | @minimax |
 | miniso | Miniso | 9 | miniso |
 | mintmobile | MintMobile | 1 | @mintmobile |
 | miraheze | Miraheze | 1 | miraheze |
@@ -719,9 +787,10 @@
 | mit | Mit | 2 | mit |
 | mixi | mixi | 3 | mixi |
 | mobile01 | Mobile01 | 2 | mobile01 |
+| modal | Modal | 1 | @modal |
 | modrinth | Modrinth | 1 | modrinth |
 | mogujie | 蘑菇街 | 3 | mogujie |
-| mojang | Mojang | 1 | mojang |
+| mojang | Mojang / Minecraft / 我的世界 | 3 | mojang |
 | moji | Moji | 2 | moji |
 | momo | momo购物 | 4 | momo |
 | monday | Monday | 1 | @monday |
@@ -731,7 +800,7 @@
 | morisawa | 森泽 / Morisawa | 2 | morisawa |
 | motorola | Motorola | 9 | motorola |
 | mozilla | Mozilla | 9 | mozilla |
-| ms-family | 微软生态 | 71 | microsoft, copilot, outlook, onedrive, github, github-copilot, azure, bing, xbox, microsoft-pki, microsoft-dev, msn, mojang, linkedin, ms-teams, ms-office, sharepoint, windows-update, vscode, azure-devops |
+| ms-family | 微软生态 | 78 | microsoft, copilot, outlook, onedrive, github, github-copilot, azure, bing, xbox, microsoft-pki, microsoft-dev, msn, mojang, linkedin, ms-teams, ms-office, sharepoint, windows-update, vscode, azure-devops |
 | ms-office | 微软办公 / Microsoft365 | 3 | microsoft |
 | ms-teams | 微软会议 / Teams | 4 | @ms-teams |
 | msdmanuals | 默沙东诊疗手册 / MSDManuals | 1 | @msdmanuals |
@@ -760,13 +829,13 @@
 | netease-music | 网易云音乐 | 4 | @netease-music |
 | netflix | 奈飞 / 网飞 | 20 | netflix |
 | netlify | Netlify | 2 | netlify |
-| network | 网络服务 | 64 | speedtest, openspeedtest, test-ipv6, dnspod, ipip, cloudns, godaddy, gandi, ngrok, hurricaneelectric, bitly, dynu, tinyurl, cuttly, dslreports, isgd, rebrandly, reurl, torproject, zdns, protonvpn, mullvad, expressvpn, surfshark, windscribe, zerotier, netbird |
+| network | 网络服务 | 69 | speedtest, openspeedtest, test-ipv6, dnspod, ipip, cloudns, godaddy, gandi, ngrok, hurricaneelectric, bitly, dynu, tinyurl, cuttly, dslreports, isgd, rebrandly, reurl, torproject, zdns, protonvpn, mullvad, expressvpn, surfshark, windscribe, zerotier, netbird, ivpn, brave, softether |
 | network-overlay | 虚拟组网 | 4 | tailscale, zerotier, netbird |
 | neuralink | Neuralink | 1 | neuralink |
 | newegg | Newegg | 2 | newegg |
 | newgrounds | Newgrounds | 2 | newgrounds |
 | news-cn | 中文资讯 | 24 | 36kr, jiemian, ifanr, tmtpost, chinanews, phoenix, sohu, cctv, ruanmei, hketgroup, landian, ynet |
-| news-intl | 国际资讯 | 114 | bbc, cnn, nytimes, wsj, theguardian, reuters, ap, afp, ft, bloomberg, economist, forbes, dowjones, cnbc, barrons, thetimes, thesun, dailymail, aljazeera, dw, scmp, nikkei, asahi, sankei, kyodonews, mainichi, yomiuri, zaobao, udn, voxmedia, techpowerup, cnet, anandtech, 9to5, c-span, lifewire, nationalgeographic, neowin, xda, 9news, globalvoices, huffpost, insider, ltn, newsmax, setn, singtaonewscorp, theinitium |
+| news-intl | 国际资讯 | 115 | bbc, cnn, nytimes, wsj, theguardian, reuters, ap, afp, ft, bloomberg, economist, forbes, dowjones, cnbc, barrons, thetimes, thesun, dailymail, aljazeera, dw, scmp, nikkei, asahi, sankei, kyodonews, mainichi, yomiuri, zaobao, udn, voxmedia, techpowerup, cnet, anandtech, 9to5, c-span, lifewire, nationalgeographic, neowin, xda, 9news, globalvoices, huffpost, insider, ltn, newsmax, setn, singtaonewscorp, theinitium |
 | newsmax | Newsmax | 2 | newsmax |
 | nexon | Nexon | 5 | nexon |
 | nexusmods | Nexusmods | 2 | @nexusmods |
@@ -795,15 +864,15 @@
 | nytimes | Nytimes | 1 | nytimes |
 | o2 | O2 | 1 | @o2 |
 | obsidian | Obsidian | 1 | @obsidian |
-| office-tools | 办公协作 | 117 | zoom, feishu, lark-global, dingtalk, wps, notion, evernote, slack, trello, atlassian, canva, figma, framer, zendesk, salesforce, teambition, teamviewer, webex, cloudconvert, intsig, apifox, apipost, quip, wolai, flowus, collabora, jinshuju, wjx, bitrix, intercom, intuit, myoffice-ru, slideshare, strikingly, linear, clickup, airtable, monday, asana, miro, obsidian, craft, todoist, ticktick |
+| office-tools | 办公协作 | 156 | zoom, feishu, lark-global, dingtalk, wps, notion, evernote, slack, trello, atlassian, canva, figma, framer, zendesk, salesforce, teambition, teamviewer, webex, cloudconvert, intsig, apifox, apipost, quip, wolai, flowus, collabora, jinshuju, wjx, bitrix, intercom, intuit, myoffice-ru, slideshare, strikingly, linear, clickup, airtable, monday, asana, miro, obsidian, craft, todoist, ticktick, gamma, basecamp, teamwork, smartsheet, wrike, xmind, mindmeister, drawio, lucid, whimsical, descript, loom, calendly, doodle, typeform, jotform, tally, capacities, logseq, anytype, excalidraw, tldraw, overleaf, paperpile |
 | ohif | OHIF | 1 | @ohif |
 | ok | Odnoklassniki | 5 | ok |
 | okjike | Okjike | 3 | okjike |
 | ollama | 本地模型 | 1 | @ollama |
-| onedrive | 微软云盘 | 10 | onedrive |
+| onedrive | 微软云盘 | 11 | @onedrive-verified |
 | onekey | OneKey | 3 | onekey |
 | oneplus | Oneplus | 4 | oneplus |
-| openai | ChatGPT / GPT | 10 | openai |
+| openai | ChatGPT / GPT | 11 | @openai-verified |
 | openalex | OpenAlex | 1 | @openalex |
 | opencollective | OpenCollective | 1 | opencollective |
 | openjsfoundation | Openjsfoundation | 1 | openjsfoundation |
@@ -813,25 +882,29 @@
 | openweather | Openweather | 2 | openweather |
 | openwrt | Openwrt | 1 | openwrt |
 | oppo | Oppo | 7 | oppo |
+| optus | Optus / MyOptus | 1 | @optus |
 | oracle | Oracle | 3 | oracle |
 | orange | Orange | 1 | @orange |
 | orcid | 研究者标识 | 1 | @orcid |
 | oreilly | Oreilly | 4 | oreilly |
 | organicmaps | Organicmaps | 2 | organicmaps |
-| orthanc | Orthanc | 1 | @orthanc |
+| orthanc | Orthanc | 2 | @orthanc |
 | oschina | Oschina | 1 | oschina |
+| osf | OSF / OpenScienceFramework | 1 | @osf |
 | osu | Osu | 9 | osu |
 | otpbank | OTPBank | 4 | otpbank |
 | oup | Oup | 1 | oup |
-| outlook | 微软邮箱 | 3 | microsoft |
+| outlook | 微软邮箱 | 4 | @outlook-verified |
+| overleaf | Overleaf | 1 | @overleaf |
 | ozon | Ozon | 7 | ozon |
 | pagecdn | Pagecdn | 2 | pagecdn |
 | panasonic | Panasonic | 3 | panasonic |
 | pandanet | Pandanet | 1 | pandanet |
+| paperpile | Paperpile | 1 | @paperpile |
 | pastebin | Pastebin | 1 | pastebin |
 | patreon | Patreon | 1 | patreon |
 | payment | 支付 | 12 | alipay, paypal, wechatpay |
-| payments | 金融支付 | 165 | alipay, paypal, wechatpay, unionpay, visa, mastercard, stripe, squareup, wise, hsbc, hsbc-cn, boc, icbc, ccb, cmb, pingan, citic, everbright, standardchartered, ibkr, schwab, futu, itiger, eastmoney, xueqiu, longbridge, wechat-pay-api, apple-pay, liberapay, bitflyer, n26, otpbank, redotpay, straitsx, suishouji, taikang, abc-bank, spdb, cib, cmbc, bankofbeijing, chase, bankofamerica, wellsfargo, citi, capitalone, amex, discover, usbank, pnc, fidelity, vanguard, robinhood, wealthfront, webull, coinbase, revolut, klarna, affirm, venmo, cashapp, zelle, westernunion, moneygram |
+| payments | 金融支付 | 187 | alipay, paypal, wechatpay, unionpay, visa, mastercard, stripe, squareup, wise, hsbc, hsbc-cn, boc, icbc, ccb, cmb, pingan, citic, everbright, standardchartered, ibkr, schwab, futu, itiger, eastmoney, xueqiu, longbridge, wechat-pay-api, apple-pay, liberapay, bitflyer, n26, otpbank, redotpay, straitsx, suishouji, taikang, abc-bank, spdb, cib, cmbc, bankofbeijing, chase, bankofamerica, wellsfargo, citi, capitalone, amex, discover, usbank, pnc, fidelity, vanguard, robinhood, wealthfront, webull, coinbase, revolut, klarna, affirm, venmo, cashapp, zelle, westernunion, moneygram, bankcomm, psbc, hxb, cgb, shbank, bankofningbo, bankofjiangsu, bankofnanjing, bankofhangzhou, bankofchengdu, bankofchongqing, huishangbank, czbank, cpic, picc, chinalife, geico, gofundme |
 | paypal | 贝宝 | 6 | paypal |
 | pbs | Pbs | 1 | pbs |
 | pccw | Pccw | 2 | pccw |
@@ -843,6 +916,8 @@
 | petrochina | 中国石油 | 3 | petrochina |
 | pgyer | 蒲公英 / Pgyer | 1 | pgyer |
 | phoenix | Phoenix | 2 | phoenix |
+| picc | 中国人保 / PICC | 1 | @picc |
+| pika | Pika | 1 | @pika |
 | pikpak | Pikpak | 3 | pikpak |
 | pinduoduo | 拼多多 | 2 | pinduoduo |
 | pingan | Pingan | 4 | pingan |
@@ -868,14 +943,15 @@
 | projectsekai | 世界计划 / ProjectSekai | 2 | projectsekai |
 | proquest | Proquest | 1 | proquest |
 | protonmail | 质子邮箱 | 2 | protonmail |
-| protonvpn | ProtonVPN | 1 | @protonvpn |
+| protonvpn | ProtonVPN | 2 | @protonvpn |
+| psbc | 邮储银行 / 中国邮政储蓄银行 | 1 | @psbc |
 | ptt | Ptt | 1 | ptt |
 | pubg | Pubg | 1 | pubg |
 | pubmed | 医学文献 / NCBI | 2 | category-scholar-!cn |
 | pypi | 软件源 | 2 | @pypi |
 | python | Python | 1 | python |
 | qantas | Qantas | 1 | @qantas |
-| qcc | Qcc | 1 | qcc |
+| qcc | Qcc | 2 | @qcc-verified |
 | qcloud | 腾讯云 | 4 | qcloud |
 | qianxin | Qianxin | 2 | qianxin |
 | qihoo360 | Qihoo360 | 4 | qihoo360 |
@@ -892,8 +968,9 @@
 | quora | Quora | 2 | quora |
 | qwant | Qwant | 4 | qwant |
 | qweather | Qweather | 3 | qweather |
-| qwen | 千问 / 通义千问 / 百炼 | 6 | @qwen |
+| qwen | 千问 / 通义千问 / 百炼 | 14 | @qwen |
 | radiko | Radiko | 1 | radiko |
+| radiologyassistant | RadiologyAssistant / 放射学助手 | 1 | @radiologyassistant |
 | radiologyinfo | RadiologyInfo | 1 | @radiologyinfo |
 | radiopaedia | 影像百科 | 1 | @radiopaedia |
 | railway | Railway | 1 | @railway |
@@ -912,8 +989,9 @@
 | reference | 资料查询 | 38 | wikimedia, wikihow, internet-archive, creativecommons, goodreads, imdb, tmdb, tvdb, metacritic, emojipedia, fandom, linguee, translatewiki, miraheze, wikidot |
 | render | Render | 1 | @render |
 | reolink | Reolink | 1 | @reolink |
+| replicate | Replicate | 1 | @replicate |
 | replit | 云端编程 | 1 | @replit |
-| research | 科研文献 | 119 | nature, science, arxiv, crossref, orcid, pubmed, elsevier, springer, google-scholar, cnki, wanfang, doi, zotero, ieee, sciencedirect, nist, thomsonreuters, citizenlab, csis, neuralink, scite, elicit, researchgate, openalex, dryad |
+| research | 科研文献 | 135 | nature, science, arxiv, crossref, orcid, pubmed, elsevier, springer, google-scholar, cnki, wanfang, doi, zotero, ieee, sciencedirect, nist, thomsonreuters, citizenlab, csis, neuralink, scite, elicit, researchgate, openalex, dryad, semanticscholar, figshare, zenodo, osf, biorxiv, medrxiv, dicomstandard, europepmc, doaj, unpaywall, lens, medlive, yiigle, overleaf, paperpile |
 | researchgate | ResearchGate | 1 | @researchgate |
 | reurl | Reurl | 1 | reurl |
 | reuters | Reuters | 3 | reuters |
@@ -922,6 +1000,7 @@
 | riot | 拳头游戏 | 9 | riot |
 | robinhood | Robinhood | 1 | @robinhood |
 | roblox | Roblox | 9 | roblox |
+| roborock | 石头科技 / Roborock | 1 | @roborock |
 | rockstar | Rockstar | 2 | rockstar |
 | rogers | Rogers | 1 | @rogers |
 | roku | Roku | 1 | roku |
@@ -948,25 +1027,28 @@
 | sciencedirect | Sciencedirect | 2 | sciencedirect |
 | scite | Scite | 1 | @scite |
 | scmp | Scmp | 1 | scmp |
-| search | 搜索服务 | 49 | bing, duckduckgo, startpage, qwant, yahoo, yandex, naver, sogou, chinaso |
+| search | 搜索服务 | 56 | bing, duckduckgo, startpage, qwant, yahoo, yandex, naver, sogou, chinaso, tavily, exa, youcom, kagi, brave, ecosia |
 | seasun | Seasun | 2 | seasun |
 | secom | SECOM | 3 | secom |
 | sectigo | Sectigo | 1 | sectigo |
-| security-tools | 安全与证书 | 134 | digicert, letsencrypt, sectigo, globalsign, sslcom, entrust, identrust, verisign-pki, comodo, trustasia, amazontrust, bitwarden, agilebits, lastpass, haveibeenpwned, hcaptcha, geetest, eset, kaspersky, drweb, qianxin, qihoo360, adguard, cybertrust, symantec, trustwave, zscaler, actalis, adblock, adblockplus, buypass, certum, group-ib, onekey, safepal, secom, swisssign, trustwallet, vaptcha, wisekey |
+| security-tools | 安全与证书 | 135 | digicert, letsencrypt, sectigo, globalsign, sslcom, entrust, identrust, verisign-pki, comodo, trustasia, amazontrust, bitwarden, agilebits, lastpass, haveibeenpwned, hcaptcha, geetest, eset, kaspersky, drweb, qianxin, qihoo360, adguard, cybertrust, symantec, trustwave, zscaler, actalis, adblock, adblockplus, buypass, certum, group-ib, onekey, safepal, secom, swisssign, trustwallet, vaptcha, wisekey |
 | segmentfault | Segmentfault | 1 | segmentfault |
+| semanticscholar | SemanticScholar / 语义学术 | 1 | @semanticscholar |
 | sentry | Sentry | 4 | sentry |
 | setapp | Setapp | 1 | setapp |
 | setn | 三立新闻网 | 2 | setn |
-| sf-express | 顺丰 | 1 | sf-express |
+| sf-express | 顺丰 | 2 | sf-express |
 | shanbay | Shanbay | 1 | shanbay |
 | shared-google | 共享服务 / GoogleCDN | 3 | google |
-| sharepoint | 微软协作 | 3 | microsoft |
+| sharepoint | 微软协作 | 4 | @sharepoint-verified |
+| shbank | 上海银行 / BankOfShanghai | 1 | @shbank |
 | shenzhenair | 深圳航空 | 1 | @shenzhenair |
 | shopee | Shopee | 9 | shopee |
 | shopify | Shopify | 4 | shopify |
-| shopping | 电商购物 | 206 | amazon, taobao, jd, ebay, walmart, target, bestbuy, costco, homedepot, newegg, alibaba, shopify, shopee, pinduoduo, suning, dangdang, rakuten, coupang, ikea, muji, nike, adidas, hm, farfetch, dewu, familymart, miniso, mcdonalds, starbucks, lkcoffee, craigslist, mogujie, nordstrom, ruten, wholefoodsmarket, youzan, avito, cian, ddmaicai, gucci, louisvuitton, momo, ozon, pchome, wish, doordash, instacart |
+| shopping | 电商购物 | 207 | amazon, taobao, jd, ebay, walmart, target, bestbuy, costco, homedepot, newegg, alibaba, shopify, shopee, pinduoduo, suning, dangdang, rakuten, coupang, ikea, muji, nike, adidas, hm, farfetch, dewu, familymart, miniso, mcdonalds, starbucks, lkcoffee, craigslist, mogujie, nordstrom, ruten, wholefoodsmarket, youzan, avito, cian, ddmaicai, gucci, louisvuitton, momo, ozon, pchome, wish, doordash, instacart, grubhub |
 | shuqi | Shuqi | 2 | shuqi |
 | signal | Signal | 8 | signal |
+| siim | SIIM / 医学影像信息学会 | 1 | @siim |
 | sina | 新浪 | 7 | sina |
 | singaporeair | SingaporeAirlines | 1 | @singaporeair |
 | singtaonewscorp | 星岛新闻 / SingTao | 4 | singtaonewscorp |
@@ -981,11 +1063,13 @@
 | slideshare | SlideShare | 3 | slideshare |
 | sling | SlingTV | 2 | sling |
 | smartone | Smartone | 1 | smartone |
+| smartsheet | Smartsheet | 2 | @smartsheet |
 | smartthings | SmartThings | 1 | @smartthings |
 | smzdm | 什么值得买 | 2 | smzdm |
 | snap | Snap | 2 | snap |
 | snapcraft | Snapcraft | 1 | snapcraft |
 | snk | Snk | 2 | snk |
+| snmmi | SNMMI / 核医学与分子影像学会 | 1 | @snmmi |
 | social | 社交 | 80 | wechat, weixin, telegram, whatsapp, instagram, facebook, twitter, discord, 7tv, discuz, disqus, misskey, mixi, nodeseek, ok, steemit |
 | softbank | Softbank | 3 | softbank |
 | softether | SoftEtherVPN | 2 | softether |
@@ -1013,6 +1097,7 @@
 | stage1st | Stage1St | 1 | stage1st |
 | standardchartered | Standardchartered | 2 | standardchartered |
 | starbucks | Starbucks | 9 | starbucks |
+| starhub | StarHub | 1 | @starhub |
 | starlink | Starlink | 1 | spacex |
 | starplus | Starplus | 1 | starplus |
 | startpage | Startpage | 1 | startpage |
@@ -1020,7 +1105,7 @@
 | steam | 电玩 / Valve | 14 | steam |
 | steemit | Steemit | 1 | steemit |
 | sto-express | 申通 | 3 | sto-express |
-| storage | 存储与传输 | 57 | dropbox, onedrive, icloud, aliyun-drive, mega, pikpak, terabox, 115, lanzou, cowtransfer, wenshushu, google-drive, baidu-drive, tonec, xunlei, imageshack, imgbb, imgur, postimages |
+| storage | 存储与传输 | 67 | dropbox, onedrive, icloud, aliyun-drive, mega, pikpak, terabox, 115, lanzou, cowtransfer, wenshushu, google-drive, baidu-drive, tonec, xunlei, imageshack, imgbb, imgur, postimages |
 | straitsx | StraitsX | 1 | straitsx |
 | streamable | Streamable | 1 | streamable |
 | streaming | 海外影音 | 165 | netflix, disney, youtube, twitch, hulu, hbo, primevideo, abema, niconico, unext, vimeo, dailymotion, discoveryplus, espn, dazn, hotstar, starplus, plutotv, roku, tubi, mubi, catchplay, litv, viu, hamivideo, mytvsuper, tvb, kktv, tver, radiko, plex, kodi, emby, iina, formula1, wwe, nhk, bbc, cbs, amc, pbs, abc, fox, nbcuniversal, sonypictures, bamtech, rumble, sling, streamable, ftv, globo, now, rthk, rutube, sky |
@@ -1037,23 +1122,27 @@
 | switchbot | SwitchBot | 1 | @switchbot |
 | symantec | Symantec | 2 | symantec |
 | synology | 群晖 | 4 | synology |
-| systems | 操作系统 | 76 | ubuntu, debian, archlinux, fedora, redhat, canonical, nixos, deepin, flatpak, snapcraft, f-droid, termux, openjsfoundation, mozilla, firefox, librewolf, grapheneos, launchpad, openwrt, thelinuxfoundation, apkcombo, apkmirror, apkpure, aptoide, playcover, setapp, epicbrowser, faronics, ixsystems, ubuntukylin |
+| synthesia | Synthesia | 1 | @synthesia |
+| systems | 操作系统 | 77 | ubuntu, debian, archlinux, fedora, redhat, canonical, nixos, deepin, flatpak, snapcraft, f-droid, termux, openjsfoundation, mozilla, firefox, librewolf, grapheneos, launchpad, openwrt, thelinuxfoundation, apkcombo, apkmirror, apkpure, aptoide, playcover, setapp, epicbrowser, faronics, ixsystems, ubuntukylin |
 | taikang | 泰康保险 | 4 | taikang |
 | tailscale | Tailscale | 2 | tailscale |
 | take-two | TakeTwo | 1 | take-two |
 | talkatone | Talkatone | 1 | talkatone |
+| tally | Tally | 1 | @tally |
 | taobao | 淘宝 / 天猫 | 4 | alibaba |
 | taptap | Taptap | 3 | taptap |
 | target | Target | 1 | target |
+| tavily | Tavily | 1 | @tavily |
 | taylorfrancis | Taylorfrancis | 2 | taylorfrancis |
 | tcl | Tcl | 2 | tcl |
 | teambition | Teambition | 2 | teambition |
 | teamspeak | Teamspeak | 2 | teamspeak |
 | teamviewer | Teamviewer | 4 | teamviewer |
+| teamwork | Teamwork.com | 1 | @teamwork |
 | technogym | Technogym | 1 | technogym |
 | techpowerup | Techpowerup | 1 | techpowerup |
 | ted | Ted | 1 | ted |
-| telecom | 通信运营商 | 67 | chinamobile, chinatelecom, chinaunicom, chinabroadnet, chinatower, att, verizon, vodafone, softbank, smartone, hinet, hkt, pccw, hkbn, giffgaff, telekom, starlink, ctexcel, rostelecom, tmobile, xfinity, spectrum, mintmobile, visible, usmobile, boostmobile, telstra, singtel, m1, o2, ee, three, rogers, bell, telus, orange |
+| telecom | 通信运营商 | 74 | chinamobile, chinatelecom, chinaunicom, chinabroadnet, chinatower, att, verizon, vodafone, softbank, smartone, hinet, hkt, pccw, hkbn, giffgaff, telekom, starlink, ctexcel, rostelecom, tmobile, xfinity, spectrum, mintmobile, visible, usmobile, boostmobile, telstra, singtel, m1, o2, ee, three, rogers, bell, telus, orange, cricketwireless, optus, starhub |
 | telegram | 电报 / TG | 24 | telegram |
 | telekom | Telekom | 2 | telekom |
 | telstra | Telstra | 1 | @telstra |
@@ -1067,7 +1156,7 @@
 | test-ipv6 | TestIpv6 | 9 | test-ipv6 |
 | testflight | 苹果测试 / TF | 1 | @testflight |
 | theboringcompany | TheBoringCompany | 1 | theboringcompany |
-| theguardian | Theguardian | 1 | theguardian |
+| theguardian | Theguardian | 2 | @theguardian |
 | theinitium | 端传媒 | 1 | theinitium |
 | thelinuxfoundation | Thelinuxfoundation | 2 | thelinuxfoundation |
 | thesun | Thesun | 2 | thesun |
@@ -1084,10 +1173,12 @@
 | tilda | Tilda | 6 | tilda |
 | timeweb | Timeweb | 4 | timeweb |
 | tinyurl | TinyURL | 1 | tinyurl |
+| tldraw | tldraw | 1 | @tldraw |
 | tmdb | Tmdb | 2 | tmdb |
 | tmobile | T-Mobile | 1 | @tmobile |
 | tmtpost | Tmtpost | 1 | tmtpost |
 | todoist | Todoist | 1 | @todoist |
+| togetherai | TogetherAI | 2 | @togetherai |
 | tonec | IDM / InternetDownloadManager | 3 | tonec |
 | tongcheng | Tongcheng | 3 | tongcheng |
 | tongfang | 同方 / 机械革命 | 3 | tongfang |
@@ -1100,7 +1191,7 @@
 | trae | Trae | 3 | trae |
 | translate | 翻译 / GoogleTranslate | 2 | @translate |
 | translatewiki | TranslateWiki | 2 | translatewiki |
-| travel | 出行生活 | 121 | didi, amap, ctrip, meituan, eleme, airbnb, booking, uber, airchina, hainanairlines, mafengwo, tongcheng, lianjia, ziroom, mapbox, openstreetmap, organicmaps, accuweather, qweather, moji, windy, openweather, google-maps, baidu-maps, apple-maps, colorfulclouds, esri, weathercn, 2gis, aviasales, railway12306, lyft, amtrak, united, aa, jetblue, southwest, alaskaair, hilton, marriott, hyatt, ihg, expedia, hotelscom, tripadvisor, skyscanner, qantas, emirates, cathay, singaporeair, springairlines, shenzhenair, xiamenair, umetrip |
+| travel | 出行生活 | 126 | didi, amap, ctrip, meituan, eleme, airbnb, booking, uber, airchina, hainanairlines, mafengwo, tongcheng, lianjia, ziroom, mapbox, openstreetmap, organicmaps, accuweather, qweather, moji, windy, openweather, google-maps, baidu-maps, apple-maps, colorfulclouds, esri, weathercn, 2gis, aviasales, railway12306, lyft, amtrak, united, aa, jetblue, southwest, alaskaair, hilton, marriott, hyatt, ihg, expedia, hotelscom, tripadvisor, skyscanner, qantas, emirates, cathay, singaporeair, springairlines, shenzhenair, xiamenair, umetrip, delta, kayak, chinaeastern, chinasouthern |
 | trello | Trello | 2 | trello |
 | tripadvisor | Tripadvisor | 1 | @tripadvisor |
 | trustasia | Trustasia | 4 | trustasia |
@@ -1117,6 +1208,7 @@
 | twilio | Twilio | 2 | twilio |
 | twitch | 直播 | 5 | twitch |
 | twitter | 推特 / X | 6 | twitter |
+| typeform | Typeform | 2 | @typeform |
 | typekit | Typekit | 2 | typekit |
 | uber | Uber | 2 | uber |
 | ubiquiti | Ubiquiti | 2 | ubiquiti |
@@ -1134,12 +1226,14 @@
 | united | UnitedAirlines | 1 | @united |
 | unity | Unity | 2 | unity |
 | unitychina | Unitychina | 2 | unitychina |
-| upai | Upai | 1 | upai |
+| unpaywall | Unpaywall | 1 | @unpaywall |
+| upai | Upai | 2 | upai |
 | ups | UPS | 1 | @ups |
 | uptodate | 临床决策 | 1 | @uptodate |
 | usbank | USBank | 1 | @usbank |
 | usmobile | USMobile | 1 | @usmobile |
 | usps | USPS | 1 | @usps |
+| v0 | Vercel-v0 | 2 | @v0 |
 | v2ex | 社区 | 1 | @v2ex |
 | v8 | V8 | 2 | v8 |
 | vanguard | Vanguard | 1 | @vanguard |
@@ -1163,7 +1257,7 @@
 | volcengine | 火山引擎 | 7 | volcengine |
 | volvo | 沃尔沃 | 9 | volvo |
 | voxmedia | Voxmedia | 1 | voxmedia |
-| vpn-services | 商业VPN服务 | 7 | nordvpn, protonvpn, mullvad, expressvpn, surfshark, windscribe |
+| vpn-services | 商业VPN服务 | 9 | nordvpn, protonvpn, mullvad, expressvpn, surfshark, windscribe, ivpn |
 | vrchat | Vrchat | 3 | vrchat |
 | vscode | 代码编辑器 / VisualStudioCode | 3 | @vscode |
 | vultr | Vultr | 1 | vultr |
@@ -1180,6 +1274,7 @@
 | weathercn | 华风天气 / WeatherCN | 5 | weathercn |
 | webex | Webex | 9 | webex |
 | webflow | Webflow | 2 | webflow |
+| webmd | WebMD | 1 | @webmd |
 | webnovel | Webnovel | 1 | webnovel |
 | webull | Webull | 1 | @webull |
 | wechat | 微信 | 6 | tencent |
@@ -1192,6 +1287,7 @@
 | westerndigital | Westerndigital | 1 | westerndigital |
 | westernunion | WesternUnion | 1 | @westernunion |
 | whatsapp | 瓦次普 | 3 | whatsapp |
+| whimsical | Whimsical | 1 | @whimsical |
 | wholefoodsmarket | WholeFoodsMarket | 4 | wholefoodsmarket |
 | wikidot | Wikidot | 2 | wikidot |
 | wikihow | Wikihow | 1 | wikihow |
@@ -1208,8 +1304,9 @@
 | wjx | Wjx | 3 | wjx |
 | wolai | Wolai | 1 | wolai |
 | wordpress | Wordpress | 4 | wordpress |
-| work-cn | 招聘与企业 | 28 | 51job, lagou, liepin, 58tongcheng, ganji, qcc, tianyancha, aiqicha, nowcoder, beisen, qixin, jushuitan, zhubajie |
+| work-cn | 招聘与企业 | 29 | 51job, lagou, liepin, 58tongcheng, ganji, qcc, tianyancha, aiqicha, nowcoder, beisen, qixin, jushuitan, zhubajie |
 | wps | Wps | 2 | wps |
+| wrike | Wrike | 1 | @wrike |
 | wsj | Wsj | 3 | wsj |
 | wwe | Wwe | 1 | wwe |
 | wyze | Wyze | 1 | @wyze |
@@ -1225,7 +1322,8 @@
 | xiaomi-ai | XiaomiAi | 3 | xiaomi-ai |
 | xiaomi-iot | 米家 | 3 | xiaomi-iot |
 | xiaoyuzhou | 小宇宙 | 3 | xiaoyuzhou |
-| ximalaya | 喜马拉雅 | 1 | ximalaya |
+| ximalaya | 喜马拉雅 | 2 | ximalaya |
+| xmind | XMind / 思维导图 | 1 | @xmind |
 | xtom | xTom | 9 | xtom |
 | xueersi | Xueersi | 1 | xueersi |
 | xueqiu | 雪球 | 1 | xueqiu |
@@ -1233,9 +1331,11 @@
 | yahoo | 雅虎 | 9 | yahoo |
 | yandex | Yandex | 9 | yandex |
 | ycombinator | YCombinator | 2 | ycombinator |
+| yiigle | 中华医学期刊 / 中华医学期刊全文数据库 / MedNexus | 1 | @yiigle |
 | ynet | 北青网 | 3 | ynet |
 | yomiuri | Yomiuri | 1 | yomiuri |
 | yostar | Yostar | 4 | yostar |
+| youcom | You.com | 2 | @youcom |
 | youku | 优酷 | 2 | youku |
 | youmind | YouMind | 3 | youmind |
 | youtube | 油管 / YT | 20 | youtube |
@@ -1252,10 +1352,11 @@
 | zdns | ZDNS | 5 | zdns |
 | zelle | Zelle | 1 | @zelle |
 | zendesk | Zendesk | 2 | @zendesk |
+| zenodo | Zenodo | 1 | @zenodo |
 | zeplin | Zeplin | 2 | zeplin |
 | zerotier | ZeroTier | 1 | @zerotier |
 | zhihu | 知乎 | 2 | zhihu |
-| zhipu | 智谱 / GLM | 5 | @zhipu |
+| zhipu | 智谱 / GLM | 7 | @zhipu |
 | zhubajie | 猪八戒网 | 4 | zhubajie |
 | ziroom | Ziroom | 1 | ziroom |
 | zoho | Zoho | 7 | zoho |

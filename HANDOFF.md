@@ -1,4 +1,6 @@
-# DOT · 3.0.0 正式交接基线
+# DOT · 3.1.0 正式交接基线
+
+正式源码 `f6f4a4b72eeaa7aa4b9042c3defab27eec068d44`，正式产物 `02af85297473b76d6b8689a28626abb02fec728b`。1300 个单项、63 个聚合、3678 条规则、12287 份五端订阅。核对 [发布流程 #4](https://github.com/CGC0526/CGC-Rules/actions/runs/50428627019)、[v3.1.0 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.1.0) 与 [发布复审](docs/OPTIMIZATION-V31.md)。
 
 先读 [正式验收](docs/AUDIT.md) 和 [架构变更](docs/V3.md)。以发布记录中的源提交和产物提交为准，目录维护提交不改变订阅。核对 stable、标签和站点版本后再接手，确认只有一名写入者。
 
