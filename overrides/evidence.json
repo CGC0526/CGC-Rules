@@ -1292,5 +1292,21 @@
     "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/qcc",
     "https://openapi.qcc.com/dataApi/515",
     "https://openapi.qcc.com/dataApi/410"
+  ],
+  "@cn-bgp-ip": [
+    "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/cb6031980f38fc022c47711a9a02b4020e1e52e7/china46.txt",
+    "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china46.txt"
+  ],
+  "@twitter-ip-selected": [
+    "https://raw.githubusercontent.com/Loyalsoldier/geoip/8ab0c3ed11e36face92230aebb10ef45c22c7df7/text/twitter.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/twitter.txt"
+  ],
+  "@netflix-ip-selected": [
+    "https://raw.githubusercontent.com/Loyalsoldier/geoip/8ab0c3ed11e36face92230aebb10ef45c22c7df7/text/netflix.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/geoip/release/text/netflix.txt"
+  ],
+  "@chatgpt-voice-ip": [
+    "https://openai.com/chatgpt-voice.json",
+    "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps"
   ]
 }

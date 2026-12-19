@@ -68,7 +68,13 @@
     "basic",
     "enhanced",
     "ad-extended",
-    "privacy"
+    "privacy",
+    "ads-reviewed-plus",
+    "tracking-reviewed-plus",
+    "cdn-cn-selected",
+    "cdn-global-selected",
+    "mainland-reviewed-expanded",
+    "global-reviewed-expanded"
   ],
   "categoryOverrides": {
     "auth": {
@@ -94,6 +100,22 @@
     "growingio": {
       "id": "analytics",
       "label": "数据分析平台"
+    },
+    "cn-bgp-ip": {
+      "id": "network-ip-special",
+      "label": "网络地址专项"
+    },
+    "twitter-ip-selected": {
+      "id": "network-ip-special",
+      "label": "网络地址专项"
+    },
+    "netflix-ip-selected": {
+      "id": "network-ip-special",
+      "label": "网络地址专项"
+    },
+    "chatgpt-voice-ip": {
+      "id": "network-ip-special",
+      "label": "网络地址专项"
     }
   },
   "reviewOverrides": {
@@ -200,6 +222,30 @@
     ],
     "bitcoin": [
       "financial-service"
+    ],
+    "cn-bgp-ip": [
+      "policy-sensitive",
+      "network-scope"
+    ],
+    "twitter-ip-selected": [
+      "policy-sensitive",
+      "network-scope"
+    ],
+    "netflix-ip-selected": [
+      "policy-sensitive",
+      "network-scope"
+    ],
+    "chatgpt-voice-ip": [
+      "policy-sensitive",
+      "network-scope"
+    ],
+    "ads-endpoints-reviewed": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "tracking-endpoints-reviewed": [
+      "optional-special",
+      "policy-sensitive"
     ]
   },
   "reviewCategories": {
@@ -213,6 +259,20 @@
     "media-cn-expanded": "policy-sensitive",
     "stream-us-selected": "policy-sensitive",
     "download-cn-selected": "policy-sensitive",
-    "apple-cn-selected": "policy-sensitive"
+    "apple-cn-selected": "policy-sensitive",
+    "ads-reviewed-plus": "optional-special",
+    "tracking-reviewed-plus": "optional-special",
+    "cdn-cn-selected": "shared-infrastructure",
+    "cdn-global-selected": "shared-infrastructure"
+  },
+  "aggregateReviewOverrides": {
+    "mainland-reviewed-expanded": [
+      "policy-sensitive",
+      "upstream-region-classification"
+    ],
+    "global-reviewed-expanded": [
+      "policy-sensitive",
+      "upstream-region-classification"
+    ]
   }
 }

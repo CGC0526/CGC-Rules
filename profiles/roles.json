@@ -673,5 +673,35 @@
   "bitcoin": {
     "role": "独立服务",
     "related": []
+  },
+  "cn-bgp-ip": {
+    "role": "网络地址专项（非全业务覆盖）",
+    "related": []
+  },
+  "twitter-ip-selected": {
+    "role": "网络地址专项（非全业务覆盖）",
+    "related": [
+      "twitter"
+    ]
+  },
+  "netflix-ip-selected": {
+    "role": "网络地址专项（非全业务覆盖）",
+    "related": [
+      "netflix"
+    ]
+  },
+  "chatgpt-voice-ip": {
+    "role": "网络地址专项（非全业务覆盖）",
+    "related": [
+      "openai"
+    ]
+  },
+  "ads-endpoints-reviewed": {
+    "role": "独立可选过滤端点",
+    "related": []
+  },
+  "tracking-endpoints-reviewed": {
+    "role": "独立可选过滤端点",
+    "related": []
   }
 }

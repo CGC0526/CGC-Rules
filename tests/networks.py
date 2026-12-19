@@ -1,0 +1,26 @@
+"""Network lock and independent data/format tests."""
+import json,hashlib,unittest,ipaddress,sys
+from pathlib import Path
+sys.path.insert(0,'.')
+from build.compile import network_sources,network_rows,formats
+from build.network_watch import extract,probe
+class Network(unittest.TestCase):
+    def test_lock(self):
+        for k,r in network_sources().items():
+            rows=network_rows(k,r); a=extract(Path(r['path']).read_bytes(),r['format'])
+            self.assertEqual({x for _,x in rows},a if r['selection']=='all' else set(r['selection']))
+            formats_by_client={}
+            for client,fmt,part,text in formats(rows):
+                self.assertNotIn(fmt,('non-ip','domain'))
+                self.assertEqual(part,rows)
+                formats_by_client.setdefault(client,set()).add(fmt)
+            self.assertEqual(set(formats_by_client),{'Surge','Loon','Shadowrocket','Stash','mihomo'})
+            if r.get('licensePath'):
+                self.assertEqual(hashlib.sha256(Path(r['licensePath']).read_bytes()).hexdigest(),r['licenseSha256'])
+            def unchanged(url):return Path(r['licensePath'] if url==r.get('licenseUrl') else r['path']).read_bytes()
+            self.assertEqual(probe(k,r,unchanged),(k,'unchanged'))
+            self.assertIn('retain last approved',probe(k,r,lambda _:b'10.0.0.0/8\n')[1])
+    def test_invalid(self):
+        for raw in (b'',b'10.0.0.0/8\n',b'127.0.0.1/32\n',b'8.8.8.1/24\n',b'8.8.8.8/32\n8.8.8.8/32\n'):
+            with self.assertRaises(ValueError):extract(raw,'lines')
+if __name__=='__main__':unittest.main()

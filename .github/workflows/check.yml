@@ -41,6 +41,8 @@ jobs:
       - if: steps.scope.outputs.mode != 'light'
         run: python tests/approval.py
       - if: steps.scope.outputs.mode != 'light'
+        run: python tests/networks.py && python tests/region_membership.py
+      - if: steps.scope.outputs.mode != 'light'
         run: python tests/refresh.py
       - if: steps.scope.outputs.mode != 'light'
         run: node tests/site.cjs && python tests/site_prepare.py
@@ -56,3 +58,5 @@ jobs:
         run: python build/monitor.py --candidate
       - if: github.event_name == 'schedule'
         run: python build/reference_health.py
+      - if: always() && !cancelled() && github.event_name == 'schedule'
+        run: python build/network_watch.py

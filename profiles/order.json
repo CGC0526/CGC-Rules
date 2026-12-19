@@ -1070,6 +1070,7 @@
   "youmind",
   "zdns",
   "zhubajie",
+  "ads-endpoints-reviewed",
   "railway12306",
   "lyft",
   "doordash",
@@ -1203,6 +1204,7 @@
   "railway95306",
   "smartthings",
   "medscape",
+  "tracking-endpoints-reviewed",
   "umetrip",
   "semanticscholar",
   "figshare",
@@ -1317,5 +1319,9 @@
   "bitstamp",
   "coindesk",
   "blockchain",
-  "bitcoin"
+  "bitcoin",
+  "chatgpt-voice-ip",
+  "twitter-ip-selected",
+  "netflix-ip-selected",
+  "cn-bgp-ip"
 ]
