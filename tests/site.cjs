@@ -27,6 +27,9 @@ for(const [net,yes,no] of [['10.0.0.0/8','10.255.255.255','11.0.0.0'],['2001:db8
  const r={type:'IP-CIDR',value:net};
  assert.ok(matches(r,yes,ip(yes)));assert.ok(!matches(r,no,ip(no)));
 }
+picked.clear();picked.add('ads-hagezi-light');$('probe').value='telemetry.001-studio.com';batch();assert.match($('trace').textContent,/尚未验证/);
+bulkSets.set('ads-hagezi-light',new Set(['telemetry.001-studio.com']));batch();assert.match($('trace').textContent,/首次命中 ads-hagezi-light/);
+$('probe').value='sub.telemetry.001-studio.com';batch();assert.match($('trace').textContent,/未命中/);
 fallback=true;batch();assert.ok($('bs').disabled);
 `,ctx);
 console.log('five clients, order, suffix boundary, IP and fallback passed');

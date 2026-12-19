@@ -236,6 +236,11 @@ def compile_all(sha,incremental=False):
         from ai_index import make_index
     version=P('VERSION').read_text().strip()
     index=make_index(version,info,catalog,files,read("overrides/evidence.json"),read("sources/lock.json"),read("profiles/discovery.json"))
+    # Keep large optional filters out of core priority, provenance, and reverse index.
+    sys.path.insert(0,str(P.cwd()))
+    from build import bulk
+    bulk.add(info,catalog,write,files,formats,services)
+    bulk.ai_entry(info,files,index)
     for path,data in index.items():
         write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:
