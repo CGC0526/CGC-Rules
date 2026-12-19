@@ -16,9 +16,16 @@ for p in P('dist').rglob('*'):
     if p.is_file():require(not re.search(patterns,p.read_bytes()),p)
 for k,obj in m['services'].items():
     entries=[d for d in m['files'].values() if d.get('id')==k]
+    if obj.get('bulk',{}).get('scope')=='surge-native':
+        require(any(x['client']=='Surge' and x['count']==obj['count'] for x in entries),k)
+        require(all(x['count']==obj['count'] for x in entries),k)
+        continue
     for client in ['Loon','Surge','Shadowrocket','Stash','mihomo']:
         part={x['format']:x['count'] for x in entries if x['client']==client}
         require(part.get('classical',part.get('combined'))==obj['count'],(client,k))
+        if obj.get('bulk',{}).get('scope')=='native-ip-asn':
+            require(not any(x in part for x in ('domain','non-ip','ipcidr')),(client,k))
+            continue
         if client in ('Stash','mihomo','Surge'):
             require(part.get('domain',0)+part.get('ipcidr',part.get('ip',0))==obj['count'],(client,k))
         if client=='Surge':require(part.get('domain',0)==part.get('non-ip',0),k)

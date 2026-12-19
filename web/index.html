@@ -47,7 +47,7 @@ const $=s=>document.getElementById(s),root='https://raw.githubusercontent.com/CG
 let m,ref,client='Surge',timer,limit=36,icons={},iconMeta={},rows={},info={},paths=[],fallback=false;
 const featured=['apple','google','microsoft','ai-tools','openai','gemini','anthropic','deepseek','youtube','telegram','netflix','disney','wechat','onedrive','emby','apple-family','google-family','ms-family','medicine','academic','translate','payment','email','game','lan','basic'];
 const label={rsna:'RSNA',acr:'ACR',ajr:'AJR',jama:'JAMA',bmj:'BMJ',doi:'DOI',nccn:'NCCN',pubmed:'PubMed',cnki:'CNKI',ieee:'IEEE',radiopaedia:'Radiopaedia',arxiv:'arXiv',uptodate:'UpToDate',icloudprivaterelay:'iCloud Private Relay',appstore:'App Store',googlefcm:'Google FCM',itunes:'iTunes',msn:'MSN',xbox:'Xbox',gitlab:'GitLab',npmjs:'npm',playstation:'PlayStation',chatgpt:'ChatGPT',ai:'AI',openai:'OpenAI',google:'Google',apple:'Apple',microsoft:'Microsoft',onedrive:'OneDrive',youtube:'YouTube',netflix:'Netflix',disney:'Disney+',wechat:'WeChat',tiktok:'TikTok',icloud:'iCloud',github:'GitHub',emby:'Emby',deepseek:'DeepSeek',apns:'APNs',lan:'LAN',pcdn:'PCDN',httpdns:'HTTPDNS',vscode:'VS Code',xai:'xAI',gemini:'Gemini',anthropic:'Anthropic',telegram:'Telegram',translate:'Google Translate',testflight:'TestFlight',qwen:'Qwen',paypal:'PayPal'};
-const risk=k=>/^(ads($|-)|tracking($|-)|basic$|enhanced$|pcdn$|httpdns$|privacy$|ad-extended$)/.test(k);
+const risk=k=>/^(ads($|-)|tracking($|-)|basic$|enhanced$|pcdn$|httpdns$|privacy$|ad-extended$|dns-bogus-ip$|sukka-reject-ip$|compat-)/.test(k);
 const clean=x=>x.toLowerCase().replace(/[\s_-]/g,'');
 const pretty=k=>label[k]||k.split('-').map(x=>x.charAt(0).toUpperCase()+x.slice(1)).join(' ');
 const node=(t,v)=>{let e=document.createElement(t);e.textContent=v;return e};
@@ -61,7 +61,14 @@ function validate(raw){
  for(const [p,d] of entries){
  if(!/^[a-zA-Z0-9._/-]+$/.test(p)||p.includes('..')||!/^[a-f0-9]{64}$/.test(d.sha256)||d.id&&(!obj.services[d.id]?.aliases?.length||!clients.includes(d.client)||!Number.isInteger(d.count)||d.count<1))throw Error()}
  for(const d of Object.values(obj.services))if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
- for(const c of clients)if(entries.filter(([p,d])=>d.client===c&&['combined','classical'].includes(d.format)).length!==Object.keys(obj.services).length)throw Error();
+ for(const c of clients){
+  const candidates=entries.filter(([p,d])=>d.client===c&&['combined','classical'].includes(d.format));
+  const actual=new Set(candidates.map(([,d])=>d.id));if(actual.size!==candidates.length)throw Error();
+  for(const [k,v] of Object.entries(obj.services)){
+   if(v.bulk?.scope==='surge-native'){if(!v.bulk.availableClients?.includes('Surge')||actual.has(k)!==v.bulk.availableClients.includes(c))throw Error();}
+   else if(!actual.has(k))throw Error();
+  }
+ }
  return obj
 }
 // The backing store avoids localStorage's small synchronous string quota.
@@ -147,7 +154,7 @@ async function init(){
  $('ver').textContent='v'+m.version;
  $('status').textContent=(fallback?'备用快照 · 请优先使用 Fixed · ':'')+Object.keys(rows).length+' 个单项 · '+groups.length+' 个组合 · '+new Date(m.generated).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
  $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=meta?.aiMirror===true&&meta.ref===ref?'./ai/catalog.json':root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
- for(const [k,v] of Object.entries(m.services))if(v.bulk)loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
+ for(const [k,v] of Object.entries(m.services))if(v.bulk?.scope==='exact')loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
  opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,m.services[k].aliases[0]+' / '+k])]);
  for(const c of clients){let b=node('button',c);b.onclick=()=>choose(c);$('tabs').append(b)}
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;
@@ -182,7 +189,7 @@ function card(p,d){
  if(im.kind)ico.title=kind==='category'?'类别标记 · '+(im.category||im.name||''):kind==='brand'?'关联品牌图标 · '+im.name:kind==='product'?'同一应用图标 · '+im.name:'暂未有对应图标 · '+(im.category||'');
  if(icons[k]?.startsWith('https://raw.githubusercontent.com/CGC0526/CGC-Icons/')){let img=new Image();img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();img.src=icons[k];ico.append(img)}
  labels.append(node('strong',v.members?aliases[0]:pretty(k)),node('small',v.members?k:aliases.join(' · ')||k));title.append(ico,labels);line.append(title,node('em',d.count+' 条'));
- let source=v.bulk?'HaGeZi · GPL-3.0':v.members?'聚合 '+members.length+' 项':v.source.startsWith('@')?'人工审校':'v2fly / '+v.source;
+ let source=v.bulk?(v.bulk.scope==='native-ip-asn'?'Sukka · AGPL-3.0':v.bulk.scope==='surge-native'?v.bulk.sourceProject+' · 原始语义':'HaGeZi · GPL-3.0'):v.members?'聚合 '+members.length+' 项':v.source.startsWith('@')?'人工审校':'v2fly / '+v.source;
  if(d.count===1)source+=' · 单条匹配';
  if(members.includes('telegram')&&!['domain','non-ip'].includes(d.format))source+=' + Telegram IP';
  box.append(line,node('p',(risk(k)?'按需启用 · ':'')+d.format+' · '+source));
@@ -195,7 +202,7 @@ function card(p,d){
  else if(parents.length)detail.append(node('div','分类 · '+parents.map(g=>m.services[g].aliases[0]).join('、')));
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
  if(v.members)detail.append(node('div','为成员使用同一策略时选用。请勿与成员重复导入。'));
- if(v.bulk){const a=node('a','查看完整原始域名清单');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div','精确域名 · '+v.bulk.version+' · 不自动合并；需单独测试。'))}
+ if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':v.bulk.scope==='surge-native'?'上游原生兼容 · 需客户端复验 · ':'精确域名 · ')+v.bulk.version+' · 不自动合并；需单独测试。'))}
  if(!v.members&&!v.bulk)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
@@ -246,7 +253,7 @@ function batch(){
   let found=false;
   for(const id of members){
    if(seen.has(id))warn.add('重复成员 '+id);
-   if(valid&&!found){if(m.services[id].bulk){if(!bulkSets.has(id))warn.add(id+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
+   if(valid&&!found){if(m.services[id].bulk){if(m.services[id].bulk.scope!=='exact')warn.add(id+' 需要客户端 ASN/DNS 数据，静态模拟不完整');else if(!bulkSets.has(id))warn.add(id+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
   }
   if(found)hits.push(k);
   for(const id of members){
@@ -255,7 +262,7 @@ function batch(){
   members.forEach(x=>seen.add(x));
  }
  $('warn').textContent=[...warn].slice(0,6).join(' · ')+(warn.size>6?' … 共 '+warn.size+' 项':'');
- $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'大型过滤数据尚未验证，无法确定未命中':'所选组合未命中'):'首次命中 '+hits[0]+(hits.length>1?' · 后续匹配 '+hits.slice(1).join('、'):'');
+ $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'专项数据尚未验证或需客户端 ASN/DNS，无法确定未命中':'所选组合未命中'):'首次命中 '+hits[0]+(hits.length>1?' · 后续匹配 '+hits.slice(1).join('、'):'');
  for(const [b,branch] of [['bs','stable'],['bf',ref]]){
   $(b).disabled=!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
   $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+map.get(k)).join('\n'));

@@ -36,6 +36,8 @@ jobs:
           python tests/check.py
           python tests/audit.py
           python tests/bulk.py
+          python tests/native.py
+          python tests/compat.py
           python tests/networks.py
           python tests/region_membership.py
           git show origin/stable:manifest.json > "$RUNNER_TEMP/previous.json"

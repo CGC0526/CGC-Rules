@@ -1308,5 +1308,10 @@
   "@chatgpt-voice-ip": [
     "https://openai.com/chatgpt-voice.json",
     "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps"
+  ],
+  "@dns-bogus-ip": [
+    "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/2aec127fbbdd827ef30c363ff1fec4d1c818c650/bogus-nxdomain.china.conf",
+    "https://github.com/felixonmars/dnsmasq-china-list",
+    "https://ruleset.skk.moe/List/ip/reject.conf"
   ]
 }

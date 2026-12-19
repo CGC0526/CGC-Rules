@@ -43,7 +43,7 @@ class Test(unittest.TestCase):
         for p,d in self.f.items():
             b=(root/p).read_bytes()
             self.assertEqual((len(b),digest(b)),(d['bytes'],d['sha256']))
-            if 'client' not in d or d.get('id')=='ads-hagezi-light':continue
+            if 'client' not in d or d.get('id') in ('ads-hagezi-light','sukka-reject-ip') or d.get('id','').startswith('compat-'):continue
             rows=decode(p,b)
             self.assertTrue(rows)
             self.assertEqual(len(set(rows)),len(rows))
@@ -62,13 +62,18 @@ class Test(unittest.TestCase):
                         self.assertEqual(hit(rows,h),hit(source,h),(p,h))
     def test_priority(self):
         for client in ('Surge','Loon','Stash','Shadowrocket','mihomo'):
-            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id')!='ads-hagezi-light'}
+            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id') not in ('ads-hagezi-light','sukka-reject-ip') and not d.get('id','').startswith('compat-')}
             self.assertEqual(set(sets),set(self.s)|set(self.groups))
             for h,k in read('tests/routes.json').items():
                 self.assertEqual(next((x for x in read('profiles/order.json') if hit(sets[x],h)),None),k,(client,h))
             refs=read('profiles/order.json')
             for small,v,broad,_ in read('profiles/overlaps.json'):
-                self.assertTrue(hit(sets[small],v) and hit(sets[broad],v))
+                if '/' in v:
+                    n=ipaddress.ip_network(v)
+                    for endpoint in (n.network_address,n.broadcast_address):
+                        self.assertTrue(hit(sets[small],str(endpoint)) and hit(sets[broad],str(endpoint)))
+                else:
+                    self.assertTrue(hit(sets[small],v) and hit(sets[broad],v))
                 self.assertLess(refs.index(small),refs.index(broad))
             for name in self.s:
                 for t,v in sets[name]:
@@ -158,7 +163,9 @@ class V3(unittest.TestCase):
             self.assertEqual(d['formats'],expected)
             for client,fmt in d['recommended'].items():
                 self.assertIn(fmt,expected[client])
-                if client=='Surge':
+                if official.get('bulk',{}).get('scope')=='surge-native':
+                    self.assertEqual(fmt,'domain' if client=='Surge' and official['bulk']['ruleType']=='DOMAIN-SET' else 'classical' if client in ('Stash','mihomo') else 'combined')
+                elif client=='Surge':
                     self.assertEqual(fmt,'combined' if 'ip' in expected[client] else 'domain')
                 elif client in ('Stash','mihomo'):self.assertEqual(fmt,'classical')
                 else:self.assertEqual(fmt,'combined')
