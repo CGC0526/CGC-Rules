@@ -8,6 +8,9 @@ for name in subprocess.check_output(['git','ls-files','-z']).decode().split('\0'
     if not name:continue
     require(not name.endswith(('.conf','.key','.pem','.env','.p12')),name)
     require(not re.search(patterns,P(name).read_bytes()),name)
+if sys.argv[1:] == ['--source-only']:
+    print('Source sensitive-pattern tests passed')
+    sys.exit(0)
 m=json.loads(P('dist/manifest.json').read_text())
 for p in P('dist').rglob('*'):
     if p.is_file():require(not re.search(patterns,p.read_bytes()),p)
