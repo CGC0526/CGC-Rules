@@ -1,4 +1,4 @@
-# 服务目录 · 3.2.3
+# 服务目录 · 3.2.4
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -143,7 +143,7 @@
 | asus | Asus | 3 | 独立规则 |
 | atlassian | Atlassian | 3 | 独立规则 |
 | att | Att | 4 | 独立规则 |
-| audio | 音乐播客 | 49 | 聚合 · 19 项 |
+| audio | 音乐播客 | 51 | 聚合 · 19 项 |
 | auntminnie | AuntMinnie | 1 | 独立规则 |
 | auth | Auth | 5 | 独立规则 |
 | autodesk | Autodesk | 9 | 独立规则 |
@@ -178,7 +178,7 @@
 | basecamp | Basecamp | 2 | 独立规则 |
 | baseten | Baseten | 6 | 独立规则 |
 | basic | 基础拦截 | 6 | 聚合 · 3 项 |
-| bbc | Bbc | 5 | 独立规则 |
+| bbc | Bbc | 7 | 独立规则 |
 | beats | Beats | 2 | 独立规则 |
 | beisen | Beisen | 4 | 独立规则 |
 | bell | Bell | 1 | 独立规则 |
@@ -461,7 +461,7 @@
 | digicert | Digicert | 4 | 独立规则 |
 | digitalocean | Digitalocean | 2 | 独立规则 |
 | dingtalk | Dingtalk | 4 | 独立规则 |
-| discord | Discord | 11 | 独立规则 |
+| discord | Discord | 13 | 独立规则 |
 | discourse | Discourse | 3 | 独立规则 |
 | discover | Discover | 1 | 独立规则 |
 | discoveryplus | Discovery+ | 1 | 独立规则 |
@@ -622,7 +622,7 @@
 | gitlab | GitLab | 4 | 独立规则 |
 | gitv | Gitv | 2 | 独立规则 |
 | global | 海外 | 25 | 聚合 · 3 项 |
-| global-reviewed-expanded | 海外业务 | 1519 | 聚合 · 506 项 |
+| global-reviewed-expanded | 海外业务 | 1530 | 聚合 · 506 项 |
 | globalsign | Globalsign | 9 | 独立规则 |
 | globalvoices | GlobalVoices | 2 | 独立规则 |
 | globo | Globo | 5 | 独立规则 |
@@ -834,7 +834,7 @@
 | lifewire | Lifewire | 1 | 独立规则 |
 | lihkg | Lihkg | 1 | 独立规则 |
 | likee | Likee | 6 | 独立规则 |
-| line | LINE | 8 | 独立规则 |
+| line | LINE | 11 | 独立规则 |
 | linear | Linear | 1 | 独立规则 |
 | linguee | Linguee | 1 | 独立规则 |
 | linkedin | LinkedIn | 4 | 独立规则 |
@@ -866,6 +866,8 @@
 | mailweb | Mailweb | 5 | 独立规则 |
 | mainichi | Mainichi | 1 | 独立规则 |
 | mainland | 国内 | 23 | 聚合 · 6 项 |
+| mainland-fallback | Mainland Fallback | 4602 | 独立规则 |
+| mainland-regional | Mainland Regional | 7989 | 独立规则 |
 | mainland-reviewed-expanded | 大陆业务 | 349 | 聚合 · 151 项 |
 | manus | Manus | 2 | 独立规则 |
 | mapbox | Mapbox | 2 | 独立规则 |
@@ -880,7 +882,7 @@
 | mdn | Mdn | 5 | 独立规则 |
 | media-cn | 国内媒体 | 10 | 聚合 · 3 项 |
 | media-cn-expanded | 国内影音服务 | 73 | 聚合 · 24 项 |
-| media-global | 海外媒体 | 68 | 聚合 · 7 项 |
+| media-global | 海外媒体 | 73 | 聚合 · 7 项 |
 | medical-imaging | 医学影像与放射学 | 20 | 聚合 · 17 项 |
 | medicine | 医学健康与临床 | 54 | 聚合 · 42 项 |
 | medium | Medium | 2 | 独立规则 |
@@ -892,7 +894,7 @@
 | meitu | Meitu | 4 | 独立规则 |
 | meituan | Meituan | 2 | 独立规则 |
 | meizu | Meizu | 2 | 独立规则 |
-| messaging | 通讯社交 | 150 | 聚合 · 32 项 |
+| messaging | 通讯社交 | 160 | 聚合 · 32 项 |
 | messenger | Messenger | 1 | 独立规则 |
 | meta-ai | MetaAi | 4 | 独立规则 |
 | metabase | Metabase | 1 | 独立规则 |
@@ -959,7 +961,7 @@
 | netcup | Netcup | 6 | 独立规则 |
 | netease-mail | Netease Mail | 6 | 独立规则 |
 | netease-music | Netease Music | 4 | 独立规则 |
-| netflix | Netflix | 20 | 独立规则 |
+| netflix | Netflix | 21 | 独立规则 |
 | netflix-ip-selected | Netflix IP Selected | 120 | 独立规则 |
 | netlify | Netlify | 2 | 独立规则 |
 | network | 网络服务 | 69 | 聚合 · 30 项 |
@@ -968,7 +970,7 @@
 | newegg | Newegg | 2 | 独立规则 |
 | newgrounds | Newgrounds | 2 | 独立规则 |
 | news-cn | 中文资讯 | 24 | 聚合 · 12 项 |
-| news-intl | 国际资讯 | 115 | 聚合 · 48 项 |
+| news-intl | 国际资讯 | 117 | 聚合 · 48 项 |
 | newsmax | Newsmax | 2 | 独立规则 |
 | nexon | Nexon | 5 | 独立规则 |
 | nexusmods | Nexusmods | 2 | 独立规则 |
@@ -1030,6 +1032,8 @@
 | oup | Oup | 1 | 独立规则 |
 | outlook | Outlook | 4 | 独立规则 |
 | overleaf | Overleaf | 1 | 独立规则 |
+| overseas-fallback | Overseas Fallback | 9755 | 独立规则 |
+| overseas-regional | Overseas Regional | 23275 | 独立规则 |
 | ozon | Ozon | 7 | 独立规则 |
 | pagecdn | Pagecdn | 2 | 独立规则 |
 | panasonic | Panasonic | 3 | 独立规则 |
@@ -1056,7 +1060,7 @@
 | pinduoduo | Pinduoduo | 2 | 独立规则 |
 | pingan | Pingan | 4 | 独立规则 |
 | pingcap | PingCAP | 7 | 独立规则 |
-| pinterest | Pinterest | 9 | 独立规则 |
+| pinterest | Pinterest | 10 | 独立规则 |
 | pixiv | Pixiv | 5 | 独立规则 |
 | pixnet | Pixnet | 6 | 独立规则 |
 | playcover | PlayCover | 1 | 独立规则 |
@@ -1116,7 +1120,7 @@
 | readthedocs | Readthedocs | 3 | 独立规则 |
 | readwise | Readwise | 1 | 独立规则 |
 | rebrandly | Rebrandly | 2 | 独立规则 |
-| reddit | Reddit | 7 | 独立规则 |
+| reddit | Reddit | 8 | 独立规则 |
 | redhat | Redhat | 2 | 独立规则 |
 | redis | Redis | 2 | 独立规则 |
 | redotpay | RedotPay | 1 | 独立规则 |
@@ -1204,7 +1208,7 @@
 | snapcraft | Snapcraft | 1 | 独立规则 |
 | snk | Snk | 2 | 独立规则 |
 | snmmi | SNMMI | 1 | 独立规则 |
-| social | 社交 | 80 | 聚合 · 16 项 |
+| social | 社交 | 85 | 聚合 · 16 项 |
 | softbank | Softbank | 3 | 独立规则 |
 | softether | Softether | 2 | 独立规则 |
 | sogou | Sogou | 6 | 独立规则 |
@@ -1222,7 +1226,7 @@
 | spectrum | Spectrum | 1 | 独立规则 |
 | speedtest | Speedtest | 5 | 独立规则 |
 | spiceworks | Spiceworks | 2 | 独立规则 |
-| spotify | Spotify | 8 | 独立规则 |
+| spotify | Spotify | 10 | 独立规则 |
 | springairlines | Springairlines | 1 | 独立规则 |
 | springer | Springer | 3 | 独立规则 |
 | squareup | Squareup | 2 | 独立规则 |
@@ -1241,9 +1245,9 @@
 | sto-express | Sto Express | 3 | 独立规则 |
 | storage | 存储与传输 | 67 | 聚合 · 19 项 |
 | straitsx | StraitsX | 1 | 独立规则 |
-| stream-us-selected | 美国流媒体服务 | 71 | 聚合 · 20 项 |
+| stream-us-selected | 美国流媒体服务 | 72 | 聚合 · 20 项 |
 | streamable | Streamable | 1 | 独立规则 |
-| streaming | 海外影音 | 165 | 聚合 · 55 项 |
+| streaming | 海外影音 | 168 | 聚合 · 55 项 |
 | strikingly | Strikingly | 2 | 独立规则 |
 | stripe | Stripe | 6 | 独立规则 |
 | suishouji | Suishouji | 5 | 独立规则 |
@@ -1279,7 +1283,7 @@
 | techpowerup | Techpowerup | 1 | 独立规则 |
 | ted | Ted | 1 | 独立规则 |
 | telecom | 通信运营商 | 74 | 聚合 · 39 项 |
-| telegram | Telegram | 24 | 独立规则 |
+| telegram | Telegram | 27 | 独立规则 |
 | telekom | Telekom | 2 | 独立规则 |
 | telstra | Telstra | 1 | 独立规则 |
 | telus | Telus | 1 | 独立规则 |
@@ -1305,7 +1309,7 @@
 | ticktick | TickTick | 1 | 独立规则 |
 | tidal | Tidal | 1 | 独立规则 |
 | tidelift | Tidelift | 1 | 独立规则 |
-| tiktok | TikTok | 10 | 独立规则 |
+| tiktok | TikTok | 12 | 独立规则 |
 | tilda | Tilda | 6 | 独立规则 |
 | timeweb | Timeweb | 4 | 独立规则 |
 | tinyurl | TinyURL | 1 | 独立规则 |
