@@ -190,11 +190,19 @@ def compile_all(sha,incremental=False):
     for p in ('LICENSE','sources/LICENSE.v2fly','sources/lock.json','overrides/evidence.json'):
         write(p,P(p).read_text())
     write('provenance.json',json.dumps(records,ensure_ascii=False,indent=1)+'\n')
+    if __package__:
+        from .ai_index import make_index
+    else:
+        from ai_index import make_index
+    version=P('VERSION').read_text().strip()
+    index=make_index(version,info,catalog,files,read("overrides/evidence.json"),read("sources/lock.json"))
+    for path,data in index.items():
+        write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:
         for f in out.rglob('*'):
             if f.is_file() and f.relative_to(out).as_posix() not in files and f.name!='manifest.json':
                 f.unlink()
-    manifest=dict(schema=3,version=P('VERSION').read_text().strip(),source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,files=files)
+    manifest=dict(schema=3,version=version,source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,files=files)
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=1)+'\n')
     print(len(services),'services',len(records),'rules',len(groups),'groups',len(files),'files',len(overlaps),'reviewed overlaps')
 if __name__=='__main__':

@@ -6,3 +6,5 @@
 4. profiles/order.json 表示单项参考顺序，groups.json 只聚合成员，labels.json 提供名称。overlaps.json 的四元组为细分 ID、细分值、父 ID、父值，批准理由均为细分优先。聚合内同策略才去除被父项完全覆盖的子项。不同组保持独立，禁止把多个不同策略压成单组。
 5. formats 按能力输出。tests/check.py 独立解码、模拟匹配、检查重建。compile 使用临时 dist 目录，禁止在那里存放其他文件。
 6. Git 分支 main 维护源码，candidate-* 供核验，verified-* 或版本标签保留验收版本，stable 指向发布树。web/index.html 在线读取清单，已验收版本的 manifest 和来源记录作为网站本地备用快照。固定地址使用产物 Git SHA，避免在同一清单内递归引用自身。
+
+7. AI 目录按同一编译数据生成：ai/catalog.json 为 ID/别名及分片索引，ai/domains.json 按精确/后缀/IP 分类，ai/details/ 按 ID 首字符分片。全部作为 manifest 内的普通校验文件，不增加客户端订阅计数。路径从实际输出中取得，Schema 3 与历史入口保持不变。Fixed 引用验收产物而非源码；详情来源和设备状态不作推断。见 [AI 调用](docs/AI.md)。

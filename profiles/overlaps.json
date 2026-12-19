@@ -1014,6 +1014,12 @@
     "naver.jp"
   ],
   [
+    "loom",
+    "loom-media-production.s3-accelerate.amazonaws.com",
+    "aws",
+    "amazonaws.com"
+  ],
+  [
     "mailweb",
     "mail.google.com",
     "google",

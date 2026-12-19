@@ -226,7 +226,28 @@
     "dola",
     "youmind",
     "lmarena",
-    "consensus"
+    "consensus",
+    "firecrawl",
+    "tavily",
+    "exa",
+    "browserbase",
+    "togetherai",
+    "fireworksai",
+    "baseten",
+    "replicate",
+    "falai",
+    "heygen",
+    "synthesia",
+    "lovable",
+    "bolt",
+    "v0",
+    "ideogram",
+    "leonardo",
+    "krea",
+    "pika",
+    "lumaai",
+    "gamma",
+    "youcom"
   ],
   "devtools": [
     "github",
@@ -303,7 +324,13 @@
     "rubychina",
     "tidelift",
     "metabase",
-    "turso"
+    "turso",
+    "firecrawl",
+    "browserbase",
+    "modal",
+    "lovable",
+    "bolt",
+    "v0"
   ],
   "cloud-host": [
     "aws",
@@ -338,7 +365,9 @@
     "supabase",
     "railway",
     "render",
-    "neon"
+    "neon",
+    "baseten",
+    "modal"
   ],
   "cdn-platform": [
     "cloudflare",
@@ -468,7 +497,31 @@
     "obsidian",
     "craft",
     "todoist",
-    "ticktick"
+    "ticktick",
+    "gamma",
+    "basecamp",
+    "teamwork",
+    "smartsheet",
+    "wrike",
+    "xmind",
+    "mindmeister",
+    "drawio",
+    "lucid",
+    "whimsical",
+    "descript",
+    "loom",
+    "calendly",
+    "doodle",
+    "typeform",
+    "jotform",
+    "tally",
+    "capacities",
+    "logseq",
+    "anytype",
+    "excalidraw",
+    "tldraw",
+    "overleaf",
+    "paperpile"
   ],
   "creative": [
     "adobe",
@@ -499,7 +552,20 @@
     "hanyi",
     "morisawa",
     "myfonts",
-    "tilda"
+    "tilda",
+    "heygen",
+    "synthesia",
+    "ideogram",
+    "leonardo",
+    "krea",
+    "pika",
+    "lumaai",
+    "drawio",
+    "lucid",
+    "whimsical",
+    "descript",
+    "excalidraw",
+    "tldraw"
   ],
   "payments": [
     "alipay",
@@ -565,7 +631,24 @@
     "cashapp",
     "zelle",
     "westernunion",
-    "moneygram"
+    "moneygram",
+    "bankcomm",
+    "psbc",
+    "hxb",
+    "cgb",
+    "shbank",
+    "bankofningbo",
+    "bankofjiangsu",
+    "bankofnanjing",
+    "bankofhangzhou",
+    "bankofchengdu",
+    "bankofchongqing",
+    "huishangbank",
+    "czbank",
+    "cpic",
+    "picc",
+    "chinalife",
+    "geico"
   ],
   "education": [
     "pubmed",
@@ -861,7 +944,8 @@
     "pchome",
     "wish",
     "doordash",
-    "instacart"
+    "instacart",
+    "grubhub"
   ],
   "travel": [
     "didi",
@@ -917,7 +1001,11 @@
     "springairlines",
     "shenzhenair",
     "xiamenair",
-    "umetrip"
+    "umetrip",
+    "delta",
+    "kayak",
+    "chinaeastern",
+    "chinasouthern"
   ],
   "logistics": [
     "cainiao",
@@ -937,7 +1025,8 @@
     "usps",
     "ups",
     "dhl",
-    "railway95306"
+    "railway95306",
+    "fedex"
   ],
   "gaming-games": [
     "steam",
@@ -1177,7 +1266,8 @@
     "dreame",
     "ecovacs",
     "reolink",
-    "smartthings"
+    "smartthings",
+    "roborock"
   ],
   "network": [
     "speedtest",
@@ -1206,7 +1296,9 @@
     "surfshark",
     "windscribe",
     "zerotier",
-    "netbird"
+    "netbird",
+    "ivpn",
+    "brave"
   ],
   "telecom": [
     "chinamobile",
@@ -1244,7 +1336,10 @@
     "rogers",
     "bell",
     "telus",
-    "orange"
+    "orange",
+    "cricketwireless",
+    "optus",
+    "starhub"
   ],
   "security-tools": [
     "digicert",
@@ -1324,7 +1419,13 @@
     "yandex",
     "naver",
     "sogou",
-    "chinaso"
+    "chinaso",
+    "tavily",
+    "exa",
+    "youcom",
+    "kagi",
+    "brave",
+    "ecosia"
   ],
   "medicine": [
     "pubmed",
@@ -1354,7 +1455,21 @@
     "mdcalc",
     "drugbank",
     "healthline",
-    "medscape"
+    "medscape",
+    "epocrates",
+    "webmd",
+    "europepmc",
+    "esr",
+    "ismrm",
+    "snmmi",
+    "siim",
+    "aapm",
+    "radiologyassistant",
+    "haodf",
+    "chunyuyisheng",
+    "guahao",
+    "medlive",
+    "yiigle"
   ],
   "research": [
     "nature",
@@ -1381,7 +1496,22 @@
     "elicit",
     "researchgate",
     "openalex",
-    "dryad"
+    "dryad",
+    "semanticscholar",
+    "figshare",
+    "zenodo",
+    "osf",
+    "biorxiv",
+    "medrxiv",
+    "dicomstandard",
+    "europepmc",
+    "doaj",
+    "unpaywall",
+    "lens",
+    "medlive",
+    "yiigle",
+    "overleaf",
+    "paperpile"
   ],
   "ad-extended": [
     "ads",
@@ -1417,7 +1547,20 @@
     "spdb",
     "cib",
     "cmbc",
-    "bankofbeijing"
+    "bankofbeijing",
+    "bankcomm",
+    "psbc",
+    "hxb",
+    "cgb",
+    "shbank",
+    "bankofningbo",
+    "bankofjiangsu",
+    "bankofnanjing",
+    "bankofhangzhou",
+    "bankofchengdu",
+    "bankofchongqing",
+    "huishangbank",
+    "czbank"
   ],
   "banks-us": [
     "chase",
@@ -1444,7 +1587,10 @@
     "singaporeair",
     "springairlines",
     "shenzhenair",
-    "xiamenair"
+    "xiamenair",
+    "delta",
+    "chinaeastern",
+    "chinasouthern"
   ],
   "medical-imaging": [
     "rsna",
@@ -1456,7 +1602,14 @@
     "orthanc",
     "ohif",
     "mimsoftware",
-    "3dslicer"
+    "3dslicer",
+    "dicomstandard",
+    "esr",
+    "ismrm",
+    "snmmi",
+    "siim",
+    "aapm",
+    "radiologyassistant"
   ],
   "vpn-services": [
     "nordvpn",
@@ -1464,7 +1617,8 @@
     "mullvad",
     "expressvpn",
     "surfshark",
-    "windscribe"
+    "windscribe",
+    "ivpn"
   ],
   "network-overlay": [
     "tailscale",

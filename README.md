@@ -4,7 +4,7 @@
 
 > **主要为个人自用**。按应用和服务整理网络分流规则，首要适配 Surge iOS。
 
-[在线检索与复制](https://cgc-rules.pristinegenet1.chatgpt.site)　/　[使用与组合](docs/USAGE.md)　/　[服务目录](docs/CATALOG.md)　/　[全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv)
+[在线检索与复制](https://cgc-rules.pristinegenet1.chatgpt.site)　/　[使用与组合](docs/USAGE.md)　/　[AI 调用指南](docs/AI.md)　/　[服务目录](docs/CATALOG.md)　/　[全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv)
 
 **3.0.0**　·　1,200 个单项　·　62 个组合　·　5 类客户端
 
