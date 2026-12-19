@@ -1,4 +1,19 @@
-# DOT · 3.1.0 正式交接基线
+# DOT · 当前正式交接基线 v3.2.4
+
+以 [最新正式 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.2.4) 与 [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) 为准。交接时复核二者和签名，不把 main 的文档提交当成新发布。v3.2.4 源码为 `659c5d1cda0dc8388b1cbb32bd2ea32ae71f0c6c`，正式产物为 `ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c`，统一目录含 13,202 个五端订阅文件。
+
+接手先读 [正式验收与历史索引](docs/AUDIT.md)、[验收标准](docs/ACCEPTANCE.md)、[发布与回退](RELEASE.md)、[发布详解](docs/PROMOTION.md)、[维护](MAINTENANCE.md) 和 [设计](DESIGN-STANDARD.md)。一次只允许一名写入者。保留已有日检和周复核，不另设并行写任务。日常更新可形成候选，不替所有者批准发布。不将任何私人配置或图标变更写入本仓库。
+
+- **发布：**主分支 Verify 先核来源、许可、五端格式和链接连续性，再锁定产物。所有者凭同一次 Verify 摘要的三个值批准。正式发布还原同一份已验产物；验签、Fixed 与附件核对完成后才切 Stable。
+- **恢复：**先比对 Stable 和发布各引用，再按发布文档续跑同一份已批准产物或回退。不遇红灯就重建；不改写旧 Fixed。
+- **规则与链接：**优先补重点服务覆盖，保留人工例外。地区独立版与补充版按需求二选一；不叠加计算覆盖。仅退役已批准的 278 条旧 Stable 别名，[迁移对照](profiles/retired-short-paths.json)保留可查；不要据此删除其他入口。
+- **验收边界：**五端静态检查和 Linux 上的 Mihomo 内核检查不等于 iPhone 结果。iPhone 实际导入、DNS 和业务命中仍需按客户端及版本分别记录。
+
+## 历史交接资料
+
+下面是旧版基线，仅用于追溯。
+
+### v3.1.0 交接基线（历史）
 
 正式源码 `f6f4a4b72eeaa7aa4b9042c3defab27eec068d44`，正式产物 `02af85297473b76d6b8689a28626abb02fec728b`。1300 个单项、63 个聚合、3678 条规则、12287 份五端订阅。核对 [发布流程 #4](https://github.com/CGC0526/CGC-Rules/actions/runs/50428627019)、[v3.1.0 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.1.0) 与 [发布复审](docs/OPTIMIZATION-V31.md)。
 
@@ -6,7 +21,7 @@
 
 保留现有每日 04:17（北京时间）检查和周一复核。先查警告、来源与签名记录，再分批核查 411 项的业务范围。本阶段固定 1300 个独立项，先补深度、分类与 AI 调用，不追逐数量。更远目标须另行确认。同步复核聚合成员和优先级。保留人工例外、历史路径与所有者审批。禁止写入私人配置或图标库。设备结果须独立记录。
 
-## 历史资料
+### 更早历史资料
 
 见 [升级记录与接手条件](docs/V3.md)。下文为历史基线。
 
