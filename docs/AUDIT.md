@@ -1,3 +1,11 @@
+# 3.0.0 正式验收 · 2026-12-19
+
+[发布与签名工作流](https://github.com/CGC0526/CGC-Rules/actions/runs/50417104345) 的 review 和 publish 均通过。[正式发布](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.0.0) 于北京时间 08:23:40 完成。源提交 6b5a445a71bb0e971a27c05f9f45f4019b1b720a，产物提交 122060b62031ee6ba3d40b7be221f54ece21aaea。
+
+独立重建比对 11383 个文件摘要及服务元数据全部一致。Fixed、Stable 各回读 11384 个文件（含清单）。清单 SHA-256 为 8bd47802787cc9a759dc4366529b109155e27d227061ad2b245da0605ff3a74c。目录 CSV 与 Release 附件摘要相同。
+
+1200 单项、62 组合、3489 条母库规则。Surge 3790、Loon 1270、Stash 2528、Shadowrocket 1262、mihomo 2528。设备导入、真实网络与性能尚未验收。411 个单规则服务见 [深度表](DEPTH.md)。以下为历史记录。
+
 # 2.0.0 验收与覆盖边界
 
 2026-12-19 北京时间完成公开回读。构建时间以清单 UTC 字段为准。支撑记录为 [PR #2](https://github.com/CGC0526/CGC-Rules/pull/2)、[固定版本验收](https://github.com/CGC0526/CGC-Rules/actions/runs/50332304845)、[稳定版本验收](https://github.com/CGC0526/CGC-Rules/actions/runs/50332970444)。[首版报告](AUDIT-v1.md) 留作历史对照。
