@@ -6,6 +6,126 @@
     "google.com"
   ],
   [
+    "ads-alibaba-endpoints",
+    "adash-c.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adash-c.ut.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adash.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adashbc.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adashbc.ut.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adashx.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adashx4ae.ut.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adashx4yt.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adashxgc.ut.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "adsh.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "c-adash.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "h-adashx.ut.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "h-adashx4yt.ut.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "m-adash.m.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-alibaba-endpoints",
+    "v6-adashx.ut.taobao.com",
+    "taobao",
+    "taobao.com"
+  ],
+  [
+    "ads-baidu-endpoints",
+    "eduad.baidu.com",
+    "baidu",
+    "baidu.com"
+  ],
+  [
+    "ads-baidu-endpoints",
+    "iwanad.baidu.com",
+    "baidu",
+    "baidu.com"
+  ],
+  [
+    "ads-baidu-endpoints",
+    "mobads-logs.baidu.com",
+    "baidu",
+    "baidu.com"
+  ],
+  [
+    "ads-baidu-endpoints",
+    "mobads.baidu.com",
+    "baidu",
+    "baidu.com"
+  ],
+  [
+    "ads-bytedance-endpoints",
+    "ad.toutiao.com",
+    "toutiao",
+    "toutiao.com"
+  ],
+  [
     "ads-cctv",
     "ad.cctv.com",
     "cctv",
@@ -38,6 +158,24 @@
   [
     "ads-google",
     "adservice.google.com",
+    "google",
+    "google.com"
+  ],
+  [
+    "ads-google-endpoints",
+    "googleadapis.l.google.com",
+    "google",
+    "google.com"
+  ],
+  [
+    "ads-google-endpoints",
+    "googleadservices.com",
+    "ads-extra",
+    "googleadservices.com"
+  ],
+  [
+    "ads-google-endpoints",
+    "mail-ads.google.com",
     "google",
     "google.com"
   ],
@@ -90,8 +228,38 @@
     "xiaomi.com"
   ],
   [
+    "ads-mozilla-endpoints",
+    "ads-img.mozilla.org",
+    "mozilla",
+    "mozilla.org"
+  ],
+  [
+    "ads-mozilla-endpoints",
+    "ads.mozilla.org",
+    "mozilla",
+    "mozilla.org"
+  ],
+  [
     "ads-netease",
     "ads.music.126.net",
+    "netease-music",
+    "music.126.net"
+  ],
+  [
+    "ads-netease-endpoints",
+    "admusicpic.music.126.net",
+    "netease-music",
+    "music.126.net"
+  ],
+  [
+    "ads-netease-endpoints",
+    "iadmusicmat.music.126.net",
+    "netease-music",
+    "music.126.net"
+  ],
+  [
+    "ads-netease-endpoints",
+    "iadmusicmatvideo.music.126.net",
     "netease-music",
     "music.126.net"
   ],
@@ -120,16 +288,64 @@
     "sina.com"
   ],
   [
+    "ads-sina-endpoints",
+    "adbox.sina.com.cn",
+    "sina",
+    "sina.com.cn"
+  ],
+  [
+    "ads-sina-endpoints",
+    "adimg.mobile.sina.cn",
+    "sina",
+    "sina.cn"
+  ],
+  [
+    "ads-sina-endpoints",
+    "adimg.uve.weibo.com",
+    "weibo",
+    "weibo.com"
+  ],
+  [
     "ads-sohu",
     "ads.sohu.com",
     "sohu",
     "sohu.com"
   ],
   [
+    "ads-spotify-endpoints",
+    "adeventtracker.spotify.com",
+    "spotify",
+    "spotify.com"
+  ],
+  [
     "ads-tme",
     "ad.tencentmusic.com",
     "tencent-tme",
     "tencentmusic.com"
+  ],
+  [
+    "ads-xiaomi-endpoints",
+    "ad1.xiaomi.com",
+    "xiaomi",
+    "xiaomi.com"
+  ],
+  [
+    "ads-xiaomi-endpoints",
+    "admob.xiaomi.com",
+    "xiaomi",
+    "xiaomi.com"
+  ],
+  [
+    "ads-xiaomi-endpoints",
+    "adv.sec.intl.miui.com",
+    "xiaomi",
+    "miui.com"
+  ],
+  [
+    "ads-xiaomi-endpoints",
+    "adv.sec.miui.com",
+    "xiaomi",
+    "miui.com"
   ],
   [
     "ads-yahoo",
@@ -852,6 +1068,216 @@
     "baishancdnx.cn"
   ],
   [
+    "game-download-delivery-cn",
+    "tlu.dl.delivery.mp.microsoft.com",
+    "microsoft",
+    "microsoft.com"
+  ],
+  [
+    "game-download-global-selected",
+    "akamai.cdn.steampipe.steamcontent.com",
+    "steam",
+    "steamcontent.com"
+  ],
+  [
+    "game-download-global-selected",
+    "assets1.xboxlive.com",
+    "xbox",
+    "xboxlive.com"
+  ],
+  [
+    "game-download-global-selected",
+    "assets2.xboxlive.com",
+    "xbox",
+    "xboxlive.com"
+  ],
+  [
+    "game-download-global-selected",
+    "blzddist1-a.akamaihd.net",
+    "akamai",
+    "akamaihd.net"
+  ],
+  [
+    "game-download-global-selected",
+    "blzddistkr1-a.akamaihd.net",
+    "akamai",
+    "akamaihd.net"
+  ],
+  [
+    "game-download-global-selected",
+    "cloudflare.epicgamescdn.com",
+    "epicgames",
+    "epicgamescdn.com"
+  ],
+  [
+    "game-download-global-selected",
+    "content.cdp.bethesda.net",
+    "bethesda",
+    "bethesda.net"
+  ],
+  [
+    "game-download-global-selected",
+    "download.cdp.bethesda.net",
+    "bethesda",
+    "bethesda.net"
+  ],
+  [
+    "game-download-global-selected",
+    "download.epicgames.com",
+    "epicgames",
+    "epicgames.com"
+  ],
+  [
+    "game-download-global-selected",
+    "download2.epicgames.com",
+    "epicgames",
+    "epicgames.com"
+  ],
+  [
+    "game-download-global-selected",
+    "download3.epicgames.com",
+    "epicgames",
+    "epicgames.com"
+  ],
+  [
+    "game-download-global-selected",
+    "download4.epicgames.com",
+    "epicgames",
+    "epicgames.com"
+  ],
+  [
+    "game-download-global-selected",
+    "epicgames-download1.akamaized.net",
+    "akamai",
+    "akamaized.net"
+  ],
+  [
+    "game-download-global-selected",
+    "eu.cdn.blizzard.com",
+    "blizzard",
+    "blizzard.com"
+  ],
+  [
+    "game-download-global-selected",
+    "fastly-download.epicgames.com",
+    "epicgames",
+    "epicgames.com"
+  ],
+  [
+    "game-download-global-selected",
+    "fastly.cdn.steampipe.steamcontent.com",
+    "steam",
+    "steamcontent.com"
+  ],
+  [
+    "game-download-global-selected",
+    "gamedownloads-rockstargames-com.akamaized.net",
+    "akamai",
+    "akamaized.net"
+  ],
+  [
+    "game-download-global-selected",
+    "gog-cdn-fastly-cp77.gog.com",
+    "gog",
+    "gog.com"
+  ],
+  [
+    "game-download-global-selected",
+    "gog-cdn-fastly.gog.com",
+    "gog",
+    "gog.com"
+  ],
+  [
+    "game-download-global-selected",
+    "gog-cdn.akamaized.net",
+    "akamai",
+    "akamaized.net"
+  ],
+  [
+    "game-download-global-selected",
+    "kr.cdn.blizzard.com",
+    "blizzard",
+    "blizzard.com"
+  ],
+  [
+    "game-download-global-selected",
+    "level3.blizzard.com",
+    "blizzard",
+    "blizzard.com"
+  ],
+  [
+    "game-download-global-selected",
+    "level3.ssl.blizzard.com",
+    "blizzard",
+    "blizzard.com"
+  ],
+  [
+    "game-download-global-selected",
+    "lol.secure.dyn.riotcdn.net",
+    "riot",
+    "riotcdn.net"
+  ],
+  [
+    "game-download-global-selected",
+    "prod.cloudflare.cdn.ea.com",
+    "ea",
+    "ea.com"
+  ],
+  [
+    "game-download-global-selected",
+    "riot-client.secure.dyn.riotcdn.net",
+    "riot",
+    "riotcdn.net"
+  ],
+  [
+    "game-download-global-selected",
+    "steampipe-kr.akamaized.net",
+    "akamai",
+    "akamaized.net"
+  ],
+  [
+    "game-download-global-selected",
+    "steampipe-partner.akamaized.net",
+    "akamai",
+    "akamaized.net"
+  ],
+  [
+    "game-download-global-selected",
+    "steampipe.akamaized.net",
+    "akamai",
+    "akamaized.net"
+  ],
+  [
+    "game-download-global-selected",
+    "us.cdn.blizzard.com",
+    "blizzard",
+    "blizzard.com"
+  ],
+  [
+    "game-download-global-selected",
+    "valorant.secure.dyn.riotcdn.net",
+    "riot",
+    "riotcdn.net"
+  ],
+  [
+    "game-download-global-selected",
+    "wildrift.secure.dyn.riotcdn.net",
+    "riot",
+    "riotcdn.net"
+  ],
+  [
+    "game-download-global-selected",
+    "xvcf1.xboxlive.com",
+    "xbox",
+    "xboxlive.com"
+  ],
+  [
+    "game-download-global-selected",
+    "xvcf2.xboxlive.com",
+    "xbox",
+    "xboxlive.com"
+  ],
+  [
     "gemini",
     "gemini.google.com",
     "google",
@@ -964,6 +1390,30 @@
     "slides.googleapis.com",
     "shared-google",
     "googleapis.com"
+  ],
+  [
+    "google-download-cn-selected",
+    "dl.google.com",
+    "google",
+    "google.com"
+  ],
+  [
+    "google-download-cn-selected",
+    "dl.l.google.com",
+    "google",
+    "google.com"
+  ],
+  [
+    "google-download-cn-selected",
+    "download.mlcc.google.com",
+    "google",
+    "google.com"
+  ],
+  [
+    "google-download-cn-selected",
+    "download.tensorflow.google.com",
+    "google",
+    "google.com"
   ],
   [
     "google-drive",
@@ -1624,6 +2074,12 @@
     "tracking.miui.com",
     "xiaomi",
     "miui.com"
+  ],
+  [
+    "tracking-mozilla-endpoints",
+    "incoming.telemetry.mozilla.org",
+    "mozilla",
+    "mozilla.org"
   ],
   [
     "tracking-sohu",

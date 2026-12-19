@@ -2420,5 +2420,58 @@
     "wikidot",
     "wish",
     "youmind"
+  ],
+  "ads-vendor-reviewed": [
+    "ads",
+    "ads-media",
+    "ads-extra",
+    "ads-cn",
+    "ads-qq",
+    "ads-mi",
+    "ads-sina",
+    "ads-netease",
+    "ads-jd",
+    "ads-google",
+    "ads-tme",
+    "ads-sohu",
+    "ads-cctv",
+    "ads-kugou",
+    "ads-yahoo",
+    "ads-endpoints-reviewed",
+    "ads-tencent-endpoints",
+    "ads-baidu-endpoints",
+    "ads-alibaba-endpoints",
+    "ads-google-endpoints",
+    "ads-netease-endpoints",
+    "ads-xiaomi-endpoints",
+    "ads-bytedance-endpoints",
+    "ads-kuaishou-endpoints",
+    "ads-sina-endpoints",
+    "ads-spotify-endpoints",
+    "ads-amazon-endpoints",
+    "ads-mozilla-endpoints"
+  ],
+  "tracking-vendor-reviewed": [
+    "tracking",
+    "tracking-mi",
+    "tracking-tme",
+    "tracking-sohu",
+    "tracking-endpoints-reviewed",
+    "tracking-mozilla-endpoints"
+  ],
+  "game-download-cn-expanded": [
+    "game-download-cn",
+    "game-download-delivery-cn",
+    "microsoft-cn-download"
+  ],
+  "download-vendor-selected": [
+    "game-download-global-selected",
+    "game-download-cn",
+    "game-download-delivery-cn",
+    "google-download-cn-selected",
+    "apple-update",
+    "windows-update",
+    "apple-cn-cdn",
+    "microsoft-cn-download"
   ]
 }
