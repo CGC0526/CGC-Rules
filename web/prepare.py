@@ -13,19 +13,11 @@ if ai_paths:
     for path in ai_paths:
         if not re.fullmatch(r'ai/(catalog|domains|details/[a-z0-9]+)\.json',path):raise ValueError(path)
         if digest(src/path)!=m['files'][path]['sha256']:raise ValueError('AI digest '+path)
-icons={}
-if len(sys.argv)>4:
- def key(s):return re.sub(r'[ _-]','',s.lower())
- lib={}
- for item in json.loads(P(sys.argv[4]).read_text())['icons']:
-    if '·' not in item['name'] and re.fullmatch(r'https://raw\.githubusercontent\.com/CGC0526/CGC-Icons/[a-f0-9]{40}/[^?#]+\.png',item['url']):
-        lib.setdefault(key(item['name']),item['url'])
- synonyms={'openai':'ChatGPT','anthropic':'Claude','apple-intelligence':'Siri AI','apple-tvplus':'Apple TV','apple-maps':'Apple 地图','apple-account':'Apple Account','xai':'Grok','google-play':'Google Play','translate':'Google Translate','github-copilot':'GitHub Copilot','google-scholar':'Google Scholar','disney':'Disney+','xbox':'Xbox','ms-teams':'Microsoft Teams','steam':'Steam','ai-tools':'AI'}
- for k,d in m['services'].items():
-    for n in [synonyms.get(k,''),k,*d['aliases']]:
-        if n and key(n) in lib:
-            icons[k]=lib[key(n)]
-            break
+from icon_map import resolve
+active=json.loads(P(sys.argv[4]).read_text()) if len(sys.argv)>4 else None
+source=json.loads(P(sys.argv[5]).read_text()) if len(sys.argv)>5 else None
+discovery=json.loads((src/'ai/catalog.json').read_text()) if ai_paths else {}
+icons,icon_meta=resolve(m,discovery,active,source)
 # Only after all source validation succeeds may the output directory be updated.
 target.mkdir(parents=True,exist_ok=True)
 shutil.copy(P(__file__).with_name('index.html'),target/'index.html')
@@ -35,6 +27,7 @@ if (target/'ai').exists():shutil.rmtree(target/'ai')
 for path in ai_paths:
     dest=target/path;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy(src/path,dest)
 (target/'icons.json').write_text(json.dumps(icons,ensure_ascii=False))
+(target/'icon-meta.json').write_text(json.dumps(icon_meta,ensure_ascii=False))
 # Release metadata is written last so partially copied output is never advertised as a new verified snapshot.
 (target/'release.json').write_text(json.dumps(dict(ref=sha,hash=digest(src/'manifest.json'),aiMirror=bool(ai_paths))))
 print('icon links',len(icons))

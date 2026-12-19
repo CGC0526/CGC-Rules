@@ -37,3 +37,13 @@ python web/prepare.py /path/to/verified-tree "$GOOD" /path/to/site/dist /path/to
 用该版本的正式 manifest 执行 build/index.py 和 build/depth.py，刷新 main 的静态目录及报告。GitHub Release 另附固定批次的 CSV。后续自动发布不能替代对 main 文档和站点备用文件的复核。
 
 3.1 候选新增 AI 目录：`web/prepare.py` 对正式产物的 AI 清单逐文件 SHA-256 回读后才复制备用目录，站点仅在同一产物快照下展示本地镜像。缓存使用 IndexedDB，并保留旧 localStorage 回退读取；元数据获取失败时仍尝试上次完整的校验快照。备用目录只镜像元数据，并不是 12,000+ 订阅文件的第二托管服务；完整订阅镜像须另有可用托管及全量验证。`python tests/site_prepare.py` 校验损坏 AI 分片不会替换旧文件。
+
+## 检索站图标维护
+
+站点图标按永久服务 ID 与 CGC-Icons 当前图标 ID 明确绑定；已核验关联及类别见 profiles/site-icons.json。运行以下命令时同时传入同一 CGC-Icons 提交的 Apps.json 与 IconSet/Qure-Color-Apps/Sources.json（只读），避免同名误配。找不到、退役或不是该业务的图标时回退为标明类别的图标或简称。独立服务的类别图标只作为角标；聚合包使用整体类别图标。关联品牌代表同厂产品，不等同独立服务的官方标志。不要根据名字相似度自动加入新绑定。
+
+```sh
+python web/prepare.py /path/to/verified-tree "$GOOD" /path/to/site/dist /path/to/Apps.json /path/to/Sources.json
+```
+
+图标维护不改正式规则或生成另一份规则清单。检查已选固定 URL 在现用索引中仍有效，并确认新版 icon-meta.json 与 icons.json 对应相同服务 ID；更新站点仍使用同一正式产物。

@@ -14,7 +14,7 @@ input,select{padding:11px 13px}input{flex:1;min-width:170px;background:var(--bg)
 button{padding:8px 12px;font-size:14px}button:hover,button:focus,select:focus,input:focus{border-color:var(--a)}.primary{background:var(--a);border-color:var(--a);color:var(--panel)}.primary:hover{filter:brightness(1.15)}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr));gap:14px;align-items:start}
 article{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;overflow-wrap:anywhere}
-.title{flex-wrap:nowrap;min-width:0;flex:1}.title>div{min-width:0}.icon{flex:none;position:relative;width:42px;height:42px;display:grid;place-items:center;color:var(--a);background:var(--soft);border-radius:12px;font-weight:650}.icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--panel)}
+.title{flex-wrap:nowrap;min-width:0;flex:1}.title>div{min-width:0}.icon{flex:none;position:relative;width:42px;height:42px;display:grid;place-items:center;color:var(--a);background:var(--soft);border-radius:12px;font-weight:650}.icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--panel)}.icon.category-mini img{inset:auto 1px 1px auto;width:19px;height:19px;border-radius:5px;outline:1px solid var(--panel)}.icon.category-mini{padding-bottom:7px;padding-right:7px;font-size:14px}
 strong{font-size:17px;display:block;line-height:1.35}article small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}article p{margin:14px 0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 em{font:600 13px ui-monospace,monospace;background:var(--bg);color:var(--dim);padding:4px 7px;border-radius:7px}
 .actions{display:flex;gap:8px}.actions button{flex:1;min-height:42px}
@@ -44,7 +44,7 @@ footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-si
 <script>
 'use strict';
 const $=s=>document.getElementById(s),root='https://raw.githubusercontent.com/CGC0526/CGC-Rules/',clients=['Surge','Loon','Stash','Shadowrocket','mihomo'];
-let m,ref,client='Surge',timer,limit=36,icons={},rows={},info={},paths=[],fallback=false;
+let m,ref,client='Surge',timer,limit=36,icons={},iconMeta={},rows={},info={},paths=[],fallback=false;
 const featured=['apple','google','microsoft','ai-tools','openai','gemini','anthropic','deepseek','youtube','telegram','netflix','disney','wechat','onedrive','emby','apple-family','google-family','ms-family','medicine','academic','translate','payment','email','game','lan','basic'];
 const label={rsna:'RSNA',acr:'ACR',ajr:'AJR',jama:'JAMA',bmj:'BMJ',doi:'DOI',nccn:'NCCN',pubmed:'PubMed',cnki:'CNKI',ieee:'IEEE',radiopaedia:'Radiopaedia',arxiv:'arXiv',uptodate:'UpToDate',icloudprivaterelay:'iCloud Private Relay',appstore:'App Store',googlefcm:'Google FCM',itunes:'iTunes',msn:'MSN',xbox:'Xbox',gitlab:'GitLab',npmjs:'npm',playstation:'PlayStation',chatgpt:'ChatGPT',ai:'AI',openai:'OpenAI',google:'Google',apple:'Apple',microsoft:'Microsoft',onedrive:'OneDrive',youtube:'YouTube',netflix:'Netflix',disney:'Disney+',wechat:'WeChat',tiktok:'TikTok',icloud:'iCloud',github:'GitHub',emby:'Emby',deepseek:'DeepSeek',apns:'APNs',lan:'LAN',pcdn:'PCDN',httpdns:'HTTPDNS',vscode:'VS Code',xai:'xAI',gemini:'Gemini',anthropic:'Anthropic',telegram:'Telegram',translate:'Google Translate',testflight:'TestFlight',qwen:'Qwen',paypal:'PayPal'};
 const risk=k=>/^(ads($|-)|tracking($|-)|basic$|enhanced$|pcdn$|httpdns$|privacy$|ad-extended$)/.test(k);
@@ -152,7 +152,7 @@ async function init(){
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;
  $('clear').onclick=()=>{$('q').value='';$('category').value='all';$('fmt').value='auto';reset()};
  $('more').onclick=()=>{limit+=36;draw()};choose(client);
- try{icons=JSON.parse(await get('./icons.json'));draw()}catch{}
+ try{icons=JSON.parse(await get('./icons.json'));try{iconMeta=JSON.parse(await get('./icon-meta.json'))}catch{}draw()}catch{}
 }
 function choose(c){client=c;for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.textContent===c);
  opts('fmt',[['auto','推荐格式'],...Array.from(new Set(paths.filter(([p,d])=>d.client===c).map(([p,d])=>d.format))).map(x=>[x,x])]);reset()}
@@ -162,6 +162,9 @@ function card(p,d){
  const k=d.id,v=m.services[k],{parents,aliases}=info[k],members=v.members||[k];
  let box=node('article',''),line=node('div',''),title=node('div',''),labels=node('div',''),ico=node('span',k.slice(0,2).toUpperCase());
  line.className='row';title.className='title';ico.className='icon';
+ const im=iconMeta[k]||{},kind=im.kind||'product';
+ if(kind==='category'&&!v.members)ico.classList.add('category-mini');
+ if(im.kind)ico.title=kind==='category'?'类别标记 · '+(im.category||im.name||''):kind==='brand'?'关联品牌图标 · '+im.name:kind==='product'?'同一应用图标 · '+im.name:'暂未有对应图标 · '+(im.category||'');
  if(icons[k]?.startsWith('https://raw.githubusercontent.com/CGC0526/CGC-Icons/')){let img=new Image();img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();img.src=icons[k];ico.append(img)}
  labels.append(node('strong',v.members?aliases[0]:pretty(k)),node('small',v.members?k:aliases.join(' · ')||k));title.append(ico,labels);line.append(title,node('em',d.count+' 条'));
  let source=v.members?'聚合 '+members.length+' 项':v.source.startsWith('@')?'人工审校':'v2fly / '+v.source;
@@ -172,6 +175,7 @@ function card(p,d){
  for(const [label,branch] of [['Stable','stable'],['Fixed',ref]]){
  let url=root+branch+'/'+p,b=node('button','复制 '+label),a=node('a',url);if(label===(fallback?'Fixed':'Stable'))b.className='primary';b.disabled=fallback&&branch==='stable';b.onclick=()=>copy(url);actions.append(b);a.href=url;detail.append(a)}
  detail.append(node('code','SHA-256 '+d.sha256));
+ if(im.kind)detail.append(node('div',ico.title));
  if(v.members)detail.append(node('div','成员 · '+members.join('、')));
  else if(parents.length)detail.append(node('div','分类 · '+parents.map(g=>m.services[g].aliases[0]).join('、')));
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
