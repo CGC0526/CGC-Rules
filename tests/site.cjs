@@ -31,6 +31,17 @@ picked.clear();picked.add('ads-hagezi-light');$('probe').value='telemetry.001-st
 bulkSets.set('ads-hagezi-light',new Set(['telemetry.001-studio.com']));batch();assert.ok($('trace').textContent.includes('首次命中 '+pretty('ads-hagezi-light')));
 $('probe').value='sub.telemetry.001-studio.com';batch();assert.match($('trace').textContent,/未命中/);
 picked.clear();picked.add('sukka-reject-ip');$('probe').value='192.0.2.1';batch();assert.match($('warn').textContent,/ASN/);assert.match($('trace').textContent,/无法确定/);
+const region='mainland-regional';
+const index=regionalIndex(['DOMAIN,login.example.org','DOMAIN-SUFFIX,media.example.org']);
+assert.ok(index.has('login.example.org')&&!index.has('sub.login.example.org'));
+assert.ok(index.has('media.example.org')&&index.has('img.media.example.org')&&!index.has('badmedia.example.org'));
+assert.throws(()=>regionalIndex(['DOMAIN-KEYWORD,foo']));
+picked.clear();picked.add(region);picked.add('translate');$('probe').value='translate.google.com';batch();
+assert.match($('trace').textContent,/前置规则未完整验证/);
+bulkSets.set(region,index);$('probe').value='img.media.example.org';batch();
+assert.ok($('trace').textContent.includes('首次命中 '+pretty(region)));
+picked.add('mainland-fallback');batch();assert.match($('warn').textContent,/只选一种/);
+picked.clear();
 const cid='compat-geox-netflix-rules',cp='Surge/combined/'+cid+'.list';
 info[cid]={parents:[],aliases:m.services[cid].aliases};
 client='Surge';
