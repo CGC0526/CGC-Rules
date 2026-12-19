@@ -52,7 +52,9 @@ def special_title(stem):
     for suffix,qualifier in (('-domains','域名'),('-ip','IP'),('-rules','分流规则')):
         if stem.endswith(suffix):return readable(stem.removesuffix(suffix))+' · '+qualifier
     return readable(stem)
-def build(info,files,index,out,write):
+def build(info,files,index,out,write,retired=None):
+    retired=retired or {}
+    suppressed=set()
     cfg=json.loads(P('profiles/names.json').read_text())
     reg=json.loads(P('sources/compat/lock.json').read_text())
     for m in cfg.values():require(set(m)<=set(info),('naming config dangling IDs',set(m)-set(info)))
@@ -100,6 +102,10 @@ def build(info,files,index,out,write):
             preferred=f'{c}/short/{f}/{stem.removesuffix("-domains")}.{tail}'
             variants.append(preferred)
         for alias in set(variants)-{p}:
+            if alias in retired:
+                require(alias!=preferred and retired[alias]['canonical']==p and retired[alias]['replacement']==preferred,(p,alias,'retirement must match generated short alias'))
+                suppressed.add(alias)
+                continue
             require(alias not in files,(p,alias,'subscription alias collision'))
             raw=(out/p).read_bytes()
             write(alias,raw.decode('utf-8'),aliasOf=p)
@@ -107,5 +113,6 @@ def build(info,files,index,out,write):
         if preferred!=p:targets[p]=preferred
         row=catalog['ids'][k];detail=index[row['detail']]['ids'][k]
         detail['shortFormats'].setdefault(c,{})[f]=preferred
-    catalog['refResolution']['shortFormats']='Prefer the matching client/format in shortFormats; fall back to formats. Both are byte-identical; existing IDs and URLs remain permanent.'
+    require(suppressed==set(retired),'retirement registry contains a non-generated or canonical alias')
+    catalog['refResolution']['shortFormats']='Prefer the matching client/format in shortFormats; fall back to formats. Both are byte-identical; specifically retired legacy aliases are listed in the manifest.'
     return targets

@@ -258,7 +258,12 @@ def compile_all(sha,incremental=False):
     from build import region_fallback
     region_fallback.add(info,write,index,services,formats,files,out)
     from build import names
-    short_paths=names.build(info,files,index,out,write)
+    from build import retire
+    retirement=retire.load()
+    short_paths=names.build(info,files,index,out,write,retirement.get('paths'))
+    if retirement:
+        retire.verify_targets(retirement,files,short_paths)
+        write(retire.REGISTRY,P(retire.REGISTRY).read_text())
     for path,data in index.items():
         write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:
@@ -266,6 +271,9 @@ def compile_all(sha,incremental=False):
             if f.is_file() and f.relative_to(out).as_posix() not in files and f.name!='manifest.json':
                 f.unlink()
     manifest=dict(schema=3,version=version,source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,shortPaths=short_paths,files=files)
+    if retirement:
+        manifest['retiredPaths']=retirement['paths']
+        manifest['retirementBaseline']=retirement['priorManifestSha256']
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=1)+'\n')
     print(len(services),'services',len(records),'rules',len(groups),'groups',len(files),'files',len(overlaps),'reviewed overlaps')
 if __name__=='__main__':

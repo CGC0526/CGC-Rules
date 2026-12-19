@@ -44,6 +44,18 @@ for(const c of ['Surge','Loon','Stash','Shadowrocket','mihomo']){
  for(const [p,q] of matched){assert.ok(!/-domains\.[^.]+$/.test(q),q);assert.equal(m.files[q].aliasOf,p)}
 }
 bcard.children[2].children[0].onclick();assert.equal(copied,root+'stable/'+m.shortPaths[cp]);
+if(m.retiredPaths){
+ const [old,mapping]=Object.entries(m.retiredPaths)[0];
+ assert.equal(Object.keys(m.retiredPaths).length,278);
+ assert.equal(retiredLookup(root+'stable/'+old).target,root+'stable/'+mapping.replacement);
+ assert.equal(retiredLookup(old).target,root+'stable/'+mapping.replacement);
+ assert.equal(retiredLookup(root+ref+'/'+old),null);
+ assert.equal(retiredLookup('https://other.example/stable/'+old),null);
+ $('q').value=root+'stable/'+old;showMigration();assert.equal($('migration').hidden,false);
+ $('migration').children[2].onclick();assert.equal(copied,root+'stable/'+mapping.replacement);
+ fallback=true;assert.equal(retiredLookup(old).target,root+ref+'/'+mapping.replacement);fallback=false;
+}
+
 fallback=true;batch();assert.ok($('bs').disabled);
 `,ctx);
 console.log('five clients, order, suffix boundary, IP and fallback passed');

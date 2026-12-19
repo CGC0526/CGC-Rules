@@ -1,16 +1,19 @@
 """Offline link, coverage and rollback gates. No writes to remote refs."""
 import json,subprocess,tempfile,csv,hashlib,sys,os
+sys.path.insert(0,'.')
+from build.retire import verify_transition
 from pathlib import Path as P
 def require(ok,reason):
     if not ok:raise ValueError(reason)
 def data(path):return json.loads(P(path).read_bytes())
 def can_restore(old,live):
     return set(live['files'])<=set(old['files'])
-def check_prior(prior,now):
-    require(can_restore(now,prior),'would remove a published path')
+def check_prior(prior,now,prior_digest=None):
+    removed=verify_transition(prior,now,prior_digest)
     require(prior['services'].keys()<=now['services'].keys(),'lost service ID')
     for k,part in prior['files'].items():
-        require(all(part.get(a)==now['files'][k].get(a) for a in ('id','format','client')),k)
+        if k not in removed:require(all(part.get(a)==now['files'][k].get(a) for a in ('id','format','client','aliasOf')),k)
+    return removed
 def catalog(m):
     items=list(csv.DictReader(open('docs/catalog.csv',encoding='utf-8-sig')))
     root='https://raw.githubusercontent.com/CGC0526/CGC-Rules/'
@@ -55,8 +58,9 @@ if __name__=='__main__':
     root=P('dist');m=data(root/'manifest.json')
     if '--catalog' in sys.argv:catalog(m)
     if '--prior' in sys.argv:
-        prior=data(sys.argv[sys.argv.index('--prior')+1])
-        check_prior(prior,m)
-        print('retained',len(prior['files']),'prior paths and',len(prior['services']),'IDs')
+        prior_path=P(sys.argv[sys.argv.index('--prior')+1])
+        prior=data(prior_path)
+        retired=check_prior(prior,m,hashlib.sha256(prior_path.read_bytes()).hexdigest())
+        print('retained',len(prior['files'])-len(retired),'prior paths and',len(prior['services']),'IDs; retired only declared aliases:',len(retired))
         if not can_restore(prior,m):print('guard blocks rollback to smaller prior manifest')
     drill(root)

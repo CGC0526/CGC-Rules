@@ -27,8 +27,9 @@ footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-si
 <main><nav><b><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 6h18M5 14h18M5 22h18"/><path d="M10 3v6M19 11v6M13 19v6" stroke-width="4"/></svg>CGC RULES</b><a href="https://github.com/CGC0526/CGC-Rules">GitHub ↗</a></nav>
 <header><div><h1>规则检索<span id="ver"></span></h1><p id="status" role="status">正在核对发布清单…</p></div><a href="https://github.com/CGC0526/CGC-Rules/blob/main/docs/USAGE.md">导入指南与推荐组合 ↗</a></header>
 <section><div class="tabs" id="tabs" aria-label="客户端"></div>
-<div class="filters"><input id="q" type="search" placeholder="搜索应用、别名、域名或 IP 网段" aria-label="搜索规则" autocomplete="off" autocorrect="off" autocapitalize="off"><select id="category" aria-label="类别"></select><select id="fmt" aria-label="格式"></select></div>
+<div class="filters"><input id="q" type="search" placeholder="搜索应用、域名、IP 或旧订阅地址" aria-label="搜索规则" autocomplete="off" autocorrect="off" autocapitalize="off"><select id="category" aria-label="类别"></select><select id="fmt" aria-label="格式"></select></div>
 <small>Stable 跟随更新，Fixed 锁定当前版本。细分服务优先，聚合包与成员按需选用。</small></section>
+<div class="row" id="migration" hidden></div>
 <div class="row" id="results"><small id="total" aria-live="polite"></small><button id="clear">清空筛选</button></div>
 <details id="batch">
 <summary>组合订阅与匹配预览 · <span id="n">0</span> 项</summary>
@@ -62,6 +63,10 @@ function validate(raw){
  for(const [p,d] of entries){
  if(!/^[a-zA-Z0-9._/-]+$/.test(p)||p.includes('..')||!/^[a-f0-9]{64}$/.test(d.sha256)||d.id&&(!obj.services[d.id]?.aliases?.length||!clients.includes(d.client)||!Number.isInteger(d.count)||d.count<1))throw Error()}
  for(const [p,q] of Object.entries(obj.shortPaths||{})){const a=obj.files[p],b=obj.files[q];if(!a?.client||b?.aliasOf!==p||b.sha256!==a.sha256||b.bytes!==a.bytes)throw Error() }
+ for(const [p,r] of Object.entries(obj.retiredPaths||{})){
+  const a=obj.files[r.canonical],b=obj.files[r.replacement];
+  if(obj.files[p]||!/-domains\.(list|yaml)$/.test(p)||!a?.client||b?.aliasOf!==r.canonical||obj.shortPaths?.[r.canonical]!==r.replacement||a.sha256!==b.sha256||a.bytes!==b.bytes)throw Error();
+ }
  for(const d of Object.values(obj.services))if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
  for(const c of clients){
   const candidates=entries.filter(([p,d])=>d.client===c&&['combined','classical'].includes(d.format));
@@ -272,8 +277,25 @@ function batch(){
 }
 $('empty').onclick=()=>{picked.clear();draw()};
 $('probe').oninput=batch;
+function retiredLookup(query){
+ const val=query.trim(),stablePrefix=root+'stable/';
+ const path=val.startsWith(stablePrefix)?val.slice(stablePrefix.length):val;
+ if(!/^[A-Za-z0-9._/-]+$/.test(path)||path.includes('..'))return null;
+ const item=m.retiredPaths?.[path];
+ if(!item)return null;
+ return {target:root+(fallback?ref:'stable')+'/'+item.replacement,label:fallback?'当前可核实的 Fixed 替代':'新的 Stable 订阅'};
+}
+function showMigration(){
+ const holder=$('migration'),row=retiredLookup($('q').value);
+ holder.replaceChildren();holder.hidden=!row;
+ if(!row)return;
+ const button=node('button','复制替代链接');
+ button.onclick=()=>copy(row.target);
+ const link=node('a',row.label);link.href=row.target;
+ holder.append(node('span','此旧 Stable 地址已退役，历史 Fixed 不受影响。'),link,button);
+}
 function draw(){
- batch();
+ batch();showMigration();
  const q=$('q').value.trim().toLowerCase(),key=clean(q),g=$('category').value,fmt=$('fmt').value;
  const f=fmt==='auto'?(['Stash','mihomo'].includes(client)?'classical':'combined'):fmt;
  let hits=[];

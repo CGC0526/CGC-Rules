@@ -6,13 +6,15 @@
 - `microsoft-cdn.list`、`stream-us.list`、`domestic-ip.list` 这类已经清晰的名称不动；下载域名和通配／正则仍按不同格式引用。
 - 五个客户端的首选地址遵守同一原则，客户端格式由目录及扩展名区分；规则内容、匹配类型和既有路径不变。
 
-从 v3.2.3 起，Surge、Loon、Stash、Shadowrocket、Mihomo 的首选订阅不再使用 `-domains` 文件名后缀。例如 `Surge/short/combined/netflix.list`、`Surge/short/domain/download.list` 和 `Stash/short/classical/netflix.yaml`。首选地址分客户端和格式目录，避免覆盖已存在但覆盖范围不同的同名规则。原 `-domains` 链接继续兼容。
+从 v3.2.3 起，Surge、Loon、Stash、Shadowrocket、Mihomo 的首选订阅不再使用 `-domains` 文件名后缀。例如 `Surge/short/combined/netflix.list`、`Surge/short/domain/download.list` 和 `Stash/short/classical/netflix.yaml`。首选地址分客户端和格式目录，避免覆盖已存在但覆盖范围不同的同名规则。v3.2.3 同时兼容原 `-domains` 链接。
 
-短地址与同一客户端、同一格式的旧地址逐字节相同。旧路径、永久 ID、以前的 Fixed 版本全部保留；旧配置不必换链。网站默认复制短地址，详情保留旧地址。AI 目录优先选同端同格式的 `shortFormats`，原 `formats` 长期稳定；CSV 的 `Name`、`ShortStable`、`ShortFixed` 是显示与短地址列。
+从 v3.2.4 正式发布开始，278 个带 `-domains` 的旧 **Stable 别名**停止更新并移除；使用这些地址的配置须换为同端同格式的首选地址。新地址与退役前对应文件逐字节相同。其他地址、永久 ID 和已经发布的历史 Fixed 版本不变，不能通过改旧提交移除历史文件。
+
+发布清单的 `retiredPaths` 是逐条旧址→新址的对照，`profiles/retired-short-paths.json` 保存获准的精确范围及上一个正式产物摘要。网站默认复制短地址；AI 目录优先选同端同格式的 `shortFormats`，原生 `formats` 路径不变；CSV 的 `Name`、`ShortStable`、`ShortFixed` 是显示与短地址列。
 
 来源、许可证和匹配资料仍保存在源锁、版本清单、规则原文及审计文档。**应用自身显示的 URL 域名不是规则名，仓库不能替应用隐藏它。**
 
-短名按发布链接维护。确需再次改名时，把已发布旧短主干放入 `profiles/names.json` 的 `formerStems`，不能静默丢弃。新名字的冲突、产物摘要与连续性由构建及回归检查。
+短名按发布链接维护。确需再次改名时，把已发布旧短主干放入 `profiles/names.json` 的 `formerStems`，不能静默丢弃。仅在所有者批准、替代链接同端同格式且逐字节一致、并以准确清单登记后，允许明确退役；检查仍拦截其它路径消失，新旧线上状态分别验证。
 
 ## 命名参考
 
