@@ -498,7 +498,28 @@
     "craft",
     "todoist",
     "ticktick",
-    "gamma"
+    "gamma",
+    "basecamp",
+    "teamwork",
+    "smartsheet",
+    "wrike",
+    "xmind",
+    "mindmeister",
+    "drawio",
+    "lucid",
+    "whimsical",
+    "descript",
+    "loom",
+    "calendly",
+    "doodle",
+    "typeform",
+    "jotform",
+    "tally",
+    "capacities",
+    "logseq",
+    "anytype",
+    "excalidraw",
+    "tldraw"
   ],
   "creative": [
     "adobe",
@@ -536,7 +557,13 @@
     "leonardo",
     "krea",
     "pika",
-    "lumaai"
+    "lumaai",
+    "drawio",
+    "lucid",
+    "whimsical",
+    "descript",
+    "excalidraw",
+    "tldraw"
   ],
   "payments": [
     "alipay",
@@ -1256,7 +1283,8 @@
     "windscribe",
     "zerotier",
     "netbird",
-    "ivpn"
+    "ivpn",
+    "brave"
   ],
   "telecom": [
     "chinamobile",
@@ -1380,7 +1408,10 @@
     "chinaso",
     "tavily",
     "exa",
-    "youcom"
+    "youcom",
+    "kagi",
+    "brave",
+    "ecosia"
   ],
   "medicine": [
     "pubmed",

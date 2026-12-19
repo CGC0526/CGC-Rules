@@ -79,3 +79,34 @@ Semantic Scholar、Figshare、Zenodo、OSF：官方 API 及平台资料证明根
 | lumaai | LumaAI | ai-tools,creative | lumalabs.ai |
 | gamma | Gamma | ai-tools,office-tools | gamma.app |
 | youcom | You.com | ai-tools,search | you.com =ydc-index.io |
+
+## 办公生产力、协作、表单和搜索（24 项新增）
+
+官方 API、客户端、网络和账户文档作为证据；同产品不同版本与入口合并至永久ID，不拆成多个假单项。Lucid 官方网络列表核实共用的同厂套件域及专属 CDN，仅精准纳入 Lucid 的 readme.io 实例；不引入整个 readme.io 或 AWS 域。Loom 官方网络要求明确其专属媒体 S3 bucket，唯一新交叉为该精确主机与既有 AWS 后缀，Loom 在 AWS 之前；其他 S3 主机仍属 AWS，Atlassian 通用对象存储、IP 查询/分析、Intercom 等共享域未纳入，且不改变原有双方其他匹配。Basecamp 的 Launchpad 为同厂多产品认证入口，不转移。Typeform 欧区仅精确官方 API；Smartsheet Gov 精确 API。
+
+| ID | 名称 | 聚合组 | 匹配 |
+|---|---|---|---|
+| basecamp | Basecamp | office-tools | basecamp.com =3.basecampapi.com |
+| teamwork | Teamwork.com | office-tools | teamwork.com |
+| smartsheet | Smartsheet | office-tools | smartsheet.com =api.smartsheetgov.com |
+| wrike | Wrike | office-tools | wrike.com |
+| xmind | XMind / 思维导图 | office-tools | xmind.app |
+| mindmeister | MindMeister | office-tools | mindmeister.com |
+| drawio | draw.io / diagrams.net | office-tools,creative | drawio.com draw.io diagrams.net |
+| lucid | Lucid / Lucidchart / Lucidspark / Lucidscale | office-tools,creative | lucidchart.com lucid.app lucidcdn.net lucid.co lucidextensions.app lucidscale.com lucidspark.com lucidforeducation.com =lucid.readme.io |
+| whimsical | Whimsical | office-tools,creative | whimsical.com |
+| descript | Descript | office-tools,creative | descript.com |
+| loom | Loom | office-tools | loom.com =loom-media-production.s3-accelerate.amazonaws.com |
+| calendly | Calendly | office-tools | calendly.com |
+| doodle | Doodle | office-tools | doodle.com |
+| typeform | Typeform | office-tools | typeform.com =api.typeform.eu |
+| jotform | Jotform | office-tools | jotform.com |
+| tally | Tally | office-tools | tally.so |
+| capacities | Capacities | office-tools | capacities.io |
+| logseq | Logseq | office-tools | logseq.com |
+| anytype | Anytype | office-tools | anytype.io |
+| excalidraw | Excalidraw | office-tools,creative | excalidraw.com |
+| tldraw | tldraw | office-tools,creative | tldraw.com |
+| kagi | Kagi | search | kagi.com |
+| brave | Brave / BraveSearch | search,network | brave.com |
+| ecosia | Ecosia | search | ecosia.org |

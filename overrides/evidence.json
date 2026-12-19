@@ -1024,5 +1024,98 @@
   "@youcom": [
     "https://you.com/docs/quickstart",
     "https://you.com/docs/choose-the-right-api"
+  ],
+  "@basecamp": [
+    "https://github.com/basecamp/bc-api",
+    "https://github.com/basecamp/bc-api/blob/master/sections/authentication.md"
+  ],
+  "@teamwork": [
+    "https://apidocs.teamwork.com/docs/teamwork",
+    "https://apidocs.teamwork.com/guides/teamwork/developer-portal"
+  ],
+  "@smartsheet": [
+    "https://developers.smartsheet.com/api/smartsheet/introduction",
+    "https://developers.smartsheet.com/api/smartsheet/openapi/home"
+  ],
+  "@wrike": [
+    "https://developers.wrike.com/docs/overview",
+    "https://developers.wrike.com/docs/faq"
+  ],
+  "@xmind": [
+    "https://xmind.app/faq/question/activate-xmind-desktop/",
+    "https://xmind.app/mas/getting-help/"
+  ],
+  "@mindmeister": [
+    "https://support.mindmeister.com/hc/en-us/articles/360017491680-About-MindMeister",
+    "https://support.mindmeister.com/hc/en-us/articles/360017492920-Getting-Started-with-MindMeister"
+  ],
+  "@drawio": [
+    "https://www.drawio.com/docs/about/",
+    "https://www.drawio.com/blog/move-diagrams-net/"
+  ],
+  "@lucid": [
+    "https://help.lucid.co/hc/en-us/articles/360051732252-Prepare-your-network-for-Lucid-users"
+  ],
+  "@whimsical": [
+    "https://whimsical.com/learn/integrations/api",
+    "https://whimsical.com/integrations"
+  ],
+  "@descript": [
+    "https://www.descript.com/api/",
+    "https://www.descript.com/"
+  ],
+  "@loom": [
+    "https://support.atlassian.com/loom/kb/domains-protocols-and-ports-required-for-loom-to-work-on-your-servers",
+    "https://support.atlassian.com/loom/docs/loom-device-compatibility/"
+  ],
+  "@calendly": [
+    "https://developer.calendly.com/docs/webhooks/overview",
+    "https://developer.calendly.com/docs/getting-started/introduction"
+  ],
+  "@doodle": [
+    "https://doodle.com/en/product/mobile/",
+    "https://doodle.com/en/scheduling-app/"
+  ],
+  "@typeform": [
+    "https://www.typeform.com/developers/get-started/",
+    "https://www.typeform.com/developers/get-started/responses-data-center/"
+  ],
+  "@jotform": [
+    "https://www.jotform.com/developers/api/",
+    "https://www.jotform.com/developers/libraries/"
+  ],
+  "@tally": [
+    "https://tally.so/help/api",
+    "https://developers.tally.so/api-reference/introduction"
+  ],
+  "@capacities": [
+    "https://developers.capacities.io/"
+  ],
+  "@logseq": [
+    "https://logseq.com/",
+    "https://discuss.logseq.com/t/whats-new-with-logseq-db-may-16th-2026/35020"
+  ],
+  "@anytype": [
+    "https://anytype.io/faq/",
+    "https://download.anytype.io/"
+  ],
+  "@excalidraw": [
+    "https://plus.excalidraw.com/excalidraw-for-teams",
+    "https://plus.excalidraw.com/pricing"
+  ],
+  "@tldraw": [
+    "https://try.tldraw.com/"
+  ],
+  "@kagi": [
+    "https://help.kagi.com/kagi/api/api-portal.html",
+    "https://help.kagi.com/kagi/api/search.html"
+  ],
+  "@brave": [
+    "https://brave.com/search/api/",
+    "https://api-dashboard.search.brave.com/documentation/services/web-search"
+  ],
+  "@ecosia": [
+    "https://support.ecosia.org/article/657-installing-ecosia-on-3rd-browser",
+    "https://support.ecosia.org/article/630-ecosia-accounts"
   ]
 }
