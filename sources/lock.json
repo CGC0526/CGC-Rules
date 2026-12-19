@@ -973,6 +973,15 @@
     "sources/data/ynet": "844595dfe3a05225bab9b1d3d0094eafc0d8e0e1cbf50ad2ca3fe9c135116346",
     "sources/data/youmind": "a1a4dd677d58f48dead7421a94a46ddc34f87c76ff35c8322dcc952ac79d0f29",
     "sources/data/zdns": "ff919330eadfa307455b84c0bbe30c90b5b37f106723a8d0f0964324a83ca040",
-    "sources/data/zhubajie": "ac3dc1c2ffb09577de73b48a3ffe3dad7f6fa93a75d31eaab57c617017451470"
+    "sources/data/zhubajie": "ac3dc1c2ffb09577de73b48a3ffe3dad7f6fa93a75d31eaab57c617017451470",
+    "sources/data/category-game-platforms-download": "2269a7858d73db0dd59adc844540f400d6461d8a3aabe2d759b3c38a60991725",
+    "sources/data/bytedance": "333067707eabbfe623d9060abc95479dfd322e38df6f6c2eb0128dfe49f6f7c3",
+    "sources/data/binance": "9e0134ff1d724bbbbc44730cd723b3c6952873aaa65fc2bec6ae8b25b1d70f68",
+    "sources/data/okx": "b2c5efae97b921b7a2b5bd497292de9d306f4dce8a8f4cc2689a3ccca10196f3",
+    "sources/data/bybit": "d4a903ef8742e09fba907fd2379b73c7895d5c28ff462aebc63fe70363446588",
+    "sources/data/kraken": "b3b555a42d744b4a3c70ece5b4fd29e9fa05ab4e43fe3b02ee67d464d3433158",
+    "sources/data/kucoin": "2f90bce8fc42d5a158c9bd8f0fd3c8735138d18b4b4943efca24d5c71f7884d7",
+    "sources/data/gateio": "6c4f15862d003b8baa0fa95ca2ccfff892842e50e1d386881673fc3b7a2d32ac",
+    "sources/data/category-cryptocurrency": "ee243af1ab690f62bd713b7d2371dc43f9027aa4d51366959ae66735ab747c45"
   }
 }
