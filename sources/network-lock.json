@@ -1,10 +1,10 @@
 {
   "cn-bgp-ip": {
     "path": "sources/network-data/cn-bgp-ip.txt",
-    "sha256": "72dc7f8eacd49711514dd07ee5a2b3899e097e94c840c51216b02a1c2b3b4ee3",
-    "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/cb6031980f38fc022c47711a9a02b4020e1e52e7/china46.txt",
+    "sha256": "c3a3f83f0c3b2da9118fb582297a43b1ae675f37a30320695736494217d8a7cc",
+    "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/4bdb76ea7e05d7c76de7c80db148ba349c545169/china46.txt",
     "liveUrl": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china46.txt",
-    "version": "cb6031980f38fc022c47711a9a02b4020e1e52e7",
+    "version": "4bdb76ea7e05d7c76de7c80db148ba349c545169",
     "license": "MIT",
     "attribution": "gaoyifan/china-operator-ip; China BGP routes; not physical geolocation",
     "format": "lines",
