@@ -1,12 +1,12 @@
 # CGC Rules
 
-[3.0 架构候选与验收进度](docs/V3.md) · 下方订阅信息对应已发布基线。
+[3.0 架构与验收记录](docs/V3.md) · 下方订阅信息对应已发布基线。
 
 > **主要为个人自用**。按应用和服务整理网络分流规则，首要适配 Surge iOS。
 
 [在线检索与复制](https://cgc-rules.pristinegenet1.chatgpt.site)　/　[使用与组合](docs/USAGE.md)　/　[服务目录](docs/CATALOG.md)　/　[全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv)
 
-**2.0.0**　·　811 个单项　·　56 个组合　·　5 类客户端
+**3.0.0**　·　1,200 个单项　·　62 个组合　·　5 类客户端
 
 | 客户端 | 建议入口 |
 |---|---|
@@ -20,7 +20,7 @@
 
 Stable 跟随最新验收批次，Fixed 固定至提交。先放细分规则，再放平台通用规则。广告和追踪按需添加。地域组只涵盖部分服务。请注意 [单规则项目的覆盖边界](docs/DEPTH.md)。
 
-[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [2.0.0 固定清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/ebf54dc0ff6bc3c3ab19380eedfbac2d680d7f1d/manifest.json) · [验收](docs/AUDIT.md) · [版本边界](docs/COMPATIBILITY.md)
+[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [3.0.0 固定清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/122060b62031ee6ba3d40b7be221f54ece21aaea/manifest.json) · [验收](docs/AUDIT.md) · [版本边界](docs/COMPATIBILITY.md)
 
 [架构](ARCHITECTURE.md) · [设计标准](DESIGN-STANDARD.md) · [维护](MAINTENANCE.md) · [发布与回退](RELEASE.md) · [交接](HANDOFF.md)
 
