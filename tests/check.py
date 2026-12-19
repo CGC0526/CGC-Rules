@@ -331,6 +331,20 @@ class CoverageTests(unittest.TestCase):
         self.assertIsNone(check([broad,narrow])[s,'example.org'][2])
         self.assertEqual(check([('root',{(d,'example.org')})])[s,'example.org'][0], 'partial')
 
+    def test_client_consistency(self):
+        import subprocess
+        result = json.loads(subprocess.check_output([sys.executable, 'build/service_review.py']))
+        self.assertEqual(len(result['services']), 300)
+        self.assertEqual(result['verifiedFiles'], 5*result['verifiedSets'])
+        from build.coverage_map import CLIENTS, report, decode_combined
+        for client in CLIENTS:
+            summary = report(root, 'mainland-plus', ['mainland-regional'], client=client)
+            self.assertEqual(summary['targetRows'], sum(summary[key] for key in ('covered','partial','absent')))
+            self.assertRaises(ValueError, report, root, 'telegram', ['../unknown'], client=client)
+        for bad in (b'payload: []', b'payload:\n  - "DOMAIN,sample.org,option"', b'payload:\n  - DOMAIN,x'):
+            with self.assertRaises(ValueError):
+                list(decode_combined(bad, True))
+
     def test_regional_delta(self):
         from build.coverage_map import report
         manifest = read(root/'manifest.json')
