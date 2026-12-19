@@ -5,11 +5,11 @@
 为 **Surge、Loon、Stash、Shadowrocket 与 mihomo** 整理的独立服务与聚合规则集。
 
 <p>
-  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd0dbf48c3ac461286e8fda2a0d880e842b8501/Stable/Icons/siri-ai.png" width="42" height="42" alt="Siri AI">
-  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd0dbf48c3ac461286e8fda2a0d880e842b8501/Stable/Icons/google.png" width="42" height="42" alt="Google">
-  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd0dbf48c3ac461286e8fda2a0d880e842b8501/Stable/Icons/copilot.png" width="42" height="42" alt="Microsoft Copilot">
-  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd0dbf48c3ac461286e8fda2a0d880e842b8501/Stable/Icons/youtube.png" width="42" height="42" alt="YouTube">
-  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/ccd0dbf48c3ac461286e8fda2a0d880e842b8501/Stable/Icons/emby.png" width="42" height="42" alt="Emby">
+  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/4516137700095c6b846f676f3d5da959729ae7e1/IconSet/Qure-Color-Apps/Continuous/Plate480/app-surge.png" width="42" height="42" alt="Surge">
+  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-loon.png" width="42" height="42" alt="Loon">
+  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-stash.png" width="42" height="42" alt="Stash">
+  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/95ca9cfdbda6f1ba189ab64c5bbf2972c89e17ef/IconSet/Qure-Color-Apps/Optical/app-shadowrocket.png" width="42" height="42" alt="Shadowrocket">
+  <img src="https://raw.githubusercontent.com/CGC0526/CGC-Icons/89965a01ac071a8e345c211b9e0380148f29a85e/IconSet/Qure-Color-Apps/Continuous/app-clash-mi.png" width="42" height="42" alt="Clash Mi (mihomo)">
 </p>
 
 <!-- overview:start -->
