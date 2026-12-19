@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,dl.google.com"
+  - "DOMAIN,dl.l.google.com"
+  - "DOMAIN,download.mlcc.google.com"
+  - "DOMAIN,download.tensorflow.google.com"

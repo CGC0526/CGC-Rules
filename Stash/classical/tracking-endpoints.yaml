@@ -1,0 +1,10 @@
+payload:
+  - "DOMAIN,decide.mixpanel.com"
+  - "DOMAIN,js-agent.newrelic.com"
+  - "DOMAIN,mlog.hiido.com"
+  - "DOMAIN,ylog.hiido.com"
+  - "DOMAIN,xy-log.tagtic.cn"
+  - "DOMAIN,atrace.chelaile.net.cn"
+  - "DOMAIN,logs.chelaile.net.cn"
+  - "DOMAIN,analytics.umetrip.com"
+  - "DOMAIN,sensors.umetrip.com.cn"
