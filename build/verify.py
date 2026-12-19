@@ -2,11 +2,22 @@
 from pathlib import Path as P
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import build_opener,HTTPRedirectHandler,Request
+from urllib.parse import urlsplit
 from hashlib import sha256
 import sys,time,json,re,http.client,threading,os
 thread=threading.local()
 class Strict(HTTPRedirectHandler):
     def redirect_request(self,*args): return None
+def upstream_headers(url):
+    headers={'User-Agent':'CGC-Rules-verifier/1'}
+    token=os.getenv('CGC_UPSTREAM_API_TOKEN')
+    target=urlsplit(url)
+    # Only opt in from Actions and never send the token to raw files or mirrors.
+    # Strict also refuses redirects, so authorization cannot follow an upstream URL.
+    if token and os.getenv('GITHUB_ACTIONS')=='true' and target.scheme=='https' and target.netloc=='api.github.com' and target.path.startswith('/repos/'):
+        headers['Authorization']='Bearer '+token
+        headers['Accept']='application/vnd.github+json'
+    return headers
 def get(url,limit=12000000,expected=None):
     for i in range(4):
         try:
@@ -19,7 +30,7 @@ def get(url,limit=12000000,expected=None):
                 if not raw.strip() or len(raw)>limit or raw.lstrip().startswith(b'<') or f.status!=200:raise ValueError(f'HTTP {f.status} or invalid body')
                 if expected and sha256(raw).hexdigest()!=expected:raise ValueError('digest differs')
                 return raw
-            with build_opener(Strict).open(Request(url,headers={'User-Agent':'CGC-Rules-verifier/1'}),timeout=18) as f:
+            with build_opener(Strict).open(Request(url,headers=upstream_headers(url)),timeout=18) as f:
                 raw=f.read(limit+1)
                 if not raw.strip() or len(raw)>limit or raw.lstrip().startswith(b'<') or f.status!=200:raise ValueError('invalid content')
                 if expected and sha256(raw).hexdigest()!=expected:raise ValueError('digest differs')

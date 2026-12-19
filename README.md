@@ -16,11 +16,11 @@
 | 简名订阅入口 | 453 | [命名与旧链接](docs/NAMES.md) |
 <!-- overview:end -->
 
-**正式版本**：[v3.2.2](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.2.2) · 10,562 条核心规则（不含独立大名单和原生兼容版本）
+**正式版本**：[v3.2.3](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.2.3) · 10,548 条核心规则（不含独立大名单和原生兼容版本）
 
 **Stable**：跟随正式发布。 **Fixed**：固定到指定版本，适合复现与回退。
 
-[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [3.2.2 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/72e55ef09e6bb17e9d6f878422c6781237099dd0/manifest.json) · [3.2.1 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/bc916db15fbd678004f6a8e661c1b3df24c70ca0/manifest.json) · [3.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/2f53301c9d28d75e41d944be9126580424adcaf3/manifest.json) · [3.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/02af85297473b76d6b8689a28626abb02fec728b/manifest.json) · [3.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/122060b62031ee6ba3d40b7be221f54ece21aaea/manifest.json)
+[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [3.2.3 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/badab0967cfaba9af3bdce151edf5823a10bfa29/manifest.json) · [3.2.2 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/72e55ef09e6bb17e9d6f878422c6781237099dd0/manifest.json) · [3.2.1 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/bc916db15fbd678004f6a8e661c1b3df24c70ca0/manifest.json) · [3.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/2f53301c9d28d75e41d944be9126580424adcaf3/manifest.json) · [3.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/02af85297473b76d6b8689a28626abb02fec728b/manifest.json) · [3.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/122060b62031ee6ba3d40b7be221f54ece21aaea/manifest.json)
 
 <details>
 <summary>使用与维护说明</summary>
@@ -31,7 +31,7 @@
 | Loon | [组合列表](https://github.com/CGC0526/CGC-Rules/tree/stable/Loon/combined) |
 | Stash | [YAML](https://github.com/CGC0526/CGC-Rules/tree/stable/Stash) |
 | Shadowrocket | [兼容列表](https://github.com/CGC0526/CGC-Rules/tree/stable/Shadowrocket/combined)（待实机复核） |
-| mihomo | [YAML](https://github.com/CGC0526/CGC-Rules/tree/stable/mihomo) |
+| Mihomo | [YAML](https://github.com/CGC0526/CGC-Rules/tree/stable/mihomo) |
 
 - 细分规则优先于平台通用规则；聚合包与成员不必重复导入。广告、追踪规则按需启用，地域分组非全量覆盖。
 - [设计标准](DESIGN-STANDARD.md) · [架构](ARCHITECTURE.md) · [维护](MAINTENANCE.md) · [发布与回退](RELEASE.md) · [交接](HANDOFF.md)

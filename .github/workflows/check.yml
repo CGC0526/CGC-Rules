@@ -54,7 +54,32 @@ jobs:
           python tests/continuity.py --prior "$RUNNER_TEMP/prior.json"
           python build/report.py "$RUNNER_TEMP/prior-rules.json"
           bash tests/core.sh
+      - name: Preflight strict release inputs (read-only)
+        if: steps.scope.outputs.mode != 'light' && (github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
+        env:
+          CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
+        run: |
+          test -n "$CGC_UPSTREAM_API_TOKEN"
+          rc=0
+          # Run all release input checks even when an earlier check fails.
+          check() {
+            echo "::group::$1"
+            local label="$1"
+            shift
+            if ! "$@"; then
+              echo "::error::$label failed"
+              rc=1
+            fi
+            echo "::endgroup::"
+          }
+          check "v2fly source lock" python -c 'import sys;sys.path.insert(0,"build");import monitor;sys.exit(bool(monitor.monitor()))'
+          for gate in network_watch bulk_watch native_watch compat_watch geox_watch; do
+            check "$gate" python "build/$gate.py" --strict
+          done
+          exit "$rc"
       - if: github.event_name == 'schedule'  || github.event_name == 'workflow_dispatch'
+        env:
+          CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
         run: python build/monitor.py --candidate
       - if: github.event_name == 'schedule'
         run: python build/reference_health.py
