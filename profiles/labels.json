@@ -61,5 +61,11 @@
   "medical-imaging": "医学影像与放射学",
   "vpn-services": "商业VPN服务",
   "network-overlay": "虚拟组网",
-  "fitness-wellness": "运动健身"
+  "fitness-wellness": "运动健身",
+  "crypto-services": "数字资产服务精选",
+  "bytedance-services": "字节跳动国内业务精选",
+  "media-cn-expanded": "国内影音服务精选",
+  "stream-us-selected": "美国流媒体服务精选",
+  "download-cn-selected": "大陆游戏与厂商下载精选",
+  "apple-cn-selected": "苹果大陆端点精选"
 }

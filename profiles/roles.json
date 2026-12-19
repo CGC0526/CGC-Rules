@@ -584,5 +584,94 @@
   "zenodo": {
     "role": "学术资料与研究工具",
     "related": []
+  },
+  "game-download-cn": {
+    "role": "区域下载端点",
+    "related": [
+      "steam",
+      "xbox",
+      "qcloud",
+      "baishancloud"
+    ]
+  },
+  "apple-cn-endpoints": {
+    "role": "地区服务端点",
+    "related": [
+      "apple"
+    ]
+  },
+  "apple-cn-cdn": {
+    "role": "地区服务端点",
+    "related": [
+      "apple-cdn",
+      "apple",
+      "apple-dev"
+    ]
+  },
+  "microsoft-cn-download": {
+    "role": "区域下载端点",
+    "related": [
+      "microsoft"
+    ]
+  },
+  "bytedance-core": {
+    "role": "共享基础设施",
+    "related": []
+  },
+  "toutiao": {
+    "role": "独立服务",
+    "related": []
+  },
+  "ixigua": {
+    "role": "独立服务",
+    "related": []
+  },
+  "binance": {
+    "role": "独立服务",
+    "related": []
+  },
+  "okx": {
+    "role": "独立服务",
+    "related": []
+  },
+  "bybit": {
+    "role": "独立服务",
+    "related": []
+  },
+  "kraken": {
+    "role": "独立服务",
+    "related": []
+  },
+  "kucoin": {
+    "role": "独立服务",
+    "related": []
+  },
+  "gateio": {
+    "role": "独立服务",
+    "related": []
+  },
+  "bitget": {
+    "role": "独立服务",
+    "related": []
+  },
+  "bitfinex": {
+    "role": "独立服务",
+    "related": []
+  },
+  "bitstamp": {
+    "role": "独立服务",
+    "related": []
+  },
+  "coindesk": {
+    "role": "独立服务",
+    "related": []
+  },
+  "blockchain": {
+    "role": "独立服务",
+    "related": []
+  },
+  "bitcoin": {
+    "role": "独立服务",
+    "related": []
   }
 }

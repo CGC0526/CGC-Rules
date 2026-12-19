@@ -1,5 +1,11 @@
 {
   "categoryOrder": [
+    "apple-cn-selected",
+    "download-cn-selected",
+    "stream-us-selected",
+    "media-cn-expanded",
+    "bytedance-services",
+    "crypto-services",
     "medical-imaging",
     "medicine",
     "research",
@@ -139,6 +145,61 @@
     ],
     "qwen": [
       "shared-ai-inference"
+    ],
+    "game-download-cn": [
+      "policy-sensitive",
+      "shared-infrastructure"
+    ],
+    "apple-cn-endpoints": [
+      "policy-sensitive",
+      "shared-infrastructure"
+    ],
+    "apple-cn-cdn": [
+      "policy-sensitive",
+      "shared-infrastructure"
+    ],
+    "microsoft-cn-download": [
+      "policy-sensitive",
+      "shared-infrastructure"
+    ],
+    "bytedance-core": [
+      "shared-infrastructure"
+    ],
+    "binance": [
+      "financial-service"
+    ],
+    "okx": [
+      "financial-service"
+    ],
+    "bybit": [
+      "financial-service"
+    ],
+    "kraken": [
+      "financial-service"
+    ],
+    "kucoin": [
+      "financial-service"
+    ],
+    "gateio": [
+      "financial-service"
+    ],
+    "bitget": [
+      "financial-service"
+    ],
+    "bitfinex": [
+      "financial-service"
+    ],
+    "bitstamp": [
+      "financial-service"
+    ],
+    "coindesk": [
+      "financial-service"
+    ],
+    "blockchain": [
+      "financial-service"
+    ],
+    "bitcoin": [
+      "financial-service"
     ]
   },
   "reviewCategories": {
@@ -146,6 +207,12 @@
     "cdn-platform": "shared-infrastructure",
     "banks-cn": "financial-service",
     "banks-us": "financial-service",
-    "payments": "financial-service"
+    "payments": "financial-service",
+    "crypto-services": "financial-service",
+    "bytedance-services": "shared-infrastructure",
+    "media-cn-expanded": "policy-sensitive",
+    "stream-us-selected": "policy-sensitive",
+    "download-cn-selected": "policy-sensitive",
+    "apple-cn-selected": "policy-sensitive"
   }
 }
