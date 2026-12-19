@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,ethereum.org"
+  - "DOMAIN-SUFFIX,ethereum.foundation"
+  - "DOMAIN-SUFFIX,devcon.org"

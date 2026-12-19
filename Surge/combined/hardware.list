@@ -133,6 +133,7 @@ DOMAIN-SUFFIX,panasonic.com
 DOMAIN-SUFFIX,panasonic.cn
 DOMAIN-SUFFIX,panasonic.jp
 DOMAIN-SUFFIX,lg.com
+DOMAIN-SUFFIX,lge.com
 DOMAIN-SUFFIX,hisense.com
 DOMAIN-SUFFIX,tcl.com
 DOMAIN-SUFFIX,tcl.com.cn
@@ -159,6 +160,7 @@ DOMAIN-SUFFIX,qnap.com
 DOMAIN-SUFFIX,qnap.com.cn
 DOMAIN-SUFFIX,qnapsupport.net
 DOMAIN-SUFFIX,mikrotik.com
+DOMAIN-SUFFIX,routerboard.com
 DOMAIN-SUFFIX,ui.com
 DOMAIN-SUFFIX,ubnt.com
 DOMAIN-SUFFIX,zte.com.cn
@@ -166,3 +168,6 @@ DOMAIN-SUFFIX,hpe.com
 DOMAIN-SUFFIX,vmware.com
 DOMAIN-SUFFIX,vmwarecloud.com
 DOMAIN,vmware.tt.omtrdc.net
+DOMAIN-SUFFIX,thtf.com.cn
+DOMAIN-SUFFIX,tongfangpc.com
+DOMAIN-SUFFIX,mechrevo.com

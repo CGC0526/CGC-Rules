@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN,lastfm.freetls.fastly.net"
+  - "DOMAIN-SUFFIX,last.fm"
+  - "DOMAIN,ws.audioscrobbler.com"

@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN-SUFFIX,zscaler.com"
+  - "DOMAIN-SUFFIX,zscaler.net"
+  - "DOMAIN-SUFFIX,zscaler.jp"
+  - "DOMAIN-SUFFIX,zscalergov.net"
+  - "DOMAIN-SUFFIX,zscalerone.net"
+  - "DOMAIN-SUFFIX,zscalertwo.net"
+  - "DOMAIN-SUFFIX,zscalerthree.net"
+  - "DOMAIN-SUFFIX,zscalershift.com"

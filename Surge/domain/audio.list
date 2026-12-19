@@ -12,9 +12,12 @@
 .soundcloud.cloud
 .bandcamp.com
 lastfm.freetls.fastly.net
+.last.fm
+ws.audioscrobbler.com
 .kkbox.com
 .kkbox.com.tw
 .pocketcasts.com
+.pca.st
 .musixmatch.com
 .ximalaya.com
 .xiaoyuzhoufm.com
@@ -25,6 +28,7 @@ lastfm.freetls.fastly.net
 .kugou.net
 .kuwo.cn
 .qingtingfm.com
+.qingting.fm
 .lizhiinc.com
 .lizhi.fm
 .qqmusic.com
@@ -37,3 +41,8 @@ interface.music.163.com
 interface3.music.163.com
 .music.126.net
 music.youtube.com
+.metabrainz.org
+.musicbrainz.org
+.bookbrainz.org
+.coverartarchive.org
+.listenbrainz.org

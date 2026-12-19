@@ -2065,8 +2065,8 @@
   "type": "DOMAIN-SUFFIX",
   "value": "zoom.us",
   "options": [],
-  "source": "zoom",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@zoom",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -2074,8 +2074,8 @@
   "type": "DOMAIN-SUFFIX",
   "value": "zoom.com",
   "options": [],
-  "source": "zoom",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@zoom",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -2083,8 +2083,35 @@
   "type": "DOMAIN-SUFFIX",
   "value": "zoom.com.cn",
   "options": [],
-  "source": "zoom",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@zoom",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zoom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zoomstatus.com",
+  "options": [],
+  "source": "@zoom",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zoom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zoomapp.cloud",
+  "options": [],
+  "source": "@zoom",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zoom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zoomonprem.com",
+  "options": [],
+  "source": "@zoom",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -4698,6 +4725,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "dart",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dartpad.dev",
+  "options": [],
+  "source": "dart",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "golang",
   "type": "DOMAIN-SUFFIX",
   "value": "golang.com",
@@ -5620,8 +5656,17 @@
   "type": "DOMAIN-SUFFIX",
   "value": "kubernetes.io",
   "options": [],
-  "source": "kubernetes",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@kubernetes",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kubernetes",
+  "type": "DOMAIN-SUFFIX",
+  "value": "k8s.io",
+  "options": [],
+  "source": "@kubernetes",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -5913,6 +5958,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "redis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "redislabs.com",
+  "options": [],
+  "source": "redis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "nginx",
   "type": "DOMAIN-SUFFIX",
   "value": "nginx.com",
@@ -5934,6 +5988,42 @@
   "owner": "hashicorp",
   "type": "DOMAIN-SUFFIX",
   "value": "hashicorp.com",
+  "options": [],
+  "source": "hashicorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hashicorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nomadproject.io",
+  "options": [],
+  "source": "hashicorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hashicorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "terraform.io",
+  "options": [],
+  "source": "hashicorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hashicorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vaultproject.io",
+  "options": [],
+  "source": "hashicorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hashicorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vagrantup.com",
   "options": [],
   "source": "hashicorp",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -6078,6 +6168,15 @@
   "owner": "bootstrap",
   "type": "DOMAIN-SUFFIX",
   "value": "bootstrapcdn.com",
+  "options": [],
+  "source": "bootstrap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bootstrap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "getbootstrap.com",
   "options": [],
   "source": "bootstrap",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -6519,6 +6618,15 @@
   "owner": "digitalocean",
   "type": "DOMAIN-SUFFIX",
   "value": "digitalocean.com",
+  "options": [],
+  "source": "digitalocean",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "digitalocean",
+  "type": "DOMAIN-SUFFIX",
+  "value": "do.co",
   "options": [],
   "source": "digitalocean",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -8392,8 +8500,17 @@
   "type": "DOMAIN-SUFFIX",
   "value": "zendesk.com",
   "options": [],
-  "source": "zendesk",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@zendesk",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zendesk",
+  "type": "DOMAIN",
+  "value": "static.zdassets.com",
+  "options": [],
+  "source": "@zendesk",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -9072,9 +9189,27 @@
   "status": "reviewed"
  },
  {
+  "owner": "unity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "unity3d.com",
+  "options": [],
+  "source": "unity",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "unitychina",
   "type": "DOMAIN-SUFFIX",
   "value": "unitychina.cn",
+  "options": [],
+  "source": "unitychina",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unitychina",
+  "type": "DOMAIN-SUFFIX",
+  "value": "unity.cn",
   "options": [],
   "source": "unitychina",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -9432,9 +9567,27 @@
   "status": "reviewed"
  },
  {
+  "owner": "squareup",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sellercommunity.com",
+  "options": [],
+  "source": "squareup",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "wise",
   "type": "DOMAIN-SUFFIX",
   "value": "wise.com",
+  "options": [],
+  "source": "wise",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wise",
+  "type": "DOMAIN-SUFFIX",
+  "value": "transferwise.com",
   "options": [],
   "source": "wise",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -9552,6 +9705,15 @@
   "owner": "boc",
   "type": "DOMAIN-SUFFIX",
   "value": "boc.cn",
+  "options": [],
+  "source": "boc",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "boc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bankofchina.com",
   "options": [],
   "source": "boc",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -9783,6 +9945,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "standardchartered",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sc.com",
+  "options": [],
+  "source": "standardchartered",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "ibkr",
   "type": "DOMAIN-SUFFIX",
   "value": "ibkr.com",
@@ -9954,6 +10125,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "eastmoney",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dfcfw.com",
+  "options": [],
+  "source": "eastmoney",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "xueqiu",
   "type": "DOMAIN-SUFFIX",
   "value": "xueqiu.com",
@@ -10053,6 +10233,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "wanfang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wf.pub",
+  "options": [],
+  "source": "wanfang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "chaoxing",
   "type": "DOMAIN-SUFFIX",
   "value": "chaoxing.com",
@@ -10137,6 +10326,15 @@
   "owner": "taylorfrancis",
   "type": "DOMAIN-SUFFIX",
   "value": "taylorfrancis.com",
+  "options": [],
+  "source": "taylorfrancis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "taylorfrancis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "taylorandfrancis.com",
   "options": [],
   "source": "taylorfrancis",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -10318,8 +10516,26 @@
   "type": "DOMAIN-SUFFIX",
   "value": "khanacademy.org",
   "options": [],
-  "source": "khanacademy",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@khanacademy",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "khanacademy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "kastatic.org",
+  "options": [],
+  "source": "@khanacademy",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "khanacademy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "kasandbox.org",
+  "options": [],
+  "source": "@khanacademy",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -11439,6 +11655,24 @@
   "status": "reviewed"
  },
  {
+  "owner": "lastfm",
+  "type": "DOMAIN-SUFFIX",
+  "value": "last.fm",
+  "options": [],
+  "source": "lastfm",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lastfm",
+  "type": "DOMAIN",
+  "value": "ws.audioscrobbler.com",
+  "options": [],
+  "source": "lastfm",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "kkbox",
   "type": "DOMAIN-SUFFIX",
   "value": "kkbox.com",
@@ -11461,8 +11695,17 @@
   "type": "DOMAIN-SUFFIX",
   "value": "pocketcasts.com",
   "options": [],
-  "source": "pocketcasts",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@pocketcasts",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pocketcasts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pca.st",
+  "options": [],
+  "source": "@pocketcasts",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -11550,6 +11793,15 @@
   "owner": "qingtingfm",
   "type": "DOMAIN-SUFFIX",
   "value": "qingtingfm.com",
+  "options": [],
+  "source": "qingtingfm",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "qingtingfm",
+  "type": "DOMAIN-SUFFIX",
+  "value": "qingting.fm",
   "options": [],
   "source": "qingtingfm",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -11812,8 +12064,17 @@
   "type": "DOMAIN-SUFFIX",
   "value": "dailymotion.com",
   "options": [],
-  "source": "dailymotion",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@dailymotion",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dailymotion",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dmcdn.net",
+  "options": [],
+  "source": "@dailymotion",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -12055,8 +12316,35 @@
   "type": "DOMAIN",
   "value": "hamivideo.hinet.net",
   "options": [],
-  "source": "hamivideo",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@hamivideo",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hamivideo",
+  "type": "DOMAIN",
+  "value": "apl-hamivideo.cdn.hinet.net",
+  "options": [],
+  "source": "@hamivideo",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hamivideo",
+  "type": "DOMAIN",
+  "value": "static-hamivideo.cdn.hinet.net",
+  "options": [],
+  "source": "@hamivideo",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hamivideo",
+  "type": "DOMAIN",
+  "value": "static-hamivideo2.cdn.hinet.net",
+  "options": [],
+  "source": "@hamivideo",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -13275,6 +13563,24 @@
   "status": "reviewed"
  },
  {
+  "owner": "okjike",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jike.city",
+  "options": [],
+  "source": "okjike",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "okjike",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ruguoapp.com",
+  "options": [],
+  "source": "okjike",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "linuxdo",
   "type": "DOMAIN-SUFFIX",
   "value": "linux.do",
@@ -13422,6 +13728,24 @@
   "owner": "bangumi",
   "type": "DOMAIN-SUFFIX",
   "value": "bangumi.tv",
+  "options": [],
+  "source": "bangumi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bangumi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bgm.tv",
+  "options": [],
+  "source": "bangumi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bangumi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chii.in",
   "options": [],
   "source": "bangumi",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -15210,6 +15534,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "organicmaps",
+  "type": "DOMAIN-SUFFIX",
+  "value": "omaps.app",
+  "options": [],
+  "source": "organicmaps",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "accuweather",
   "type": "DOMAIN-SUFFIX",
   "value": "accuweather.com",
@@ -15642,6 +15975,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "rockstar",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rockstarnorth.com",
+  "options": [],
+  "source": "rockstar",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "gog",
   "type": "DOMAIN-SUFFIX",
   "value": "gog.com",
@@ -15852,6 +16194,24 @@
   "owner": "bethesda",
   "type": "DOMAIN-SUFFIX",
   "value": "bethesda.net",
+  "options": [],
+  "source": "bethesda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bethesda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bethesdagamestudios.com",
+  "options": [],
+  "source": "bethesda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bethesda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bethsoft.com",
   "options": [],
   "source": "bethesda",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -16141,8 +16501,17 @@
   "type": "DOMAIN-SUFFIX",
   "value": "curseforge.com",
   "options": [],
-  "source": "curseforge",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@curseforge",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "curseforge",
+  "type": "DOMAIN-SUFFIX",
+  "value": "forgecdn.net",
+  "options": [],
+  "source": "@curseforge",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -16150,8 +16519,17 @@
   "type": "DOMAIN-SUFFIX",
   "value": "nexusmods.com",
   "options": [],
-  "source": "nexusmods",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@nexusmods",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nexusmods",
+  "type": "DOMAIN",
+  "value": "files.nexus-cdn.com",
+  "options": [],
+  "source": "@nexusmods",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -16878,6 +17256,15 @@
   "owner": "ap",
   "type": "DOMAIN-SUFFIX",
   "value": "ap.org",
+  "options": [],
+  "source": "ap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "apnews.com",
   "options": [],
   "source": "ap",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -18936,6 +19323,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "lg",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lge.com",
+  "options": [],
+  "source": "lg",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "hisense",
   "type": "DOMAIN-SUFFIX",
   "value": "hisense.com",
@@ -19164,6 +19560,15 @@
   "owner": "mikrotik",
   "type": "DOMAIN-SUFFIX",
   "value": "mikrotik.com",
+  "options": [],
+  "source": "mikrotik",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mikrotik",
+  "type": "DOMAIN-SUFFIX",
+  "value": "routerboard.com",
   "options": [],
   "source": "mikrotik",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -19683,6 +20088,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "chinamobile",
+  "type": "DOMAIN-SUFFIX",
+  "value": "10086.cn",
+  "options": [],
+  "source": "chinamobile",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "chinatelecom",
   "type": "DOMAIN-SUFFIX",
   "value": "chinatelecomglobal.com",
@@ -19695,6 +20109,15 @@
   "owner": "chinatelecom",
   "type": "DOMAIN-SUFFIX",
   "value": "chinatelecom.com.cn",
+  "options": [],
+  "source": "chinatelecom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinatelecom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "189.cn",
   "options": [],
   "source": "chinatelecom",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -19746,9 +20169,27 @@
   "status": "reviewed"
  },
  {
+  "owner": "chinaunicom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "10010.com",
+  "options": [],
+  "source": "chinaunicom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
   "owner": "chinabroadnet",
   "type": "DOMAIN-SUFFIX",
   "value": "cbn.cn",
+  "options": [],
+  "source": "chinabroadnet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinabroadnet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "10099.com.cn",
   "options": [],
   "source": "chinabroadnet",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
@@ -20443,8 +20884,17 @@
   "type": "DOMAIN-SUFFIX",
   "value": "haveibeenpwned.com",
   "options": [],
-  "source": "haveibeenpwned",
-  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "source": "@haveibeenpwned",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "haveibeenpwned",
+  "type": "DOMAIN",
+  "value": "api.pwnedpasswords.com",
+  "options": [],
+  "source": "@haveibeenpwned",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  },
  {
@@ -21888,6 +22338,42 @@
   "status": "reviewed"
  },
  {
+  "owner": "google-meet",
+  "type": "DOMAIN",
+  "value": "meetings.googleapis.com",
+  "options": [],
+  "source": "@google-meet",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "google-meet",
+  "type": "DOMAIN",
+  "value": "stream.meet.google.com",
+  "options": [],
+  "source": "@google-meet",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "google-meet",
+  "type": "DOMAIN",
+  "value": "meet.turns.goog",
+  "options": [],
+  "source": "@google-meet",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "google-meet",
+  "type": "DOMAIN",
+  "value": "workspace.turns.goog",
+  "options": [],
+  "source": "@google-meet",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
   "owner": "google-cloud",
   "type": "DOMAIN",
   "value": "cloud.google.com",
@@ -23136,6 +23622,7782 @@
   "options": [],
   "source": "sohu",
   "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "afdian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "afdian.com",
+  "options": [],
+  "source": "afdian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "afdian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "afdian.net",
+  "options": [],
+  "source": "afdian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "afdian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "afdiancdn.com",
+  "options": [],
+  "source": "afdian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "afdian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ifdian.net",
+  "options": [],
+  "source": "afdian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "agora",
+  "type": "DOMAIN-SUFFIX",
+  "value": "agora.io",
+  "options": [],
+  "source": "agora",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "agora",
+  "type": "DOMAIN-SUFFIX",
+  "value": "agoraio.cn",
+  "options": [],
+  "source": "agora",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "agora",
+  "type": "DOMAIN-SUFFIX",
+  "value": "shengwang.cn",
+  "options": [],
+  "source": "agora",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anaconda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "anaconda.com",
+  "options": [],
+  "source": "anaconda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anaconda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "anaconda.org",
+  "options": [],
+  "source": "anaconda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anaconda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "anaconda.cloud",
+  "options": [],
+  "source": "anaconda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anaconda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "conda.io",
+  "options": [],
+  "source": "anaconda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apkcombo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "apkcombo.com",
+  "options": [],
+  "source": "apkcombo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apkmirror",
+  "type": "DOMAIN-SUFFIX",
+  "value": "apkmirror.com",
+  "options": [],
+  "source": "apkmirror",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apkpure",
+  "type": "DOMAIN-SUFFIX",
+  "value": "apkpure.com",
+  "options": [],
+  "source": "apkpure",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apkpure",
+  "type": "DOMAIN-SUFFIX",
+  "value": "apkpure.net",
+  "options": [],
+  "source": "apkpure",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apkpure",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cdnpure.com",
+  "options": [],
+  "source": "apkpure",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apkpure",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pureapk.com",
+  "options": [],
+  "source": "apkpure",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aptoide",
+  "type": "DOMAIN-SUFFIX",
+  "value": "aptoide.com",
+  "options": [],
+  "source": "aptoide",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "archiveofourown",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ao3.org",
+  "options": [],
+  "source": "archiveofourown",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "archiveofourown",
+  "type": "DOMAIN-SUFFIX",
+  "value": "archiveofourown.org",
+  "options": [],
+  "source": "archiveofourown",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "archiveofourown",
+  "type": "DOMAIN-SUFFIX",
+  "value": "archiveofourown.com",
+  "options": [],
+  "source": "archiveofourown",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "archiveofourown",
+  "type": "DOMAIN-SUFFIX",
+  "value": "archiveofourown.net",
+  "options": [],
+  "source": "archiveofourown",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bit.ly",
+  "options": [],
+  "source": "bitly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitly.com",
+  "options": [],
+  "source": "bitly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitly.is",
+  "options": [],
+  "source": "bitly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitrix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitrix24.com",
+  "options": [],
+  "source": "bitrix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitrix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitrix24.net",
+  "options": [],
+  "source": "bitrix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitrix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitrix24.ru",
+  "options": [],
+  "source": "bitrix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitrix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitrix24.tech",
+  "options": [],
+  "source": "bitrix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitrix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitrix24public.com",
+  "options": [],
+  "source": "bitrix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitrix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitrixphone.com",
+  "options": [],
+  "source": "bitrix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "blurams",
+  "type": "DOMAIN-SUFFIX",
+  "value": "blurams.app",
+  "options": [],
+  "source": "blurams",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "blurams",
+  "type": "DOMAIN-SUFFIX",
+  "value": "blurams.com",
+  "options": [],
+  "source": "blurams",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arma3.com",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "armaplatform.com",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bistudio.com",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bohemia.net",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dayz.com",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "silicagame.com",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vigorgame.com",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bohemia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ylands.com",
+  "options": [],
+  "source": "bohemia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "brightcove",
+  "type": "DOMAIN-SUFFIX",
+  "value": "brightcove.com",
+  "options": [],
+  "source": "brightcove",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "brightcove",
+  "type": "DOMAIN-SUFFIX",
+  "value": "brightcove.net",
+  "options": [],
+  "source": "brightcove",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "brightcove",
+  "type": "DOMAIN-SUFFIX",
+  "value": "brightcove.services",
+  "options": [],
+  "source": "brightcove",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "brightcove",
+  "type": "DOMAIN-SUFFIX",
+  "value": "brightcovecdn.com",
+  "options": [],
+  "source": "brightcove",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "buymeacoffee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "buymeacoff.ee",
+  "options": [],
+  "source": "buymeacoffee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "buymeacoffee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "buymeacoffee.com",
+  "options": [],
+  "source": "buymeacoffee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "c-span",
+  "type": "DOMAIN-SUFFIX",
+  "value": "c-span.org",
+  "options": [],
+  "source": "c-span",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "c-span",
+  "type": "DOMAIN-SUFFIX",
+  "value": "c-spanvideo.org",
+  "options": [],
+  "source": "c-span",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chesscom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chess.com",
+  "options": [],
+  "source": "chesscom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chesscom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chesscomfiles.com",
+  "options": [],
+  "source": "chesscom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "colorfulclouds",
+  "type": "DOMAIN-SUFFIX",
+  "value": "caiyunapp.com",
+  "options": [],
+  "source": "colorfulclouds",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "colorfulclouds",
+  "type": "DOMAIN-SUFFIX",
+  "value": "caiyuncdn.com",
+  "options": [],
+  "source": "colorfulclouds",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "colorfulclouds",
+  "type": "DOMAIN-SUFFIX",
+  "value": "colorfulclouds.com",
+  "options": [],
+  "source": "colorfulclouds",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "colorfulclouds",
+  "type": "DOMAIN-SUFFIX",
+  "value": "colorfulclouds.net",
+  "options": [],
+  "source": "colorfulclouds",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "comfy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "comfy.org",
+  "options": [],
+  "source": "comfy",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "comfy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "comfyci.org",
+  "options": [],
+  "source": "comfy",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "comfy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "comfyregistry.org",
+  "options": [],
+  "source": "comfy",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "contentful",
+  "type": "DOMAIN-SUFFIX",
+  "value": "contentful.com",
+  "options": [],
+  "source": "contentful",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "contentful",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ctfassets.net",
+  "options": [],
+  "source": "contentful",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "craigslist",
+  "type": "DOMAIN-SUFFIX",
+  "value": "craigslist.org",
+  "options": [],
+  "source": "craigslist",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cybertrust",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cybertrust.co.jp",
+  "options": [],
+  "source": "cybertrust",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cybertrust",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cybertrust.ne.jp",
+  "options": [],
+  "source": "cybertrust",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cygames",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cygames.com",
+  "options": [],
+  "source": "cygames",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cygames",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cygames.co.jp",
+  "options": [],
+  "source": "cygames",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cygames",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cygames.jp",
+  "options": [],
+  "source": "cygames",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dynu",
+  "type": "DOMAIN",
+  "value": "www.dynu.com",
+  "options": [],
+  "source": "@dynu",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dynu",
+  "type": "DOMAIN",
+  "value": "downloads.dynu.com",
+  "options": [],
+  "source": "@dynu",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eduhk",
+  "type": "DOMAIN-SUFFIX",
+  "value": "eduhk.hk",
+  "options": [],
+  "source": "eduhk",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eduhk",
+  "type": "DOMAIN-SUFFIX",
+  "value": "eduhk.edu.hk",
+  "options": [],
+  "source": "eduhk",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eneba",
+  "type": "DOMAIN-SUFFIX",
+  "value": "eneba.com",
+  "options": [],
+  "source": "eneba",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eneba",
+  "type": "DOMAIN-SUFFIX",
+  "value": "eneba.games",
+  "options": [],
+  "source": "eneba",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "esri",
+  "type": "DOMAIN-SUFFIX",
+  "value": "esri.com",
+  "options": [],
+  "source": "esri",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "esri",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arcgis.com",
+  "options": [],
+  "source": "esri",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "esri",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arcgisonline.com",
+  "options": [],
+  "source": "esri",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fandom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fandom.com",
+  "options": [],
+  "source": "fandom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fandom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wikia.com",
+  "options": [],
+  "source": "fandom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fandom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wikia.org",
+  "options": [],
+  "source": "fandom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fandom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wikia.nocookie.net",
+  "options": [],
+  "source": "fandom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fanfiction",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fanfiction.net",
+  "options": [],
+  "source": "fanfiction",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastlane",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fastlane.ci",
+  "options": [],
+  "source": "fastlane",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastlane",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fastlane.tools",
+  "options": [],
+  "source": "fastlane",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faststone",
+  "type": "DOMAIN-SUFFIX",
+  "value": "faststone.org",
+  "options": [],
+  "source": "faststone",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fflogs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fflogs.com",
+  "options": [],
+  "source": "fflogs",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fflogs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rpglogs.com",
+  "options": [],
+  "source": "fflogs",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fflogs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rpglogs.cn",
+  "options": [],
+  "source": "fflogs",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fontsinuse",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fontsinuse.com",
+  "options": [],
+  "source": "fontsinuse",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gaijin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gaijin.net",
+  "options": [],
+  "source": "gaijin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gaijin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gaijinent.com",
+  "options": [],
+  "source": "gaijin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gaijin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "warthunder.com",
+  "options": [],
+  "source": "gaijin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gaijin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wtmobile.com",
+  "options": [],
+  "source": "gaijin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gaijin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "crossout.net",
+  "options": [],
+  "source": "gaijin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gaijin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "enlisted.net",
+  "options": [],
+  "source": "gaijin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gamesplanet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gamesplanet.com",
+  "options": [],
+  "source": "gamesplanet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gamesplanet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gpstatic.com",
+  "options": [],
+  "source": "gamesplanet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "getui",
+  "type": "DOMAIN-SUFFIX",
+  "value": "getui.cn",
+  "options": [],
+  "source": "getui",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "getui",
+  "type": "DOMAIN-SUFFIX",
+  "value": "getui.com",
+  "options": [],
+  "source": "getui",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "getui",
+  "type": "DOMAIN-SUFFIX",
+  "value": "getui.net",
+  "options": [],
+  "source": "getui",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "getui",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gepush.com",
+  "options": [],
+  "source": "getui",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "getui",
+  "type": "DOMAIN-SUFFIX",
+  "value": "igetui.com",
+  "options": [],
+  "source": "getui",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "getui",
+  "type": "DOMAIN-SUFFIX",
+  "value": "igexin.com",
+  "options": [],
+  "source": "getui",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "glyphs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "glyphsapp.com",
+  "options": [],
+  "source": "glyphs",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gofundme",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gofundme.com",
+  "options": [],
+  "source": "gofundme",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gravatar",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gravatar.com",
+  "options": [],
+  "source": "gravatar",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harpercollins",
+  "type": "DOMAIN-SUFFIX",
+  "value": "harpercollins.com",
+  "options": [],
+  "source": "harpercollins",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harpercollins",
+  "type": "DOMAIN-SUFFIX",
+  "value": "harpercollins.ca",
+  "options": [],
+  "source": "harpercollins",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harpercollins",
+  "type": "DOMAIN-SUFFIX",
+  "value": "harpercollins.co.uk",
+  "options": [],
+  "source": "harpercollins",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harpercollins",
+  "type": "DOMAIN-SUFFIX",
+  "value": "harpercollins.com.au",
+  "options": [],
+  "source": "harpercollins",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harpercollins",
+  "type": "DOMAIN-SUFFIX",
+  "value": "harpercollins.co.in",
+  "options": [],
+  "source": "harpercollins",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harpercollins",
+  "type": "DOMAIN-SUFFIX",
+  "value": "harperacademic.com",
+  "options": [],
+  "source": "harpercollins",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harpercollins",
+  "type": "DOMAIN-SUFFIX",
+  "value": "harperapps.com",
+  "options": [],
+  "source": "harpercollins",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "keep",
+  "type": "DOMAIN-SUFFIX",
+  "value": "keep.com.cn",
+  "options": [],
+  "source": "keep",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "keep",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gotokeep.com",
+  "options": [],
+  "source": "keep",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "keep",
+  "type": "DOMAIN-SUFFIX",
+  "value": "keepcdn.com",
+  "options": [],
+  "source": "keep",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "koolearn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "koolearn.com",
+  "options": [],
+  "source": "koolearn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "koolearn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "koocdn.com",
+  "options": [],
+  "source": "koolearn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "koolearn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "koopass.com",
+  "options": [],
+  "source": "koolearn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "laracasts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "laracasts.com",
+  "options": [],
+  "source": "laracasts",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "liberapay",
+  "type": "DOMAIN-SUFFIX",
+  "value": "liberapay.com",
+  "options": [],
+  "source": "liberapay",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "liberapay",
+  "type": "DOMAIN-SUFFIX",
+  "value": "liberapay.org",
+  "options": [],
+  "source": "liberapay",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lifewire",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lifewire.com",
+  "options": [],
+  "source": "lifewire",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "likee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "likee.com",
+  "options": [],
+  "source": "likee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "likee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "likeeapp.ru",
+  "options": [],
+  "source": "likee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "likee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "likeevideo.com",
+  "options": [],
+  "source": "likee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "likee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "likeevideo.ru",
+  "options": [],
+  "source": "likee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "likee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "like-video.com",
+  "options": [],
+  "source": "likee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "likee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "likee.video",
+  "options": [],
+  "source": "likee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "linguee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "linguee.com",
+  "options": [],
+  "source": "linguee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deepl",
+  "type": "DOMAIN-SUFFIX",
+  "value": "deepl.com",
+  "options": [],
+  "source": "linguee",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "livejournal",
+  "type": "DOMAIN-SUFFIX",
+  "value": "livejournal.com",
+  "options": [],
+  "source": "livejournal",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "livejournal",
+  "type": "DOMAIN-SUFFIX",
+  "value": "livejournal.net",
+  "options": [],
+  "source": "livejournal",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lumion",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lumion.com",
+  "options": [],
+  "source": "lumion",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lumion",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mylumion.com",
+  "options": [],
+  "source": "lumion",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "marvel",
+  "type": "DOMAIN-SUFFIX",
+  "value": "marvel.com",
+  "options": [],
+  "source": "marvel",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meipian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ivwen.com",
+  "options": [],
+  "source": "meipian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meipian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meipian.cn",
+  "options": [],
+  "source": "meipian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meipian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meipian.me",
+  "options": [],
+  "source": "meipian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meitu",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meitu.com",
+  "options": [],
+  "source": "meitu",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meitu",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meitudata.com",
+  "options": [],
+  "source": "meitu",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meitu",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meituxiuxiu.com",
+  "options": [],
+  "source": "meitu",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meitu",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meiyan.com",
+  "options": [],
+  "source": "meitu",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "metabrainz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "metabrainz.org",
+  "options": [],
+  "source": "metabrainz",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "metabrainz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "musicbrainz.org",
+  "options": [],
+  "source": "metabrainz",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "metabrainz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bookbrainz.org",
+  "options": [],
+  "source": "metabrainz",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "metabrainz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "coverartarchive.org",
+  "options": [],
+  "source": "metabrainz",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "metabrainz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "listenbrainz.org",
+  "options": [],
+  "source": "metabrainz",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mobile01",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mobile01.com",
+  "options": [],
+  "source": "mobile01",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mobile01",
+  "type": "DOMAIN-SUFFIX",
+  "value": "5i01.com",
+  "options": [],
+  "source": "mobile01",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mogujie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mogu.com",
+  "options": [],
+  "source": "mogujie",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mogujie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mogucdn.com",
+  "options": [],
+  "source": "mogujie",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mogujie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mogujie.com",
+  "options": [],
+  "source": "mogujie",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "monotype",
+  "type": "DOMAIN-SUFFIX",
+  "value": "monotype.com",
+  "options": [],
+  "source": "monotype",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "monotype",
+  "type": "DOMAIN-SUFFIX",
+  "value": "monotypeimaging.com",
+  "options": [],
+  "source": "monotype",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nationalgeographic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nationalgeographic.com",
+  "options": [],
+  "source": "nationalgeographic",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nationalgeographic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nationalgeographicpartners.com",
+  "options": [],
+  "source": "nationalgeographic",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nationalgeographic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "natgeomaps.com",
+  "options": [],
+  "source": "nationalgeographic",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "neowin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "neowin.net",
+  "options": [],
+  "source": "neowin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "neowin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "neow.in",
+  "options": [],
+  "source": "neowin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nexon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nexon.com",
+  "options": [],
+  "source": "nexon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nexon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nexon.net",
+  "options": [],
+  "source": "nexon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nexon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nexon.co.jp",
+  "options": [],
+  "source": "nexon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nexon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nexoncdn.co.kr",
+  "options": [],
+  "source": "nexon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nexon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nexongames.co.kr",
+  "options": [],
+  "source": "nexon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nist",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nist.gov",
+  "options": [],
+  "source": "nist",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nist",
+  "type": "DOMAIN-SUFFIX",
+  "value": "time.gov",
+  "options": [],
+  "source": "nist",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nordstrom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nordstrom.com",
+  "options": [],
+  "source": "nordstrom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nordstrom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nordstrommedia.com",
+  "options": [],
+  "source": "nordstrom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nordvpn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nordvpn.com",
+  "options": [],
+  "source": "nordvpn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nordvpn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nordcdn.com",
+  "options": [],
+  "source": "nordvpn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "opencollective",
+  "type": "DOMAIN-SUFFIX",
+  "value": "opencollective.com",
+  "options": [],
+  "source": "opencollective",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pastebin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pastebin.com",
+  "options": [],
+  "source": "pastebin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pingcap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pingcap.com",
+  "options": [],
+  "source": "pingcap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pingcap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pingcap.cn",
+  "options": [],
+  "source": "pingcap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pingcap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tidb.net",
+  "options": [],
+  "source": "pingcap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pingcap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tidbcloud.com",
+  "options": [],
+  "source": "pingcap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pingcap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tidb.ai",
+  "options": [],
+  "source": "pingcap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pingcap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tikv.org",
+  "options": [],
+  "source": "pingcap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pingcap",
+  "type": "DOMAIN-SUFFIX",
+  "value": "asktug.com",
+  "options": [],
+  "source": "pingcap",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pgyer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pgyer.com",
+  "options": [],
+  "source": "pgyer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pixnet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pixnet.net",
+  "options": [],
+  "source": "pixnet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pixnet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pixnet.tw",
+  "options": [],
+  "source": "pixnet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pixnet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pixnet.cc",
+  "options": [],
+  "source": "pixnet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pixnet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pixnet.pro",
+  "options": [],
+  "source": "pixnet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pixnet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pixfs.net",
+  "options": [],
+  "source": "pixnet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pixnet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pimg.tw",
+  "options": [],
+  "source": "pixnet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "playcover",
+  "type": "DOMAIN-SUFFIX",
+  "value": "playcover.io",
+  "options": [],
+  "source": "playcover",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "qt",
+  "type": "DOMAIN-SUFFIX",
+  "value": "qt.io",
+  "options": [],
+  "source": "qt",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "qt",
+  "type": "DOMAIN-SUFFIX",
+  "value": "qt-project.org",
+  "options": [],
+  "source": "qt",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rumble",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rumble.com",
+  "options": [],
+  "source": "rumble",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rumble",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rmbl.ws",
+  "options": [],
+  "source": "rumble",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ruten",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ruten.com.tw",
+  "options": [],
+  "source": "ruten",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ruten",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rimg.com.tw",
+  "options": [],
+  "source": "ruten",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sentry",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sentry.io",
+  "options": [],
+  "source": "sentry",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sentry",
+  "type": "DOMAIN-SUFFIX",
+  "value": "getsentry.com",
+  "options": [],
+  "source": "sentry",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sentry",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sentry.dev",
+  "options": [],
+  "source": "sentry",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sentry",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sentry-cdn.com",
+  "options": [],
+  "source": "sentry",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "setapp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "setapp.com",
+  "options": [],
+  "source": "setapp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sitepoint",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sitepoint.com",
+  "options": [],
+  "source": "sitepoint",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sling",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sling.com",
+  "options": [],
+  "source": "sling",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sling",
+  "type": "DOMAIN-SUFFIX",
+  "value": "slinginternational.com",
+  "options": [],
+  "source": "sling",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "softether",
+  "type": "DOMAIN-SUFFIX",
+  "value": "softether.org",
+  "options": [],
+  "source": "softether",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "softether",
+  "type": "DOMAIN-SUFFIX",
+  "value": "softether-download.com",
+  "options": [],
+  "source": "softether",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spacex",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spacex.com",
+  "options": [],
+  "source": "spacex",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "starlink",
+  "type": "DOMAIN-SUFFIX",
+  "value": "starlink.com",
+  "options": [],
+  "source": "spacex",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spiceworks",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spiceworks.com",
+  "options": [],
+  "source": "spiceworks",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spiceworks",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spiceworksstatic.com",
+  "options": [],
+  "source": "spiceworks",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "streamable",
+  "type": "DOMAIN-SUFFIX",
+  "value": "streamable.com",
+  "options": [],
+  "source": "streamable",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "symantec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "symantec.com",
+  "options": [],
+  "source": "symantec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "symantec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "symantecliveupdate.com",
+  "options": [],
+  "source": "symantec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "technogym",
+  "type": "DOMAIN-SUFFIX",
+  "value": "technogym.com",
+  "options": [],
+  "source": "technogym",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "thomsonreuters",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thomsonreuters.com",
+  "options": [],
+  "source": "thomsonreuters",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "thomsonreuters",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thomsonreuters.cn",
+  "options": [],
+  "source": "thomsonreuters",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "thomsonreuters",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thomsonreuters.co.uk",
+  "options": [],
+  "source": "thomsonreuters",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "thomsonreuters",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thomsonreuters.com.hk",
+  "options": [],
+  "source": "thomsonreuters",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "thomsonreuters",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thomsonreuters.ca",
+  "options": [],
+  "source": "thomsonreuters",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tinyurl",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tinyurl.com",
+  "options": [],
+  "source": "tinyurl",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tonec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "internetdownloadmanager.com",
+  "options": [],
+  "source": "tonec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tonec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "registeridm.com",
+  "options": [],
+  "source": "tonec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tonec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tonec.com",
+  "options": [],
+  "source": "tonec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trackernetwork",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thetrackernetwork.com",
+  "options": [],
+  "source": "trackernetwork",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trackernetwork",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tracker.gg",
+  "options": [],
+  "source": "trackernetwork",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trackernetwork",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tracker.network",
+  "options": [],
+  "source": "trackernetwork",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "translatewiki",
+  "type": "DOMAIN-SUFFIX",
+  "value": "translatewiki.net",
+  "options": [],
+  "source": "translatewiki",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "translatewiki",
+  "type": "DOMAIN-SUFFIX",
+  "value": "translatewiki.org",
+  "options": [],
+  "source": "translatewiki",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trustwave",
+  "type": "DOMAIN-SUFFIX",
+  "value": "trustwave.com",
+  "options": [],
+  "source": "@trustwave",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trustwave",
+  "type": "DOMAIN-SUFFIX",
+  "value": "levelblue.com",
+  "options": [],
+  "source": "@trustwave",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "twilio",
+  "type": "DOMAIN-SUFFIX",
+  "value": "twilio.com",
+  "options": [],
+  "source": "twilio",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "twilio",
+  "type": "DOMAIN-SUFFIX",
+  "value": "twilio.jp",
+  "options": [],
+  "source": "twilio",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "v8",
+  "type": "DOMAIN-SUFFIX",
+  "value": "v8.dev",
+  "options": [],
+  "source": "v8",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "v8",
+  "type": "DOMAIN-SUFFIX",
+  "value": "v8project.org",
+  "options": [],
+  "source": "v8",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vgtime",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vgtime.com",
+  "options": [],
+  "source": "vgtime",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "w3schools",
+  "type": "DOMAIN-SUFFIX",
+  "value": "w3schools.com",
+  "options": [],
+  "source": "w3schools",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wbgames",
+  "type": "DOMAIN-SUFFIX",
+  "value": "warnerbrosgames.com",
+  "options": [],
+  "source": "wbgames",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wbgames",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wbgames.com",
+  "options": [],
+  "source": "wbgames",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wbgames",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wbagora.com",
+  "options": [],
+  "source": "wbgames",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "weathercn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "weathercn.com",
+  "options": [],
+  "source": "weathercn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "weathercn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hf-aw.cn",
+  "options": [],
+  "source": "weathercn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "weathercn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hf-aw.com",
+  "options": [],
+  "source": "weathercn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "weathercn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huafengaw.com",
+  "options": [],
+  "source": "weathercn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "weathercn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huafeng-accuweather.cn",
+  "options": [],
+  "source": "weathercn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wholefoodsmarket",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wholefoodsmarket.com",
+  "options": [],
+  "source": "wholefoodsmarket",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wholefoodsmarket",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wholefoodsmarket.co.uk",
+  "options": [],
+  "source": "wholefoodsmarket",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wholefoodsmarket",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wholefoods.com",
+  "options": [],
+  "source": "wholefoodsmarket",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wholefoodsmarket",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wfm.com",
+  "options": [],
+  "source": "wholefoodsmarket",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wix.com",
+  "options": [],
+  "source": "wix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wixstatic.com",
+  "options": [],
+  "source": "wix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wixapps.net",
+  "options": [],
+  "source": "wix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wixmp.com",
+  "options": [],
+  "source": "wix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wix-code.com",
+  "options": [],
+  "source": "wix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "parastorage.com",
+  "options": [],
+  "source": "wix",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xda-developers.com",
+  "options": [],
+  "source": "xda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xdaforums.com",
+  "options": [],
+  "source": "xda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xda-cdn.com",
+  "options": [],
+  "source": "xda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xdaimages.com",
+  "options": [],
+  "source": "xda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xunlei",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xunlei.com",
+  "options": [],
+  "source": "xunlei",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xunlei",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thunderurl.com",
+  "options": [],
+  "source": "xunlei",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xunlei",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thundercdn.com",
+  "options": [],
+  "source": "xunlei",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ycombinator",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ycombinator.com",
+  "options": [],
+  "source": "ycombinator",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ycombinator",
+  "type": "DOMAIN-SUFFIX",
+  "value": "startupschool.org",
+  "options": [],
+  "source": "ycombinator",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "youzan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "youzan.com",
+  "options": [],
+  "source": "youzan",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "youzan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "youzanyun.com",
+  "options": [],
+  "source": "youzan",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "youzan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "yzcdn.cn",
+  "options": [],
+  "source": "youzan",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "youzan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "koudaitong.com",
+  "options": [],
+  "source": "youzan",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yuanbei",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ybjk.com",
+  "options": [],
+  "source": "@yuanbei",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yuketang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "yuketang.cn",
+  "options": [],
+  "source": "yuketang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yuketang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rainclassroom.com",
+  "options": [],
+  "source": "yuketang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "yy.com",
+  "options": [],
+  "source": "yy",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "yystatic.com",
+  "options": [],
+  "source": "yy",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscaler.com",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscaler.net",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscaler.jp",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscalergov.net",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscalerone.net",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscalertwo.net",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscalerthree.net",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zscaler",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zscalershift.com",
+  "options": [],
+  "source": "zscaler",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "2gis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "2gis.com",
+  "options": [],
+  "source": "2gis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "2gis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "2gis.ru",
+  "options": [],
+  "source": "2gis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "2gis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "2gis.tech",
+  "options": [],
+  "source": "2gis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "2gis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "2gis.kz",
+  "options": [],
+  "source": "2gis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "2gis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "2gis.ae",
+  "options": [],
+  "source": "2gis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "7tv",
+  "type": "DOMAIN-SUFFIX",
+  "value": "7tv.app",
+  "options": [],
+  "source": "7tv",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "7tv",
+  "type": "DOMAIN-SUFFIX",
+  "value": "7tv.io",
+  "options": [],
+  "source": "7tv",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "9news",
+  "type": "DOMAIN",
+  "value": "9news.com.au",
+  "options": [],
+  "source": "@9news",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "9news",
+  "type": "DOMAIN",
+  "value": "www.9news.com.au",
+  "options": [],
+  "source": "@9news",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "9news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nine.com.au",
+  "options": [],
+  "source": "@9news",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "actalis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "actalis.com",
+  "options": [],
+  "source": "actalis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "actalis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "actalis.it",
+  "options": [],
+  "source": "actalis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adblock",
+  "type": "DOMAIN-SUFFIX",
+  "value": "getadblock.com",
+  "options": [],
+  "source": "adblock",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adblock",
+  "type": "DOMAIN-SUFFIX",
+  "value": "adblockcdn.com",
+  "options": [],
+  "source": "adblock",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adblockplus",
+  "type": "DOMAIN-SUFFIX",
+  "value": "adblockplus.org",
+  "options": [],
+  "source": "adblockplus",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aixcoder",
+  "type": "DOMAIN-SUFFIX",
+  "value": "aixcoder.com",
+  "options": [],
+  "source": "aixcoder",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aixcoder",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nnthink.com",
+  "options": [],
+  "source": "aixcoder",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anexia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "anexia.com",
+  "options": [],
+  "source": "anexia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anexia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "anexia.at",
+  "options": [],
+  "source": "anexia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anexia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "anexia-engine.com",
+  "options": [],
+  "source": "anexia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "applysquare",
+  "type": "DOMAIN-SUFFIX",
+  "value": "applysquare.com",
+  "options": [],
+  "source": "applysquare",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "applysquare",
+  "type": "DOMAIN-SUFFIX",
+  "value": "applysquare.net",
+  "options": [],
+  "source": "applysquare",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "arphic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arphic.com",
+  "options": [],
+  "source": "arphic",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "arphic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arphic.com.cn",
+  "options": [],
+  "source": "arphic",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "arphic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arphic.com.tw",
+  "options": [],
+  "source": "arphic",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "arphic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ifontcloud.com",
+  "options": [],
+  "source": "arphic",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aviasales",
+  "type": "DOMAIN-SUFFIX",
+  "value": "aviasales.com",
+  "options": [],
+  "source": "aviasales",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aviasales",
+  "type": "DOMAIN-SUFFIX",
+  "value": "aviasales.ru",
+  "options": [],
+  "source": "aviasales",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "avito",
+  "type": "DOMAIN-SUFFIX",
+  "value": "avito.ru",
+  "options": [],
+  "source": "@avito",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "baishancloud",
+  "type": "DOMAIN-SUFFIX",
+  "value": "baishan.com",
+  "options": [],
+  "source": "baishancloud",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "baishancloud",
+  "type": "DOMAIN-SUFFIX",
+  "value": "baishancloud.com",
+  "options": [],
+  "source": "baishancloud",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "baishancloud",
+  "type": "DOMAIN-SUFFIX",
+  "value": "baishancdnx.cn",
+  "options": [],
+  "source": "baishancloud",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandwagonhost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bandwagonhost.com",
+  "options": [],
+  "source": "bandwagonhost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandwagonhost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bwhstatus.com",
+  "options": [],
+  "source": "bandwagonhost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandwagonhost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bwh1.net",
+  "options": [],
+  "source": "bandwagonhost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandwagonhost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bwh8.net",
+  "options": [],
+  "source": "bandwagonhost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandwagonhost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bwh81.net",
+  "options": [],
+  "source": "bandwagonhost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandwagonhost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bwh88.net",
+  "options": [],
+  "source": "bandwagonhost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandwagonhost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bwh89.net",
+  "options": [],
+  "source": "bandwagonhost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "betterexplained",
+  "type": "DOMAIN-SUFFIX",
+  "value": "betterexplained.com",
+  "options": [],
+  "source": "betterexplained",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitflyer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitflyer.com",
+  "options": [],
+  "source": "bitflyer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bitflyer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bitflyer.jp",
+  "options": [],
+  "source": "bitflyer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bluearchive",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bluearchive.jp",
+  "options": [],
+  "source": "bluearchive",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bluearchive",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bluearchive-cn.com",
+  "options": [],
+  "source": "bluearchive",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bluepoch",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bluepoch.com",
+  "options": [],
+  "source": "bluepoch",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bridgestone",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bridgestone.com",
+  "options": [],
+  "source": "bridgestone",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bridgestone",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bridgestone.cn",
+  "options": [],
+  "source": "bridgestone",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bridgestone",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bridgestone.com.cn",
+  "options": [],
+  "source": "bridgestone",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bridgestone",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bridgestone.co.jp",
+  "options": [],
+  "source": "bridgestone",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bushiroad",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bushiroad.com",
+  "options": [],
+  "source": "bushiroad",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bushiroad",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bushiroad.co.jp",
+  "options": [],
+  "source": "bushiroad",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bushiroad",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bushiroadgames.com",
+  "options": [],
+  "source": "bushiroad",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "buypass",
+  "type": "DOMAIN-SUFFIX",
+  "value": "buypass.com",
+  "options": [],
+  "source": "@buypass",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "buypass",
+  "type": "DOMAIN-SUFFIX",
+  "value": "buypass.no",
+  "options": [],
+  "source": "@buypass",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "buypass",
+  "type": "DOMAIN-SUFFIX",
+  "value": "buypass.se",
+  "options": [],
+  "source": "@buypass",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "capitalonline",
+  "type": "DOMAIN-SUFFIX",
+  "value": "capitalonline.net",
+  "options": [],
+  "source": "capitalonline",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "capitalonline",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mirrors.yun-idc.com",
+  "options": [],
+  "source": "capitalonline",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cdek",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cdek.ru",
+  "options": [],
+  "source": "cdek",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cdek",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cdek.shopping",
+  "options": [],
+  "source": "cdek",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "certum",
+  "type": "DOMAIN-SUFFIX",
+  "value": "certum.pl",
+  "options": [],
+  "source": "certum",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "certum",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ocsp-certum.com",
+  "options": [],
+  "source": "certum",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chatango",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chatango.com",
+  "options": [],
+  "source": "chatango",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinaso",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chinaso.com",
+  "options": [],
+  "source": "chinaso",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinaz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chinaz.com",
+  "options": [],
+  "source": "chinaz",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinaz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chinaz.net",
+  "options": [],
+  "source": "chinaz",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cian.ru",
+  "options": [],
+  "source": "cian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cian.site",
+  "options": [],
+  "source": "cian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ciangroup.ru",
+  "options": [],
+  "source": "cian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "citizenlab",
+  "type": "DOMAIN-SUFFIX",
+  "value": "citizenlab.ca",
+  "options": [],
+  "source": "citizenlab",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "citizenlab",
+  "type": "DOMAIN-SUFFIX",
+  "value": "citizenlab.org",
+  "options": [],
+  "source": "citizenlab",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "csis",
+  "type": "DOMAIN-SUFFIX",
+  "value": "csis.org",
+  "options": [],
+  "source": "csis",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ctexcel",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ctexcel.ca",
+  "options": [],
+  "source": "ctexcel",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ctexcel",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ctexcel.com",
+  "options": [],
+  "source": "ctexcel",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ctexcel",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ctexcel.com.hk",
+  "options": [],
+  "source": "ctexcel",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ctexcel",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ctexcel.fr",
+  "options": [],
+  "source": "ctexcel",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ctexcel",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ctexcel.us",
+  "options": [],
+  "source": "ctexcel",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cuttly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cutt.ly",
+  "options": [],
+  "source": "cuttly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dandanplay",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dandanplay.com",
+  "options": [],
+  "source": "dandanplay",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dandanplay",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dandanplay.net",
+  "options": [],
+  "source": "dandanplay",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "100.me",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ddfresh.net",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "imaicai.mobi",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ddmaicai.net",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ddcorp.net",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ddimg.mobi",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ddmc.mobi",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dduser.mobi",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ddmaicai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ddxq.mobi",
+  "options": [],
+  "source": "@ddmaicai",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "discuz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "discuz.vip",
+  "options": [],
+  "source": "@discuz",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "discuz",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dismall.com",
+  "options": [],
+  "source": "@discuz",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "disqus",
+  "type": "DOMAIN-SUFFIX",
+  "value": "disqus.com",
+  "options": [],
+  "source": "disqus",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "disqus",
+  "type": "DOMAIN-SUFFIX",
+  "value": "disq.us",
+  "options": [],
+  "source": "disqus",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "disqus",
+  "type": "DOMAIN-SUFFIX",
+  "value": "disquscdn.com",
+  "options": [],
+  "source": "disqus",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "disqus",
+  "type": "DOMAIN-SUFFIX",
+  "value": "disqusservice.com",
+  "options": [],
+  "source": "disqus",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dmit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dmit.io",
+  "options": [],
+  "source": "dmit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dmit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dmit.sh",
+  "options": [],
+  "source": "dmit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dola",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dola.com",
+  "options": [],
+  "source": "dola",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dola",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ciciai.com",
+  "options": [],
+  "source": "dola",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dola",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ciciaicdn.com",
+  "options": [],
+  "source": "dola",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dslreports",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dslreports.com",
+  "options": [],
+  "source": "dslreports",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dslreports",
+  "type": "DOMAIN-SUFFIX",
+  "value": "broadbandreports.com",
+  "options": [],
+  "source": "dslreports",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dslreports",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dslr.net",
+  "options": [],
+  "source": "dslreports",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "duitang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "duitang.com",
+  "options": [],
+  "source": "duitang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "duitang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dtstatic.com",
+  "options": [],
+  "source": "duitang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "egghead",
+  "type": "DOMAIN-SUFFIX",
+  "value": "egghead.io",
+  "options": [],
+  "source": "egghead",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "embark",
+  "type": "DOMAIN-SUFFIX",
+  "value": "embark-studios.com",
+  "options": [],
+  "source": "embark",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "embark",
+  "type": "DOMAIN-SUFFIX",
+  "value": "embark.games",
+  "options": [],
+  "source": "embark",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "embark",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arcraiders.com",
+  "options": [],
+  "source": "embark",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "embark",
+  "type": "DOMAIN-SUFFIX",
+  "value": "reachthefinals.com",
+  "options": [],
+  "source": "embark",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "embedly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "embedly.com",
+  "options": [],
+  "source": "embedly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "embedly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "embed.ly",
+  "options": [],
+  "source": "embedly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "epicbrowser",
+  "type": "DOMAIN-SUFFIX",
+  "value": "epicbrowser.com",
+  "options": [],
+  "source": "epicbrowser",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "escapefromtarkov",
+  "type": "DOMAIN-SUFFIX",
+  "value": "escapefromtarkov.com",
+  "options": [],
+  "source": "escapefromtarkov",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "escapefromtarkov",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tarkov.com",
+  "options": [],
+  "source": "escapefromtarkov",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "escapefromtarkov",
+  "type": "DOMAIN-SUFFIX",
+  "value": "eft-store.com",
+  "options": [],
+  "source": "escapefromtarkov",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ethereum",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ethereum.org",
+  "options": [],
+  "source": "ethereum",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ethereum",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ethereum.foundation",
+  "options": [],
+  "source": "ethereum",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ethereum",
+  "type": "DOMAIN-SUFFIX",
+  "value": "devcon.org",
+  "options": [],
+  "source": "ethereum",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "faronics.com",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "faronics.ca",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "faronics.co.uk",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "faronics.com.au",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "faronics.tech",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "deepfreeze.com",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "deepfreeze.net",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "faronics",
+  "type": "DOMAIN-SUFFIX",
+  "value": "deepfreeze.tech",
+  "options": [],
+  "source": "faronics",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fengxing",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fun.tv",
+  "options": [],
+  "source": "fengxing",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fengxing",
+  "type": "DOMAIN-SUFFIX",
+  "value": "funshion.com",
+  "options": [],
+  "source": "fengxing",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fengxing",
+  "type": "DOMAIN-SUFFIX",
+  "value": "funshion.net",
+  "options": [],
+  "source": "fengxing",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fengxing",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fspcdn.com",
+  "options": [],
+  "source": "fengxing",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxer.app",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxer.com",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxer.dev",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxer.gg",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxerstatus.com",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxerstatic.com",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxerusercontent.com",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fluxer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fluxer.media",
+  "options": [],
+  "source": "fluxer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "forza",
+  "type": "DOMAIN-SUFFIX",
+  "value": "forza.net",
+  "options": [],
+  "source": "forza",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "forza",
+  "type": "DOMAIN-SUFFIX",
+  "value": "forzamotorsport.net",
+  "options": [],
+  "source": "forza",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "forza",
+  "type": "DOMAIN-SUFFIX",
+  "value": "forzaracingchampionship.com",
+  "options": [],
+  "source": "forza",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "forza",
+  "type": "DOMAIN-SUFFIX",
+  "value": "forzarc.com",
+  "options": [],
+  "source": "forza",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "forza",
+  "type": "DOMAIN",
+  "value": "prodforza.blob.core.windows.net",
+  "options": [],
+  "source": "forza",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ftv",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ftv.com.tw",
+  "options": [],
+  "source": "ftv",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ftv",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ftvnews.com.tw",
+  "options": [],
+  "source": "ftv",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gemfury",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gemfury.com",
+  "options": [],
+  "source": "gemfury",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gemfury",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fury.io",
+  "options": [],
+  "source": "gemfury",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gemfury",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fury.co",
+  "options": [],
+  "source": "gemfury",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gemfury",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fury.dev",
+  "options": [],
+  "source": "gemfury",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gemfury",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fury.help",
+  "options": [],
+  "source": "gemfury",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "globalvoices",
+  "type": "DOMAIN-SUFFIX",
+  "value": "globalvoices.org",
+  "options": [],
+  "source": "globalvoices",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "globalvoices",
+  "type": "DOMAIN-SUFFIX",
+  "value": "globalvoicesonline.org",
+  "options": [],
+  "source": "globalvoices",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "globo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "globo.com",
+  "options": [],
+  "source": "globo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "globo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "globo.com.br",
+  "options": [],
+  "source": "globo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "globo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "globoplay.com",
+  "options": [],
+  "source": "globo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "globo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "globoplay.com.br",
+  "options": [],
+  "source": "globo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "globo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "g1.com.br",
+  "options": [],
+  "source": "globo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "goproxy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "goproxy.cn",
+  "options": [],
+  "source": "@goproxy",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "group-ib",
+  "type": "DOMAIN-SUFFIX",
+  "value": "group-ib.com",
+  "options": [],
+  "source": "group-ib",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "group-ib",
+  "type": "DOMAIN-SUFFIX",
+  "value": "group-ib.sg",
+  "options": [],
+  "source": "group-ib",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "group-ib",
+  "type": "DOMAIN-SUFFIX",
+  "value": "group-ib.ae",
+  "options": [],
+  "source": "group-ib",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "group-ib",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gib-global.com",
+  "options": [],
+  "source": "group-ib",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "growingio",
+  "type": "DOMAIN-SUFFIX",
+  "value": "growingio.cn",
+  "options": [],
+  "source": "growingio",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "growingio",
+  "type": "DOMAIN-SUFFIX",
+  "value": "growingio.com",
+  "options": [],
+  "source": "growingio",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "growingio",
+  "type": "DOMAIN-SUFFIX",
+  "value": "giocdn.com",
+  "options": [],
+  "source": "growingio",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gucci",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gucci.com",
+  "options": [],
+  "source": "gucci",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gucci",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gucci.cn",
+  "options": [],
+  "source": "gucci",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "habr",
+  "type": "DOMAIN-SUFFIX",
+  "value": "habr.com",
+  "options": [],
+  "source": "habr",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "habr",
+  "type": "DOMAIN-SUFFIX",
+  "value": "habrastorage.org",
+  "options": [],
+  "source": "habr",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hanyi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hanyi.com",
+  "options": [],
+  "source": "hanyi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hanyi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hanyi.com.cn",
+  "options": [],
+  "source": "hanyi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hanyi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hellofont.cn",
+  "options": [],
+  "source": "hanyi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hanyi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hellowebfont.com",
+  "options": [],
+  "source": "hanyi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hanyi",
+  "type": "DOMAIN",
+  "value": "hellofontpreview.oss-cn-beijing.aliyuncs.com",
+  "options": [],
+  "source": "hanyi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hanyi",
+  "type": "DOMAIN",
+  "value": "hellowebfonts.oss-cn-beijing.aliyuncs.com",
+  "options": [],
+  "source": "hanyi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "herogame",
+  "type": "DOMAIN-SUFFIX",
+  "value": "herogame.com",
+  "options": [],
+  "source": "herogame",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "herogame",
+  "type": "DOMAIN-SUFFIX",
+  "value": "yingxiong.com",
+  "options": [],
+  "source": "herogame",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hkedcity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "edcity.hk",
+  "options": [],
+  "source": "hkedcity",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hkedcity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hkedcity.net",
+  "options": [],
+  "source": "hkedcity",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hkedcity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hkreadingcity.net",
+  "options": [],
+  "source": "hkedcity",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hkgolden",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hkgolden.com",
+  "options": [],
+  "source": "hkgolden",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hkgolden",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hkgolden.media",
+  "options": [],
+  "source": "hkgolden",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huffpost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huffpost.com",
+  "options": [],
+  "source": "huffpost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huffpost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huffingtonpost.com",
+  "options": [],
+  "source": "huffpost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huffpost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huffingtonpost.co.uk",
+  "options": [],
+  "source": "huffpost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huffpost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huffingtonpost.fr",
+  "options": [],
+  "source": "huffpost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huffpost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huffingtonpost.de",
+  "options": [],
+  "source": "huffpost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huffpost",
+  "type": "DOMAIN-SUFFIX",
+  "value": "huffingtonpost.jp",
+  "options": [],
+  "source": "huffpost",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ihuman",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ihuman.com",
+  "options": [],
+  "source": "ihuman",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ihuman",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hongen.com",
+  "options": [],
+  "source": "ihuman",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imageshack",
+  "type": "DOMAIN-SUFFIX",
+  "value": "imageshack.com",
+  "options": [],
+  "source": "imageshack",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imageshack",
+  "type": "DOMAIN-SUFFIX",
+  "value": "imageshack.us",
+  "options": [],
+  "source": "imageshack",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imgbb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "imgbb.com",
+  "options": [],
+  "source": "imgbb",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imgbb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ibb.co",
+  "options": [],
+  "source": "imgbb",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imgbb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "simgbb.com",
+  "options": [],
+  "source": "imgbb",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imgur",
+  "type": "DOMAIN-SUFFIX",
+  "value": "imgur.com",
+  "options": [],
+  "source": "imgur",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imgur",
+  "type": "DOMAIN-SUFFIX",
+  "value": "imgur.io",
+  "options": [],
+  "source": "imgur",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imgur",
+  "type": "DOMAIN-SUFFIX",
+  "value": "imgurinc.com",
+  "options": [],
+  "source": "imgur",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "insider",
+  "type": "DOMAIN-SUFFIX",
+  "value": "businessinsider.com",
+  "options": [],
+  "source": "insider",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "insider",
+  "type": "DOMAIN-SUFFIX",
+  "value": "businessinsider.com.au",
+  "options": [],
+  "source": "insider",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "insider",
+  "type": "DOMAIN-SUFFIX",
+  "value": "businessinsider.de",
+  "options": [],
+  "source": "insider",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "insider",
+  "type": "DOMAIN-SUFFIX",
+  "value": "businessinsider.es",
+  "options": [],
+  "source": "insider",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "insider",
+  "type": "DOMAIN-SUFFIX",
+  "value": "businessinsider.in",
+  "options": [],
+  "source": "insider",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "insider",
+  "type": "DOMAIN-SUFFIX",
+  "value": "businessinsider.jp",
+  "options": [],
+  "source": "insider",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "insider",
+  "type": "DOMAIN-SUFFIX",
+  "value": "insider.com",
+  "options": [],
+  "source": "insider",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intercom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intercom.com",
+  "options": [],
+  "source": "intercom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intercom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intercom.io",
+  "options": [],
+  "source": "intercom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intercom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intercomassets.com",
+  "options": [],
+  "source": "intercom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intercom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intercomcdn.com",
+  "options": [],
+  "source": "intercom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intuit.com",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intuit.ca",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intuit.co.uk",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intuit.com.au",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "intuitcdn.net",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "quickbooks.com",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "quickbooks.co.uk",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "intuit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "quickbooks.com.au",
+  "options": [],
+  "source": "intuit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "isgd",
+  "type": "DOMAIN-SUFFIX",
+  "value": "is.gd",
+  "options": [],
+  "source": "isgd",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "isgd",
+  "type": "DOMAIN-SUFFIX",
+  "value": "v.gd",
+  "options": [],
+  "source": "isgd",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ixsystems",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ixsystems.com",
+  "options": [],
+  "source": "ixsystems",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ixsystems",
+  "type": "DOMAIN-SUFFIX",
+  "value": "truenas.com",
+  "options": [],
+  "source": "ixsystems",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jiguang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jiguang.cn",
+  "options": [],
+  "source": "jiguang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jiguang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jpush.cn",
+  "options": [],
+  "source": "jiguang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jiguang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jpush.io",
+  "options": [],
+  "source": "jiguang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jiguang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "aurorapush.cn",
+  "options": [],
+  "source": "jiguang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jlc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jlc.com",
+  "options": [],
+  "source": "jlc",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jlc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jlceda.cn",
+  "options": [],
+  "source": "jlc",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jlc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jlceda.com",
+  "options": [],
+  "source": "jlc",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jlc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "szlcsc.com",
+  "options": [],
+  "source": "jlc",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jlc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jlc-pcb.com",
+  "options": [],
+  "source": "jlc",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jlc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jlc-3dp.com",
+  "options": [],
+  "source": "jlc",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jushuitan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jushuitan.com",
+  "options": [],
+  "source": "@jushuitan",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jushuitan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jushuitan.cn",
+  "options": [],
+  "source": "@jushuitan",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jushuitan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jushuitan.net",
+  "options": [],
+  "source": "@jushuitan",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jushuitan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jushuitan-inc.com",
+  "options": [],
+  "source": "@jushuitan",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jushuitan",
+  "type": "DOMAIN-SUFFIX",
+  "value": "erp321.com",
+  "options": [],
+  "source": "@jushuitan",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "landian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "landian.news",
+  "options": [],
+  "source": "landian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "landian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lancdn.com",
+  "options": [],
+  "source": "landian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "landian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "landiannews.com",
+  "options": [],
+  "source": "landian",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "localizejs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "localizejs.com",
+  "options": [],
+  "source": "localizejs",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "localizejs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "localizecdn.com",
+  "options": [],
+  "source": "localizejs",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "localizejs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "localizestatus.com",
+  "options": [],
+  "source": "localizejs",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "louisvuitton",
+  "type": "DOMAIN-SUFFIX",
+  "value": "louisvuitton.com",
+  "options": [],
+  "source": "louisvuitton",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "louisvuitton",
+  "type": "DOMAIN-SUFFIX",
+  "value": "louisvuitton.cn",
+  "options": [],
+  "source": "louisvuitton",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ltn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ltn.com.tw",
+  "options": [],
+  "source": "ltn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "miraheze",
+  "type": "DOMAIN-SUFFIX",
+  "value": "miraheze.org",
+  "options": [],
+  "source": "miraheze",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "misskey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "misskey.io",
+  "options": [],
+  "source": "misskey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "misskey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "misskeyusercontent.jp",
+  "options": [],
+  "source": "misskey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mixi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mixi.jp",
+  "options": [],
+  "source": "mixi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mixi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mixi.net",
+  "options": [],
+  "source": "mixi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mixi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mixi.co.jp",
+  "options": [],
+  "source": "mixi",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "momo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "momoshop.com.tw",
+  "options": [],
+  "source": "momo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "momo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "momomall.com.tw",
+  "options": [],
+  "source": "momo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "momo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "momo.dm",
+  "options": [],
+  "source": "momo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "momo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "momo5188.com",
+  "options": [],
+  "source": "momo",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "morisawa",
+  "type": "DOMAIN-SUFFIX",
+  "value": "morisawa.co.jp",
+  "options": [],
+  "source": "morisawa",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "morisawa",
+  "type": "DOMAIN-SUFFIX",
+  "value": "typesquare.com",
+  "options": [],
+  "source": "morisawa",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myfonts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "myfonts.com",
+  "options": [],
+  "source": "@myfonts",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myfonts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "myfonts.net",
+  "options": [],
+  "source": "@myfonts",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myfonts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fonts.com",
+  "options": [],
+  "source": "@myfonts",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myfonts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "linotype.com",
+  "options": [],
+  "source": "@myfonts",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myoffice-ru",
+  "type": "DOMAIN-SUFFIX",
+  "value": "myoffice.ru",
+  "options": [],
+  "source": "myoffice-ru",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myoffice-ru",
+  "type": "DOMAIN-SUFFIX",
+  "value": "myoffice.team",
+  "options": [],
+  "source": "myoffice-ru",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "n26",
+  "type": "DOMAIN-SUFFIX",
+  "value": "n26.com",
+  "options": [],
+  "source": "n26",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "n26",
+  "type": "DOMAIN-SUFFIX",
+  "value": "number26.de",
+  "options": [],
+  "source": "n26",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "n26",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tech26.de",
+  "options": [],
+  "source": "n26",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "neuralink",
+  "type": "DOMAIN-SUFFIX",
+  "value": "neuralink.com",
+  "options": [],
+  "source": "neuralink",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newgrounds",
+  "type": "DOMAIN-SUFFIX",
+  "value": "newgrounds.com",
+  "options": [],
+  "source": "newgrounds",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newgrounds",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ngfiles.com",
+  "options": [],
+  "source": "newgrounds",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newsmax",
+  "type": "DOMAIN-SUFFIX",
+  "value": "newsmax.com",
+  "options": [],
+  "source": "newsmax",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newsmax",
+  "type": "DOMAIN-SUFFIX",
+  "value": "newsmaxtv.com",
+  "options": [],
+  "source": "newsmax",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nicegram",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nicegram.app",
+  "options": [],
+  "source": "nicegram",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nicegram",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nicegram.cloud",
+  "options": [],
+  "source": "nicegram",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nikke",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nikke-en.com",
+  "options": [],
+  "source": "nikke",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nikke",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nikke-kr.com",
+  "options": [],
+  "source": "nikke",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nikke",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nikke-jp.com",
+  "options": [],
+  "source": "nikke",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nikke",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nikke-sea.com",
+  "options": [],
+  "source": "nikke",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nikke",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nikke-de.com",
+  "options": [],
+  "source": "nikke",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nikke",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nikke-fr.com",
+  "options": [],
+  "source": "nikke",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nodeseek",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nodeseek.com",
+  "options": [],
+  "source": "nodeseek",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nodeseek",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nodeseek.org",
+  "options": [],
+  "source": "nodeseek",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "now",
+  "type": "DOMAIN-SUFFIX",
+  "value": "now.com",
+  "options": [],
+  "source": "now",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "now",
+  "type": "DOMAIN-SUFFIX",
+  "value": "now-tv.com",
+  "options": [],
+  "source": "now",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "now",
+  "type": "DOMAIN-SUFFIX",
+  "value": "now.com.hk",
+  "options": [],
+  "source": "now",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ok",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ok.ru",
+  "options": [],
+  "source": "ok",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ok",
+  "type": "DOMAIN-SUFFIX",
+  "value": "okcdn.ru",
+  "options": [],
+  "source": "ok",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ok",
+  "type": "DOMAIN-SUFFIX",
+  "value": "odnoklassniki.ru",
+  "options": [],
+  "source": "ok",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ok",
+  "type": "DOMAIN-SUFFIX",
+  "value": "apiok.ru",
+  "options": [],
+  "source": "ok",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ok",
+  "type": "DOMAIN-SUFFIX",
+  "value": "oktech.ru",
+  "options": [],
+  "source": "ok",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "onekey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "onekey.so",
+  "options": [],
+  "source": "onekey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "onekey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "onekeycn.com",
+  "options": [],
+  "source": "onekey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "onekey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "onekey-asset.com",
+  "options": [],
+  "source": "onekey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "otpbank",
+  "type": "DOMAIN-SUFFIX",
+  "value": "otpbank.hu",
+  "options": [],
+  "source": "otpbank",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "otpbank",
+  "type": "DOMAIN-SUFFIX",
+  "value": "otpbank.al",
+  "options": [],
+  "source": "otpbank",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "otpbank",
+  "type": "DOMAIN-SUFFIX",
+  "value": "otpbank.com.ua",
+  "options": [],
+  "source": "otpbank",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "otpbank",
+  "type": "DOMAIN-SUFFIX",
+  "value": "otpgroup.info",
+  "options": [],
+  "source": "otpbank",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.ru",
+  "options": [],
+  "source": "ozon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.com",
+  "options": [],
+  "source": "ozon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.app",
+  "options": [],
+  "source": "ozon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.kz",
+  "options": [],
+  "source": "ozon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.by",
+  "options": [],
+  "source": "ozon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.dev",
+  "options": [],
+  "source": "ozon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozonusercontent.com",
+  "options": [],
+  "source": "ozon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pandanet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pandanet-igs.com",
+  "options": [],
+  "source": "pandanet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pchome",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pchome.com.tw",
+  "options": [],
+  "source": "pchome",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pchome",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pchomeec.tw",
+  "options": [],
+  "source": "pchome",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pchome",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pchomeonline.com.tw",
+  "options": [],
+  "source": "pchome",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pchome",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ecimg.tw",
+  "options": [],
+  "source": "pchome",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "petrochina",
+  "type": "DOMAIN-SUFFIX",
+  "value": "petrochina.com.cn",
+  "options": [],
+  "source": "petrochina",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "petrochina",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cnpc.com.cn",
+  "options": [],
+  "source": "petrochina",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "petrochina",
+  "type": "DOMAIN-SUFFIX",
+  "value": "95504.net",
+  "options": [],
+  "source": "petrochina",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "polymer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "polymer-project.org",
+  "options": [],
+  "source": "polymer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "polymer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "polymerproject.org",
+  "options": [],
+  "source": "polymer",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "polyv",
+  "type": "DOMAIN-SUFFIX",
+  "value": "polyv.net",
+  "options": [],
+  "source": "polyv",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "polyv",
+  "type": "DOMAIN-SUFFIX",
+  "value": "videocc.net",
+  "options": [],
+  "source": "polyv",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postimages",
+  "type": "DOMAIN-SUFFIX",
+  "value": "postimages.org",
+  "options": [],
+  "source": "postimages",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postimages",
+  "type": "DOMAIN-SUFFIX",
+  "value": "postimg.cc",
+  "options": [],
+  "source": "postimages",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "projectmoon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "projectmoon.studio",
+  "options": [],
+  "source": "projectmoon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "projectmoon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "limbuscompany.global",
+  "options": [],
+  "source": "projectmoon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "projectmoon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "limbuscompanyapi.com",
+  "options": [],
+  "source": "projectmoon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "projectmoon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "limbuscompanycdn.org",
+  "options": [],
+  "source": "projectmoon",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "projectsekai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sekai.colorfulpalette.org",
+  "options": [],
+  "source": "projectsekai",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "projectsekai",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pjsekai.sega.jp",
+  "options": [],
+  "source": "projectsekai",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rebrandly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rebrandly.com",
+  "options": [],
+  "source": "rebrandly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rebrandly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rb.gy",
+  "options": [],
+  "source": "rebrandly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "redotpay",
+  "type": "DOMAIN-SUFFIX",
+  "value": "redotpay.com",
+  "options": [],
+  "source": "redotpay",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "reurl",
+  "type": "DOMAIN-SUFFIX",
+  "value": "reurl.cc",
+  "options": [],
+  "source": "reurl",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rostelecom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rostelecom.ru",
+  "options": [],
+  "source": "rostelecom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rostelecom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rt.ru",
+  "options": [],
+  "source": "rostelecom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rthk",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rthk.hk",
+  "options": [],
+  "source": "rthk",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rthk",
+  "type": "DOMAIN-SUFFIX",
+  "value": "etvonline.hk",
+  "options": [],
+  "source": "rthk",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rubychina",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ruby-china.org",
+  "options": [],
+  "source": "rubychina",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rubychina",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rubyconfchina.org",
+  "options": [],
+  "source": "rubychina",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rutube",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rutube.ru",
+  "options": [],
+  "source": "rutube",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rutube",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rutubelist.ru",
+  "options": [],
+  "source": "rutube",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rutube",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rtbcdn.ru",
+  "options": [],
+  "source": "rutube",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rutube",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rutube.sport",
+  "options": [],
+  "source": "rutube",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "safepal",
+  "type": "DOMAIN-SUFFIX",
+  "value": "safepal.com",
+  "options": [],
+  "source": "safepal",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "safepal",
+  "type": "DOMAIN-SUFFIX",
+  "value": "isafepal.com",
+  "options": [],
+  "source": "safepal",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "secom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "secom.co.jp",
+  "options": [],
+  "source": "secom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "secom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "secomtrust.net",
+  "options": [],
+  "source": "secom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "secom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "managedpki.ne.jp",
+  "options": [],
+  "source": "secom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "setn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "setn.com",
+  "options": [],
+  "source": "setn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "setn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "settv.com.tw",
+  "options": [],
+  "source": "setn",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "singtaonewscorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "singtao.com",
+  "options": [],
+  "source": "singtaonewscorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "singtaonewscorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "singtaonewscorp.com",
+  "options": [],
+  "source": "singtaonewscorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "singtaonewscorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "stheadline.com",
+  "options": [],
+  "source": "singtaonewscorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "singtaonewscorp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thestandard.com.hk",
+  "options": [],
+  "source": "singtaonewscorp",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sinopec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sinopec.com",
+  "options": [],
+  "source": "sinopec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sinopec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sinopecgroup.com",
+  "options": [],
+  "source": "sinopec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sinopec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sinopecnews.com.cn",
+  "options": [],
+  "source": "sinopec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sinopec",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sinopecsales.com",
+  "options": [],
+  "source": "sinopec",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sky",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sky.com",
+  "options": [],
+  "source": "sky",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sky",
+  "type": "DOMAIN-SUFFIX",
+  "value": "skyassets.com",
+  "options": [],
+  "source": "sky",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sky",
+  "type": "DOMAIN-SUFFIX",
+  "value": "skysports.com",
+  "options": [],
+  "source": "sky",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sky",
+  "type": "DOMAIN-SUFFIX",
+  "value": "skysports.ie",
+  "options": [],
+  "source": "sky",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sky",
+  "type": "DOMAIN-SUFFIX",
+  "value": "skysports.fr",
+  "options": [],
+  "source": "sky",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sky",
+  "type": "DOMAIN-SUFFIX",
+  "value": "skysportsonline.com",
+  "options": [],
+  "source": "sky",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "slideshare",
+  "type": "DOMAIN-SUFFIX",
+  "value": "slideshare.com",
+  "options": [],
+  "source": "slideshare",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "slideshare",
+  "type": "DOMAIN-SUFFIX",
+  "value": "slideshare.net",
+  "options": [],
+  "source": "slideshare",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "slideshare",
+  "type": "DOMAIN-SUFFIX",
+  "value": "slidesharecdn.com",
+  "options": [],
+  "source": "slideshare",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spacemail",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spacemail.com",
+  "options": [],
+  "source": "spacemail",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spaceship",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spaceship.com",
+  "options": [],
+  "source": "spaceship",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "steemit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "steemit.com",
+  "options": [],
+  "source": "steemit",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "straitsx",
+  "type": "DOMAIN-SUFFIX",
+  "value": "straitsx.com",
+  "options": [],
+  "source": "straitsx",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "strikingly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "strikingly.com",
+  "options": [],
+  "source": "strikingly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "strikingly",
+  "type": "DOMAIN-SUFFIX",
+  "value": "strikinglycdn.com",
+  "options": [],
+  "source": "strikingly",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "suishouji",
+  "type": "DOMAIN-SUFFIX",
+  "value": "feidee.com",
+  "options": [],
+  "source": "suishouji",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "suishouji",
+  "type": "DOMAIN-SUFFIX",
+  "value": "feidee.cn",
+  "options": [],
+  "source": "suishouji",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "suishouji",
+  "type": "DOMAIN-SUFFIX",
+  "value": "feidee.net",
+  "options": [],
+  "source": "suishouji",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "suishouji",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ssjlicai.com",
+  "options": [],
+  "source": "suishouji",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "suishouji",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sui.com",
+  "options": [],
+  "source": "suishouji",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "swisssign",
+  "type": "DOMAIN-SUFFIX",
+  "value": "swisssign.com",
+  "options": [],
+  "source": "swisssign",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "swisssign",
+  "type": "DOMAIN-SUFFIX",
+  "value": "swisssign.ch",
+  "options": [],
+  "source": "swisssign",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "swisssign",
+  "type": "DOMAIN-SUFFIX",
+  "value": "swisssign.net",
+  "options": [],
+  "source": "swisssign",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "swisssign",
+  "type": "DOMAIN-SUFFIX",
+  "value": "swisssign.li",
+  "options": [],
+  "source": "swisssign",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "swisssign",
+  "type": "DOMAIN-SUFFIX",
+  "value": "swisssign-group.com",
+  "options": [],
+  "source": "swisssign",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "swisssign",
+  "type": "DOMAIN-SUFFIX",
+  "value": "swissid.ch",
+  "options": [],
+  "source": "swisssign",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "taikang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "taikang.com",
+  "options": [],
+  "source": "taikang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "taikang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "taikanglife.com",
+  "options": [],
+  "source": "taikang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "taikang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "taikangzhijia.com",
+  "options": [],
+  "source": "taikang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "taikang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tkhealthcare.com",
+  "options": [],
+  "source": "taikang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "theboringcompany",
+  "type": "DOMAIN-SUFFIX",
+  "value": "boringcompany.com",
+  "options": [],
+  "source": "theboringcompany",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "theinitium",
+  "type": "DOMAIN-SUFFIX",
+  "value": "theinitium.com",
+  "options": [],
+  "source": "theinitium",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tiancity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tiancity.com",
+  "options": [],
+  "source": "tiancity",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tiancity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tiancitycdn.com",
+  "options": [],
+  "source": "tiancity",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tidelift",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tidelift.com",
+  "options": [],
+  "source": "tidelift",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tilda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tilda.cc",
+  "options": [],
+  "source": "tilda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tilda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tilda.ru",
+  "options": [],
+  "source": "tilda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tilda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tilda.ws",
+  "options": [],
+  "source": "tilda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tilda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tildaapi.com",
+  "options": [],
+  "source": "tilda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tilda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tildacdn.com",
+  "options": [],
+  "source": "tilda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tilda",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tildacdn.net",
+  "options": [],
+  "source": "tilda",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "timeweb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "timeweb.com",
+  "options": [],
+  "source": "timeweb",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "timeweb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "timeweb.cloud",
+  "options": [],
+  "source": "timeweb",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "timeweb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "timeweb.tech",
+  "options": [],
+  "source": "timeweb",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "timeweb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "timeweb.org",
+  "options": [],
+  "source": "timeweb",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tongfang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thtf.com.cn",
+  "options": [],
+  "source": "tongfang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tongfang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tongfangpc.com",
+  "options": [],
+  "source": "tongfang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tongfang",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mechrevo.com",
+  "options": [],
+  "source": "tongfang",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "torproject",
+  "type": "DOMAIN-SUFFIX",
+  "value": "torproject.org",
+  "options": [],
+  "source": "torproject",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trustwallet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "trustwallet.com",
+  "options": [],
+  "source": "trustwallet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ubuntukylin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ubuntukylin.com",
+  "options": [],
+  "source": "ubuntukylin",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vaptcha",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vaptcha.com",
+  "options": [],
+  "source": "vaptcha",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vaptcha",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vaptcha.net",
+  "options": [],
+  "source": "vaptcha",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vatsim",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vatsim.net",
+  "options": [],
+  "source": "vatsim",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vatsim",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vatsim.dev",
+  "options": [],
+  "source": "vatsim",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vatsim",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vatsim.uk",
+  "options": [],
+  "source": "vatsim",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vatsim",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vatprc.net",
+  "options": [],
+  "source": "vatsim",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vatsim",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vatsim.me",
+  "options": [],
+  "source": "vatsim",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vatsim",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vatsim.com.br",
+  "options": [],
+  "source": "vatsim",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "visualarts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "visual-arts.jp",
+  "options": [],
+  "source": "visualarts",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "visualarts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "visualarts.gr.jp",
+  "options": [],
+  "source": "visualarts",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "visualarts",
+  "type": "DOMAIN-SUFFIX",
+  "value": "heaven-burns-red.com",
+  "options": [],
+  "source": "visualarts",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wikidot",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wikidot.com",
+  "options": [],
+  "source": "wikidot",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wikidot",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wdfiles.com",
+  "options": [],
+  "source": "wikidot",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wisekey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wisekey.com",
+  "options": [],
+  "source": "wisekey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wisekey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wiseid.com",
+  "options": [],
+  "source": "wisekey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wisekey",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wisekey.com.hk",
+  "options": [],
+  "source": "wisekey",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wish",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wish.com",
+  "options": [],
+  "source": "wish",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wistia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wistia.com",
+  "options": [],
+  "source": "wistia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wistia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wistia.net",
+  "options": [],
+  "source": "wistia",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.com",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.de",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.hk",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.jp",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.sg",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.us",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.au",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.nl",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xtom.ee",
+  "options": [],
+  "source": "xtom",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ynet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ynet.com",
+  "options": [],
+  "source": "ynet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ynet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ynet.cn",
+  "options": [],
+  "source": "ynet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ynet",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ynet.com.cn",
+  "options": [],
+  "source": "ynet",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "youmind",
+  "type": "DOMAIN-SUFFIX",
+  "value": "youmind.ai",
+  "options": [],
+  "source": "youmind",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "youmind",
+  "type": "DOMAIN-SUFFIX",
+  "value": "youmind.com",
+  "options": [],
+  "source": "youmind",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "youmind",
+  "type": "DOMAIN-SUFFIX",
+  "value": "youmind.site",
+  "options": [],
+  "source": "youmind",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zdns",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zdns.cn",
+  "options": [],
+  "source": "zdns",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zdns",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zdns.net.cn",
+  "options": [],
+  "source": "zdns",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zdns",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zdns.org.cn",
+  "options": [],
+  "source": "zdns",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zdns",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zdnscloud.com",
+  "options": [],
+  "source": "zdns",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zdns",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zdnscloud.cn",
+  "options": [],
+  "source": "zdns",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zhubajie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zhubajie.com",
+  "options": [],
+  "source": "zhubajie",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zhubajie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zbj.com",
+  "options": [],
+  "source": "zhubajie",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zhubajie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zbjdev.com",
+  "options": [],
+  "source": "zhubajie",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zhubajie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zbjimg.com",
+  "options": [],
+  "source": "zhubajie",
+  "version": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
+  "status": "reviewed"
+ },
+ {
+  "owner": "railway12306",
+  "type": "DOMAIN-SUFFIX",
+  "value": "12306.cn",
+  "options": [],
+  "source": "@railway12306",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lyft",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lyft.com",
+  "options": [],
+  "source": "@lyft",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "doordash",
+  "type": "DOMAIN-SUFFIX",
+  "value": "doordash.com",
+  "options": [],
+  "source": "@doordash",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "instacart",
+  "type": "DOMAIN-SUFFIX",
+  "value": "instacart.com",
+  "options": [],
+  "source": "@instacart",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "usps",
+  "type": "DOMAIN-SUFFIX",
+  "value": "usps.com",
+  "options": [],
+  "source": "@usps",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ups",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ups.com",
+  "options": [],
+  "source": "@ups",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dhl",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dhl.com",
+  "options": [],
+  "source": "@dhl",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amtrak",
+  "type": "DOMAIN-SUFFIX",
+  "value": "amtrak.com",
+  "options": [],
+  "source": "@amtrak",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "united",
+  "type": "DOMAIN-SUFFIX",
+  "value": "united.com",
+  "options": [],
+  "source": "@united",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aa",
+  "type": "DOMAIN-SUFFIX",
+  "value": "aa.com",
+  "options": [],
+  "source": "@aa",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jetblue",
+  "type": "DOMAIN-SUFFIX",
+  "value": "jetblue.com",
+  "options": [],
+  "source": "@jetblue",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "southwest",
+  "type": "DOMAIN-SUFFIX",
+  "value": "southwest.com",
+  "options": [],
+  "source": "@southwest",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "alaskaair",
+  "type": "DOMAIN-SUFFIX",
+  "value": "alaskaair.com",
+  "options": [],
+  "source": "@alaskaair",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hilton",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hilton.com",
+  "options": [],
+  "source": "@hilton",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "marriott",
+  "type": "DOMAIN-SUFFIX",
+  "value": "marriott.com",
+  "options": [],
+  "source": "@marriott",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hyatt",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hyatt.com",
+  "options": [],
+  "source": "@hyatt",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ihg",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ihg.com",
+  "options": [],
+  "source": "@ihg",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "expedia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "expedia.com",
+  "options": [],
+  "source": "@expedia",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hotelscom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hotels.com",
+  "options": [],
+  "source": "@hotelscom",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tripadvisor",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tripadvisor.com",
+  "options": [],
+  "source": "@tripadvisor",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "skyscanner",
+  "type": "DOMAIN-SUFFIX",
+  "value": "skyscanner.net",
+  "options": [],
+  "source": "@skyscanner",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "qantas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "qantas.com",
+  "options": [],
+  "source": "@qantas",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "emirates",
+  "type": "DOMAIN-SUFFIX",
+  "value": "emirates.com",
+  "options": [],
+  "source": "@emirates",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cathay",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cathaypacific.com",
+  "options": [],
+  "source": "@cathay",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "singaporeair",
+  "type": "DOMAIN-SUFFIX",
+  "value": "singaporeair.com",
+  "options": [],
+  "source": "@singaporeair",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "springairlines",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ch.com",
+  "options": [],
+  "source": "@springairlines",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shenzhenair",
+  "type": "DOMAIN-SUFFIX",
+  "value": "shenzhenair.com",
+  "options": [],
+  "source": "@shenzhenair",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xiamenair",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xiamenair.com",
+  "options": [],
+  "source": "@xiamenair",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "abc-bank",
+  "type": "DOMAIN-SUFFIX",
+  "value": "abchina.com",
+  "options": [],
+  "source": "@abc-bank",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spdb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spdb.com.cn",
+  "options": [],
+  "source": "@spdb",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cib",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cib.com.cn",
+  "options": [],
+  "source": "@cib",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cmbc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cmbc.com.cn",
+  "options": [],
+  "source": "@cmbc",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bankofbeijing",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bankofbeijing.com.cn",
+  "options": [],
+  "source": "@bankofbeijing",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chase",
+  "type": "DOMAIN-SUFFIX",
+  "value": "chase.com",
+  "options": [],
+  "source": "@chase",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bankofamerica",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bankofamerica.com",
+  "options": [],
+  "source": "@bankofamerica",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wellsfargo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wellsfargo.com",
+  "options": [],
+  "source": "@wellsfargo",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "citi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "citi.com",
+  "options": [],
+  "source": "@citi",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "capitalone",
+  "type": "DOMAIN-SUFFIX",
+  "value": "capitalone.com",
+  "options": [],
+  "source": "@capitalone",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amex",
+  "type": "DOMAIN-SUFFIX",
+  "value": "americanexpress.com",
+  "options": [],
+  "source": "@amex",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "discover",
+  "type": "DOMAIN-SUFFIX",
+  "value": "discover.com",
+  "options": [],
+  "source": "@discover",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "usbank",
+  "type": "DOMAIN-SUFFIX",
+  "value": "usbank.com",
+  "options": [],
+  "source": "@usbank",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pnc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pnc.com",
+  "options": [],
+  "source": "@pnc",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fidelity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fidelity.com",
+  "options": [],
+  "source": "@fidelity",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vanguard",
+  "type": "DOMAIN-SUFFIX",
+  "value": "vanguard.com",
+  "options": [],
+  "source": "@vanguard",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "robinhood",
+  "type": "DOMAIN-SUFFIX",
+  "value": "robinhood.com",
+  "options": [],
+  "source": "@robinhood",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wealthfront",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wealthfront.com",
+  "options": [],
+  "source": "@wealthfront",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "webull",
+  "type": "DOMAIN-SUFFIX",
+  "value": "webull.com",
+  "options": [],
+  "source": "@webull",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "coinbase",
+  "type": "DOMAIN-SUFFIX",
+  "value": "coinbase.com",
+  "options": [],
+  "source": "@coinbase",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "revolut",
+  "type": "DOMAIN-SUFFIX",
+  "value": "revolut.com",
+  "options": [],
+  "source": "@revolut",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "klarna",
+  "type": "DOMAIN-SUFFIX",
+  "value": "klarna.com",
+  "options": [],
+  "source": "@klarna",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "affirm",
+  "type": "DOMAIN-SUFFIX",
+  "value": "affirm.com",
+  "options": [],
+  "source": "@affirm",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "venmo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "venmo.com",
+  "options": [],
+  "source": "@venmo",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cashapp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cash.app",
+  "options": [],
+  "source": "@cashapp",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zelle",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zellepay.com",
+  "options": [],
+  "source": "@zelle",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "westernunion",
+  "type": "DOMAIN-SUFFIX",
+  "value": "westernunion.com",
+  "options": [],
+  "source": "@westernunion",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "moneygram",
+  "type": "DOMAIN-SUFFIX",
+  "value": "moneygram.com",
+  "options": [],
+  "source": "@moneygram",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tmobile",
+  "type": "DOMAIN-SUFFIX",
+  "value": "t-mobile.com",
+  "options": [],
+  "source": "@tmobile",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xfinity",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xfinity.com",
+  "options": [],
+  "source": "@xfinity",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spectrum",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spectrum.com",
+  "options": [],
+  "source": "@spectrum",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mintmobile",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mintmobile.com",
+  "options": [],
+  "source": "@mintmobile",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "visible",
+  "type": "DOMAIN-SUFFIX",
+  "value": "visible.com",
+  "options": [],
+  "source": "@visible",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "usmobile",
+  "type": "DOMAIN-SUFFIX",
+  "value": "usmobile.com",
+  "options": [],
+  "source": "@usmobile",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "boostmobile",
+  "type": "DOMAIN-SUFFIX",
+  "value": "boostmobile.com",
+  "options": [],
+  "source": "@boostmobile",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "telstra",
+  "type": "DOMAIN-SUFFIX",
+  "value": "telstra.com.au",
+  "options": [],
+  "source": "@telstra",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "singtel",
+  "type": "DOMAIN-SUFFIX",
+  "value": "singtel.com",
+  "options": [],
+  "source": "@singtel",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "m1",
+  "type": "DOMAIN-SUFFIX",
+  "value": "m1.com.sg",
+  "options": [],
+  "source": "@m1",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "o2",
+  "type": "DOMAIN-SUFFIX",
+  "value": "o2.co.uk",
+  "options": [],
+  "source": "@o2",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ee.co.uk",
+  "options": [],
+  "source": "@ee",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "three",
+  "type": "DOMAIN-SUFFIX",
+  "value": "three.co.uk",
+  "options": [],
+  "source": "@three",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rogers",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rogers.com",
+  "options": [],
+  "source": "@rogers",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bell",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bell.ca",
+  "options": [],
+  "source": "@bell",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "telus",
+  "type": "DOMAIN-SUFFIX",
+  "value": "telus.com",
+  "options": [],
+  "source": "@telus",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "orange",
+  "type": "DOMAIN-SUFFIX",
+  "value": "orange.com",
+  "options": [],
+  "source": "@orange",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "homeassistant",
+  "type": "DOMAIN-SUFFIX",
+  "value": "home-assistant.io",
+  "options": [],
+  "source": "@homeassistant",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "homeassistant",
+  "type": "DOMAIN",
+  "value": "account.nabucasa.com",
+  "options": [],
+  "source": "@homeassistant",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tuya.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN",
+  "value": "openapi.tuyacn.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN",
+  "value": "openapi.tuyaus.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN",
+  "value": "openapi-ueaz.tuyaus.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN",
+  "value": "openapi.tuyaeu.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN",
+  "value": "openapi-weaz.tuyaeu.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN",
+  "value": "openapi.tuyain.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuya",
+  "type": "DOMAIN",
+  "value": "openapi-sg.iotbing.com",
+  "options": [],
+  "source": "@tuya",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aqara",
+  "type": "DOMAIN-SUFFIX",
+  "value": "aqara.com",
+  "options": [],
+  "source": "@aqara",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ring",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ring.com",
+  "options": [],
+  "source": "@ring",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "arlo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "arlo.com",
+  "options": [],
+  "source": "@arlo",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ecobee",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ecobee.com",
+  "options": [],
+  "source": "@ecobee",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wyze",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wyze.com",
+  "options": [],
+  "source": "@wyze",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "switchbot",
+  "type": "DOMAIN-SUFFIX",
+  "value": "switch-bot.com",
+  "options": [],
+  "source": "@switchbot",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eufy",
+  "type": "DOMAIN-SUFFIX",
+  "value": "eufy.com",
+  "options": [],
+  "source": "@eufy",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dreame",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dreametech.com",
+  "options": [],
+  "source": "@dreame",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ecovacs",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ecovacs.com",
+  "options": [],
+  "source": "@ecovacs",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "reolink",
+  "type": "DOMAIN-SUFFIX",
+  "value": "reolink.com",
+  "options": [],
+  "source": "@reolink",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dynamed",
+  "type": "DOMAIN-SUFFIX",
+  "value": "dynamed.com",
+  "options": [],
+  "source": "@dynamed",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "auntminnie",
+  "type": "DOMAIN-SUFFIX",
+  "value": "auntminnie.com",
+  "options": [],
+  "source": "@auntminnie",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "radiologyinfo",
+  "type": "DOMAIN-SUFFIX",
+  "value": "radiologyinfo.org",
+  "options": [],
+  "source": "@radiologyinfo",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "orthanc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "orthanc-server.com",
+  "options": [],
+  "source": "@orthanc",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ohif",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ohif.org",
+  "options": [],
+  "source": "@ohif",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mimsoftware",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mimsoftware.com",
+  "options": [],
+  "source": "@mimsoftware",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "3dslicer",
+  "type": "DOMAIN-SUFFIX",
+  "value": "slicer.org",
+  "options": [],
+  "source": "@3dslicer",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mayoclinic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mayoclinic.org",
+  "options": [],
+  "source": "@mayoclinic",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "clevelandclinic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "my.clevelandclinic.org",
+  "options": [],
+  "source": "@clevelandclinic",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "msdmanuals",
+  "type": "DOMAIN-SUFFIX",
+  "value": "msdmanuals.com",
+  "options": [],
+  "source": "@msdmanuals",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mdcalc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mdcalc.com",
+  "options": [],
+  "source": "@mdcalc",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "drugbank",
+  "type": "DOMAIN-SUFFIX",
+  "value": "go.drugbank.com",
+  "options": [],
+  "source": "@drugbank",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "healthline",
+  "type": "DOMAIN-SUFFIX",
+  "value": "healthline.com",
+  "options": [],
+  "source": "@healthline",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lmarena",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lmarena.ai",
+  "options": [],
+  "source": "@lmarena",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "consensus",
+  "type": "DOMAIN-SUFFIX",
+  "value": "consensus.app",
+  "options": [],
+  "source": "@consensus",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "scite",
+  "type": "DOMAIN-SUFFIX",
+  "value": "scite.ai",
+  "options": [],
+  "source": "@scite",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "elicit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "elicit.com",
+  "options": [],
+  "source": "@elicit",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "researchgate",
+  "type": "DOMAIN-SUFFIX",
+  "value": "researchgate.net",
+  "options": [],
+  "source": "@researchgate",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "openalex",
+  "type": "DOMAIN-SUFFIX",
+  "value": "openalex.org",
+  "options": [],
+  "source": "@openalex",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dryad",
+  "type": "DOMAIN-SUFFIX",
+  "value": "datadryad.org",
+  "options": [],
+  "source": "@dryad",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "metabase",
+  "type": "DOMAIN-SUFFIX",
+  "value": "metabase.com",
+  "options": [],
+  "source": "@metabase",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "supabase",
+  "type": "DOMAIN-SUFFIX",
+  "value": "supabase.com",
+  "options": [],
+  "source": "@supabase",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "railway",
+  "type": "DOMAIN-SUFFIX",
+  "value": "railway.com",
+  "options": [],
+  "source": "@railway",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "render",
+  "type": "DOMAIN-SUFFIX",
+  "value": "render.com",
+  "options": [],
+  "source": "@render",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "neon",
+  "type": "DOMAIN-SUFFIX",
+  "value": "neon.tech",
+  "options": [],
+  "source": "@neon",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "turso",
+  "type": "DOMAIN-SUFFIX",
+  "value": "turso.tech",
+  "options": [],
+  "source": "@turso",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "linear",
+  "type": "DOMAIN-SUFFIX",
+  "value": "linear.app",
+  "options": [],
+  "source": "@linear",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "clickup",
+  "type": "DOMAIN-SUFFIX",
+  "value": "clickup.com",
+  "options": [],
+  "source": "@clickup",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "airtable",
+  "type": "DOMAIN-SUFFIX",
+  "value": "airtable.com",
+  "options": [],
+  "source": "@airtable",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "monday",
+  "type": "DOMAIN-SUFFIX",
+  "value": "monday.com",
+  "options": [],
+  "source": "@monday",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "asana",
+  "type": "DOMAIN-SUFFIX",
+  "value": "asana.com",
+  "options": [],
+  "source": "@asana",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "miro",
+  "type": "DOMAIN-SUFFIX",
+  "value": "miro.com",
+  "options": [],
+  "source": "@miro",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "obsidian",
+  "type": "DOMAIN-SUFFIX",
+  "value": "obsidian.md",
+  "options": [],
+  "source": "@obsidian",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "craft",
+  "type": "DOMAIN-SUFFIX",
+  "value": "craft.do",
+  "options": [],
+  "source": "@craft",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "todoist",
+  "type": "DOMAIN-SUFFIX",
+  "value": "todoist.com",
+  "options": [],
+  "source": "@todoist",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ticktick",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ticktick.com",
+  "options": [],
+  "source": "@ticktick",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "readwise",
+  "type": "DOMAIN-SUFFIX",
+  "value": "readwise.io",
+  "options": [],
+  "source": "@readwise",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wallabag",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wallabag.org",
+  "options": [],
+  "source": "@wallabag",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "protonvpn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "protonvpn.com",
+  "options": [],
+  "source": "@protonvpn",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mullvad",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mullvad.net",
+  "options": [],
+  "source": "@mullvad",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "expressvpn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "expressvpn.com",
+  "options": [],
+  "source": "@expressvpn",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "surfshark",
+  "type": "DOMAIN-SUFFIX",
+  "value": "surfshark.com",
+  "options": [],
+  "source": "@surfshark",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "windscribe",
+  "type": "DOMAIN-SUFFIX",
+  "value": "windscribe.com",
+  "options": [],
+  "source": "@windscribe",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zerotier",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zerotier.com",
+  "options": [],
+  "source": "@zerotier",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "netbird",
+  "type": "DOMAIN-SUFFIX",
+  "value": "netbird.io",
+  "options": [],
+  "source": "@netbird",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "railway95306",
+  "type": "DOMAIN-SUFFIX",
+  "value": "95306.cn",
+  "options": [],
+  "source": "@railway95306",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "smartthings",
+  "type": "DOMAIN-SUFFIX",
+  "value": "smartthings.com",
+  "options": [],
+  "source": "@smartthings",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "medscape",
+  "type": "DOMAIN-SUFFIX",
+  "value": "medscape.com",
+  "options": [],
+  "source": "@medscape",
+  "version": "2026-12-18T15:50Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "umetrip",
+  "type": "DOMAIN-SUFFIX",
+  "value": "umetrip.com",
+  "options": [],
+  "source": "@umetrip",
+  "version": "2026-12-18T15:50Z",
   "status": "reviewed"
  }
 ]

@@ -1,2 +1,6 @@
 payload:
   - "DOMAIN-SUFFIX,hashicorp.com"
+  - "DOMAIN-SUFFIX,nomadproject.io"
+  - "DOMAIN-SUFFIX,terraform.io"
+  - "DOMAIN-SUFFIX,vaultproject.io"
+  - "DOMAIN-SUFFIX,vagrantup.com"

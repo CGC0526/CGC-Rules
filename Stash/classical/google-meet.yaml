@@ -1,2 +1,6 @@
 payload:
   - "DOMAIN,meet.google.com"
+  - "DOMAIN,meetings.googleapis.com"
+  - "DOMAIN,stream.meet.google.com"
+  - "DOMAIN,meet.turns.goog"
+  - "DOMAIN,workspace.turns.goog"

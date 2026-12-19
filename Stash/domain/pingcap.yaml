@@ -1,0 +1,8 @@
+payload:
+  - "+.pingcap.com"
+  - "+.pingcap.cn"
+  - "+.tidb.net"
+  - "+.tidbcloud.com"
+  - "+.tidb.ai"
+  - "+.tikv.org"
+  - "+.asktug.com"

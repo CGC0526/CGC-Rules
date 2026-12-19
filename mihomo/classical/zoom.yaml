@@ -2,3 +2,6 @@ payload:
   - "DOMAIN-SUFFIX,zoom.us"
   - "DOMAIN-SUFFIX,zoom.com"
   - "DOMAIN-SUFFIX,zoom.com.cn"
+  - "DOMAIN-SUFFIX,zoomstatus.com"
+  - "DOMAIN-SUFFIX,zoomapp.cloud"
+  - "DOMAIN-SUFFIX,zoomonprem.com"

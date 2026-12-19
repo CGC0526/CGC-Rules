@@ -32,3 +32,4 @@ payload:
   - "DOMAIN-SUFFIX,outlook.com"
   - "DOMAIN-SUFFIX,hotmail.com"
   - "DOMAIN-SUFFIX,outlook.cn"
+  - "DOMAIN-SUFFIX,spacemail.com"

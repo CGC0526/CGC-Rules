@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN-SUFFIX,khanacademy.org"
+  - "DOMAIN-SUFFIX,kastatic.org"
+  - "DOMAIN-SUFFIX,kasandbox.org"

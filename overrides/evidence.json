@@ -107,7 +107,8 @@
     "https://slides.googleapis.com/"
   ],
   "@google-meet": [
-    "https://meet.google.com/"
+    "https://meet.google.com/",
+    "https://knowledge.workspace.google.com/admin/meet/prepare-your-network-for-meet-meetings-and-live-streams"
   ],
   "@google-cloud": [
     "https://cloud.google.com/",
@@ -125,7 +126,8 @@
     "https://calendar.googleapis.com/"
   ],
   "@google-news": [
-    "https://news.google.com/"
+    "https://news.google.com/",
+    "https://support.google.com/googlenews/answer/7689843?hl=en"
   ],
   "@youtube-music": [
     "https://music.youtube.com/"
@@ -327,5 +329,507 @@
   "@pcdn": [
     "https://github.com/privacy-protection-tools/anti-AD/issues/1121",
     "https://github.com/answerzx/bilibili-pcdn-rules/blob/main/bilibili-pcdn.list"
+  ],
+  "@hamivideo": [
+    "https://hamivideo.hinet.net/qa.do",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/hamivideo"
+  ],
+  "@kubernetes": [
+    "https://kubernetes.io/releases/download/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/kubernetes"
+  ],
+  "@nexusmods": [
+    "https://help.nexusmods.com/article/92-im-having-download-issues-what-can-i-do",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/nexusmods"
+  ],
+  "@haveibeenpwned": [
+    "https://haveibeenpwned.com/API/v3",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/haveibeenpwned"
+  ],
+  "@railway12306": [
+    "https://www.12306.cn/"
+  ],
+  "@lyft": [
+    "https://www.lyft.com/"
+  ],
+  "@doordash": [
+    "https://www.doordash.com/"
+  ],
+  "@instacart": [
+    "https://www.instacart.com/"
+  ],
+  "@usps": [
+    "https://www.usps.com/"
+  ],
+  "@ups": [
+    "https://www.ups.com/"
+  ],
+  "@dhl": [
+    "https://www.dhl.com/"
+  ],
+  "@amtrak": [
+    "https://www.amtrak.com/"
+  ],
+  "@united": [
+    "https://www.united.com/"
+  ],
+  "@aa": [
+    "https://www.aa.com/"
+  ],
+  "@jetblue": [
+    "https://www.jetblue.com/"
+  ],
+  "@southwest": [
+    "https://www.southwest.com/"
+  ],
+  "@alaskaair": [
+    "https://www.alaskaair.com/"
+  ],
+  "@hilton": [
+    "https://www.hilton.com/"
+  ],
+  "@marriott": [
+    "https://www.marriott.com/"
+  ],
+  "@hyatt": [
+    "https://www.hyatt.com/"
+  ],
+  "@ihg": [
+    "https://www.ihg.com/"
+  ],
+  "@expedia": [
+    "https://www.expedia.com/"
+  ],
+  "@hotelscom": [
+    "https://www.hotels.com/"
+  ],
+  "@tripadvisor": [
+    "https://www.tripadvisor.com/"
+  ],
+  "@skyscanner": [
+    "https://www.skyscanner.net/"
+  ],
+  "@qantas": [
+    "https://www.qantas.com/"
+  ],
+  "@emirates": [
+    "https://www.emirates.com/"
+  ],
+  "@cathay": [
+    "https://www.cathaypacific.com/"
+  ],
+  "@singaporeair": [
+    "https://www.singaporeair.com/"
+  ],
+  "@springairlines": [
+    "https://www.ch.com/"
+  ],
+  "@shenzhenair": [
+    "https://www.shenzhenair.com/"
+  ],
+  "@xiamenair": [
+    "https://www.xiamenair.com/"
+  ],
+  "@abc-bank": [
+    "https://www.abchina.com/"
+  ],
+  "@spdb": [
+    "https://www.spdb.com.cn/"
+  ],
+  "@cib": [
+    "https://www.cib.com.cn/"
+  ],
+  "@cmbc": [
+    "https://www.cmbc.com.cn/"
+  ],
+  "@bankofbeijing": [
+    "https://www.bankofbeijing.com.cn/"
+  ],
+  "@chase": [
+    "https://www.chase.com/"
+  ],
+  "@bankofamerica": [
+    "https://www.bankofamerica.com/"
+  ],
+  "@wellsfargo": [
+    "https://www.wellsfargo.com/"
+  ],
+  "@citi": [
+    "https://www.citi.com/"
+  ],
+  "@capitalone": [
+    "https://www.capitalone.com/"
+  ],
+  "@amex": [
+    "https://www.americanexpress.com/"
+  ],
+  "@discover": [
+    "https://www.discover.com/"
+  ],
+  "@usbank": [
+    "https://www.usbank.com/"
+  ],
+  "@pnc": [
+    "https://www.pnc.com/"
+  ],
+  "@fidelity": [
+    "https://www.fidelity.com/"
+  ],
+  "@vanguard": [
+    "https://www.vanguard.com/"
+  ],
+  "@robinhood": [
+    "https://www.robinhood.com/"
+  ],
+  "@wealthfront": [
+    "https://www.wealthfront.com/"
+  ],
+  "@webull": [
+    "https://www.webull.com/"
+  ],
+  "@coinbase": [
+    "https://www.coinbase.com/"
+  ],
+  "@revolut": [
+    "https://www.revolut.com/"
+  ],
+  "@klarna": [
+    "https://www.klarna.com/"
+  ],
+  "@affirm": [
+    "https://www.affirm.com/"
+  ],
+  "@venmo": [
+    "https://venmo.com/"
+  ],
+  "@cashapp": [
+    "https://cash.app/"
+  ],
+  "@zelle": [
+    "https://www.zellepay.com/"
+  ],
+  "@westernunion": [
+    "https://www.westernunion.com/"
+  ],
+  "@moneygram": [
+    "https://www.moneygram.com/"
+  ],
+  "@tmobile": [
+    "https://www.t-mobile.com/"
+  ],
+  "@xfinity": [
+    "https://www.xfinity.com/"
+  ],
+  "@spectrum": [
+    "https://www.spectrum.com/"
+  ],
+  "@mintmobile": [
+    "https://www.mintmobile.com/"
+  ],
+  "@visible": [
+    "https://www.visible.com/"
+  ],
+  "@usmobile": [
+    "https://www.usmobile.com/"
+  ],
+  "@boostmobile": [
+    "https://www.boostmobile.com/"
+  ],
+  "@telstra": [
+    "https://www.telstra.com.au/"
+  ],
+  "@singtel": [
+    "https://www.singtel.com/"
+  ],
+  "@m1": [
+    "https://www.m1.com.sg/"
+  ],
+  "@o2": [
+    "https://www.o2.co.uk/"
+  ],
+  "@ee": [
+    "https://ee.co.uk/"
+  ],
+  "@three": [
+    "https://www.three.co.uk/"
+  ],
+  "@rogers": [
+    "https://www.rogers.com/"
+  ],
+  "@bell": [
+    "https://www.bell.ca/"
+  ],
+  "@telus": [
+    "https://www.telus.com/"
+  ],
+  "@orange": [
+    "https://www.orange.com/"
+  ],
+  "@homeassistant": [
+    "https://www.home-assistant.io/",
+    "https://support.nabucasa.com/hc/en-us/articles/40947455995421-What-changes-when-Home-Assistant-Cloud-becomes-Home-Assistant-Link"
+  ],
+  "@tuya": [
+    "https://www.tuya.com/",
+    "https://developer.tuya.com/en/docs/iot/api-request?id=Ka4a8uuo1j4t4"
+  ],
+  "@aqara": [
+    "https://www.aqara.com/"
+  ],
+  "@ring": [
+    "https://ring.com/"
+  ],
+  "@arlo": [
+    "https://www.arlo.com/"
+  ],
+  "@ecobee": [
+    "https://www.ecobee.com/"
+  ],
+  "@wyze": [
+    "https://www.wyze.com/"
+  ],
+  "@switchbot": [
+    "https://www.switch-bot.com/"
+  ],
+  "@eufy": [
+    "https://www.eufy.com/"
+  ],
+  "@dreame": [
+    "https://www.dreametech.com/"
+  ],
+  "@ecovacs": [
+    "https://www.ecovacs.com/"
+  ],
+  "@reolink": [
+    "https://reolink.com/"
+  ],
+  "@dynamed": [
+    "https://www.dynamed.com/"
+  ],
+  "@auntminnie": [
+    "https://www.auntminnie.com/"
+  ],
+  "@radiologyinfo": [
+    "https://www.radiologyinfo.org/"
+  ],
+  "@orthanc": [
+    "https://www.orthanc-server.com/"
+  ],
+  "@ohif": [
+    "https://ohif.org/"
+  ],
+  "@mimsoftware": [
+    "https://www.mimsoftware.com/"
+  ],
+  "@3dslicer": [
+    "https://www.slicer.org/"
+  ],
+  "@mayoclinic": [
+    "https://www.mayoclinic.org/"
+  ],
+  "@clevelandclinic": [
+    "https://my.clevelandclinic.org/"
+  ],
+  "@msdmanuals": [
+    "https://www.msdmanuals.com/"
+  ],
+  "@mdcalc": [
+    "https://www.mdcalc.com/"
+  ],
+  "@drugbank": [
+    "https://go.drugbank.com/"
+  ],
+  "@healthline": [
+    "https://www.healthline.com/"
+  ],
+  "@lmarena": [
+    "https://lmarena.ai/"
+  ],
+  "@consensus": [
+    "https://consensus.app/"
+  ],
+  "@scite": [
+    "https://scite.ai/"
+  ],
+  "@elicit": [
+    "https://elicit.com/"
+  ],
+  "@researchgate": [
+    "https://www.researchgate.net/"
+  ],
+  "@openalex": [
+    "https://openalex.org/"
+  ],
+  "@dryad": [
+    "https://datadryad.org/"
+  ],
+  "@metabase": [
+    "https://www.metabase.com/"
+  ],
+  "@supabase": [
+    "https://supabase.com/"
+  ],
+  "@railway": [
+    "https://railway.com/"
+  ],
+  "@render": [
+    "https://render.com/"
+  ],
+  "@neon": [
+    "https://neon.tech/"
+  ],
+  "@turso": [
+    "https://turso.tech/"
+  ],
+  "@linear": [
+    "https://linear.app/"
+  ],
+  "@clickup": [
+    "https://clickup.com/"
+  ],
+  "@airtable": [
+    "https://www.airtable.com/"
+  ],
+  "@monday": [
+    "https://monday.com/"
+  ],
+  "@asana": [
+    "https://asana.com/"
+  ],
+  "@miro": [
+    "https://miro.com/"
+  ],
+  "@obsidian": [
+    "https://obsidian.md/"
+  ],
+  "@craft": [
+    "https://www.craft.do/"
+  ],
+  "@todoist": [
+    "https://todoist.com/"
+  ],
+  "@ticktick": [
+    "https://ticktick.com/"
+  ],
+  "@readwise": [
+    "https://readwise.io/"
+  ],
+  "@wallabag": [
+    "https://wallabag.org/"
+  ],
+  "@protonvpn": [
+    "https://protonvpn.com/"
+  ],
+  "@mullvad": [
+    "https://mullvad.net/"
+  ],
+  "@expressvpn": [
+    "https://www.expressvpn.com/"
+  ],
+  "@surfshark": [
+    "https://surfshark.com/"
+  ],
+  "@windscribe": [
+    "https://windscribe.com/"
+  ],
+  "@zerotier": [
+    "https://www.zerotier.com/"
+  ],
+  "@netbird": [
+    "https://netbird.io/"
+  ],
+  "@zoom": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/zoom",
+    "https://support.zoom.com/hc/ja/article?id=zm_kb&sysparm_article=KB0060548",
+    "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063568"
+  ],
+  "@khanacademy": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/khanacademy",
+    "https://support.khanacademy.org/hc/en-us/articles/203580580-Which-sites-domains-do-I-need-to-allow-so-my-students-can-access-all-of-Khan-Academy"
+  ],
+  "@curseforge": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/curseforge",
+    "https://support.curseforge.com/support/solutions/articles/9000284625-supported-html-tags-css-for-project-descriptions"
+  ],
+  "@zendesk": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/zendesk",
+    "https://support.zendesk.com/hc/en-us/articles/4408842860186-Configuring-your-firewall-for-use-with-Zendesk"
+  ],
+  "@pocketcasts": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/pocketcasts",
+    "https://support.pocketcasts.com/knowledge-base/sharing-podcasts-and-episodes/"
+  ],
+  "@dailymotion": [
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/dailymotion",
+    "https://developers.dailymotion.com/docs/embed-with-oembed",
+    "https://developers.dailymotion.com/v0/reference/video-fields"
+  ],
+  "@dynu": [
+    "https://www.dynu.com/DynamicDNS/IPUpdateClient/E-Lins-dynamic-DNS",
+    "https://downloads.dynu.com/Resources/Tutorials/DynamicDNS/GettingStarted",
+    "https://www.dynu.com/"
+  ],
+  "@myfonts": [
+    "https://www.myfonts.com/pages/about",
+    "https://www.myfonts.com/pages/closure-announcement-faq",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/myfonts"
+  ],
+  "@railway95306": [
+    "https://ec.95306.cn/fwzn/",
+    "https://ec.95306.cn/download/app.html"
+  ],
+  "@smartthings": [
+    "https://developer.smartthings.com/docs/service-integrations/api-overview",
+    "https://developer.smartthings.com/"
+  ],
+  "@medscape": [
+    "https://help.medscape.com/hc/en-us/articles/5019897522061-About-Medscape-Tools-Reference",
+    "https://help.medscape.com/hc/en-us/articles/55756969511572-How-do-I-install-and-use-the-Medscape-app"
+  ],
+  "@trustwave": [
+    "https://www.levelblue.com/newsroom/press-releases/levelblue-completes-acquisition-of-trustwave-to-form-the-worlds-largest-managed-security-services-provider",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/trustwave"
+  ],
+  "@yuanbei": [
+    "https://www.ybjk.com/complaint",
+    "https://www.runbey.com/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/yuanbei"
+  ],
+  "@9news": [
+    "https://www.nineforbrands.com.au/media-release/nine-unveils-new-era-for-ninecomau/",
+    "https://www.nineforbrands.com.au/branding/9news-com-au/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/9news"
+  ],
+  "@avito": [
+    "https://www.olxgroup.com/news/statement-on-avito/",
+    "https://www.avito.ru/business",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/avito"
+  ],
+  "@buypass": [
+    "https://www.buypass.com/the-company",
+    "https://www.buypass.com/products/tls-ssl-certificates/discontinues-issuance-of-tls-ssl-certificates",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/buypass"
+  ],
+  "@ddmaicai": [
+    "https://www.ddfresh.net/home/certificate",
+    "https://www.imaicai.mobi/home/officialDecs",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/ddmaicai"
+  ],
+  "@discuz": [
+    "https://license.discuz.vip/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/discuz"
+  ],
+  "@goproxy": [
+    "https://goproxy.cn/",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/goproxy"
+  ],
+  "@jushuitan": [
+    "https://app.jushuitan.com/doc/regUserAgreement.html",
+    "https://open.jushuitan.com/document/2082.html",
+    "https://raw.githubusercontent.com/v2fly/domain-list-community/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/jushuitan"
+  ],
+  "@umetrip": [
+    "https://www.umetrip.com/webStatic/about/profile.html",
+    "https://ume1.umetrip.com/umetrip/outDownload/app.html"
   ]
 }

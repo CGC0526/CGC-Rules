@@ -106,6 +106,7 @@ android.googlesource.com
 .flutterapp.com
 .flutter.dev
 .dart.dev
+.dartpad.dev
 .golang.com
 .go-lang.com
 .golang.net
@@ -116,4 +117,6 @@ android.googlesource.com
 .kaggle.net
 .kaggle.io
 maps.google.cn
+meet.turns.goog
+workspace.turns.goog
 notebooklm.google

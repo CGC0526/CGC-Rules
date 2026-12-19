@@ -1,2 +1,4 @@
 payload:
   - "+.khanacademy.org"
+  - "+.kastatic.org"
+  - "+.kasandbox.org"

@@ -1,2 +1,5 @@
 payload:
   - "DOMAIN,hamivideo.hinet.net"
+  - "DOMAIN,apl-hamivideo.cdn.hinet.net"
+  - "DOMAIN,static-hamivideo.cdn.hinet.net"
+  - "DOMAIN,static-hamivideo2.cdn.hinet.net"

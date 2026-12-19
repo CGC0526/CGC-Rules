@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN-SUFFIX,metabrainz.org"
+  - "DOMAIN-SUFFIX,musicbrainz.org"
+  - "DOMAIN-SUFFIX,bookbrainz.org"
+  - "DOMAIN-SUFFIX,coverartarchive.org"
+  - "DOMAIN-SUFFIX,listenbrainz.org"
