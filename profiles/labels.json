@@ -67,5 +67,11 @@
   "media-cn-expanded": "国内影音服务精选",
   "stream-us-selected": "美国流媒体服务精选",
   "download-cn-selected": "大陆游戏与厂商下载精选",
-  "apple-cn-selected": "苹果大陆端点精选"
+  "apple-cn-selected": "苹果大陆端点精选",
+  "ads-reviewed-plus": "广告专用主机增强精选",
+  "tracking-reviewed-plus": "追踪统计增强精选",
+  "cdn-cn-selected": "国内CDN厂商精选",
+  "cdn-global-selected": "境外CDN厂商精选",
+  "mainland-reviewed-expanded": "大陆业务上游分类精选",
+  "global-reviewed-expanded": "海外业务上游分类精选"
 }

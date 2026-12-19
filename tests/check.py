@@ -22,13 +22,13 @@ def decode(p,b):
             else:raise ValueError(line)
     return out
 def hit(rows,h):
+    try: addr=ipaddress.ip_address(h)
+    except ValueError: addr=None
     for t,v in rows:
-        if t=='DOMAIN' and v==h:return True
-        if t=='DOMAIN-SUFFIX' and (v==h or h.endswith('.'+v)):return True
-        if t.startswith('IP-'):
-            try:
-                if ipaddress.ip_address(h) in ipaddress.ip_network(v):return True
-            except ValueError:pass
+        if addr is not None:
+            if t.startswith('IP-') and addr in ipaddress.ip_network(v):return True
+        elif t=='DOMAIN' and v==h:return True
+        elif t=='DOMAIN-SUFFIX' and (v==h or h.endswith('.'+v)):return True
     return False
 class Test(unittest.TestCase):
     @classmethod
@@ -53,9 +53,10 @@ class Test(unittest.TestCase):
             if d['format'] in ('domain','non-ip'):source=[r for r in source if r[0].startswith('DOMAIN')]
             if d['format'] in ('ip','ipcidr'):source=[r for r in source if r[0].startswith('IP')]
             self.assertLessEqual(set(rows),set(source))
+            row_set=set(rows)
             for t,v in source:
                 if t.startswith('IP'):
-                    self.assertIn((t,v),rows)
+                    self.assertIn((t,v),row_set)
                 else:
                     for h in (v,'a.'+v,'fake'+v,v+'.invalid'):
                         self.assertEqual(hit(rows,h),hit(source,h),(p,h))
@@ -76,7 +77,7 @@ class Test(unittest.TestCase):
                     self.assertFalse(hit(sets[name],v+'.invalid'))
                     self.assertFalse(hit(sets[name],'bad'+v))
                     self.assertEqual(hit(sets[name],'z.'+v),t=='DOMAIN-SUFFIX')
-            for k in ['basic','enhanced','httpdns','ad-extended','privacy','pcdn']:
+            for k in ['basic','enhanced','httpdns','ad-extended','privacy','pcdn','ads-reviewed-plus','tracking-reviewed-plus']:
                 for v in P('overrides/protect.txt').read_text().splitlines():self.assertFalse(hit(sets[k],v),(k,v))
     def test_invalid(self):
         for x in ['..','a..com','a.com.','a_b.cn','a-.cn','-abc.org','中文.cn','user@site.io','A.io','*','1.2.3.4','a'*64+'.cn','xn--.cn']:

@@ -21,5 +21,5 @@ for k,obj in m['services'].items():
         require(part.get('classical',part.get('combined'))==obj['count'],(client,k))
         if client in ('Stash','mihomo','Surge'):
             require(part.get('domain',0)+part.get('ipcidr',part.get('ip',0))==obj['count'],(client,k))
-        if client=='Surge':require(part['domain']==part['non-ip'],k)
+        if client=='Surge':require(part.get('domain',0)==part.get('non-ip',0),k)
 print('Inventory and sensitive-pattern tests passed')

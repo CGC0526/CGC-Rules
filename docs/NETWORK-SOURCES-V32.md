@@ -1,0 +1,25 @@
+# 3.2 网络地址专项候选
+
+现有订阅和用户既有策略不动。以下新增独立文件不默认并入任何现有服务或聚合。
+
+| 永久 ID | 数据范围 |
+| --- | --- |
+| cn-bgp-ip | 5452 个 IPv4/IPv6 前缀，gaoyifan 项目的中国 BGP 分类快照；并非物理地理定位，也不代替未宣告 RIR 补充集合 |
+| twitter-ip-selected | 11 个 IPv4/IPv6 前缀（8 IPv4、3 IPv6）：成熟公开列表与现时路由观测、RIR 登记相符；其余未达到同一证据标准，不纳入 |
+| netflix-ip-selected | 120 个成熟公开列表前缀，经 AS2906 当前路由覆盖比对；不保证排他所属；两段 9.x 地址登记待核先排除 |
+| chatgpt-voice-ip | OpenAI 官方 859 个语音目标 IPv4 地址，语音范围仅限官方说明的用途；不是全部 AI 或全部 ChatGPT IP |
+
+来源原文、固定版本、逐文件 SHA-256、选入清单及许可位于 [network-lock.json](../sources/network-lock.json)。独立数据每日只读检查，发现变化后候选需审查，不自动覆盖 Stable。
+
+- [gaoyifan/china-operator-ip](https://github.com/gaoyifan/china-operator-ip) 中国 BGP 前缀沿用其 MIT 许可，完整许可随产物分发。
+- [Loyalsoldier/geoip](https://github.com/Loyalsoldier/geoip) 的 X、Netflix 两项网络数据及其独立衍生订阅按 CC BY-SA 4.0 分发，以该数据项目为来源并保留许可；包括 MaxMind 创建的 GeoLite2 数据，见 https://www.maxmind.com 。不将这两项数据改标为 MIT，不引入其 GPL 程序。
+- [OpenAI 官方 ChatGPT 网络建议](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps) 与公开 voice JSON 为语音目的地址事实。未声称第三方原始内容采用 MIT。
+- RIPEstat 路由观测及 RIR RDAP 仅做独立核查，不转载其数据库或原始查询响应，不纳入构建输入。
+
+CI 的网络重叠检测改为区间包含算法；独立参考仍穷举全部同族网络对、全部域名对，使用独立整数边界，不降低重叠校核。混合类型无需比较，因为其定义域不同。IP-only 不应提供空的域名文件。实际分流与 iOS 真机仍待测试。
+
+本轮同时新增选定广告/追踪精确端点、独立可选增强包，国内外 CDN 厂商精选。新过滤包仍经既有保护集；不是 HaGeZi 全量广告列表，CDN 归属也不代表租户所在地。恶意 IP 与大规模拦截必须另做许可、时效和误杀审查。
+
+## 海外/大陆域名候选兜底
+
+新增两个独立聚合 `mainland-reviewed-expanded` 与 `global-reviewed-expanded`。来源是同一 MIT 固定版本的 geolocation 分类树：只引用已经验收的母库服务，不自动引入任何上游域名。每项记录精确的无属性 include 路径；排除双方同时收录、类别不明、专用网络、共享基础设施及需单独策略的部分关键业务。两组均保留 AI 调用审核标志，不等同全网、地理定位或自动直连/代理。不得同时引用旧聚合和新聚合重复成员。

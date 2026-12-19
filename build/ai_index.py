@@ -25,6 +25,7 @@ def make_index(version, info, catalog, files, evidence, lock, taxonomy):
     assert set(taxonomy['categoryOverrides']) <= set(info)
     assert set(taxonomy['reviewOverrides']) <= set(info)
     assert set(taxonomy['reviewCategories']) <= set(labels)
+    assert set(taxonomy.get('aggregateReviewOverrides',{})) <= set(labels)
     classification = {}
     for k,d in info.items():
         if 'members' in d:
@@ -56,7 +57,7 @@ def make_index(version, info, catalog, files, evidence, lock, taxonomy):
             meta = classification[k]
         else:
             meta = dict(primary=dict(id=k,label=labels[k]), categories=[dict(id=k,label=labels[k])],
-                        reviewReasons=sorted({r for x in members for r in classification[x]['reviewReasons']} | ({'optional-special'} if special(k) else set())),
+                        reviewReasons=sorted({r for x in members for r in classification[x]['reviewReasons']} | ({'optional-special'} if special(k) else set()) | set(taxonomy.get('aggregateReviewOverrides',{}).get(k,[]))),
                         role='聚合订阅',roleEvidence='aggregate-membership')
         entry = dict(kind='aggregate' if members is not None else 'special' if special(k) else 'service',
                      aliases=d['aliases'], count=d['count'], recommended=recommended,

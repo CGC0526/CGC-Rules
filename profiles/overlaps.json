@@ -30,6 +30,12 @@
     "baidu.com"
   ],
   [
+    "ads-endpoints-reviewed",
+    "ad.12306.cn",
+    "railway12306",
+    "12306.cn"
+  ],
+  [
     "ads-google",
     "adservice.google.com",
     "google",
@@ -1606,6 +1612,12 @@
     "analytics.google.com",
     "google",
     "google.com"
+  ],
+  [
+    "tracking-endpoints-reviewed",
+    "analytics.umetrip.com",
+    "umetrip",
+    "umetrip.com"
   ],
   [
     "tracking-mi",

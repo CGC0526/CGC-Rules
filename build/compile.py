@@ -23,11 +23,33 @@ def covers(a,b):
     t,v=a; u,w=b
     if t in (I,V): return t==u and ipaddress.ip_network(w).subnet_of(ipaddress.ip_network(v))
     return u in (D,S) and (a==b or t==S and (w==v or w.endswith('.'+v)))
+def network_sources():
+    path=P('sources/network-lock.json')
+    return read(path) if path.exists() else {}
+def network_rows(key,record):
+    if 'licensePath' in record:
+        need(record['licensePath'].startswith('sources/network-data/') and digest(P(record['licensePath']).read_bytes())==record['licenseSha256'],key)
+    raw=P(record['path']).read_bytes()
+    need(record['path'].startswith('sources/network-data/') and digest(raw)==record['sha256'],key)
+    if record['format']=='voice-json':
+        doc=json.loads(raw)
+        need(doc['creationTime']==record['version'],key)
+        values=[next(iter(x.values())) for x in doc['prefixes'] if len(x)==1 and set(x)<= {'ipv4Prefix','ipv6Prefix'}]
+        need(len(values)==len(doc['prefixes']),key)
+    else:
+        need(record['format']=='lines',key)
+        values=raw.decode().splitlines()
+    need(values and len(values)==len(set(values)),key)
+    chosen=values if record['selection']=='all' else record['selection']
+    need(chosen and len(chosen)==len(set(chosen)) and set(chosen)<=set(values),key)
+    rows=[net(x) for x in chosen]
+    need(all(ipaddress.ip_network(x).is_global for _,x in rows),key)
+    return rows
 def load():
     lock=read('sources/lock.json')
     for p,h in lock['hashes'].items(): need(digest(P(p).read_bytes())==h,p)
     evidence=read('overrides/evidence.json')
-    services={}; info={}; records=[]
+    services={}; info={}; records=[]; network_lock=network_sources(); network_used=set()
     for line in P('rules/services.tsv').read_text().splitlines():
         k,aliases,src,*values=line.split()
         need(k not in services and re.fullmatch('[a-z0-9-]+',k) and values,line)
@@ -38,6 +60,10 @@ def load():
             path='sources/data/'+src
             need(path in lock['hashes'],path)
             items={x.split()[0] for x in P(path).read_text().splitlines() if x.strip() and not x.startswith('#')}
+        if values==['@network']:
+            need(src=='@'+k and k in network_lock,k)
+            rows.extend(network_rows(k,network_lock[k]));network_used.add(k)
+            values=[]
         for val in values:
             t=D if val.startswith('=') else S
             v=host(val.removeprefix('='))
@@ -47,7 +73,8 @@ def load():
             rows.extend(net(x) for x in P('overrides/lan.txt' if k=='lan' else 'sources/telegram.txt').read_text().splitlines())
         for t,v in rows:
             source=('telegram.txt' if k=='telegram' and t in (I,V) else src)
-            records.append(dict(owner=k,type=t,value=v,options=[],source=source,version=lock['commit'] if not source.startswith('@') and source!='telegram.txt' else lock['retrieved'],status='reviewed'))
+            records.append(dict(owner=k,type=t,value=v,options=[],source=source,version=network_lock[k]['version'] if k in network_used else lock['commit'] if not source.startswith('@') and source!='telegram.txt' else lock['retrieved'],status='reviewed'))
+    need(network_used==set(network_lock),'unused network lock')
     collisions=[]
     flat=[(k,a) for k,rows in services.items() for a in rows]
     # Suffix lookups only need the ancestors at label boundaries.
@@ -67,10 +94,18 @@ def load():
             if j is not None:
                 need(k!=j,('redundant child',k,value,parent))
                 collisions.append([k,value,j,parent])
-    for (k,a),(j,b) in combinations(networks,2):
-        if not (covers(a,b) or covers(b,a)):continue
-        need(k!=j and a!=b,(k,j,a,b))
-        collisions.append([k,a[1],j,b[1]] if covers(b,a) else [j,b[1],k,a[1]])
+    # CIDR ranges are either nested or disjoint. Sort outer networks before
+    # inner at equal starts; active stack contains precisely enclosing ranges.
+    parsed=[(t,int(n.network_address),-int(n.broadcast_address),k,v) for k,(t,v) in networks for n in [ipaddress.ip_network(v)]]
+    active=[]
+    for typ,start,negative_end,k,v in sorted(parsed):
+        end=-negative_end
+        while active and (active[-1][0]!=typ or active[-1][1]<start):active.pop()
+        for _,parent_end,j,w in active:
+            need(end<=parent_end,('CIDR overlap',v,w))
+            need(k!=j and v!=w,('same owner or duplicate CIDR',k,j,v,w))
+            collisions.append([k,v,j,w])
+        active.append((typ,end,k,v))
     return services,info,records,sorted(collisions)
 def formats(rows):
     dom=[a for a in rows if a[0] in (D,S)]
@@ -189,6 +224,11 @@ def compile_all(sha,incremental=False):
     if incremental:print('verified render cache hits',reused)
     for p in ('LICENSE','sources/LICENSE.v2fly','sources/lock.json','overrides/evidence.json'):
         write(p,P(p).read_text())
+    if network_sources():
+        for p in [P('sources/network-lock.json'), *sorted(P('sources/network-data').iterdir())]:
+            write(str(p),p.read_text())
+    if P('sources/region-classification.json').exists():
+        write('sources/region-classification.json',P('sources/region-classification.json').read_text())
     write('provenance.json',json.dumps(records,ensure_ascii=False,indent=1)+'\n')
     if __package__:
         from .ai_index import make_index

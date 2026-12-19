@@ -1,0 +1,46 @@
+"""Read-only health check for network datasets. No automatic adoption."""
+import json,hashlib,ipaddress
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+if __package__:
+    from .verify import get
+else:
+    from verify import get
+def digest(raw):return hashlib.sha256(raw).hexdigest()
+def extract(raw,fmt):
+    if fmt=='voice-json':
+        doc=json.loads(raw)
+        if not isinstance(doc['creationTime'],str):raise ValueError('missing version')
+        vals=[next(iter(x.values())) for x in doc['prefixes'] if len(x)==1 and set(x)<= {'ipv4Prefix','ipv6Prefix'}]
+        if len(vals)!=len(doc['prefixes']):raise ValueError('bad voice prefix')
+    elif fmt=='lines':vals=raw.decode().splitlines()
+    else:raise ValueError('unknown format')
+    if not vals or len(vals)!=len(set(vals)):raise ValueError('empty or duplicate prefixes')
+    for value in vals:
+        n=ipaddress.ip_network(value,strict=True)
+        if str(n)!=value or not n.is_global:raise ValueError('noncanonical or nonpublic prefix')
+    return set(vals)
+def probe(id_,r,fetch=get):
+    try:
+        old=Path(r['path']).read_bytes()
+        if digest(old)!=r['sha256']:raise ValueError('local snapshot hash')
+        new=fetch(r['liveUrl'])
+        a,b=extract(old,r['format']),extract(new,r['format'])
+        notes=[]
+        if r.get('licenseUrl') and digest(fetch(r['licenseUrl']))!=r['licenseSha256']:notes.append('license changed; review')
+        if digest(new)!=r['sha256']:notes.append(f'source changed +{len(b-a)} -{len(a-b)}; review')
+        if r['selection']!='all' and set(r['selection'])-b:notes.append('selected prefix withdrawn; review')
+        return id_, '; '.join(notes) or 'unchanged'
+    except Exception as e:return id_, 'unavailable or invalid; retain last approved snapshot: '+type(e).__name__
+def main():
+    records=json.loads(Path('sources/network-lock.json').read_text())
+    with ThreadPoolExecutor(4) as pool:rows=list(pool.map(lambda it:probe(*it),records.items()))
+    for k,msg in rows:
+        print(k,msg)
+        if msg!='unchanged':print(f'::warning::{k}: {msg}')
+    import os
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+            print('## Network inputs (read-only, no promotion)',file=f)
+            for k,msg in rows:print(f'- {k}: {msg}',file=f)
+if __name__=='__main__':main()
