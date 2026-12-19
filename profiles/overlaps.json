@@ -222,6 +222,12 @@
     "cloudflare.com"
   ],
   [
+    "apple-intelligence",
+    "cp4.cloudflare.com",
+    "cloudflare",
+    "cloudflare.com"
+  ],
+  [
     "apple-maps",
     "maps.apple.com",
     "apple",
@@ -469,9 +475,27 @@
   ],
   [
     "copilot",
+    "copilot.cloud.microsoft",
+    "microsoft",
+    "cloud.microsoft"
+  ],
+  [
+    "copilot",
     "copilot.microsoft.com",
     "microsoft",
     "microsoft.com"
+  ],
+  [
+    "dropbox",
+    "dropbox.zendesk.com",
+    "zendesk",
+    "zendesk.com"
+  ],
+  [
+    "dropbox",
+    "paper-attachments.s3.amazonaws.com",
+    "aws",
+    "amazonaws.com"
   ],
   [
     "firebase",
@@ -598,6 +622,18 @@
     "slides.googleapis.com",
     "shared-google",
     "googleapis.com"
+  ],
+  [
+    "google-drive",
+    "drive-data-export-eu.usercontent.google.com",
+    "google",
+    "google.com"
+  ],
+  [
+    "google-drive",
+    "drive-data-export.usercontent.google.com",
+    "google",
+    "google.com"
   ],
   [
     "google-drive",
@@ -1069,6 +1105,12 @@
   ],
   [
     "ms-teams",
+    "teams.cloud.microsoft",
+    "microsoft",
+    "cloud.microsoft"
+  ],
+  [
+    "ms-teams",
     "teams.live.com",
     "microsoft",
     "live.com"
@@ -1110,6 +1152,12 @@
     "azureedge.net"
   ],
   [
+    "outlook",
+    "outlook.cloud.microsoft",
+    "microsoft",
+    "cloud.microsoft"
+  ],
+  [
     "pinterest",
     "pinterest.map.fastly.net",
     "fastly",
@@ -1128,10 +1176,22 @@
     "aliyun.com"
   ],
   [
+    "qwen",
+    "modelstudio.console.alibabacloud.com",
+    "alibabacloud",
+    "alibabacloud.com"
+  ],
+  [
     "reddit",
     "reddit.map.fastly.net",
     "fastly",
     "fastly.net"
+  ],
+  [
+    "sharepoint",
+    "spoprod-a.akamaihd.net",
+    "akamai",
+    "akamaihd.net"
   ],
   [
     "supercell",

@@ -648,7 +648,8 @@
     "cpic",
     "picc",
     "chinalife",
-    "geico"
+    "geico",
+    "gofundme"
   ],
   "education": [
     "pubmed",
@@ -1298,7 +1299,8 @@
     "zerotier",
     "netbird",
     "ivpn",
-    "brave"
+    "brave",
+    "softether"
   ],
   "telecom": [
     "chinamobile",
@@ -1624,5 +1626,9 @@
     "tailscale",
     "zerotier",
     "netbird"
+  ],
+  "fitness-wellness": [
+    "keep",
+    "technogym"
   ]
 }

@@ -1,0 +1,151 @@
+{
+  "categoryOrder": [
+    "medical-imaging",
+    "medicine",
+    "research",
+    "banks-cn",
+    "banks-us",
+    "airlines",
+    "telecom",
+    "fitness-wellness",
+    "vpn-services",
+    "network-overlay",
+    "security-tools",
+    "ai-tools",
+    "cloud-host",
+    "cdn-platform",
+    "devtools",
+    "storage",
+    "systems",
+    "office-tools",
+    "creative",
+    "payments",
+    "education",
+    "reference",
+    "cn-video",
+    "audio",
+    "streaming",
+    "messaging",
+    "cn-social",
+    "shopping",
+    "travel",
+    "logistics",
+    "gaming-games",
+    "gaming-cn",
+    "news-intl",
+    "news-cn",
+    "reading",
+    "hardware",
+    "iot",
+    "network",
+    "automotive",
+    "work-cn",
+    "search",
+    "mail-more",
+    "apple-family",
+    "google-family",
+    "ms-family",
+    "payment",
+    "ai",
+    "academic",
+    "email",
+    "cloud",
+    "media-cn",
+    "media-global",
+    "game",
+    "social",
+    "mainland",
+    "global",
+    "apple-suite",
+    "google-suite",
+    "microsoft-suite",
+    "basic",
+    "enhanced",
+    "ad-extended",
+    "privacy"
+  ],
+  "categoryOverrides": {
+    "auth": {
+      "id": "identity-shared",
+      "label": "共享身份认证"
+    },
+    "lan": {
+      "id": "lan-local",
+      "label": "局域网专项"
+    },
+    "httpdns": {
+      "id": "filter-special",
+      "label": "HTTPDNS 拦截专项"
+    },
+    "pcdn": {
+      "id": "filter-special",
+      "label": "PCDN 拦截专项"
+    },
+    "spacex": {
+      "id": "aerospace",
+      "label": "航天科技"
+    },
+    "growingio": {
+      "id": "analytics",
+      "label": "数据分析平台"
+    }
+  },
+  "reviewOverrides": {
+    "auth": [
+      "shared-identity"
+    ],
+    "shared-google": [
+      "shared-infrastructure"
+    ],
+    "apns": [
+      "shared-platform-service"
+    ],
+    "aws": [
+      "shared-infrastructure"
+    ],
+    "azure": [
+      "shared-infrastructure"
+    ],
+    "cloudflare": [
+      "shared-infrastructure"
+    ],
+    "akamai": [
+      "shared-infrastructure"
+    ],
+    "growingio": [
+      "analytics-infrastructure"
+    ],
+    "icloudprivaterelay": [
+      "policy-sensitive"
+    ],
+    "apple-intelligence": [
+      "policy-sensitive"
+    ],
+    "wechat-pay-api": [
+      "financial-service"
+    ],
+    "wechatpay": [
+      "financial-service"
+    ],
+    "alipay": [
+      "financial-service"
+    ],
+    "paypal": [
+      "financial-service"
+    ],
+    "hcaptcha": [
+      "shared-identity",
+      "shared-infrastructure"
+    ],
+    "qwen": [
+      "shared-ai-inference"
+    ]
+  },
+  "reviewCategories": {
+    "cloud-host": "shared-infrastructure",
+    "cdn-platform": "shared-infrastructure",
+    "banks-cn": "financial-service",
+    "banks-us": "financial-service",
+    "payments": "financial-service"
+  }
+}

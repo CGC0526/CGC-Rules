@@ -5,7 +5,7 @@ serviceId	baselineType	baselineMatch	baselineSource	candidateCount	triage	unconf
 58tongcheng	DOMAIN-SUFFIX	58.com	58tongcheng	1	locked-outside-candidates-need-evidence	42	58.com.cn 5858.com 58antenna.cn 58antenna.com 58cdn.com.cn 58che.com 58control.cn 58corp.com
 aa	DOMAIN-SUFFIX	aa.com	@aa	1	manual-source-needs-depth-followup	0	
 abc	DOMAIN-SUFFIX	abc.com	abc	1	locked-outside-candidates-need-evidence	3	abc-studios.com abcnews.com edgedatg.com
-abc-bank	DOMAIN-SUFFIX	abchina.com	@abc-bank	1	manual-source-needs-depth-followup	0	
+abc-bank	DOMAIN-SUFFIX	abchina.com	@abc-bank	2	expanded-first-party	0	-
 accuweather	DOMAIN-SUFFIX	accuweather.com	accuweather	1	locked-outside-candidates-need-evidence	1	awxcdn.com
 acr	DOMAIN-SUFFIX	acr.org	@acr	1	retained-first-party-checked	0	
 activision	DOMAIN-SUFFIX	activision.com	activision	1	locked-outside-candidates-need-evidence	20	callofduty.com callofdutyendowment.com callofdutyendowment.org callofdutyleague.com callofdutymobile.com crashbandicoot.com demonware.net highmoonstudios.com
@@ -147,7 +147,7 @@ gravatar	DOMAIN-SUFFIX	gravatar.com	gravatar	1	locked-no-uncovered-explicit-cand
 groq	DOMAIN-SUFFIX	groq.com	groq	1	retained-first-party-checked	0	
 hainanairlines	DOMAIN-SUFFIX	hainanairlines.com	hainanairlines	2	expanded-first-party	2	10044.cn hnacargo.com
 haskell	DOMAIN-SUFFIX	haskell.org	haskell	1	locked-outside-candidates-need-evidence	2	haskellstack.org stackage.org
-hcaptcha	DOMAIN-SUFFIX	hcaptcha.com	hcaptcha	1	locked-outside-candidates-need-evidence	2	botstop.com hcaptchastatus.com
+hcaptcha	DOMAIN-SUFFIX	hcaptcha.com	hcaptcha	2	expanded-first-party	2	botstop.com hcaptchastatus.com
 healthline	DOMAIN-SUFFIX	healthline.com	@healthline	1	manual-source-needs-depth-followup	0	
 hikvision	DOMAIN-SUFFIX	hikvision.com	hikvision	1	locked-outside-candidates-need-evidence	7	eziot.com ezviz.com hik-cloud.com hik-express.com hikiot.com hikmall.com ys7.com
 hilton	DOMAIN-SUFFIX	hilton.com	@hilton	1	manual-source-needs-depth-followup	0	
@@ -162,7 +162,7 @@ hpe	DOMAIN-SUFFIX	hpe.com	hpe	1	locked-outside-candidates-need-evidence	14	green
 hujiang	DOMAIN-SUFFIX	hujiang.com	hujiang	1	locked-outside-candidates-need-evidence	4	cctalk.com hjapi.com hjfile.cn yeshj.com
 humblebundle	DOMAIN-SUFFIX	humblebundle.com	humblebundle	1	locked-no-uncovered-explicit-candidate	0	
 hurricaneelectric	DOMAIN-SUFFIX	he.net	hurricaneelectric	1	locked-no-uncovered-explicit-candidate	0	
-huya	DOMAIN-SUFFIX	huya.com	huya	1	locked-outside-candidates-need-evidence	1	msstatic.com
+huya	DOMAIN-SUFFIX	huya.com	huya	2	expanded-first-party	1	msstatic.com
 hyatt	DOMAIN-SUFFIX	hyatt.com	@hyatt	1	manual-source-needs-depth-followup	0	
 iflytek	DOMAIN-SUFFIX	iflytek.com	iflytek	2	expanded-first-party	9	changyan.com ets100.com iflyink.com iflyrec.com iflysec.com voicecloud.cn xunfei.cn xunfeixxj.com
 ihg	DOMAIN-SUFFIX	ihg.com	@ihg	1	manual-source-needs-depth-followup	0	
@@ -255,12 +255,12 @@ playcover	DOMAIN-SUFFIX	playcover.io	playcover	1	locked-outside-candidates-need-
 pnc	DOMAIN-SUFFIX	pnc.com	@pnc	1	manual-source-needs-depth-followup	0	
 pptv	DOMAIN-SUFFIX	pptv.com	pptv	1	locked-outside-candidates-need-evidence	2	pplive.cn pplive.com
 proquest	DOMAIN-SUFFIX	proquest.com	proquest	1	locked-outside-candidates-need-evidence	1	serialssolutions.com
-protonvpn	DOMAIN-SUFFIX	protonvpn.com	@protonvpn	1	manual-source-needs-depth-followup	0	
+protonvpn	DOMAIN-SUFFIX	protonvpn.com	@protonvpn	2	expanded-first-party	0	-
 ptt	DOMAIN-SUFFIX	ptt.cc	ptt	1	locked-outside-candidates-need-evidence	2	ptt2.cc ptt3.cc
 pubg	DOMAIN-SUFFIX	pubg.com	pubg	1	locked-outside-candidates-need-evidence	3	kraftonde.com playbattlegrounds.com pubg1.battleye.com
 python	DOMAIN-SUFFIX	python.org	python	1	retained-first-party-checked	4	pycon.org pypa.io pypi.io pythonhosted.org
 qantas	DOMAIN-SUFFIX	qantas.com	@qantas	1	manual-source-needs-depth-followup	0	
-qcc	DOMAIN-SUFFIX	qcc.com	qcc	1	locked-outside-candidates-need-evidence	1	qichacha.com
+qcc	DOMAIN-SUFFIX	qcc.com	qcc	2	expanded-first-party	1	qichacha.com
 qimao	DOMAIN-SUFFIX	qimao.com	qimao	1	locked-outside-candidates-need-evidence	5	jiuyue919.com qm989.com qmniu.com quehu.com wtzw.com
 qingcloud	DOMAIN-SUFFIX	qingcloud.com	qingcloud	1	locked-outside-candidates-need-evidence	5	frontwize.com qingcache.com qingstor.com routewize.com yunify.com
 qixin	DOMAIN-SUFFIX	qixin.com	qixin	1	locked-no-uncovered-explicit-candidate	0	

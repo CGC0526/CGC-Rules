@@ -25,7 +25,7 @@ jobs:
       - run: python build/compile.py && python tests/check.py && python tests/audit.py && python tests/independent.py
       - run: python tests/approval.py
       - run: python tests/refresh.py
-      - run: node tests/site.cjs
+      - run: node tests/site.cjs && python tests/site_prepare.py
       - if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
         run: |
           git fetch -q --depth=1 https://github.com/CGC0526/CGC-Rules.git stable
@@ -36,3 +36,5 @@ jobs:
           bash tests/core.sh
       - if: github.event_name == 'schedule'  || github.event_name == 'workflow_dispatch'
         run: python build/monitor.py --candidate
+      - if: github.event_name == 'schedule'
+        run: python build/reference_health.py

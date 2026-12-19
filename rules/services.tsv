@@ -7,7 +7,7 @@ paypal 贝宝 paypal paypal.com paypal.me paypalobjects.com paypal.com.cn paypal
 wechat 微信 tencent wechat.com weixin.com servicewechat.com wxaurl.cn wxmpurl.cn weixinsxy.com
 weixin 微信接口 @weixin weixin.qq.com
 emby 媒体服务器 @emby emby.media mb3admin.com
-openai ChatGPT|GPT openai openai.com chatgpt.com oaistatic.com oaiusercontent.com chat.com sora.com searchgpt.com openai.com.cdn.cloudflare.net =openaiapi-site.azureedge.net =openaiassets.blob.core.windows.net
+openai ChatGPT|GPT @openai-verified openai.com chatgpt.com oaistatic.com oaiusercontent.com chat.com sora.com searchgpt.com openai.com.cdn.cloudflare.net =openaiapi-site.azureedge.net =openaiassets.blob.core.windows.net =cdn.openaimerge.com
 anthropic Claude anthropic anthropic.com claude.ai claudeusercontent.com claude.com claude.app claude.dev claude.new claude.site claudepages.dev claudestudio.com
 gemini 谷歌AI|DeepMind google-deepmind gemini.google.com gemini.gstatic.com generativelanguage.googleapis.com =ai.google.dev =geminiweb-pa.clients.google.com deepmind.google
 copilot 微软助手 @copilot =copilot.microsoft.com =copilot.cloud.microsoft
@@ -17,10 +17,10 @@ elsevier 爱思唯尔 elsevier clinicalkey.com elsevier.com scopus.com mendeley.
 springer 施普林格 springer springer.com springerlink.com springernature.com
 gmail 谷歌邮箱 google gmail.com
 mailweb 网页邮箱 @mail =mail.google.com =outlook.office.com =outlook.live.com =mail.qq.com =mail.163.com
-outlook 微软邮箱 microsoft outlook.com hotmail.com outlook.cn
-onedrive 微软云盘 onedrive 1drv.com 1drv.ms livefilestore.com onedrive.com onedrive.net onedrive.live.com storage.live.com onedrive.eu onedrive.co.uk onedrive.org
+outlook 微软邮箱 @outlook-verified outlook.com hotmail.com outlook.cn =outlook.cloud.microsoft
+onedrive 微软云盘 @onedrive-verified 1drv.com 1drv.ms livefilestore.com onedrive.com onedrive.net onedrive.live.com storage.live.com onedrive.eu onedrive.co.uk onedrive.org =oneclient.sfx.ms
 icloud 苹果云盘 icloud icloud.com icloud.com.cn icloud-content.com icloud-content.com.cn
-dropbox 云存储 dropbox dropbox.com dropboxapi.com dropboxusercontent.com
+dropbox 云存储 @dropbox-verified dropbox.com dropboxapi.com dropboxusercontent.com dropboxstatic.com dropboxcaptcha.com db.tt getdropbox.com =paper-attachments.s3.amazonaws.com =dropbox.zendesk.com
 youtube 油管|YT youtube youtube.com youtube-nocookie.com googlevideo.com youtu.be youtube.googleapis.com youtubei.googleapis.com ytimg.com youtube.co.jp youtube.com.hk youtube.com.tw youtube.co.uk youtube.ca youtube.de youtube.fr youtube.kr youtube.com.au youtube.in youtube.co.in youtube.com.sg youtube-ui.l.google.com
 netflix 奈飞|网飞 netflix netflix.com netflix.net nflxext.com nflximg.com nflximg.net nflxso.net nflxvideo.net nflxsearch.net netflix.ca netflixtechblog.com netflixdnstest0.com netflixdnstest1.com netflixdnstest2.com netflixdnstest3.com netflixdnstest4.com netflixdnstest5.com netflixdnstest6.com netflixdnstest7.com netflixdnstest8.com netflixdnstest9.com
 disney 迪士尼|Disney+ disney disneyplus.com disney-plus.net dssott.com
@@ -52,10 +52,10 @@ xiaomi 小米|MIUI xiaomi xiaomi.com mi.com miui.com
 huawei 华为 huawei huawei.com huawei.cn
 amazon 亚马逊 amazon amazon.com amazon.co.jp amazon.co.uk amazon.de amazon.fr amazon.ca amazon.com.au amazon.cn amazon.in
 apple-update 苹果更新 apple-update appldnld.apple.com mesu.apple.com swcdn.apple.com swdownload.apple.com swscan.apple.com oscdn.apple.com gdmf.apple.com
-apple 苹果 apple apple.com apple.cn apple.com.cn cdn-apple.com apple.co.jp apple.com.tw apple.co.uk apple.ca apple.com.au apple.de apple.fr
+apple 苹果 @apple-verified apple.com apple.cn apple.com.cn cdn-apple.com apple.co.jp apple.com.tw apple.co.uk apple.ca apple.com.au apple.de apple.fr =app-site-association.networking.apple
 google 谷歌 google google.com google.co.jp google.com.hk google.com.tw google.co.uk google.ca google.com.au google.de google.fr google.co.in google.com.sg google.co.kr google.it google.es
 shared-google 共享服务|GoogleCDN google googleapis.com gstatic.com googleusercontent.com
-microsoft 微软 microsoft microsoft.com live.com office.com office.net microsoftonline.com windowsupdate.com live.net microsoftonline.cn microsoftonline-p.com
+microsoft 微软 @microsoft-verified microsoft.com live.com office.com office.net microsoftonline.com windowsupdate.com live.net microsoftonline.cn microsoftonline-p.com cloud.microsoft static.microsoft usercontent.microsoft mx.microsoft svc.ms
 lan 内网|Local @lan =localhost local home.arpa
 ads 基础广告 google =pagead.l.google.com
 ads-extra 增强广告 google doubleclick.net googlesyndication.com googleadservices.com
@@ -64,7 +64,7 @@ httpdns 专项解析 category-httpdns-cn =httpdns-api.aliyuncs.com =httpdns.alic
 ads-cn 国内广告 baidu =adscdn.baidu.com =cpro.baidu.com =cbjs.baidu.com
 ads-media 媒体广告 iqiyi =ad.m.iqiyi.com =afp.iqiyi.com
 apple-dev 苹果开发者 apple-dev developer.apple.com devimages-cdn.apple.com devstreaming-cdn.apple.com developerservices2.apple.com webkit.org apple-cloudkit.com
-apple-intelligence 苹果智能|AppleIntelligence apple-intelligence =apple-relay.apple.com =apple-relay.cloudflare.com =apple-relay.fastly-edge.com =apple-relay.mask.apple-dns.net
+apple-intelligence 苹果智能|AppleIntelligence @apple-intelligence-verified =apple-relay.apple.com =apple-relay.cloudflare.com =apple-relay.fastly-edge.com =apple-relay.mask.apple-dns.net =cp4.cloudflare.com
 apple-music 苹果音乐 apple-music applemusic.com music.apple.com musickit.net
 apple-tvplus 苹果电视|AppleTV+ apple-tvplus =apple-tv-plus-press.apple.com tv.apple.com =tv.applemusic.com =hls.itunes.apple.com =hls-amt.itunes.apple.com =np-edge.itunes.apple.com =uts-api.itunes.apple.com =play-edge.itunes.apple.com
 apple-podcasts 苹果播客 apple-podcasts applepodcasts.com podcasts.apple.com
@@ -342,7 +342,7 @@ youku 优酷 youku youku.com youku.tv
 cctv 央视 cctv cctv.com cctv.cn cctv.com.cn
 kuaishou 快手 kuaishou kuaishou.com kuaishoupay.com kuaishou.cn
 douyu 斗鱼 douyu douyu.com douyutv.com douyucdn.cn douyu.tv
-huya 虎牙 huya huya.com
+huya 虎牙 @huya-verified huya.com =livewebbs2.msstatic.com
 acfun Acfun acfun acfun.cn acfun.net
 pptv Pptv pptv pptv.com
 hunantv 芒果TV hunantv hunantv.com imgo.tv mgtv.com hitv.com
@@ -697,7 +697,7 @@ bitwarden Bitwarden bitwarden bitwarden.com bitwarden.net bitwarden.eu
 agilebits 1Password agilebits 1password.com 1password.ca 1password.eu 1passwordservices.com 1passwordusercontent.com 1passwordusercontent.ca 1passwordusercontent.eu agilebits.com
 lastpass Lastpass lastpass lastpass.com lastpass.eu
 haveibeenpwned Haveibeenpwned @haveibeenpwned haveibeenpwned.com =api.pwnedpasswords.com
-hcaptcha Hcaptcha hcaptcha hcaptcha.com
+hcaptcha Hcaptcha @hcaptcha-verified hcaptcha.com hcaptchastatus.com
 geetest Geetest geetest geetest.com =geetest.datasink.sensorsdata.cn
 eset Eset eset eset.com eset.eu eset.sk eset.systems
 kaspersky Kaspersky kaspersky kaspersky.com kaspersky.com.cn kaspersky.de kaspersky.fr kaspersky.co.uk kaspersky.co.jp kaspersky.com.hk kaspersky.co.in kaspersky.ru
@@ -715,7 +715,7 @@ lagou Lagou lagou lagou.com
 liepin Liepin liepin liepin.com
 58tongcheng 58Tongcheng 58tongcheng 58.com
 ganji Ganji ganji ganji.com
-qcc Qcc qcc qcc.com
+qcc Qcc @qcc-verified qcc.com =api.qichacha.com
 tianyancha Tianyancha tianyancha tianyancha.com
 aiqicha Aiqicha aiqicha aiqicha.com aiqicha.baidu.com aiqicha.cn
 nowcoder Nowcoder nowcoder nowcoder.com nowcoder.net nowcoder.org
@@ -736,25 +736,25 @@ apple-maps 苹果地图|AppleMaps @apple-maps =maps.apple.com =mapsconnect.apple
 apple-news 苹果新闻 @apple-news =news.apple.com =apple.news
 apple-cdn 苹果分发 apple mzstatic.com
 google-maps 谷歌地图 @google-maps =maps.google.com =maps.googleapis.com =maps.gstatic.com =maps.google.cn
-google-drive 谷歌云盘|GDrive @google-drive =drive.google.com =drive.usercontent.google.com =drive.googleapis.com =drive.googleusercontent.com
+google-drive 谷歌云盘|GDrive @google-drive =drive.usercontent.google.com =drive.googleapis.com =drive.googleusercontent.com googledrive.com drive.google.com =drive-data-export.usercontent.google.com =drive-data-export-eu.usercontent.google.com
 google-photos 谷歌相册 @google-photos =photos.google.com =photoslibrary.googleapis.com
-google-docs 谷歌文档 @google-docs =docs.google.com =slides.google.com =sheets.google.com =forms.google.com =docs.googleapis.com =sheets.googleapis.com =slides.googleapis.com
+google-docs 谷歌文档 @google-docs =slides.google.com =sheets.google.com =forms.google.com =docs.googleapis.com =sheets.googleapis.com =slides.googleapis.com docs.google.com
 google-meet 谷歌会议 @google-meet =meet.google.com =meetings.googleapis.com =stream.meet.google.com =meet.turns.goog =workspace.turns.goog
 google-cloud 谷歌云|GCP @google-cloud =cloud.google.com =console.cloud.google.com =storage.googleapis.com =cloudresourcemanager.googleapis.com
 google-search 谷歌搜索 @google-search =www.google.com =www.google.com.hk =www.google.co.jp
 google-calendar 谷歌日历 @google-calendar =calendar.google.com =calendar.googleapis.com
 google-news 谷歌新闻 @google-news =news.google.com
 youtube-music 油管音乐 @youtube-music =music.youtube.com
-ms-teams 微软会议|Teams @ms-teams =teams.microsoft.com =teams.cloud.microsoft =teams.live.com microsoftteams.com
+ms-teams 微软会议|Teams @ms-teams =teams.live.com microsoftteams.com teams.cloud.microsoft teams.microsoft.com
 ms-office 微软办公|Microsoft365 microsoft microsoft365.com office365.com office365.cn
-sharepoint 微软协作 microsoft sharepoint.com sharepoint.cn sharepointonline.com
+sharepoint 微软协作 @sharepoint-verified sharepoint.com sharepoint.cn sharepointonline.com =spoprod-a.akamaihd.net
 windows-update 系统更新|WindowsUpdate @windows-update =download.windowsupdate.com =ctldl.windowsupdate.com =update.microsoft.com =windowsupdate.microsoft.com
 vscode 代码编辑器|VisualStudioCode @vscode =code.visualstudio.com =update.code.visualstudio.com =marketplace.visualstudio.com
 azure-devops 微软开发 @azure-devops =dev.azure.com =pkgs.dev.azure.com
 kimi 月之暗面|Moonshot @kimi kimi.com moonshot.cn moonshot.ai
-qwen 千问|通义千问|百炼 @qwen =chat.qwen.ai =qwen.ai =www.qianwen.com =bailian.console.aliyun.com =dashscope.aliyuncs.com =dashscope-intl.aliyuncs.com
-zhipu 智谱|GLM @zhipu =chatglm.cn =open.bigmodel.cn =z.ai =api.z.ai =chat.z.ai
-minimax 海螺 @minimax =www.minimax.io =api.minimax.io =www.minimaxi.com =hailuoai.video
+qwen 千问|通义千问|百炼 @qwen =chat.qwen.ai =qwen.ai =www.qianwen.com =bailian.console.aliyun.com =dashscope.aliyuncs.com =dashscope-intl.aliyuncs.com =dashscope-us.aliyuncs.com =cn-hongkong.dashscope.aliyuncs.com =trial.cn-beijing.maas.aliyuncs.com =trial.ap-southeast-1.maas.aliyuncs.com =trial.cn-hongkong.maas.aliyuncs.com =token-plan.ap-southeast-1.maas.aliyuncs.com =coding-intl.dashscope.aliyuncs.com =modelstudio.console.alibabacloud.com
+zhipu 智谱|GLM @zhipu =chatglm.cn =open.bigmodel.cn =z.ai =api.z.ai =chat.z.ai =docs.bigmodel.cn =bigmodel.cn
+minimax 海螺 @minimax =www.minimax.io =api.minimax.io =www.minimaxi.com =hailuoai.video =platform.minimax.io =platform.minimaxi.com =api.minimaxi.com
 mistral 法国大模型 @mistral mistral.ai
 cohere 大模型 @cohere cohere.com cohere.ai
 midjourney 绘图|MJ @midjourney midjourney.com
@@ -1092,7 +1092,7 @@ singaporeair SingaporeAirlines @singaporeair singaporeair.com
 springairlines 春秋航空 @springairlines ch.com
 shenzhenair 深圳航空 @shenzhenair shenzhenair.com
 xiamenair 厦门航空 @xiamenair xiamenair.com
-abc-bank 中国农业银行 @abc-bank abchina.com
+abc-bank 中国农业银行 @abc-bank abchina.com abchina.com.cn
 spdb 浦发银行 @spdb spdb.com.cn
 cib 兴业银行 @cib cib.com.cn
 cmbc 中国民生银行 @cmbc cmbc.com.cn
@@ -1187,7 +1187,7 @@ todoist Todoist @todoist todoist.com
 ticktick TickTick @ticktick ticktick.com
 readwise Readwise @readwise readwise.io
 wallabag Wallabag @wallabag wallabag.org
-protonvpn ProtonVPN @protonvpn protonvpn.com
+protonvpn ProtonVPN @protonvpn protonvpn.com =api.protonvpn.ch
 mullvad Mullvad @mullvad mullvad.net
 expressvpn ExpressVPN @expressvpn expressvpn.com
 surfshark Surfshark @surfshark surfshark.com

@@ -35,3 +35,5 @@ python web/prepare.py /path/to/verified-tree "$GOOD" /path/to/site/dist /path/to
 ```
 
 用该版本的正式 manifest 执行 build/index.py 和 build/depth.py，刷新 main 的静态目录及报告。GitHub Release 另附固定批次的 CSV。后续自动发布不能替代对 main 文档和站点备用文件的复核。
+
+3.1 候选新增 AI 目录：`web/prepare.py` 对正式产物的 AI 清单逐文件 SHA-256 回读后才复制备用目录，站点仅在同一产物快照下展示本地镜像。缓存使用 IndexedDB，并保留旧 localStorage 回退读取；元数据获取失败时仍尝试上次完整的校验快照。备用目录只镜像元数据，并不是 12,000+ 订阅文件的第二托管服务；完整订阅镜像须另有可用托管及全量验证。`python tests/site_prepare.py` 校验损坏 AI 分片不会替换旧文件。

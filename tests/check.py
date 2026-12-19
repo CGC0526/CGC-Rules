@@ -141,6 +141,13 @@ class V3(unittest.TestCase):
             d=detail_cache[p][k]
             self.assertEqual(d['count'],v['count'])
             self.assertEqual(d['requiresReview'],v['requiresReview'])
+            self.assertEqual(v['requiresReview'],bool(v['reviewReasons']))
+            self.assertEqual(d['classification']['reviewReasons'],v['reviewReasons'])
+            self.assertEqual(d['classification']['primary']['id'],v['primaryCategory'])
+            self.assertIn(v['primaryCategory'],index['categories'])
+            self.assertTrue(d['classification']['role'])
+            self.assertEqual(d['coverageBoundary']['device'],'unverified')
+            self.assertEqual(d['coverageBoundary']['business'],'unverified')
             self.assertEqual(d['device'],'unverified')
             for a in [k,*v['aliases']]:
                 aliases.setdefault(unicodedata.normalize('NFKC',a).casefold().strip(),set()).add(k)
@@ -176,9 +183,54 @@ class V3(unittest.TestCase):
                 self.assertEqual(d['sourceReferences'],expected_refs)
         self.assertEqual(index['aliases'],{k:sorted(v) for k,v in aliases.items()})
         self.assertTrue(index['ids']['pcdn']['requiresReview'])
+        for id_ in ['auth','shared-google','aws','azure','cloudflare','banks-cn','google-family','apple-intelligence']:
+            self.assertTrue(index['ids'][id_]['requiresReview'])
+        self.assertEqual(index['ids']['spacex']['primaryCategory'],'aerospace')
+        self.assertEqual(index['ids']['growingio']['primaryCategory'],'analytics')
+        self.assertEqual(index['ids']['keep']['primaryCategory'],'fitness-wellness')
+        self.assertTrue(all(v['primaryCategory'] for v in index['ids'].values()))
         self.assertTrue(index['ids']['enhanced']['requiresReview'])
         self.assertFalse(index['ids']['medical-imaging']['requiresReview'])
         self.assertEqual(sum(len(v) for v in detail_cache.values()),len(m['services']))
+
+    def test_reference_health_and_order(self):
+        from build.reference_health import references, shard, valid_url, probe, watch_document
+        from build.report import relative_order
+        from urllib.error import HTTPError, URLError
+        from io import BytesIO
+        refs=references({'@a':['https://example.com/a'],'@b':['https://example.com/a','https://example.org/x']})
+        self.assertEqual(refs['https://example.com/a'],['@a','@b'])
+        self.assertEqual(sum(len([u for u in refs if shard(u)==d]) for d in range(7)),len(refs))
+        self.assertFalse(valid_url('https://example@example.com/'))
+        self.assertFalse(valid_url('http://example.com/'))
+        class Response:
+            status=200
+            def __enter__(self):return self
+            def __exit__(self,*args):pass
+        class Fake:
+            def __init__(self, sequence):self.sequence=iter(sequence);self.methods=[]
+            def open(self, req, timeout):
+                self.methods.append(req.get_method())
+                code=next(self.sequence)
+                if code==200:return Response()
+                if code==0:raise URLError('timeout')
+                raise HTTPError(req.full_url,code,'error',{},BytesIO())
+        class DocResponse(Response):
+            def read(self,n):return b'<html>api.example.com</html>'
+        class DocOpener:
+            def open(self,req,timeout):return DocResponse()
+        self.assertEqual(watch_document({'url':'https://example.com','anchors':['api.example.com','new.example.com']},DocOpener()),('anchors-missing-review',['new.example.com']))
+        fake=Fake([405,200])
+        self.assertEqual(probe('https://example.com/a',fake),('reachable',200))
+        self.assertEqual(fake.methods,['HEAD','GET'])
+        for code,result in [(301,'redirect-review'),(404,'missing-review'),(429,'blocked-or-limited'),(503,'temporary-error'),(0,'unreachable')]:
+            self.assertEqual(probe('https://example.com/a',Fake([code]))[0],result)
+        def orders(*ids):return {k:{'profile':{'priority':i}} for i,k in enumerate(ids)}
+        a=relative_order(orders('a','b','c'),orders('new','a','b','c'))
+        self.assertEqual(a['rankShiftCount'],3);self.assertEqual(a['relativeOrderChanged'],[])
+        b=relative_order(orders('a','b','c'),orders('b','a','c'))
+        self.assertEqual(b['relativeInversionCount'],1)
+        self.assertEqual(b['relativeOrderChanged'],['a','b'])
 
     def test_reduction(self):
         from build.compile import reduce_group

@@ -11,7 +11,7 @@
 3. 按详情路径读取单个字母分片，核对角色、来源（sourceReferences 是可直接核对的第一方地址或锁定上游文件）、范围、业务与设备状态、组成员、关系、优先级（overlapDetails 提供完整交叉匹配）、精确/后缀及 IP 匹配、可用格式。只需域名反查时读 `ai/domains.json`，精确主机匹配与后缀标签边界匹配分开，返回所有匹配所有者；优先级见详情。IP 只按网段覆盖比较。
 4. 选目标客户端的 `recommended` 格式或一个明确的替代格式，实际路径从 `formats` 取得，不猜文件名。Surge 纯域名为 domain（DOMAIN-SET），带 IP 时为 combined（RULE-SET）；Loon、Shadowrocket 为 combined；Stash、mihomo 为 classical。YAML domain/ipcidr 分拆只在显式要求且类型存在时采用。
 5. `rawBase + ref + '/' + path` 形成 URL。跟随正式版本使用 stable；同一批精确复现使用第1步产物 SHA。先核验路径及返回类型/字节摘要。旧 Fixed 永远不改。不要输出源码分支地址。
-6. 同一种策略才用聚合包替代成员；不要同时重复引用组和其成员，若用户要求不同策略则各选单项。单项按 priority 小到大排列，before 表明必须先于父规则；组重叠时先明确策略范围，不机械排序。related 仅提示关系，不自动追加认证、CDN 等。requiresReview 标记的专项或包含专项的组合不可默认加入。来源证据不等同完整业务覆盖，device=unverified 不得声称真机通过。
+6. 同一种策略才用聚合包替代成员；不要同时重复引用组和其成员，若用户要求不同策略则各选单项。单项按 priority 小到大排列，before 表明必须先于父规则；组重叠时先明确策略范围，不机械排序。related 仅提示关系，不自动追加认证、CDN 等。requiresReview 标记的专项、共享身份认证、共享基础设施、金融与策略敏感项及其聚合均不可默认加入。读取 reviewReasons 和 classification，综合用户明确需求后选择；coverageBoundary 区分单精确主机、单后缀、多条及组合，不能把静态匹配等同业务完整。来源证据不等同完整业务覆盖，device=unverified 不得声称真机通过。
 
 ## 调用样例（仅链接，不包含配置或策略）
 
@@ -22,3 +22,5 @@
 所有输出应注明当前已核实的 releaseVersion、客户端、ID、格式、Stable 或 Fixed、证据边界。遇到共享云、认证、广告或跟踪服务时，保留准确范围，避免无依据扩大匹配。
 
 聚合名称按用途区分：ai 是原人工智能精选组合，ai-tools 为扩展 AI 工具及平台；medicine 为医学健康与临床，medical-imaging 为专门医学影像与放射学。永久 ID、旧订阅路径不变。
+
+优先按 primaryCategory 查找机器目录（所有单项都有分类，不必进入组合才可检索）。roleEvidence 明确区分人工角色与由聚合分类推导的通用标签，不自动推断服务依赖。检索站同步正式产物后提供同 SHA 的 AI 目录备用文件；备用元数据不是订阅镜像，链接仍按正式 Stable/Fixed 生成。

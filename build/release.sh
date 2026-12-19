@@ -14,7 +14,7 @@ if [[ $1 == prepare ]]; then
 python tests/check.py
 python tests/audit.py
 python tests/independent.py
-node tests/site.cjs
+node tests/site.cjs && python tests/site_prepare.py
 python -c 'import sys;sys.path.insert(0,"build");import monitor;sys.exit(bool(monitor.monitor()))'
 fi
 export GIT_AUTHOR_NAME=CGC-Rules GIT_AUTHOR_EMAIL=CGC0526@users.noreply.github.com
