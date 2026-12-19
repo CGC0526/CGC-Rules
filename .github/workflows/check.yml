@@ -14,7 +14,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 65
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -39,14 +39,14 @@ jobs:
       - if: steps.scope.outputs.mode != 'light'
         run: python build/compile.py && python tests/check.py && python tests/audit.py && python tests/independent.py
       - if: steps.scope.outputs.mode != 'light'
-        run: python tests/approval.py
+        run: python tests/approval.py && python tests/promotion.py && python tests/retire.py
       - if: steps.scope.outputs.mode != 'light'
         run: python tests/networks.py && python tests/region_membership.py && python tests/bulk.py && python tests/native.py && python tests/compat.py
       - if: steps.scope.outputs.mode != 'light'
-        run: python tests/refresh.py
+        run: python tests/refresh.py && python tests/retire.py
       - if: steps.scope.outputs.mode != 'light'
         run: node tests/site.cjs && python tests/site_prepare.py
-      - if: steps.scope.outputs.mode != 'light' && (github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch')
+      - if: steps.scope.outputs.mode != 'light' && (github.event_name == 'push' || github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch')
         run: |
           git fetch -q --depth=1 https://github.com/CGC0526/CGC-Rules.git stable
           git show FETCH_HEAD:manifest.json > "$RUNNER_TEMP/prior.json"
@@ -78,6 +78,22 @@ jobs:
           done
           check "official regional source" python tests/region_source.py --online
           exit "$rc"
+      - name: Freeze verified main candidate (read-only)
+        if: steps.scope.outputs.mode != 'light' && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        id: freeze
+        run: python build/promotion.py prepare
+      - name: Upload exact candidate and receipt
+        if: steps.freeze.outputs.ready == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: release-candidate-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            .audit/candidate/receipt.json
+            .audit/candidate/candidate.tar.gz
+          include-hidden-files: true
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
       - if: github.event_name == 'schedule'  || github.event_name == 'workflow_dispatch'
         env:
           CGC_UPSTREAM_API_TOKEN: ${{ github.token }}

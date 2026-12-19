@@ -10,7 +10,7 @@
 [Stable](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) 取 stable 分支。[Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/e2d7c0ff05f378b4ba15060b03072479fab1cfb6/manifest.json) 取产物提交，后接清单相对路径。不得将开发分支用作订阅。分支切换是原子操作，CDN、DNS 和客户端缓存刷新不同步。强一致部署必须把同一 SHA 写入所有地址。
 
 1. 只从已审查的 main 发布。更新 VERSION，核查变更原因、新增和退出服务、上游与保护用例。工作区干净，保留历史分支。运行 MAINTENANCE.md 的离线命令。首版经 GitHub Git 数据接口上传完整树并核对 tree SHA，在独立 CI 和另一台执行环境回读，才保留 verified-1.0.0 和 stable。
-2. 后续由所有者在 Actions 中手动启动 Promote reviewed release。对变化的上游阻止直接提升。release.sh 用隔离索引创建仅含 dist 内容的候选树，旧链接不得缺失，规则内容未变不得发版。候选公开回读通过后打版本标签，再快进 stable。失败不覆盖旧标签，纠错用新候选号。首次发布单独登记 GitHub Release。
+2. 后续按 [冻结候选与正式发布](docs/PROMOTION.md) 操作：Verify 先完成只读验证并冻结产物。所有者确认同一候选的来源、运行及回执，再将已验过的同一产物发布；禁止发布阶段重建。
 3. 重新 clone 已发布分支到独立目录，在源项目执行 `python build/verify.py stable /path/to/clone` 与 `python build/verify.py SHA /path/to/clone`。SHA 应等于信任的产物提交。对镜像可传第三个参数为基础 URL，按同一相对路径校验。未配置默认镜像。
 4. 生成目录前以已验收 manifest 为准，运行 `python build/index.py 产物完整SHA`。更新 docs 与网站缓存。站点读取 stable 清单和固定提交，在网络异常时回退到带校验值的本地快照。首版网站使用 web/index.html 与固定版 manifest.json 重命名的 fallback.json。
 5. 回滚先核对历史提交与清单、对比现有路径。不得丢失后来新增的正式链接。若路径集合一致，在干净的发布克隆内执行下列命令，变量 GOOD 为已验收产物 SHA。用新提交恢复旧树，不改写历史。切换前先核对 candidate 和旧清单，切换后再次执行 verify。若路径不同，须另建保留全部入口的回退版本。
@@ -26,7 +26,7 @@ git push origin "$next:refs/heads/stable"
 
 ## 2.0 及以后
 
-基准参见 [HANDOFF](HANDOFF.md)。发布前工作流需要所有者确认已审查的 main 完整提交。先跑独立只读测试和路径存续审计，再由独立的写入作业创建 candidate。Fixed 通过后先保留 verified 分支，再更新 stable。允许 CDN 延迟后重试回读。稳定地址确认通过才打标签和创建 GitHub Release。变更必须至少涉及一个有效订阅文件。服务退出会阻止自动发布。若已发布部分分支且中途失败，应读回现有提交并从失败环节继续，禁止移动旧版本或用未核实的重建替代。2.0 的首次发布核验分别保存在 verify-v2 和 check-stable-v2 工作流。
+基准参见 [HANDOFF](HANDOFF.md)。当前发布门槛和失败恢复见 [冻结候选与正式发布](docs/PROMOTION.md)。全量 Verify 先冻结候选；所有者审批后才取得写入权限。Fixed、版本标签、签名和发布目录经核对后，最后切换 Stable。失败只允许续跑同一回执，已存在的同版引用与附件不会覆盖。历史 2.0 的首次发布核验分别保存在 verify-v2 和 check-stable-v2 工作流。
 
 新版站点静态目录可用以下方式从已验收的独立发布克隆生成。最后一个参数是可选 CGC-Icons 公共索引，缺失时使用文本图标。保留站点 ID 与公开访问策略。不得回写图标仓库。
 

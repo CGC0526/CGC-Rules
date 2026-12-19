@@ -111,7 +111,12 @@ class Test(unittest.TestCase):
             self.assertEqual(paths[p],q)
             self.assertEqual(files[q]['aliasOf'],p)
             self.assertEqual((root/q).read_bytes(),(root/p).read_bytes())
-            self.assertEqual((root/old).read_bytes(),(root/p).read_bytes())
+            if old in manifest.get('retiredPaths',{}):
+                self.assertNotIn(old,files)
+                self.assertFalse((root/old).exists())
+                self.assertEqual(manifest['retiredPaths'][old]['replacement'],q)
+            else:
+                self.assertEqual((root/old).read_bytes(),(root/p).read_bytes())
             clients.add(d['client'])
         self.assertEqual(clients,{'Surge','Loon','Stash','Shadowrocket','mihomo'})
     def test_priority(self):

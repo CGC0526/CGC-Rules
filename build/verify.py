@@ -3,6 +3,7 @@ from pathlib import Path as P
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import build_opener,HTTPRedirectHandler,Request
 from urllib.parse import urlsplit
+from urllib.error import HTTPError
 from hashlib import sha256
 import sys,time,json,re,http.client,threading,os
 thread=threading.local()
@@ -41,6 +42,20 @@ def get(url,limit=12000000,expected=None):
                 thread.conn=None
             if i==3:raise RuntimeError(f'{url}: {e}') from e
             time.sleep(2**i)
+def absent(url):
+    # A timeout, redirect, 403 or other unexpected response is not evidence of retirement.
+    for i in range(3):
+        try:
+            with build_opener(Strict).open(Request(url,headers={'User-Agent':'CGC-Rules-verifier/1','Cache-Control':'no-cache'}),timeout=18) as f:
+                f.read(1)
+                if f.status==404:return
+        except HTTPError as e:
+            if e.code==404:return
+            if i==2:raise
+        except OSError:
+            if i==2:raise
+        if i<2:time.sleep(2**i)
+    raise ValueError('retired path is still reachable: '+url)
 def verify(ref,folder='dist',base='https://raw.githubusercontent.com/CGC0526/CGC-Rules'):
     if not re.fullmatch('[a-zA-Z0-9._-]+',ref):raise ValueError(ref)
     root=P(folder)
@@ -54,5 +69,15 @@ def verify(ref,folder='dist',base='https://raw.githubusercontent.com/CGC0526/CGC
     with ThreadPoolExecutor(8) as pool:
         for i,_ in enumerate(pool.map(one,hashes),1):
             if i%100==0:print(ref,i,flush=True)
+    reg=json.loads(m).get('retiredPaths',{})
+    if reg:
+        if __package__:
+            from .retire import verify_targets
+        else:
+            from retire import verify_targets
+        manifest=json.loads(m)
+        verify_targets({'paths':reg},manifest['files'],manifest['shortPaths'])
+        with ThreadPoolExecutor(12) as pool:list(pool.map(absent,(f'{base}/{ref}/{p}' for p in sorted(reg))))
+        print(ref,len(reg),'retired paths confirmed HTTP 404',flush=True)
     print(ref,len(hashes),'passed',hashes['manifest.json'],flush=True)
 if __name__=='__main__':verify(*sys.argv[1:])

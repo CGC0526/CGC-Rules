@@ -60,6 +60,39 @@ class Compat(unittest.TestCase):
         data=decode(msg(10,site),['test@cn'])
         self.assertEqual(transform(data,'test@cn'),['DOMAIN-SUFFIX,example.org'])
         self.assertEqual(transform(data,'test'),['DOMAIN-SUFFIX,example.org'])
+    def test_source_graph_is_a_strict_gate(self):
+        from unittest.mock import patch
+        from build.compat_watch import watch
+        import contextlib,io
+        baseline=b'# Project\nSources: https://official.example/source\nLicense: MIT\n'
+        r=dict(documentation='pinned',documentationLiveUrl='live',documentationSha256=digest(baseline))
+        for raw,wanted in [
+            (baseline,0),
+            (b'\n# Project\n![badge](https://img.shields.io/badge/a-b)\nSources:  https://official.example/source\nLicense: MIT\n',0),
+            (baseline.replace(b'License: MIT',b'License: GPL'),1),
+            (baseline.replace(b'official.example/source',b'other.example/source'),1),
+            (b'<html>Unavailable</html>',1),
+        ]:
+            with patch('build.compat_watch.load',return_value=({}, {'origin':r}, {})),contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(watch(strict=True,fetch=lambda url: baseline if url=='pinned' else raw),wanted)
+                self.assertEqual(watch(strict=False,fetch=lambda url: baseline if url=='pinned' else raw),0)
+    def test_prefer_verified_official_producer(self):
+        from build.compat_watch import probe,primary_url
+        body=b'DOMAIN,example.com\n'
+        row=dict(pinnedExact=True,project='Example/Rules',ref='main',path='rules/exact.list',liveUrl='https://cdn.example/bundle',ruleType='RULE-SET',sha256=digest(body))
+        url='https://raw.githubusercontent.com/Example/Rules/main/rules/exact.list'
+        calls=[]
+        def good(u):
+            calls.append(u)
+            return body
+        self.assertEqual(probe(('set',row),good)[1]['state'],'unchanged')
+        self.assertEqual(calls,[url])
+        self.assertEqual(primary_url(dict(row,pinnedExact=False)),row['liveUrl'])
+        def broken(u):
+            calls.append(u)
+            raise OSError('origin unavailable')
+        self.assertEqual(probe(('set',row),broken)[1]['state'],'unavailable-or-invalid')
+        self.assertEqual(calls,[url,url])
     def test_invalid(self):
         for raw in [b'RULE-SET,https://example.com/x',b'IP-CIDR,1.2.3.4/24',b'IP-CIDR,1.2.3.4/32,REJECT',b'DOMAIN,https://example.com',b'IP-ASN,0',b'FINAL,REJECT']:
             with self.assertRaises(ValueError):parse(raw,'RULE-SET')
