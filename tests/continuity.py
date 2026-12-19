@@ -24,6 +24,9 @@ def catalog(m):
         require(r['Fixed']==root+ref+'/'+p and p not in paths,p)
         for key in ['id','client','format','count','bytes','sha256']:
             require(str(d[key])==r['SHA256' if key=='sha256' else key],(p,key))
+        if 'ShortStable' in r:
+            alias=m.get('shortPaths',{}).get(p,p)
+            require(r['ShortStable']==root+'stable/'+alias and r['ShortFixed']==root+ref+'/'+alias and r['Name']==m['services'][d['id']].get('displayName',d['id']),p)
         refs.add(ref);paths.add(p)
     require(len(refs)==1 and paths=={k for k,d in m['files'].items() if 'client' in d},'catalog incomplete')
     print('catalog',len(paths),'pairs',refs.pop())

@@ -155,12 +155,13 @@ class V3(unittest.TestCase):
             self.assertEqual(d['coverageBoundary']['device'],'unverified')
             self.assertEqual(d['coverageBoundary']['business'],'unverified')
             self.assertEqual(d['device'],'unverified')
-            for a in [k,*v['aliases']]:
+            for a in [k,*v['aliases'],v['displayName'],v['shortStem']]:
                 aliases.setdefault(unicodedata.normalize('NFKC',a).casefold().strip(),set()).add(k)
             expected={}
             for p,f in m['files'].items():
                 if f.get('id')==k:expected.setdefault(f['client'],{})[f['format']]=p
             self.assertEqual(d['formats'],expected)
+            self.assertEqual(d['shortFormats'],{c:{f:m['shortPaths'].get(p,p) for f,p in fm.items()} for c,fm in expected.items()})
             for client,fmt in d['recommended'].items():
                 self.assertIn(fmt,expected[client])
                 if official.get('bulk',{}).get('scope')=='surge-native':

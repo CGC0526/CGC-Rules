@@ -14,23 +14,31 @@ for(const r of rules)(rows[r.owner]??=[]).push(r);
 let copied;copy=x=>copied=x;
 picked.add('google');picked.add('translate');$('probe').value='translate.google.com';
 for(client of clients){
- batch();assert.match($('trace').textContent,/首次命中 google/);
+ batch();assert.ok($('trace').textContent.includes('首次命中 '+pretty('google')));
  assert.match($('warn').textContent,/遮蔽/);
  $('bf').onclick();assert.equal(copied.split('\\n').length,2);
  assert.ok(copied.split('\\n').every(x=>x.startsWith(root+ref+'/'+client+'/')&&m.files[x.slice((root+ref+'/').length)]));
  $('bs').onclick();assert.ok(copied.startsWith(root+'stable/'));
 }
 $('queue').children[1].children[1].onclick();
-assert.match($('trace').textContent,/首次命中 translate/);
+assert.ok($('trace').textContent.includes('首次命中 '+pretty('translate')));
 $('probe').value='notgoogle.com';batch();assert.match($('trace').textContent,/未命中/);
 for(const [net,yes,no] of [['10.0.0.0/8','10.255.255.255','11.0.0.0'],['2001:db8::/32','2001:db8::1','2001:db9::']]){
  const r={type:'IP-CIDR',value:net};
  assert.ok(matches(r,yes,ip(yes)));assert.ok(!matches(r,no,ip(no)));
 }
 picked.clear();picked.add('ads-hagezi-light');$('probe').value='telemetry.001-studio.com';batch();assert.match($('trace').textContent,/尚未验证/);
-bulkSets.set('ads-hagezi-light',new Set(['telemetry.001-studio.com']));batch();assert.match($('trace').textContent,/首次命中 ads-hagezi-light/);
+bulkSets.set('ads-hagezi-light',new Set(['telemetry.001-studio.com']));batch();assert.ok($('trace').textContent.includes('首次命中 '+pretty('ads-hagezi-light')));
 $('probe').value='sub.telemetry.001-studio.com';batch();assert.match($('trace').textContent,/未命中/);
 picked.clear();picked.add('sukka-reject-ip');$('probe').value='192.0.2.1';batch();assert.match($('warn').textContent,/ASN/);assert.match($('trace').textContent,/无法确定/);
+const cid='compat-geox-netflix-rules',cp='Surge/combined/'+cid+'.list';
+info[cid]={parents:[],aliases:m.services[cid].aliases};
+client='Surge';
+const bcard=card(cp,m.files[cp]);
+assert.ok(JSON.stringify(bcard).includes('netflix-domains.list'));
+assert.ok(!JSON.stringify(bcard).includes('NSZA156'));
+assert.equal(m.files[m.shortPaths[cp]].aliasOf,cp);
+bcard.children[2].children[0].onclick();assert.equal(copied,root+'stable/'+m.shortPaths[cp]);
 fallback=true;batch();assert.ok($('bs').disabled);
 `,ctx);
 console.log('five clients, order, suffix boundary, IP and fallback passed');
