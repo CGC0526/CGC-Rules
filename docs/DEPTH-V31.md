@@ -146,3 +146,41 @@ Semantic Scholar、Figshare、Zenodo、OSF：官方 API 及平台资料证明根
 | yiigle | 中华医学期刊 / 中华医学期刊全文数据库 / MedNexus | medicine,research | yiigle.com |
 | overleaf | Overleaf | research,office-tools | overleaf.com |
 | paperpile | Paperpile | research,office-tools | paperpile.com |
+
+## 既有主流服务再复核（不计新增ID）
+
+| ID | 新增匹配 | 第一方范围依据 |
+|---|---|---|
+| mojang | minecraft.net、minecraft-services.net | https://edusupport.minecraft.net/hc/en-us/articles/4404784181524-URLs-Used-by-Minecraft-Education 官方列明 Minecraft 客户端及多人服务；独立共享 Xbox、PlayFab、Azure 不引入。 |
+| iflytek | xfyun.cn | https://edu.iflytek.com/about-us/news/company-news/83.html 与 https://www.xfyun.cn/ 明确星火/讯飞开放平台和静态资源。 |
+| flatpak | flathub.org | https://docs.flatpak.org/en/latest/using-flatpak.html 官方默认仓库安装、更新实例；不添加其他可自建仓库。 |
+| theguardian | 精确 content.guardianapis.com | https://open-platform.theguardian.com/documentation/ 官方工程 API，仅补精确已证实入口，原始锁仍保留。 |
+| ximalaya | xmcdn.com | https://security.ximalaya.com/announcement/msg/54 声明该域为喜马拉雅 SRC 自有范围，与锁定来源吻合。 |
+| clarivate | webofscience.com | https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/wos-researcher-profiles/ 明确当前核心 Web of Science 注册入口，账号/检索接口随该后缀。 |
+
+F1 TV 的官方旧域公告存在但目前未能读回 f1tv.com，且现行 f1help.formula1.com 已匹配；不据旧文添加。Python 旧 pythonhosted.org 文档托管已变更，当前包托管另有独立平台，不盲目将其并入 Python 工具。TED、edX 的媒体可能来自其他平台，仍待专属 CDN 的现时证据，Bandcamp 的第三方用户内容/现用静态主机需进一步确认，仅保留已有规则。
+
+## 游戏、物流和运营商现有覆盖（再补 6 项）
+
+| ID | 新增匹配 | 第一方证据 |
+|---|---|---|
+| 2kgames | 2k.com | https://support.2k.com/hc/en-us/articles/115015202748-2K-Account-FAQ 官方账号入口和服务支持。 |
+| sf-express | sf-international.com | https://ccsp-egmas-static.sf-express.com/sfoss/download/html/SF_PRIVACY_POLICY_20230323.html 官方隐私政策直接引用顺丰国际业务域，原顺丰主域保留。 |
+| upai | upyun.com | https://www.upyun.com/terms 现行官网和服务定义；租户资源域 upaiyun.com 明确为用户资源，不能按单一应用范围扩大。 |
+| hkt | hkcsl.com、1010.com.hk、netvigator.com | https://www.hkt.com/consumer/mitsuishoppingprivilege/coupon_en.html 与 https://login.netvigator.com/eng/login.html 官方运营商条款、登录；独立服务仍以既有 HKT 永久 ID 管理。 |
+| chinatower | chinatowercom.cn | https://ebid.chinatowercom.cn/zgtt/gggs/003001/20261023/4fb69be1-920a-49e2-bc73-7bb3a337366e.html 官方电子采购入口及注册手册。 |
+| hainanairlines | hnair.com | https://www.hnair.com/xsy/hnhkapp/ 及 https://www.hnair.com/ 官网购票、值机、App 下载。 |
+
+OpenWrt 与 LEDE 的合并已有旧年官方公告，但当前未验证旧域仍服务，不额外加入；快递100官方主站与 API 已在当前 kuaidi100.com 后缀下，其他别名待官方证据。
+
+## 411 个基线单规则全量分诊
+
+以正式发布的 provenance 中的 411 项为基准，对每项核对原匹配是否仍保留、当前数量、锁定源显式条目是否已在本服务或其他服务覆盖，以及剩余候选。逐项表 [DEPTH-V31-TRIAGE.tsv](DEPTH-V31-TRIAGE.tsv)（候选例仅供继续核验，不具备发布资格）。结果：
+- `expanded-first-party`: 17
+- `locked-no-uncovered-explicit-candidate`: 86
+- `locked-outside-candidates-need-evidence`: 128
+- `manual-source-needs-depth-followup`: 150
+- `protected-exact-boundary`: 14
+- `retained-first-party-checked`: 16
+
+这是逐项静态来源分诊，不是 411 个客户端的真机流量验收或每个潜在业务端点的官方验证。锁定来源无未覆盖显式候选不等于完整，更不等于无需维护；原为精确主机的专项及产品边界不扩大。后续按实际业务、共享基础设施及第一方证据持续补强。

@@ -180,5 +180,409 @@
     "related": [
       "wechat"
     ]
+  },
+  "aapm": {
+    "role": "医学影像学",
+    "related": []
+  },
+  "anytype": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "bankcomm": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "bankofchengdu": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "bankofchongqing": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "bankofhangzhou": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "bankofjiangsu": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "bankofnanjing": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "bankofningbo": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "basecamp": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "baseten": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "biorxiv": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "bolt": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "brave": {
+    "role": "搜索服务",
+    "related": []
+  },
+  "browserbase": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "calendly": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "capacities": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "cgb": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "chinaeastern": {
+    "role": "航空旅行",
+    "related": []
+  },
+  "chinalife": {
+    "role": "金融与保险",
+    "related": []
+  },
+  "chinasouthern": {
+    "role": "航空旅行",
+    "related": []
+  },
+  "chunyuyisheng": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "cpic": {
+    "role": "金融与保险",
+    "related": []
+  },
+  "cricketwireless": {
+    "role": "通信运营商",
+    "related": []
+  },
+  "czbank": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "delta": {
+    "role": "航空旅行",
+    "related": []
+  },
+  "descript": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "dicomstandard": {
+    "role": "医学影像学",
+    "related": []
+  },
+  "doaj": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "doodle": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "drawio": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "ecosia": {
+    "role": "搜索服务",
+    "related": []
+  },
+  "epocrates": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "esr": {
+    "role": "医学影像学",
+    "related": []
+  },
+  "europepmc": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "exa": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "excalidraw": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "falai": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "fedex": {
+    "role": "物流快递",
+    "related": []
+  },
+  "figshare": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "firecrawl": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "fireworksai": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "gamma": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "geico": {
+    "role": "金融与保险",
+    "related": []
+  },
+  "grubhub": {
+    "role": "购物与本地服务",
+    "related": []
+  },
+  "guahao": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "haodf": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "heygen": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "huishangbank": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "hxb": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "ideogram": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "ismrm": {
+    "role": "医学影像学",
+    "related": []
+  },
+  "ivpn": {
+    "role": "公共VPN品牌服务",
+    "related": []
+  },
+  "jotform": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "kagi": {
+    "role": "搜索服务",
+    "related": []
+  },
+  "kayak": {
+    "role": "旅行服务",
+    "related": []
+  },
+  "krea": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "lens": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "leonardo": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "logseq": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "loom": {
+    "role": "办公与协作",
+    "related": [
+      "aws"
+    ]
+  },
+  "lovable": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "lucid": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "lumaai": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "medlive": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "medrxiv": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "mindmeister": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "modal": {
+    "role": "云服务平台",
+    "related": []
+  },
+  "optus": {
+    "role": "通信运营商",
+    "related": []
+  },
+  "osf": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "overleaf": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "paperpile": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "picc": {
+    "role": "金融与保险",
+    "related": []
+  },
+  "pika": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "psbc": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "radiologyassistant": {
+    "role": "医学影像学",
+    "related": []
+  },
+  "replicate": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "roborock": {
+    "role": "智能设备服务",
+    "related": []
+  },
+  "semanticscholar": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "shbank": {
+    "role": "银行与金融服务",
+    "related": []
+  },
+  "siim": {
+    "role": "医学影像学",
+    "related": []
+  },
+  "smartsheet": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "snmmi": {
+    "role": "医学影像学",
+    "related": []
+  },
+  "starhub": {
+    "role": "通信运营商",
+    "related": []
+  },
+  "synthesia": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "tally": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "tavily": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "teamwork": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "tldraw": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "togetherai": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "typeform": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "unpaywall": {
+    "role": "学术资料与研究工具",
+    "related": []
+  },
+  "v0": {
+    "role": "AI 工具与模型平台",
+    "related": [
+      "vercel"
+    ]
+  },
+  "webmd": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "whimsical": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "wrike": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "xmind": {
+    "role": "办公与协作",
+    "related": []
+  },
+  "yiigle": {
+    "role": "医疗健康与临床",
+    "related": []
+  },
+  "youcom": {
+    "role": "AI 工具与模型平台",
+    "related": []
+  },
+  "zenodo": {
+    "role": "学术资料与研究工具",
+    "related": []
   }
 }

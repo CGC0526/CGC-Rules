@@ -90,7 +90,7 @@ xbox Xbox xbox xbox.com xboxlive.com xboxservices.com xboxlive.cn xbox.org xbox.
 microsoft-pki 微软证书 microsoft-pki msocsp.com =crl.microsoft.com =mscrl.microsoft.com =ocsp.microsoft.com =oneocsp.microsoft.com
 microsoft-dev 微软开发者 microsoft-dev dot.net msdn.com visualstudio.com nuget.org
 msn Msn msn msn.com msn.cn
-mojang Mojang mojang mojang.com
+mojang Mojang|Minecraft|我的世界 mojang mojang.com minecraft.net minecraft-services.net
 linkedin Linkedin linkedin linkedin.com linkedin.cn =linkedin.sc.omtrdc.net linkedin.at
 xai Grok xai grok.com grok.x.com x.ai
 deepseek 深度求索 deepseek deepseek.com deepseeksvc.com
@@ -108,7 +108,7 @@ meta-ai MetaAi meta-ai meta.ai ai.meta.com metaaiusercontent.com llama.com
 jetbrains-ai JetbrainsAi jetbrains-ai grazie.ai jetbrains.ai grazie.aws.intellij.net
 trae Trae trae trae.cn trae.com.cn trae.guru
 xiaomi-ai XiaomiAi xiaomi-ai miaibox.com xiaomimimo.com xiaoaiassist.com
-iflytek 科大讯飞 iflytek iflytek.com
+iflytek 科大讯飞|讯飞星火|讯飞开放平台 iflytek iflytek.com xfyun.cn
 gitlab Gitlab gitlab gitlab.com gitlab.net gitlab-static.net gitlab.io
 gitee Gitee gitee gitee.com gitee.io
 codeberg Codeberg codeberg codeberg.org codeberg.page
@@ -182,7 +182,7 @@ akamai Akamai akamai akamai.com akamai.net akamaihd.net akamaized.net akamaiedge
 imgix Imgix imgix imgix.com imgix.net
 bootcdn Bootcdn bootcdn bootcdn.cn bootcdn.net
 wangsu Wangsu wangsu wangsu.com
-upai Upai upai upai.com
+upai Upai upai upai.com upyun.com
 pagecdn Pagecdn pagecdn pagecdn.com pagecdn.io
 staticfile Staticfile staticfile staticfile.net staticfile.org
 protonmail 质子邮箱 protonmail protonmail.com protonmail.ch
@@ -206,7 +206,7 @@ redhat Redhat redhat redhat.com redhat.org
 canonical Canonical canonical canonical.com
 nixos Nixos nixos nixos.org nixos.wiki
 deepin Deepin deepin deepin.com deepin.cn deepin.org.cn deepin.org deepin.io
-flatpak Flatpak flatpak flatpak.org
+flatpak Flatpak flatpak flatpak.org flathub.org
 snapcraft Snapcraft snapcraft snapcraft.io
 f-droid FDroid f-droid f-droid.com fdroid.org f-droid.org
 termux Termux termux termux.com termux.org termux.dev
@@ -292,7 +292,7 @@ doi 文献标识 doi doi.org doi.info
 sciencedirect Sciencedirect sciencedirect sciencedirect.com sciencedirectassets.com
 taylorfrancis Taylorfrancis taylorfrancis taylorfrancis.com taylorandfrancis.com
 proquest Proquest proquest proquest.com
-clarivate Clarivate clarivate clarivate.com
+clarivate Clarivate|WebOfScience clarivate clarivate.com webofscience.com
 cambridge Cambridge cambridge cambridge.org
 oup Oup oup oup.com
 pearson Pearson pearson pearson.com pearson.com.cn pearson.fr pearson.co.jp pearson.com.hk pearson.co.in pearson.ch pearson.cl pearson.es
@@ -359,7 +359,7 @@ lastfm Lastfm lastfm =lastfm.freetls.fastly.net last.fm =ws.audioscrobbler.com
 kkbox Kkbox kkbox kkbox.com kkbox.com.tw
 pocketcasts Pocketcasts @pocketcasts pocketcasts.com pca.st
 musixmatch Musixmatch musixmatch musixmatch.com
-ximalaya 喜马拉雅 ximalaya ximalaya.com
+ximalaya 喜马拉雅 ximalaya ximalaya.com xmcdn.com
 xiaoyuzhou 小宇宙 xiaoyuzhou xiaoyuzhoufm.com xyzfm.link xyzcdn.net
 kugou 酷狗 kugou kugou.com kugoustore.com kugou.net
 kuwo 酷我 kuwo kuwo.cn
@@ -483,7 +483,7 @@ airbnb Airbnb airbnb airbnb.com airbnb.cn airbnb.org airbnb.com.co airbnb.de air
 booking Booking booking booking.com booking.cn
 uber Uber uber uber.com uber-assets.com
 airchina Airchina airchina airchina.com airchinagroup.com airchina.cn airchina.com.cn airchina.de airchina.fr airchina.co.uk airchina.jp airchina.us
-hainanairlines Hainanairlines hainanairlines hainanairlines.com
+hainanairlines Hainanairlines hainanairlines hainanairlines.com hnair.com
 mafengwo Mafengwo mafengwo mafengwo.com mafengwo.cn mafengwo.net
 tongcheng Tongcheng tongcheng 17u.cn ly.com 17u.net
 lianjia Lianjia lianjia lianjia.com
@@ -498,7 +498,7 @@ windy Windy windy windy.com
 openweather Openweather openweather openweathermap.org openweather.co.uk
 cainiao Cainiao cainiao cainiao.com cainiao-inc.com cainiao.com.cn
 chinapost 中国邮政 chinapost chinapost.cn chinapost.com.cn chinapostnews.cn chinapostnews.com.cn
-sf-express 顺丰 sf-express sf-express.com
+sf-express 顺丰 sf-express sf-express.com sf-international.com
 sto-express 申通 sto-express sto-express.com sto-express.cn sto-express.com.cn
 yto-express 圆通 yto-express ytoexpress.com
 zto-express 中通 zto-express zto.cn zto.com zto.net
@@ -520,7 +520,7 @@ activision Activision activision activision.com
 bethesda Bethesda bethesda bethesda.net bethesdagamestudios.com bethsoft.com
 cdprojekt Cdprojekt cdprojekt cdprojekt.com cdprojekt.red
 take-two TakeTwo take-two take2games.com
-2kgames 2Kgames 2kgames 2kgames.com
+2kgames 2Kgames 2kgames 2kgames.com 2k.com
 roblox Roblox roblox roblox.com ro-blox.com roblox-api.arkoselabs.com roblox.net =robloxcorp.s.llnwi.net roblox.org roblox.de roblox.fr roblox.uk
 supercell Supercell supercell supercell.com supercellid.com supercellgames.com supercellstore.com =supercell.zendesk.com =supercell.helpshift.com supercell.net
 itchio Itchio itchio itch.io itch.zone
@@ -557,7 +557,7 @@ lowiro Lowiro lowiro lowiro.com
 cnn Cnn cnn cnn.com cnn.io cnn.it
 nytimes Nytimes nytimes nytimes.com
 wsj Wsj wsj wsj.com wsj.net wsj.jobs
-theguardian Theguardian theguardian theguardian.com
+theguardian Theguardian @theguardian theguardian.com =content.guardianapis.com
 reuters Reuters reuters reuters.com reutersmedia.net reuters.tv
 ap Ap ap ap.org apnews.com
 afp Afp afp afp.com
@@ -670,14 +670,14 @@ chinamobile 中国移动 chinamobile chinamobile.com 10086.cn
 chinatelecom 中国电信 chinatelecom chinatelecomglobal.com chinatelecom.com.cn 189.cn
 chinaunicom 中国联通 chinaunicom chinaunicom.com chinaunicomglobal.com chinaunicom.cn chinaunicom.com.cn chinaunicom.com.hk 10010.com
 chinabroadnet 中国广电 chinabroadnet cbn.cn 10099.com.cn
-chinatower Chinatower chinatower china-tower.com
+chinatower Chinatower chinatower china-tower.com chinatowercom.cn
 att Att att att.com att.cn att.net att.jobs
 verizon Verizon verizon verizon.com verizonmedia.com verizon.net
 vodafone Vodafone vodafone vodafone.com vodafone.de vodafone.co.uk vodafone.it vodafone.nl vodafone.com.au vodafone.com.tr
 softbank Softbank softbank softbankmobile.net softbank.jp softbank.tv
 smartone Smartone smartone smartone.com
 hinet Hinet hinet hinet.net
-hkt Hkt hkt hkt.com
+hkt Hkt|香港电讯|CSL|NETVIGATOR hkt hkt.com hkcsl.com 1010.com.hk netvigator.com
 pccw Pccw pccw pccw.com pccwglobal.com
 hkbn Hkbn hkbn hkbn.net hkbn.com.hk
 giffgaff Giffgaff giffgaff giffgaff.com giffgaff.design

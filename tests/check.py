@@ -127,6 +127,8 @@ class V3(unittest.TestCase):
             domains[r['type']][r['value']]=r['owner']
         self.assertEqual(read(root/'ai/domains.json')['matches'],domains)
         detail_cache={}
+        evidence=read(root/"overrides/evidence.json")
+        lock=read(root/"sources/lock.json")
         for k, v in index['ids'].items():
             official=m['services'][k]
             self.assertEqual(v['count'],official['count'])
@@ -162,6 +164,16 @@ class V3(unittest.TestCase):
                 self.assertEqual(d['groups'],profile['parents'])
                 self.assertEqual(d['source'],profile['sources'])
                 self.assertEqual(d['before'],sorted({x[0] for x in profile['before']}))
+                self.assertEqual(d['overlapDetails'],profile['before'])
+                expected_refs = {}
+                for source,version in profile['sources'].items():
+                    if source.startswith('@'):
+                        expected_refs[source]=[u for u in evidence.get(source,[]) if u.startswith('https://')]
+                    elif source=='telegram.txt':
+                        expected_refs[source]=[lock['telegram']]
+                    else:
+                        expected_refs[source]=[f"https://github.com/{lock['project']}/blob/{version}/data/{source}"]
+                self.assertEqual(d['sourceReferences'],expected_refs)
         self.assertEqual(index['aliases'],{k:sorted(v) for k,v in aliases.items()})
         self.assertTrue(index['ids']['pcdn']['requiresReview'])
         self.assertTrue(index['ids']['enhanced']['requiresReview'])

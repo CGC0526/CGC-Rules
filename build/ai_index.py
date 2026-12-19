@@ -12,7 +12,7 @@ def special(id_):
     return (id_ in {'httpdns', 'pcdn', 'lan', 'basic', 'enhanced', 'privacy', 'ad-extended'}
             or id_ == 'ads' or id_.startswith(('ads-', 'tracking-')) or id_ == 'tracking')
 
-def make_index(version, info, catalog, files):
+def make_index(version, info, catalog, files, evidence, lock):
     forms = defaultdict(lambda: defaultdict(dict))
     for path, meta in files.items():
         if 'client' in meta:
@@ -39,7 +39,17 @@ def make_index(version, info, catalog, files):
             entry.update(groups=profile['parents'], role=profile['role'], related=profile['related'],
                          priority=profile['priority'], before=sorted({x[0] for x in profile['before']}),
                          source=profile['sources'], evidence=profile['evidence'], scope=profile['scope'],
-                         business=profile['business'], matches=rows)
+                         business=profile['business'], matches=rows,
+                         overlapDetails=profile['before'])
+            references = {}
+            for source, source_version in profile['sources'].items():
+                if source.startswith('@'):
+                    references[source] = [u for u in evidence.get(source, []) if u.startswith('https://')]
+                elif source == 'telegram.txt':
+                    references[source] = [lock['telegram']]
+                else:
+                    references[source] = [f"https://github.com/{lock['project']}/blob/{source_version}/data/{source}"]
+            entry['sourceReferences'] = references
         else:
             entry['members'] = members
         if members is None:

@@ -195,7 +195,7 @@ def compile_all(sha,incremental=False):
     else:
         from ai_index import make_index
     version=P('VERSION').read_text().strip()
-    index=make_index(version,info,catalog,files)
+    index=make_index(version,info,catalog,files,read("overrides/evidence.json"),read("sources/lock.json"))
     for path,data in index.items():
         write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:

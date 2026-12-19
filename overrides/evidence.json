@@ -1231,5 +1231,10 @@
   "@paperpile": [
     "https://paperpile.com/features/reference-manager/",
     "https://paperpile.com/h/get-help/"
+  ],
+  "@theguardian": [
+    "https://www.theguardian.com/",
+    "https://open-platform.theguardian.com/documentation/",
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/theguardian"
   ]
 }
