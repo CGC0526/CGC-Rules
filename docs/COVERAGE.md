@@ -1,9 +1,9 @@
 # 4.0 开发版 · 订阅组合覆盖检查
 
-在仓库根目录完成 python build/compile.py 后，按实际顺序列出 Loon/combined 文件名（去掉 .list）。第一个参数是需要保留的目标，后面是拟选订阅。支持 manifest 中的短名。
+在仓库根目录完成 python build/compile.py 后，按实际顺序列出客户端 combined 或 classical 文件名（去掉 .list）。第一个参数是需要保留的目标，后面是拟选订阅。支持 manifest 中的短名。
 
 ~~~bash
-python build/coverage_map.py mainland-plus mainland-regional --detail > migration.json
+python build/coverage_map.py --client Surge mainland-plus mainland-regional --detail > migration.json
 python build/coverage_map.py overseas-regional translate global-plus overseas-fallback --require-domain-cover
 python tests/check.py CoverageTests
 ~~~
@@ -17,3 +17,15 @@ python tests/check.py CoverageTests
 CI 用 tests/check.py 锁定 v3.2.4 的四组有向差异。国内和海外精选换独立版各有 4 和 118 条无交集。独立版与全部单项、兼容表加对应补集相比，各有 1708 和 9069 条无交集，29 和 384 条局部覆盖。全选仅用于诊断。
 
 出现差异时在新旧两个工作树运行 test_regional_delta 中同样的 report 调用，对比 rows 中目标与状态，说明每项变化的归属和影响。审核通过再更新对应 baseline。不得自动接受新摘要。已覆盖项删除、策略变化和新增宽匹配还需依赖独立的连续性与范围审查。
+
+## 五端检查和首批复核
+
+默认使用 Loon。通过 --client 选择 Surge、Loon、Shadowrocket、Stash 或 mihomo。仅解析仓库生成的合并格式，遇到未知 ID 或带未支持参数的域名规则直接退出。不同客户端的可用专项列表各有差异。
+
+~~~bash
+python build/service_review.py > review.json
+~~~
+
+对全部核心服务、组合及地区表比对五端合并文件的行序、类型、值、数量和摘要。profiles/review-v4.json 固定首批 300 个永久 ID。earlierOverlaps 按 profiles/order.json 提供前置匹配证据，before 列出应当后置的服务。两者均不代表实际策略错误。
+
+sourceReview 仅对锁定原文件中的显式域名选择器作差集，保留属性。其他指令只计数，不展开 include。人工来源和网络项返回 null。不同服务可引用同一源，不能把条目之和当作缺失域名数。Google FCM 的 dev、staging 两个主机和 GitHub Copilot 的两条遥测主机保持隔离。Netflix 的 fast.com 需先复核测速归属，专属边缘主机需要独立业务证据。业务和设备状态保持未验证。
