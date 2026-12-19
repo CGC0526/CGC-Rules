@@ -1,4 +1,4 @@
-# 服务目录 · 3.1.0
+# 服务目录 · 3.2.0
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -36,19 +36,35 @@
 | adidas | Adidas | 9 | adidas |
 | adobe | 奥多比 | 4 | adobe |
 | ads | 基础广告 | 1 | google |
+| ads-alibaba-endpoints | alibaba广告端点 | 16 | alibaba |
+| ads-amazon-endpoints | amazon广告端点 | 1 | amazon |
+| ads-baidu-endpoints | baidu广告端点 | 6 | baidu |
+| ads-bytedance-endpoints | bytedance广告端点 | 3 | bytedance |
 | ads-cctv | 央视广告 | 1 | cctv |
 | ads-cn | 国内广告 | 3 | baidu |
+| ads-endpoints-reviewed | 广告专用端点精选 / AdEndpoints | 14 | category-ads |
 | ads-extra | 增强广告 | 3 | google |
 | ads-google | 谷歌广告 | 1 | google |
+| ads-google-endpoints | google广告端点 | 8 | google |
+| ads-hagezi-light | HaGeZi Light / HaGeZi Multi LIGHT / HaGeZi 基础广告过滤 | 91845 | @hagezi-light |
 | ads-jd | 京东广告 | 2 | jd |
+| ads-kuaishou-endpoints | kuaishou广告端点 | 3 | kuaishou |
 | ads-kugou | 酷狗广告 | 1 | kugou |
 | ads-media | 媒体广告 | 2 | iqiyi |
 | ads-mi | 小米广告 | 3 | xiaomi |
+| ads-mozilla-endpoints | mozilla广告端点 | 2 | mozilla |
 | ads-netease | 网易广告 | 1 | netease |
+| ads-netease-endpoints | netease广告端点 | 5 | netease |
 | ads-qq | 腾讯广告 | 4 | tencent |
+| ads-reviewed-plus | 广告专用主机增强精选 | 42 | ads, ads-media, ads-extra, ads-cn, ads-qq, ads-mi, ads-sina, ads-netease, ads-jd, ads-google, ads-tme, ads-sohu, ads-cctv, ads-kugou, ads-yahoo, ads-endpoints-reviewed |
 | ads-sina | 新浪广告 | 3 | sina |
+| ads-sina-endpoints | sina广告端点 | 3 | sina |
 | ads-sohu | 搜狐广告 | 1 | sohu |
+| ads-spotify-endpoints | spotify广告端点 | 1 | spotify |
+| ads-tencent-endpoints | tencent广告端点 | 16 | tencent |
 | ads-tme | 音乐广告 | 1 | tencent-tme |
+| ads-vendor-reviewed | 厂商广告精确端点精选 | 109 | ads, ads-media, ads-extra, ads-cn, ads-qq, ads-mi, ads-sina, ads-netease, ads-jd, ads-google, ads-tme, ads-sohu, ads-cctv, ads-kugou, ads-yahoo, ads-endpoints-reviewed, ads-tencent-endpoints, ads-baidu-endpoints, ads-alibaba-endpoints, ads-google-endpoints, ads-netease-endpoints, ads-xiaomi-endpoints, ads-bytedance-endpoints, ads-kuaishou-endpoints, ads-sina-endpoints, ads-spotify-endpoints, ads-amazon-endpoints, ads-mozilla-endpoints |
+| ads-xiaomi-endpoints | xiaomi广告端点 | 4 | xiaomi |
 | ads-yahoo | 雅虎广告 | 1 | yahoo |
 | afdian | 爱发电 / Afdian | 4 | afdian |
 | affirm | Affirm | 1 | @affirm |
@@ -98,6 +114,9 @@
 | apple | 苹果 | 12 | @apple-verified |
 | apple-account | 苹果账户 / AppleID | 2 | @apple-account |
 | apple-cdn | 苹果分发 | 1 | apple |
+| apple-cn-cdn | 苹果大陆分发端点 / AppleChinaCDN | 38 | apple |
+| apple-cn-endpoints | 苹果大陆服务端点 / AppleCN | 17 | apple |
+| apple-cn-selected | 苹果大陆端点精选 | 55 | apple-cn-endpoints, apple-cn-cdn |
 | apple-dev | 苹果开发者 | 6 | apple-dev |
 | apple-family | 苹果生态 | 36 | apple, apns, apple-update, icloud, apple-dev, apple-intelligence, apple-music, apple-tvplus, apple-podcasts, apple-pki, icloudprivaterelay, itunes, beats, swift, apple-account, apple-pay, app-store, testflight, apple-maps, apple-news, apple-cdn |
 | apple-intelligence | 苹果智能 / AppleIntelligence | 5 | @apple-intelligence-verified |
@@ -170,15 +189,21 @@
 | bilibili | 哔哩哔哩 / B站 | 2 | bilibili |
 | bilibili-cdn | 哔哩哔哩分发 | 9 | bilibili-cdn |
 | bilibili-game | 哔哩哔哩游戏 | 3 | bilibili-game |
+| binance | 币安 / Binance | 5 | binance |
 | bing | 必应 | 4 | bing |
 | biorxiv | bioRxiv | 1 | @biorxiv |
 | bitauto | Bitauto | 2 | bitauto |
+| bitcoin | Bitcoin | 1 | category-cryptocurrency |
+| bitfinex | Bitfinex | 1 | category-cryptocurrency |
 | bitflyer | bitFlyer | 2 | bitflyer |
+| bitget | Bitget | 1 | category-cryptocurrency |
 | bitly | Bitly | 3 | bitly |
 | bitrix | Bitrix24 | 6 | bitrix |
+| bitstamp | Bitstamp | 1 | category-cryptocurrency |
 | bitwarden | Bitwarden | 3 | bitwarden |
 | blender | Blender | 1 | blender |
 | blizzard | 暴雪 | 2 | blizzard |
+| blockchain | Blockchain.com | 1 | category-cryptocurrency |
 | blogspot | Blogspot | 9 | blogspot |
 | bloomberg | Bloomberg | 9 | bloomberg |
 | bluearchive | 蔚蓝档案 / BlueArchive | 2 | bluearchive |
@@ -203,6 +228,9 @@
 | bushiroad | Bushiroad | 3 | bushiroad |
 | buymeacoffee | BuyMeACoffee | 2 | buymeacoffee |
 | buypass | Buypass | 3 | @buypass |
+| bybit | Bybit | 4 | bybit |
+| bytedance-core | 字节跳动共享基础服务 / ByteDanceCore | 16 | bytedance |
+| bytedance-services | 字节跳动国内业务精选 | 58 | bytedance-core, douyin, doubao, toutiao, ixigua, fqnovel, juejin, feishu, volcengine, trae |
 | c-span | C-SPAN | 2 | c-span |
 | cainiao | Cainiao | 3 | cainiao |
 | calendly | Calendly | 1 | @calendly |
@@ -221,6 +249,8 @@
 | ccb | 建设银行 | 3 | ccb |
 | cctv | 央视 | 3 | cctv |
 | cdek | CDEK | 2 | cdek |
+| cdn-cn-selected | 国内CDN厂商精选 | 12 | baishancloud, bootcdn, cloudflare-cn, qiniu, upai, wangsu |
+| cdn-global-selected | 境外CDN厂商精选 | 19 | akamai, cdn77, cloudflare, fastly, imgix, jsdelivr, pagecdn |
 | cdn-platform | 内容分发 | 38 | cloudflare, cloudflare-cn, cloudflare-ipfs, cloudinary, cdn77, fastly, akamai, imgix, bootcdn, wangsu, upai, pagecdn, staticfile, brightcove, baishancloud, wistia |
 | cdn77 | Cdn77 | 2 | cdn77 |
 | cdprojekt | Cdprojekt | 2 | cdprojekt |
@@ -232,6 +262,7 @@
 | chaoxing | Chaoxing | 2 | chaoxing |
 | chase | Chase | 1 | @chase |
 | chatango | Chatango | 1 | chatango |
+| chatgpt-voice-ip | ChatGPT语音目标IP / ChatGPTVoiceIP | 859 | @chatgpt-voice-ip |
 | chegg | Chegg | 2 | chegg |
 | chesscom | Chess.com | 2 | chesscom |
 | chinabroadnet | 中国广电 | 2 | chinabroadnet |
@@ -271,6 +302,7 @@
 | clubhouse | Clubhouse | 2 | clubhouse |
 | cmb | 招商银行 | 3 | cmb |
 | cmbc | 中国民生银行 | 1 | @cmbc |
+| cn-bgp-ip | 中国大陆BGP路由 / ChinaBGPIP | 5452 | @cn-bgp-ip |
 | cn-social | 中文社区 | 84 | xiaohongshu, zhihu, douban, baidu, hupu, nga, coolapk, weibo, sina, jianshu, juejin, cnblogs, csdn, segmentfault, oschina, okjike, linuxdo, stage1st, v2ex, cnbeta, guokr, dcard, ptt, lihkg, bahamut, bangumi, smzdm, meipian, mobile01, pixnet, duitang, hkgolden |
 | cn-video | 国内影音 | 66 | bilibili, bilibili-cdn, iqiyi, youku, cctv, douyin, kuaishou, douyu, huya, acfun, pptv, hunantv, sohu, le, gitv, bestv, wasu, tencent-video, yy, dandanplay, fengxing, polyv |
 | cnbc | Cnbc | 1 | cnbc |
@@ -286,10 +318,91 @@
 | coding | Coding | 2 | coding |
 | cohere | 大模型 | 2 | @cohere |
 | coinbase | Coinbase | 1 | @coinbase |
+| coindesk | CoinDesk | 1 | category-cryptocurrency |
 | collabora | Collabora | 4 | collabora |
 | colorfulclouds | 彩云天气 / 彩云小译 | 4 | colorfulclouds |
 | comfy | ComfyUI | 3 | comfy |
 | comodo | Comodo | 2 | comodo |
+| compat-bm7-crypto-rules | Crypto · blackmatrix7 兼容原版 / compat-bm7-crypto-rules | 201 | @compat-bm7-crypto-rules |
+| compat-bm7-google-rules | Google · blackmatrix7 兼容原版 / compat-bm7-google-rules | 703 | @compat-bm7-google-rules |
+| compat-geox-abema-rules | abema · NSZA156 兼容原版 / compat-geox-abema-rules | 21 | @compat-geox-abema-rules |
+| compat-geox-adobe-rules | adobe · NSZA156 兼容原版 / compat-geox-adobe-rules | 129 | @compat-geox-adobe-rules |
+| compat-geox-atlassian-rules | atlassian · NSZA156 兼容原版 / compat-geox-atlassian-rules | 11 | @compat-geox-atlassian-rules |
+| compat-geox-baidu-rules | baidu · NSZA156 兼容原版 / compat-geox-baidu-rules | 132 | @compat-geox-baidu-rules |
+| compat-geox-boc-rules | boc · NSZA156 兼容原版 / compat-geox-boc-rules | 20 | @compat-geox-boc-rules |
+| compat-geox-bytedance-rules | bytedance · NSZA156 兼容原版 / compat-geox-bytedance-rules | 949 | @compat-geox-bytedance-rules |
+| compat-geox-category-game-platforms-download-cn-rules | category-game-platforms-download@cn · NSZA156 兼容原版 / compat-geox-category-game-platforms-download-cn-rules | 24 | @compat-geox-category-game-platforms-download-cn-rules |
+| compat-geox-cbs-rules | cbs · NSZA156 兼容原版 / compat-geox-cbs-rules | 29 | @compat-geox-cbs-rules |
+| compat-geox-cmb-rules | cmb · NSZA156 兼容原版 / compat-geox-cmb-rules | 22 | @compat-geox-cmb-rules |
+| compat-geox-dazn-rules | dazn · NSZA156 兼容原版 / compat-geox-dazn-rules | 8 | @compat-geox-dazn-rules |
+| compat-geox-discord-rules | discord · NSZA156 兼容原版 / compat-geox-discord-rules | 28 | @compat-geox-discord-rules |
+| compat-geox-discoveryplus-rules | discoveryplus · NSZA156 兼容原版 / compat-geox-discoveryplus-rules | 3 | @compat-geox-discoveryplus-rules |
+| compat-geox-disney-rules | disney · NSZA156 兼容原版 / compat-geox-disney-rules | 222 | @compat-geox-disney-rules |
+| compat-geox-docker-rules | docker · NSZA156 兼容原版 / compat-geox-docker-rules | 6 | @compat-geox-docker-rules |
+| compat-geox-dropbox-rules | dropbox · NSZA156 兼容原版 / compat-geox-dropbox-rules | 25 | @compat-geox-dropbox-rules |
+| compat-geox-espn-rules | espn · NSZA156 兼容原版 / compat-geox-espn-rules | 11 | @compat-geox-espn-rules |
+| compat-geox-facebook-rules | facebook · NSZA156 兼容原版 / compat-geox-facebook-rules | 397 | @compat-geox-facebook-rules |
+| compat-geox-github-rules | github · NSZA156 兼容原版 / compat-geox-github-rules | 64 | @compat-geox-github-rules |
+| compat-geox-gitlab-rules | gitlab · NSZA156 兼容原版 / compat-geox-gitlab-rules | 5 | @compat-geox-gitlab-rules |
+| compat-geox-hbo-rules | hbo · NSZA156 兼容原版 / compat-geox-hbo-rules | 65 | @compat-geox-hbo-rules |
+| compat-geox-hulu-rules | hulu · NSZA156 兼容原版 / compat-geox-hulu-rules | 48 | @compat-geox-hulu-rules |
+| compat-geox-instagram-rules | instagram · NSZA156 兼容原版 / compat-geox-instagram-rules | 74 | @compat-geox-instagram-rules |
+| compat-geox-jetbrains-rules | jetbrains · NSZA156 兼容原版 / compat-geox-jetbrains-rules | 24 | @compat-geox-jetbrains-rules |
+| compat-geox-line-rules | line · NSZA156 兼容原版 / compat-geox-line-rules | 20 | @compat-geox-line-rules |
+| compat-geox-linkedin-rules | linkedin · NSZA156 兼容原版 / compat-geox-linkedin-rules | 12 | @compat-geox-linkedin-rules |
+| compat-geox-mastercard-rules | mastercard · NSZA156 兼容原版 / compat-geox-mastercard-rules | 184 | @compat-geox-mastercard-rules |
+| compat-geox-mega-rules | mega · NSZA156 兼容原版 / compat-geox-mega-rules | 7 | @compat-geox-mega-rules |
+| compat-geox-netflix-ip | netflix · NSZA156 兼容原版 / compat-geox-netflix-ip | 122 | @compat-geox-netflix-ip |
+| compat-geox-netflix-rules | netflix · NSZA156 兼容原版 / compat-geox-netflix-rules | 24 | @compat-geox-netflix-rules |
+| compat-geox-notion-rules | notion · NSZA156 兼容原版 / compat-geox-notion-rules | 7 | @compat-geox-notion-rules |
+| compat-geox-onedrive-rules | onedrive · NSZA156 兼容原版 / compat-geox-onedrive-rules | 11 | @compat-geox-onedrive-rules |
+| compat-geox-paypal-rules | paypal · NSZA156 兼容原版 / compat-geox-paypal-rules | 245 | @compat-geox-paypal-rules |
+| compat-geox-pikpak-rules | pikpak · NSZA156 兼容原版 / compat-geox-pikpak-rules | 7 | @compat-geox-pikpak-rules |
+| compat-geox-pinterest-rules | pinterest · NSZA156 兼容原版 / compat-geox-pinterest-rules | 52 | @compat-geox-pinterest-rules |
+| compat-geox-primevideo-rules | primevideo · NSZA156 兼容原版 / compat-geox-primevideo-rules | 24 | @compat-geox-primevideo-rules |
+| compat-geox-protonmail-rules | protonmail · NSZA156 兼容原版 / compat-geox-protonmail-rules | 9 | @compat-geox-protonmail-rules |
+| compat-geox-reddit-rules | reddit · NSZA156 兼容原版 / compat-geox-reddit-rules | 12 | @compat-geox-reddit-rules |
+| compat-geox-slack-rules | slack · NSZA156 兼容原版 / compat-geox-slack-rules | 11 | @compat-geox-slack-rules |
+| compat-geox-speedtest-rules | speedtest · NSZA156 兼容原版 / compat-geox-speedtest-rules | 20 | @compat-geox-speedtest-rules |
+| compat-geox-spotify-rules | spotify · NSZA156 兼容原版 / compat-geox-spotify-rules | 28 | @compat-geox-spotify-rules |
+| compat-geox-steam-rules | steam · NSZA156 兼容原版 / compat-geox-steam-rules | 61 | @compat-geox-steam-rules |
+| compat-geox-stripe-rules | stripe · NSZA156 兼容原版 / compat-geox-stripe-rules | 8 | @compat-geox-stripe-rules |
+| compat-geox-teamviewer-rules | teamviewer · NSZA156 兼容原版 / compat-geox-teamviewer-rules | 5 | @compat-geox-teamviewer-rules |
+| compat-geox-tiktok-rules | tiktok · NSZA156 兼容原版 / compat-geox-tiktok-rules | 40 | @compat-geox-tiktok-rules |
+| compat-geox-twitch-rules | twitch · NSZA156 兼容原版 / compat-geox-twitch-rules | 35 | @compat-geox-twitch-rules |
+| compat-geox-twitter-ip | twitter · NSZA156 兼容原版 / compat-geox-twitter-ip | 20 | @compat-geox-twitter-ip |
+| compat-geox-twitter-rules | twitter · NSZA156 兼容原版 / compat-geox-twitter-rules | 24 | @compat-geox-twitter-rules |
+| compat-geox-unionpay-rules | unionpay · NSZA156 兼容原版 / compat-geox-unionpay-rules | 14 | @compat-geox-unionpay-rules |
+| compat-geox-vercel-rules | vercel · NSZA156 兼容原版 / compat-geox-vercel-rules | 27 | @compat-geox-vercel-rules |
+| compat-geox-visa-rules | visa · NSZA156 兼容原版 / compat-geox-visa-rules | 160 | @compat-geox-visa-rules |
+| compat-geox-webex-rules | webex · NSZA156 兼容原版 / compat-geox-webex-rules | 16 | @compat-geox-webex-rules |
+| compat-geox-whatsapp-rules | whatsapp · NSZA156 兼容原版 / compat-geox-whatsapp-rules | 11 | @compat-geox-whatsapp-rules |
+| compat-geox-youtube-rules | youtube · NSZA156 兼容原版 / compat-geox-youtube-rules | 179 | @compat-geox-youtube-rules |
+| compat-moli-game-rules | Game · Moli-X 兼容原版 / compat-moli-game-rules | 612 | @compat-moli-game-rules |
+| compat-popular-emby-rules | emby · cn-wanmei 兼容原版 / compat-popular-emby-rules | 51 | @compat-popular-emby-rules |
+| compat-sukka-ai-ip | ai · SukkaLab 兼容原版 / compat-sukka-ai-ip | 854 | @compat-sukka-ai-ip |
+| compat-sukka-ai-rules | ai · SukkaLab 兼容原版 / compat-sukka-ai-rules | 60 | @compat-sukka-ai-rules |
+| compat-sukka-apple-cdn-domainset | apple_cdn · SukkaLab 兼容原版 / compat-sukka-apple-cdn-domainset | 159 | @compat-sukka-apple-cdn-domainset |
+| compat-sukka-apple-cn-rules | apple_cn · SukkaLab 兼容原版 / compat-sukka-apple-cn-rules | 9 | @compat-sukka-apple-cn-rules |
+| compat-sukka-apple-intelligence-rules | apple_intelligence · SukkaLab 兼容原版 / compat-sukka-apple-intelligence-rules | 5 | @compat-sukka-apple-intelligence-rules |
+| compat-sukka-apple-services-rules | apple_services · SukkaLab 兼容原版 / compat-sukka-apple-services-rules | 25 | @compat-sukka-apple-services-rules |
+| compat-sukka-cdn-domainset | cdn · SukkaLab 兼容原版 / compat-sukka-cdn-domainset | 4703 | @compat-sukka-cdn-domainset |
+| compat-sukka-cdn-rules | cdn · SukkaLab 兼容原版 / compat-sukka-cdn-rules | 85 | @compat-sukka-cdn-rules |
+| compat-sukka-domestic-ip | domestic · SukkaLab 兼容原版 / compat-sukka-domestic-ip | 2 | @compat-sukka-domestic-ip |
+| compat-sukka-domestic-rules | domestic · SukkaLab 兼容原版 / compat-sukka-domestic-rules | 878 | @compat-sukka-domestic-rules |
+| compat-sukka-download-domainset | download · SukkaLab 兼容原版 / compat-sukka-download-domainset | 1971 | @compat-sukka-download-domainset |
+| compat-sukka-download-rules | download · SukkaLab 兼容原版 / compat-sukka-download-rules | 10 | @compat-sukka-download-rules |
+| compat-sukka-global-rules | global · SukkaLab 兼容原版 / compat-sukka-global-rules | 1278 | @compat-sukka-global-rules |
+| compat-sukka-microsoft-cdn-rules | microsoft_cdn · SukkaLab 兼容原版 / compat-sukka-microsoft-cdn-rules | 49 | @compat-sukka-microsoft-cdn-rules |
+| compat-sukka-reject-rules | reject · SukkaLab 兼容原版 / compat-sukka-reject-rules | 377 | @compat-sukka-reject-rules |
+| compat-sukka-stream-us-rules | stream_us · SukkaLab 兼容原版 / compat-sukka-stream-us-rules | 49 | @compat-sukka-stream-us-rules |
+| compat-sukka-telegram-ip | telegram · SukkaLab 兼容原版 / compat-sukka-telegram-ip | 13 | @compat-sukka-telegram-ip |
+| compat-sukka-telegram-rules | telegram · SukkaLab 兼容原版 / compat-sukka-telegram-rules | 14 | @compat-sukka-telegram-rules |
+| compat-synlence-alipay-rules | AliPay · SynlenceLab 兼容原版 / compat-synlence-alipay-rules | 21 | @compat-synlence-alipay-rules |
+| compat-synlence-chinamedia-rules | ChinaMedia · SynlenceLab 兼容原版 / compat-synlence-chinamedia-rules | 446 | @compat-synlence-chinamedia-rules |
+| compat-synlence-mail-rules | Mail · SynlenceLab 兼容原版 / compat-synlence-mail-rules | 12 | @compat-synlence-mail-rules |
+| compat-synlence-teams-rules | Teams · SynlenceLab 兼容原版 / compat-synlence-teams-rules | 4 | @compat-synlence-teams-rules |
+| compat-synlence-wechat-rules | WeChat · SynlenceLab 兼容原版 / compat-synlence-wechat-rules | 342 | @compat-synlence-wechat-rules |
 | consensus | Consensus | 1 | @consensus |
 | contentful | Contentful | 2 | contentful |
 | coolapk | Coolapk | 1 | coolapk |
@@ -306,6 +419,7 @@
 | creativecommons | Creativecommons | 2 | creativecommons |
 | cricketwireless | CricketWireless / myCricket | 1 | @cricketwireless |
 | crossref | 文献检索 | 1 | @crossref |
+| crypto-services | 数字资产服务精选 | 28 | coinbase, ethereum, trustwallet, binance, okx, bybit, kraken, kucoin, gateio, bitget, bitfinex, bitstamp, coindesk, blockchain, bitcoin |
 | csdn | Csdn | 4 | csdn |
 | csis | CSIS | 1 | csis |
 | ctexcel | 中电信全球 / CTExcel | 5 | ctexcel |
@@ -354,6 +468,7 @@
 | disqus | Disqus | 4 | disqus |
 | dji | 大疆 | 3 | dji |
 | dmit | DMIT | 2 | dmit |
+| dns-bogus-ip | DNS异常应答地址 / BogusNXDOMAIN / DNS劫持IP | 165 | @dns-bogus-ip |
 | dnspod | Dnspod | 6 | dnspod |
 | doaj | DOAJ / 开放获取期刊目录 | 1 | @doaj |
 | docker | Docker | 3 | docker |
@@ -367,6 +482,8 @@
 | douyin | 抖音 | 4 | douyin |
 | douyu | 斗鱼 | 4 | douyu |
 | dowjones | Dowjones | 2 | dowjones |
+| download-cn-selected | 大陆游戏与厂商下载精选 | 76 | game-download-cn, microsoft-cn-download, apple-cn-cdn, apple-update |
+| download-vendor-selected | 厂商软件下载端点精选 | 127 | game-download-global-selected, game-download-cn, game-download-delivery-cn, google-download-cn-selected, apple-update, windows-update, apple-cn-cdn, microsoft-cn-download |
 | drawio | draw.io / diagrams.net | 3 | @drawio |
 | dreame | 追觅 / Dreame | 1 | @dreame |
 | dribbble | Dribbble | 1 | dribbble |
@@ -475,6 +592,10 @@
 | futu | Futu | 3 | futu |
 | gaijin | Gaijin / WarThunder | 6 | gaijin |
 | game | 游戏 | 25 | steam, epicgames, playstation, nintendo |
+| game-download-cn | 国内游戏平台下载 / GameDownloadCN | 22 | category-game-platforms-download |
+| game-download-cn-expanded | 国内游戏与共享交付端点精选 | 32 | game-download-cn, game-download-delivery-cn, microsoft-cn-download |
+| game-download-delivery-cn | 微软共享游戏下载补充 | 1 | category-game-platforms-download |
+| game-download-global-selected | 国际游戏下载端点精选 | 42 | category-game-platforms-download |
 | gamersky | Gamersky | 1 | gamersky |
 | gamesplanet | Gamesplanet | 2 | gamesplanet |
 | gaming-cn | 国内游戏 | 58 | mihoyo-cn, hoyoverse, tencent-games, bilibili-game, aligames, seasun, taptap, kurogames, hypergryph, 4399, wanmei, xd, changyou, nga, gamersky, xiaoheihe, yostar, lowiro, vgtime, bluepoch, herogame, tiancity |
@@ -483,6 +604,7 @@
 | gandi | Gandi | 1 | gandi |
 | ganji | Ganji | 1 | ganji |
 | garena | Garena | 9 | garena |
+| gateio | Gate.io | 1 | gateio |
 | geetest | Geetest | 2 | geetest |
 | geico | GEICO | 1 | @geico |
 | gemfury | Gemfury | 5 | gemfury |
@@ -498,6 +620,7 @@
 | gitlab | Gitlab | 4 | gitlab |
 | gitv | Gitv | 2 | gitv |
 | global | 海外精选 | 25 | amazon, github, zoom |
+| global-reviewed-expanded | 海外业务上游分类精选 | 1519 | gmail, spotify, xai, discord, epicgames, playstation, nintendo, amazon, apple-music, apple-podcasts, itunes, beats, swift, android, flutter, dart, golang, kaggle, bing, xbox, microsoft-dev, msn, mojang, linkedin, perplexity, cursor, windsurf, huggingface, elevenlabs, groq, cerebras, poe, manus, meta-ai, jetbrains-ai, gitlab, codeberg, gitbook, docker, nodejs, npmjs, rust, python, linux, kernel, java, perl, ruby, haskell, scala, jetbrains, jfrog, mongodb, redis, nginx, hashicorp, grafanalabs, openwrt, homebrew, mdn, jquery, bootstrap, fontawesome, discourse, electron, freecodecamp, codeforces, readthedocs, stackexchange, sourceforge, sourcehut, qualcomm, teamviewer, lastfm, pinterest, reddit, bahamut, protonmail, tutanota, zoho, mailcom, mxroute, mega, pikpak, terabox, ubuntu, debian, archlinux, fedora, redhat, canonical, nixos, flatpak, snapcraft, f-droid, termux, openjsfoundation, mozilla, firefox, librewolf, grapheneos, launchpad, thelinuxfoundation, notion, evernote, slack, trello, atlassian, canva, figma, framer, supercell, salesforce, webex, cloudconvert, quip, collabora, adobe, autodesk, artstation, dribbble, deviantart, blender, pixiv, gettyimages, flickr, envato, unity, corel, typekit, inshot, webflow, zeplin, taylorfrancis, proquest, clarivate, cambridge, oup, pearson, coursera, udemy, edx, udacity, duolingo, brilliant, chegg, codecademy, skillshare, masterclass, oreilly, ted, mit, hku, hkust, cuhk, cityu-hk, hkbu, polyu, imperialcollege, cern, embl, wikimedia, wikihow, internet-archive, creativecommons, goodreads, imdb, tmdb, tvdb, metacritic, emojipedia, deezer, tidal, soundcloud, bandcamp, kkbox, musixmatch, abema, niconico, unext, vimeo, hotstar, starplus, mubi, catchplay, litv, viu, mytvsuper, tvb, kktv, tver, radiko, plex, kodi, iina, formula1, wwe, nhk, bbc, sonypictures, bamtech, signal, messenger, threads, bluesky, clubhouse, matrix, line, kakao, viber, snap, tumblr, quora, vk, teamspeak, keybase, dcard, ptt, lihkg, bangumi, ebay, walmart, target, bestbuy, costco, homedepot, shopify, shopee, rakuten, coupang, ikea, muji, nike, adidas, hm, farfetch, familymart, miniso, mcdonalds, starbucks, airbnb, booking, uber, mapbox, openstreetmap, organicmaps, accuweather, windy, openweather, hongkongpost, ea, ubisoft, rockstar, gog, riot, garena, blizzard, activision, bethesda, cdprojekt, take-two, 2kgames, roblox, itchio, humblebundle, faceit, konami, zynga, modrinth, pubg, wargaming, snk, vrchat, osu, kick, hoyoverse, yostar, lowiro, cnn, nytimes, wsj, reuters, ap, afp, ft, bloomberg, economist, forbes, dowjones, cnbc, barrons, thetimes, thesun, dailymail, aljazeera, dw, scmp, nikkei, asahi, sankei, kyodonews, mainichi, yomiuri, zaobao, udn, voxmedia, cnet, anandtech, 9to5, hketgroup, medium, wordpress, blogspot, patreon, feedly, inoreader, rsshub, kindle, samsung, sony, hp, dell, asus, acer, msi, gigabyte, amd, intel, nvidia, broadcom, cisco, canon, logitech, razer, panasonic, lg, motorola, westerndigital, synology, qnap, mikrotik, ubiquiti, hpe, vmware, godaddy, gandi, ngrok, hurricaneelectric, tesla, bmw, volvo, duckduckgo, startpage, qwant, yahoo, yandex, naver, anaconda, apkcombo, apkmirror, apkpure, aptoide, archiveofourown, bitly, blurams, bohemia, buymeacoffee, c-span, chesscom, comfy, contentful, craigslist, cygames, eduhk, eneba, esri, fandom, fanfiction, fastlane, faststone, fflogs, fontsinuse, gaijin, gamesplanet, glyphs, gravatar, harpercollins, laracasts, lifewire, likee, linguee, deepl, livejournal, marvel, metabrainz, mobile01, monotype, nationalgeographic, neowin, nexon, nordstrom, opencollective, pastebin, pixnet, playcover, qt, rumble, ruten, setapp, sitepoint, softether, spacex, spiceworks, streamable, technogym, tinyurl, tonec, trackernetwork, translatewiki, twilio, v8, w3schools, wbgames, wholefoodsmarket, wix, xda, ycombinator, 2gis, 7tv, arphic, betterexplained, bluearchive, bridgestone, bushiroad, chatango, cian, cuttly, disqus, dola, dslreports, egghead, embark, embedly, epicbrowser, escapefromtarkov, faronics, fluxer, forza, ftv, gemfury, globalvoices, globo, gucci, habr, hkedcity, hkgolden, huffpost, imageshack, imgbb, imgur, insider, intercom, intuit, isgd, ixsystems, localizejs, louisvuitton, ltn, miraheze, misskey, mixi, momo, morisawa, newgrounds, newsmax, nicegram, nikke, now, ok, ozon, pandanet, pchome, polymer, postimages, projectmoon, projectsekai, rebrandly, reurl, rthk, rutube, setn, singtaonewscorp, sky, slideshare, spacemail, steemit, strikingly, theboringcompany, theinitium, tidelift, tilda, torproject, visualarts, wikidot, wish, youmind |
 | globalsign | Globalsign | 9 | globalsign |
 | globalvoices | GlobalVoices | 2 | globalvoices |
 | globo | Globo / Globoplay | 5 | globo |
@@ -512,6 +635,7 @@
 | google-calendar | 谷歌日历 | 2 | @google-calendar |
 | google-cloud | 谷歌云 / GCP | 4 | @google-cloud |
 | google-docs | 谷歌文档 | 7 | @google-docs |
+| google-download-cn-selected | Google大陆软件下载端点 | 4 | google |
 | google-drive | 谷歌云盘 / GDrive | 7 | @google-drive |
 | google-family | 谷歌生态 | 123 | google, shared-google, gemini, gmail, translate, youtube, google-play, google-scholar, googlefcm, google-trust-services, android, firebase, flutter, dart, golang, kaggle, google-maps, google-drive, google-photos, google-docs, google-meet, google-cloud, google-search, google-calendar, google-news, youtube-music, notebooklm |
 | google-maps | 谷歌地图 | 4 | @google-maps |
@@ -634,6 +758,7 @@
 | itiger | Itiger | 1 | itiger |
 | itunes | Itunes | 3 | itunes |
 | ivpn | IVPN | 1 | @ivpn |
+| ixigua | 西瓜视频 / XiGua | 2 | bytedance |
 | ixsystems | TrueNAS / iXsystems | 2 | ixsystems |
 | jama | 美国医学会杂志 | 1 | @jama |
 | java | Java | 2 | java |
@@ -673,11 +798,13 @@
 | kodi | Kodi | 2 | kodi |
 | konami | Konami | 4 | konami |
 | koolearn | 新东方在线 / Koolearn | 3 | koolearn |
+| kraken | Kraken | 1 | kraken |
 | krea | Krea | 1 | @krea |
 | kuaidi100 | Kuaidi100 | 1 | kuaidi100 |
 | kuaikan | Kuaikan | 2 | kuaikan |
 | kuaishou | 快手 | 3 | kuaishou |
 | kubernetes | Kubernetes | 2 | @kubernetes |
+| kucoin | KuCoin | 2 | kucoin |
 | kugou | 酷狗 | 3 | kugou |
 | kurogames | Kurogames | 2 | kurogames |
 | kuwo | 酷我 | 1 | kuwo |
@@ -737,6 +864,7 @@
 | mailweb | 网页邮箱 | 5 | @mail |
 | mainichi | Mainichi | 1 | mainichi |
 | mainland | 国内精选 | 23 | baidu, taobao, jd, zhihu, xiaomi, huawei |
+| mainland-reviewed-expanded | 大陆业务上游分类精选 | 349 | aiqicha, baidu, zhihu, xiaomi-ai, iflytek, gitee, coding, lenovo, aliyun-drive, 115, lanzou, cowtransfer, wenshushu, wps, intsig, apifox, apipost, wolai, flowus, jinshuju, wjx, unitychina, chaoxing, cas, xueersi, yuanfudao, zuoyebang, shanbay, hujiang, 17zuoye, ximalaya, xiaoyuzhou, kugou, kuwo, qingtingfm, lizhi, douban, hupu, nga, coolapk, jianshu, cnblogs, csdn, segmentfault, oschina, okjike, stage1st, guokr, smzdm, pinduoduo, suning, dangdang, lkcoffee, meituan, hainanairlines, mafengwo, tongcheng, lianjia, ziroom, qweather, moji, cainiao, chinapost, sf-express, sto-express, yto-express, zto-express, yundaex, jtexpress, deppon, kuaidi100, fcbox, 800best, mihoyo-cn, bilibili-game, aligames, seasun, 4399, wanmei, changyou, gamersky, xiaoheihe, 36kr, jiemian, ifanr, tmtpost, chinanews, phoenix, ruanmei, qimao, shuqi, dedao, ciweimao, kuaikan, honor, meizu, hisense, tcl, dji, zte, midea, haier, hikvision, skyworth, gree, narwal, dongchedi, bitauto, 51job, lagou, liepin, 58tongcheng, ganji, tianyancha, nowcoder, beisen, qixin, afdian, colorfulclouds, keep, koolearn, meipian, meitu, mogujie, pingcap, pgyer, vgtime, weathercn, xunlei, youzan, yuketang, aixcoder, applysquare, bluepoch, chinaso, chinaz, duitang, hanyi, herogame, ihuman, jlc, landian, petrochina, rubychina, sinopec, tiancity, tongfang, ubuntukylin, ynet, zdns, zhubajie |
 | manus | Manus | 2 | manus |
 | mapbox | Mapbox | 2 | mapbox |
 | marriott | Marriott | 1 | @marriott |
@@ -749,6 +877,7 @@
 | mdcalc | MDCalc | 1 | @mdcalc |
 | mdn | Mdn | 5 | mdn |
 | media-cn | 国内媒体 | 10 | bilibili, iqiyi, douyin |
+| media-cn-expanded | 国内影音服务精选 | 73 | bilibili, bilibili-cdn, iqiyi, youku, cctv, douyin, kuaishou, douyu, huya, acfun, pptv, hunantv, sohu, le, gitv, bestv, wasu, tencent-video, yy, dandanplay, fengxing, polyv, ixigua, tencent-tme |
 | media-global | 海外媒体 | 68 | youtube, netflix, disney, spotify, twitch, hulu, tiktok |
 | medical-imaging | 医学影像与放射学 | 20 | rsna, ajr, radiopaedia, acr, auntminnie, radiologyinfo, orthanc, ohif, mimsoftware, 3dslicer, dicomstandard, esr, ismrm, snmmi, siim, aapm, radiologyassistant |
 | medicine | 医学健康与临床 | 54 | pubmed, journals, rsna, ajr, lancet, jama, bmj, radiopaedia, acr, nccn, clinicaltrials, cochrane, uptodate, dxy, dynamed, auntminnie, radiologyinfo, orthanc, ohif, mimsoftware, 3dslicer, mayoclinic, clevelandclinic, msdmanuals, mdcalc, drugbank, healthline, medscape, epocrates, webmd, europepmc, esr, ismrm, snmmi, siim, aapm, radiologyassistant, haodf, chunyuyisheng, guahao, medlive, yiigle |
@@ -768,6 +897,7 @@
 | metabrainz | MetaBrainz / MusicBrainz | 5 | metabrainz |
 | metacritic | Metacritic | 1 | metacritic |
 | microsoft | 微软 | 14 | @microsoft-verified |
+| microsoft-cn-download | 微软大陆下载端点 / MicrosoftChinaDownload | 9 | microsoft |
 | microsoft-dev | 微软开发者 | 4 | microsoft-dev |
 | microsoft-pki | 微软证书 | 5 | microsoft-pki |
 | microsoft-suite | 微软组合 | 26 | microsoft, onedrive, outlook |
@@ -828,6 +958,7 @@
 | netease-mail | 网易邮箱 | 6 | @netease-mail |
 | netease-music | 网易云音乐 | 4 | @netease-music |
 | netflix | 奈飞 / 网飞 | 20 | netflix |
+| netflix-ip-selected | Netflix宣告前缀精选 / NetflixIP | 120 | @netflix-ip-selected |
 | netlify | Netlify | 2 | netlify |
 | network | 网络服务 | 69 | speedtest, openspeedtest, test-ipv6, dnspod, ipip, cloudns, godaddy, gandi, ngrok, hurricaneelectric, bitly, dynu, tinyurl, cuttly, dslreports, isgd, rebrandly, reurl, torproject, zdns, protonvpn, mullvad, expressvpn, surfshark, windscribe, zerotier, netbird, ivpn, brave, softether |
 | network-overlay | 虚拟组网 | 4 | tailscale, zerotier, netbird |
@@ -868,6 +999,7 @@
 | ohif | OHIF | 1 | @ohif |
 | ok | Odnoklassniki | 5 | ok |
 | okjike | Okjike | 3 | okjike |
+| okx | 欧易 / OKX | 4 | okx |
 | ollama | 本地模型 | 1 | @ollama |
 | onedrive | 微软云盘 | 11 | @onedrive-verified |
 | onekey | OneKey | 3 | onekey |
@@ -1107,11 +1239,13 @@
 | sto-express | 申通 | 3 | sto-express |
 | storage | 存储与传输 | 67 | dropbox, onedrive, icloud, aliyun-drive, mega, pikpak, terabox, 115, lanzou, cowtransfer, wenshushu, google-drive, baidu-drive, tonec, xunlei, imageshack, imgbb, imgur, postimages |
 | straitsx | StraitsX | 1 | straitsx |
+| stream-us-selected | 美国流媒体服务精选 | 71 | netflix, disney, hulu, hbo, primevideo, apple-tvplus, espn, cbs, discoveryplus, twitch, dazn, plutotv, roku, tubi, sling, abc, fox, nbcuniversal, pbs, amc |
 | streamable | Streamable | 1 | streamable |
 | streaming | 海外影音 | 165 | netflix, disney, youtube, twitch, hulu, hbo, primevideo, abema, niconico, unext, vimeo, dailymotion, discoveryplus, espn, dazn, hotstar, starplus, plutotv, roku, tubi, mubi, catchplay, litv, viu, hamivideo, mytvsuper, tvb, kktv, tver, radiko, plex, kodi, emby, iina, formula1, wwe, nhk, bbc, cbs, amc, pbs, abc, fox, nbcuniversal, sonypictures, bamtech, rumble, sling, streamable, ftv, globo, now, rthk, rutube, sky |
 | strikingly | Strikingly | 2 | strikingly |
 | stripe | Stripe | 6 | stripe |
 | suishouji | 随手记 | 5 | suishouji |
+| sukka-reject-ip | Sukka IP 拒绝 / Sukka Anti Bogus Domain / Sukka 恶意 IP 专项 | 780 | @sukka-reject-ip |
 | suning | Suning | 3 | suning |
 | suno | 音乐生成 | 2 | @suno |
 | supabase | Supabase | 1 | @supabase |
@@ -1183,11 +1317,16 @@
 | tongcheng | Tongcheng | 3 | tongcheng |
 | tongfang | 同方 / 机械革命 | 3 | tongfang |
 | torproject | TorProject | 1 | torproject |
+| toutiao | 今日头条 / Toutiao | 10 | bytedance |
 | trackernetwork | TrackerNetwork | 3 | trackernetwork |
 | tracking | 追踪 / Privacy | 3 | google |
+| tracking-endpoints-reviewed | 追踪统计端点精选 / TrackingEndpoints | 9 | category-ads |
 | tracking-mi | 小米追踪 | 1 | xiaomi |
+| tracking-mozilla-endpoints | Mozilla诊断端点 | 2 | mozilla |
+| tracking-reviewed-plus | 追踪统计增强精选 | 16 | tracking, tracking-mi, tracking-tme, tracking-sohu, tracking-endpoints-reviewed |
 | tracking-sohu | 搜狐追踪 | 1 | sohu |
 | tracking-tme | 音乐追踪 | 2 | tencent-tme |
+| tracking-vendor-reviewed | 厂商统计与诊断精选 | 18 | tracking, tracking-mi, tracking-tme, tracking-sohu, tracking-endpoints-reviewed, tracking-mozilla-endpoints |
 | trae | Trae | 3 | trae |
 | translate | 翻译 / GoogleTranslate | 2 | @translate |
 | translatewiki | TranslateWiki | 2 | translatewiki |
@@ -1208,6 +1347,7 @@
 | twilio | Twilio | 2 | twilio |
 | twitch | 直播 | 5 | twitch |
 | twitter | 推特 / X | 6 | twitter |
+| twitter-ip-selected | X已核验IPv4及IPv6 / TwitterIP | 11 | @twitter-ip-selected |
 | typeform | Typeform | 2 | @typeform |
 | typekit | Typekit | 2 | typekit |
 | uber | Uber | 2 | uber |
