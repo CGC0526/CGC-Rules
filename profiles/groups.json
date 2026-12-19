@@ -226,7 +226,28 @@
     "dola",
     "youmind",
     "lmarena",
-    "consensus"
+    "consensus",
+    "firecrawl",
+    "tavily",
+    "exa",
+    "browserbase",
+    "togetherai",
+    "fireworksai",
+    "baseten",
+    "replicate",
+    "falai",
+    "heygen",
+    "synthesia",
+    "lovable",
+    "bolt",
+    "v0",
+    "ideogram",
+    "leonardo",
+    "krea",
+    "pika",
+    "lumaai",
+    "gamma",
+    "youcom"
   ],
   "devtools": [
     "github",
@@ -303,7 +324,13 @@
     "rubychina",
     "tidelift",
     "metabase",
-    "turso"
+    "turso",
+    "firecrawl",
+    "browserbase",
+    "modal",
+    "lovable",
+    "bolt",
+    "v0"
   ],
   "cloud-host": [
     "aws",
@@ -338,7 +365,9 @@
     "supabase",
     "railway",
     "render",
-    "neon"
+    "neon",
+    "baseten",
+    "modal"
   ],
   "cdn-platform": [
     "cloudflare",
@@ -468,7 +497,8 @@
     "obsidian",
     "craft",
     "todoist",
-    "ticktick"
+    "ticktick",
+    "gamma"
   ],
   "creative": [
     "adobe",
@@ -499,7 +529,14 @@
     "hanyi",
     "morisawa",
     "myfonts",
-    "tilda"
+    "tilda",
+    "heygen",
+    "synthesia",
+    "ideogram",
+    "leonardo",
+    "krea",
+    "pika",
+    "lumaai"
   ],
   "payments": [
     "alipay",
@@ -1340,7 +1377,10 @@
     "yandex",
     "naver",
     "sogou",
-    "chinaso"
+    "chinaso",
+    "tavily",
+    "exa",
+    "youcom"
   ],
   "medicine": [
     "pubmed",

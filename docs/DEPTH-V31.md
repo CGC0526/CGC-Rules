@@ -39,3 +39,43 @@ Semantic Scholar、Figshare、Zenodo、OSF：官方 API 及平台资料证明根
 | epocrates | epocrates | medicine | epocrates.com | discover.epocrates.com |
 | webmd | WebMD | medicine | webmd.com | customercare.webmd.com |
 | ivpn | IVPN | network,vpn-services | ivpn.net | api.ivpn.net |
+
+
+## 新一轮既有业务深度复核
+
+- Canva：固定源中原有 canvastatus.com，经 https://www.canvastatus.com/ 核对为官方状态，补专属后缀。https://www.canva.com/help/allow-canva-through-firewall/ 明列 Canva AI、Code、Apps 与分享域；其中公开分享与用户发布内容、第三方应用端点不机械收录；canva.ai 等非锁定项目单独待核，保留 Cloudflare 验证共享主机原归属。
+- DrugBank：官方 API 文档、开发账户明确 api.drugbank.com、docs.drugbank.com、dev.drugbank.com，仅补三个精确入口，原 go.drugbank.com 保留；不把其他未知租户或区域全覆盖。
+- Cleveland Clinic：官方 MyChart 的登录入口 mychart.clevelandclinic.org 及公开官方帮助页面实际引用 assets.clevelandclinic.org，补两个精确主机；不转移 Epic 共用登录及 Zoom 通用视频服务，原 my.clevelandclinic.org 保留。
+- Mistral、Groq、Ollama：官方接口说明分别核实 https://docs.mistral.ai/studio/agents/reference/cli 、 https://console.groq.com/docs/openai 、 https://docs.ollama.com/quickstart 中的默认/区域 API 路径与登录，均已落在现有后缀内。不为增加数量拆出已涵盖子域或私有端点。
+- Figma：官方 https://help.figma.com/hc/en-us/articles/19424714305943-Adjust-your-network-settings 明列额外网站发布、第三方 WAF、JS 和共享基础设施；不自动加入公共用户项目/共享主机，政府版和专属端点待单独确认。
+- Replit：官方 https://docs.replit.com/features/project-setup/configuration 明确 replit.dev 是用户项目环境，replit.app 是用户部署范围，不能将全部用户站点当作 Replit 主服务，保留 replit.com。
+- Midjourney： https://docs.midjourney.com/hc/en-us/articles/33329460426765-Website-Overview 确认现行生成、历史与编辑主站，Discord 通用平台不转移。
+
+## AI 检索、推理、开发和创作服务（22 项新增）
+
+第一方平台/API 文档核实服务范围和当前入口。Together AI 当前 .ai 主域及文档记载的旧精确 API；Vercel 官方迁移公告确认 v0.app 与 v0.dev 同一服务；fal.run/queue.fal.run、ydc-index.io 仅精确 API。Baseten 精确限定公共控制面与推理入口，未知用户部署子域不泛化；Bolt、Lovable、Modal 的用户托管域 bolt.host、lovable.app、modal.run、modal.direct 不纳入。Pika 仅创作平台 pika.art，不将另一个 AI Self 产品或第三方 CDN 混入。
+
+| ID | 名称 | 聚合组 | 匹配 |
+|---|---|---|---|
+| firecrawl | Firecrawl | ai-tools,devtools | firecrawl.dev |
+| tavily | Tavily | ai-tools,search | tavily.com |
+| exa | Exa | ai-tools,search | exa.ai |
+| browserbase | Browserbase | ai-tools,devtools | browserbase.com |
+| togetherai | TogetherAI | ai-tools | together.ai =api.together.xyz |
+| fireworksai | FireworksAI | ai-tools | fireworks.ai |
+| baseten | Baseten | ai-tools,cloud-host | =baseten.co =www.baseten.co =docs.baseten.co =api.baseten.co =inference.baseten.co =app.baseten.co |
+| replicate | Replicate | ai-tools | replicate.com |
+| falai | fal / falAI | ai-tools | fal.ai =fal.run =queue.fal.run |
+| modal | Modal | cloud-host,devtools | modal.com |
+| heygen | HeyGen | ai-tools,creative | heygen.com |
+| synthesia | Synthesia | ai-tools,creative | synthesia.io |
+| lovable | Lovable | ai-tools,devtools | lovable.dev |
+| bolt | Bolt.new | ai-tools,devtools | bolt.new |
+| v0 | Vercel-v0 | ai-tools,devtools | v0.app v0.dev |
+| ideogram | Ideogram | ai-tools,creative | ideogram.ai |
+| leonardo | LeonardoAI | ai-tools,creative | leonardo.ai |
+| krea | Krea | ai-tools,creative | krea.ai |
+| pika | Pika | ai-tools,creative | pika.art |
+| lumaai | LumaAI | ai-tools,creative | lumalabs.ai |
+| gamma | Gamma | ai-tools,office-tools | gamma.app |
+| youcom | You.com | ai-tools,search | you.com =ydc-index.io |

@@ -226,7 +226,7 @@ evernote Evernote evernote evernote.com
 slack Slack slack slack.com slack-files.com
 trello Trello trello trello.com trellocdn.com
 atlassian Atlassian atlassian atlassian.com atlassian.net atlassian-dev.net
-canva Canva canva canva.com
+canva Canva canva canva.com canvastatus.com
 figma Figma figma figma.com
 framer Framer framer framer.com framerstatic.com framer.website
 zendesk Zendesk @zendesk zendesk.com =static.zdassets.com
@@ -1157,10 +1157,10 @@ ohif OHIF @ohif ohif.org
 mimsoftware MIMSoftware @mimsoftware mimsoftware.com
 3dslicer 3DSlicer @3dslicer slicer.org =slicer.cdash.org
 mayoclinic MayoClinic @mayoclinic mayoclinic.org
-clevelandclinic ClevelandClinic @clevelandclinic my.clevelandclinic.org
+clevelandclinic ClevelandClinic @clevelandclinic my.clevelandclinic.org =mychart.clevelandclinic.org =assets.clevelandclinic.org
 msdmanuals 默沙东诊疗手册|MSDManuals @msdmanuals msdmanuals.com
 mdcalc MDCalc @mdcalc mdcalc.com
-drugbank DrugBank @drugbank go.drugbank.com
+drugbank DrugBank @drugbank go.drugbank.com =api.drugbank.com =docs.drugbank.com =dev.drugbank.com
 healthline Healthline @healthline healthline.com
 lmarena LMArena @lmarena lmarena.ai
 consensus Consensus @consensus consensus.app
@@ -1223,3 +1223,25 @@ roborock 石头科技|Roborock @roborock roborock.com
 epocrates epocrates @epocrates epocrates.com
 webmd WebMD @webmd webmd.com
 ivpn IVPN @ivpn ivpn.net
+firecrawl Firecrawl @firecrawl firecrawl.dev
+tavily Tavily @tavily tavily.com
+exa Exa @exa exa.ai
+browserbase Browserbase @browserbase browserbase.com
+togetherai TogetherAI @togetherai together.ai =api.together.xyz
+fireworksai FireworksAI @fireworksai fireworks.ai
+baseten Baseten @baseten =baseten.co =www.baseten.co =docs.baseten.co =api.baseten.co =inference.baseten.co =app.baseten.co
+replicate Replicate @replicate replicate.com
+falai fal|falAI @falai fal.ai =fal.run =queue.fal.run
+modal Modal @modal modal.com
+heygen HeyGen @heygen heygen.com
+synthesia Synthesia @synthesia synthesia.io
+lovable Lovable @lovable lovable.dev
+bolt Bolt.new @bolt bolt.new
+v0 Vercel-v0 @v0 v0.app v0.dev
+ideogram Ideogram @ideogram ideogram.ai
+leonardo LeonardoAI @leonardo leonardo.ai
+krea Krea @krea krea.ai
+pika Pika @pika pika.art
+lumaai LumaAI @lumaai lumalabs.ai
+gamma Gamma @gamma gamma.app
+youcom You.com @youcom you.com =ydc-index.io

@@ -632,7 +632,10 @@
     "https://www.mayoclinic.org/"
   ],
   "@clevelandclinic": [
-    "https://my.clevelandclinic.org/"
+    "https://my.clevelandclinic.org/",
+    "https://my.clevelandclinic.org/online-services/mychart",
+    "https://mychart.clevelandclinic.org/public/AppInfo.html",
+    "https://my.clevelandclinic.org/resources/mychart-central"
   ],
   "@msdmanuals": [
     "https://www.msdmanuals.com/"
@@ -641,7 +644,9 @@
     "https://www.mdcalc.com/"
   ],
   "@drugbank": [
-    "https://go.drugbank.com/"
+    "https://go.drugbank.com/",
+    "https://docs.drugbank.com/api-docs",
+    "https://dev.drugbank.com/guides/tutorials/api_authentication"
   ],
   "@healthline": [
     "https://www.healthline.com/"
@@ -933,5 +938,91 @@
   "@ivpn": [
     "https://www.ivpn.net/privacy-guides/self-audit-series-part2/",
     "https://www.ivpn.net/"
+  ],
+  "@firecrawl": [
+    "https://www.firecrawl.dev/blog/mastering-firecrawl-search-endpoint",
+    "https://www.firecrawl.dev/web-data-api"
+  ],
+  "@tavily": [
+    "https://docs.tavily.com/",
+    "https://help.tavily.com/articles/4840311948-tavily-search-api"
+  ],
+  "@exa": [
+    "https://github.com/exa-labs/agent-skills/blob/main/skills/build-with-exa/references/search.md",
+    "https://tpc-search.exa.ai/search-the-web-and-extract-page-content-in-a-single-api-call"
+  ],
+  "@browserbase": [
+    "https://www.browserbase.com/blog/what-is-a-browserbase-browser"
+  ],
+  "@togetherai": [
+    "https://docs.together.ai/docs/administration/api-keys",
+    "https://support.together.ai/articles/7147082565-how-to-regenerate-my-api-key"
+  ],
+  "@fireworksai": [
+    "https://docs.fireworks.ai/getting-started/quickstart",
+    "https://docs.fireworks.ai/tools-sdks/openai-compatibility"
+  ],
+  "@baseten": [
+    "https://www.baseten.co/blog/ci-cd-for-ai-model-deployments/",
+    "https://docs.baseten.co/reference/inference-api/chat-completions",
+    "https://docs.baseten.co/status/status"
+  ],
+  "@replicate": [
+    "https://replicate.com/docs/reference/http",
+    "https://replicate.com/docs/reference/openapi"
+  ],
+  "@falai": [
+    "https://fal.ai/docs/api-reference/inference-api",
+    "https://fal.ai/docs/documentation/quickstart"
+  ],
+  "@modal": [
+    "https://modal.com/docs/guide/endpoints",
+    "https://modal.com/docs/guide/webhook-urls"
+  ],
+  "@heygen": [
+    "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+    "https://www.heygen.com/blog/heygen-api-guide"
+  ],
+  "@synthesia": [
+    "https://developers.synthesia.io/docs/introduction",
+    "https://help.synthesia.io/en/articles/6341327-how-do-i-use-the-synthesia-api"
+  ],
+  "@lovable": [
+    "https://docs.lovable.dev/features/custom-domain"
+  ],
+  "@bolt": [
+    "https://support.bolt.new/building/intro-bolt"
+  ],
+  "@v0": [
+    "https://vercel.com/blog/v0-app",
+    "https://v0.app/docs/api/v1/quickstart"
+  ],
+  "@ideogram": [
+    "https://developer.ideogram.ai/ideogram-api/quickstart",
+    "https://developer.ideogram.ai/ideogram-api/api-overview"
+  ],
+  "@leonardo": [
+    "https://docs.leonardo.ai/docs/getting-started",
+    "https://leonardo.ai/api"
+  ],
+  "@krea": [
+    "https://www.krea.ai/app/api/quickstart",
+    "https://www.krea.ai/blog/krea-2-api-launch"
+  ],
+  "@pika": [
+    "https://pika.art/blog/welcome-to-the-new-pika",
+    "https://experiment.pika.art/dev/"
+  ],
+  "@lumaai": [
+    "https://docs.lumalabs.ai/docs/welcome",
+    "https://lumalabs.ai/api"
+  ],
+  "@gamma": [
+    "https://help.gamma.app/en/articles/11962420-does-gamma-have-an-api",
+    "https://developers.gamma.app/"
+  ],
+  "@youcom": [
+    "https://you.com/docs/quickstart",
+    "https://you.com/docs/choose-the-right-api"
   ]
 }
