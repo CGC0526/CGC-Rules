@@ -62,6 +62,7 @@ jobs:
       - run: bash build/release.sh prepare
         env:
           REVIEWED_SOURCE: ${{ needs.review.outputs.approved }}
+          CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
       - uses: actions/attest-build-provenance@977bb373ede98d70efdf65b84cb5f73e068dcc2a
         with:
           subject-path: dist/manifest.json

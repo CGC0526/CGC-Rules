@@ -2,6 +2,7 @@
 import copy
 import hashlib
 import json
+import os
 import sys
 import unittest
 from pathlib import Path
@@ -11,6 +12,22 @@ sys.path.insert(0, 'build')
 import refresh
 
 class RefreshTest(unittest.TestCase):
+    def test_api_token_scope(self):
+        from verify import upstream_headers
+        env={'GITHUB_ACTIONS':'true','CGC_UPSTREAM_API_TOKEN':'synthetic-ci-token'}
+        good='https://api.github.com/repos/v2fly/domain-list-community'
+        with patch.dict(os.environ,env,clear=True):
+            self.assertEqual(upstream_headers(good)['Authorization'],'Bearer synthetic-ci-token')
+            self.assertEqual(upstream_headers(good+'/commits/master')['Authorization'],'Bearer synthetic-ci-token')
+            for url in ('https://raw.githubusercontent.com/v2fly/domain-list-community/master/LICENSE',
+                        'https://cdn.jsdelivr.net/gh/v2fly/domain-list-community@master/LICENSE',
+                        'http://api.github.com/repos/v2fly/domain-list-community',
+                        'https://api.github.com.example.org/repos/v2fly/domain-list-community',
+                        'https://api.github.com@other.example/repos/v2fly/domain-list-community',
+                        'https://api.github.com/rate_limit'):
+                self.assertNotIn('Authorization',upstream_headers(url))
+        with patch.dict(os.environ,{'CGC_UPSTREAM_API_TOKEN':'synthetic-ci-token'},clear=True):
+            self.assertNotIn('Authorization',upstream_headers(good))
     def test_changed_snapshot(self):
         original = json.loads(Path('sources/lock.json').read_bytes())
         lock = copy.deepcopy(original)
