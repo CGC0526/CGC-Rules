@@ -161,7 +161,7 @@ async function init(){
  $('ver').textContent='v'+m.version;
  $('status').textContent=(fallback?'备用快照 · 请优先使用 Fixed · ':'')+Object.keys(rows).length+' 个单项 · '+groups.length+' 个组合 · '+new Date(m.generated).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
  $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=meta?.aiMirror===true&&meta.ref===ref?'./ai/catalog.json':root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
- for(const [k,v] of Object.entries(m.services))if(v.bulk?.scope==='exact')loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
+ for(const [k,v] of Object.entries(m.services))if(['exact','regional-fallback'].includes(v.bulk?.scope))loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
  opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,pretty(k)])]);
  for(const c of clients){let b=node('button',c);b.onclick=()=>choose(c);$('tabs').append(b)}
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;
@@ -173,9 +173,26 @@ function choose(c){client=c;for(const b of $('tabs').children)b.setAttribute('ar
  opts('fmt',[['auto','推荐格式'],...Array.from(new Set(paths.filter(([p,d])=>d.client===c).map(([p,d])=>d.format))).map(x=>[x,x])]);reset()}
 function reset(){limit=36;draw()}
 const bulkSets=new Map(),bulkFailed=new Set();
+function regionalIndex(lines){
+ const exact=new Set(),suffix=new Set();
+ for(const line of lines){
+  const match=/^(DOMAIN|DOMAIN-SUFFIX),([a-z0-9-]+(?:\.[a-z0-9-]+)+)$/.exec(line);
+  if(!match)throw Error('invalid regional row');
+  (match[1]==='DOMAIN'?exact:suffix).add(match[2]);
+ }
+ return {has(q){
+  if(exact.has(q))return true;
+  for(let name=q;name.includes('.');name=name.slice(name.indexOf('.')+1)){
+   if(suffix.has(name))return true;
+  }
+  return false;
+ }};
+}
 async function loadBulk(k,v,meta){
  const p=v.bulk.matchesPath,d=m.files[p];
- if(p!=='sources/bulk/hagezi-light.txt'||!d||d.sha256!==v.bulk.sha256){bulkFailed.add(k);return}
+ const regional=v.bulk.scope==='regional-fallback';
+ const allowed=regional?/^(mainland|overseas)-(regional|fallback)$/.test(k)&&p==='sources/region-fallback/'+k+'.list':p==='sources/bulk/hagezi-light.txt';
+ if(!allowed||!d||d.sha256!==v.bulk.sha256){bulkFailed.add(k);return}
  try{
   let raw;try{raw=await verified(root+ref+'/'+p,d.sha256)}catch(e){
    if(meta?.ref!==ref)throw e;
@@ -183,7 +200,7 @@ async function loadBulk(k,v,meta){
   }
   const vals=raw.split(/\r?\n/).filter(x=>x&&!x.startsWith('#'));
   const set=new Set(vals);if(set.size!==v.count||vals.length!==set.size)throw Error('bulk count');
-  bulkSets.set(k,set);
+  bulkSets.set(k,regional?regionalIndex(vals):set);
  }catch{bulkFailed.add(k)}
 }
 async function copy(url){try{await navigator.clipboard.writeText(url);$('note').textContent='已复制 '+client+' 链接';clearTimeout(timer);timer=setTimeout(()=>$('note').textContent='',1700)}catch{prompt('复制规则地址',url)}}
@@ -256,11 +273,12 @@ function batch(){
   del.onclick=()=>{picked.delete(k);draw()};
   line.append(node('strong',(i+1)+' · '+pretty(k)),up,del);list.append(line);
   for(const n of m.services[k].bulk?.exclusiveWith||[])if(seen.has(n))warn.add(pretty(k)+' 和 '+pretty(n)+' 是同地区不同口径，请只选一种');
+  if(m.services[k].bulk?.variant==='remainder')warn.add(pretty(k)+' 仅含补集，不保证与所选单项合并后覆盖独立版');
   const members=m.services[k].members||[k];
   let found=false;
   for(const id of members){
    if(seen.has(id))warn.add('重复成员 '+pretty(id));
-   if(valid&&!found){if(m.services[id].bulk){if(m.services[id].bulk.scope==='regional-fallback')warn.add(pretty(id)+' 未载入静态模拟，请在客户端核对实际分流');else if(m.services[id].bulk.scope!=='exact')warn.add(pretty(id)+' 需要客户端 ASN/DNS 数据，静态模拟不完整');else if(!bulkSets.has(id))warn.add(pretty(id)+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
+   if(valid&&!found){if(m.services[id].bulk){if(!['exact','regional-fallback'].includes(m.services[id].bulk.scope))warn.add(pretty(id)+' 需要客户端 ASN/DNS 数据，静态模拟不完整');else if(!bulkSets.has(id))warn.add(pretty(id)+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
   }
   if(found)hits.push(k);
   for(const id of members){
@@ -269,7 +287,7 @@ function batch(){
   members.forEach(x=>seen.add(x));
  }
  $('warn').textContent=[...warn].slice(0,6).join(' · ')+(warn.size>6?' … 共 '+warn.size+' 项':'');
- $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'专项数据尚未验证或需客户端 ASN/DNS，无法确定未命中':'所选组合未命中'):'首次命中 '+pretty(hits[0])+(hits.length>1?' · 后续匹配 '+hits.slice(1).map(pretty).join('、'):'');
+ $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'专项数据尚未验证或需客户端 ASN/DNS，无法确定未命中':'所选组合未命中'):(ids.slice(0,ids.indexOf(hits[0])).some(k=>m.services[k].bulk&&!bulkSets.has(k))?'前置规则未完整验证 · 已知命中 ':'首次命中 ')+pretty(hits[0])+(hits.length>1?' · 后续匹配 '+hits.slice(1).map(pretty).join('、'):'');
  for(const [b,branch] of [['bs','stable'],['bf',ref]]){
   $(b).disabled=!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
   $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+(m.shortPaths?.[map.get(k)]||map.get(k))).join('\n'));
