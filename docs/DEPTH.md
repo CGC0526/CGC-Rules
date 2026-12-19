@@ -1,17 +1,20 @@
-# 单规则覆盖表 · 3.1.0
+# 单规则覆盖表 · 3.2.0
 
-共 476 个单项仅包含一条匹配。DOMAIN 仅限精确主机，DOMAIN-SUFFIX 涵盖根域和子域。优先核查认证、下载、媒体、API 和专用 CDN。仅在确认归属后补充。
+共 487 个单项仅包含一条匹配。DOMAIN 仅限精确主机，DOMAIN-SUFFIX 涵盖根域和子域。优先核查认证、下载、媒体、API 和专用 CDN。仅在确认归属后补充。
 
 | ID | 类型 | 当前范围 | 来源键 |
 |---|---|---|---|
 | ads | DOMAIN | pagead.l.google.com | google |
+| ads-amazon-endpoints | DOMAIN | amazon-adsystem.com | amazon |
 | ads-cctv | DOMAIN | ad.cctv.com | cctv |
 | ads-google | DOMAIN | adservice.google.com | google |
 | ads-kugou | DOMAIN | ads.service.kugou.com | kugou |
 | ads-netease | DOMAIN | ads.music.126.net | netease |
 | ads-sohu | DOMAIN | ads.sohu.com | sohu |
+| ads-spotify-endpoints | DOMAIN | adeventtracker.spotify.com | spotify |
 | ads-tme | DOMAIN | ad.tencentmusic.com | tencent-tme |
 | ads-yahoo | DOMAIN | ads.yahoo.com | yahoo |
+| game-download-delivery-cn | DOMAIN | tlu.dl.delivery.mp.microsoft.com | category-game-platforms-download |
 | google-news | DOMAIN | news.google.com | @google-news |
 | pcdn | DOMAIN | pcdn.biliapi.net | @pcdn |
 | testflight | DOMAIN | testflight.apple.com | @testflight |
@@ -67,7 +70,12 @@
 | bell | DOMAIN-SUFFIX | bell.ca | @bell |
 | betterexplained | DOMAIN-SUFFIX | betterexplained.com | betterexplained |
 | biorxiv | DOMAIN-SUFFIX | biorxiv.org | @biorxiv |
+| bitcoin | DOMAIN-SUFFIX | bitcoin.org | category-cryptocurrency |
+| bitfinex | DOMAIN-SUFFIX | bitfinex.com | category-cryptocurrency |
+| bitget | DOMAIN-SUFFIX | bitget.com | category-cryptocurrency |
+| bitstamp | DOMAIN-SUFFIX | bitstamp.net | category-cryptocurrency |
 | blender | DOMAIN-SUFFIX | blender.org | blender |
+| blockchain | DOMAIN-SUFFIX | blockchain.com | category-cryptocurrency |
 | bluepoch | DOMAIN-SUFFIX | bluepoch.com | bluepoch |
 | bmj | DOMAIN-SUFFIX | bmj.com | @bmj |
 | bolt | DOMAIN-SUFFIX | bolt.new | @bolt |
@@ -107,6 +115,7 @@
 | codecademy | DOMAIN-SUFFIX | codecademy.com | codecademy |
 | codeforces | DOMAIN-SUFFIX | codeforces.com | codeforces |
 | coinbase | DOMAIN-SUFFIX | coinbase.com | @coinbase |
+| coindesk | DOMAIN-SUFFIX | coindesk.com | category-cryptocurrency |
 | consensus | DOMAIN-SUFFIX | consensus.app | @consensus |
 | coolapk | DOMAIN-SUFFIX | coolapk.com | coolapk |
 | cowtransfer | DOMAIN-SUFFIX | cowtransfer.com | cowtransfer |
@@ -175,6 +184,7 @@
 | gamma | DOMAIN-SUFFIX | gamma.app | @gamma |
 | gandi | DOMAIN-SUFFIX | gandi.net | gandi |
 | ganji | DOMAIN-SUFFIX | ganji.com | ganji |
+| gateio | DOMAIN-SUFFIX | gate.io | gateio |
 | geico | DOMAIN-SUFFIX | geico.com | @geico |
 | glyphs | DOMAIN-SUFFIX | glyphsapp.com | glyphs |
 | gmail | DOMAIN-SUFFIX | gmail.com | google |
@@ -222,6 +232,7 @@
 | kernel | DOMAIN-SUFFIX | kernel.org | kernel |
 | kick | DOMAIN-SUFFIX | kick.com | kick |
 | klarna | DOMAIN-SUFFIX | klarna.com | @klarna |
+| kraken | DOMAIN-SUFFIX | kraken.com | kraken |
 | krea | DOMAIN-SUFFIX | krea.ai | @krea |
 | kuaidi100 | DOMAIN-SUFFIX | kuaidi100.com | kuaidi100 |
 | kuwo | DOMAIN-SUFFIX | kuwo.cn | kuwo |
