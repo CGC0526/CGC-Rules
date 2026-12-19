@@ -312,4 +312,46 @@ class V3(unittest.TestCase):
                ('IP-CIDR6','2001:db8::/48'),('IP-CIDR6','2001:db8::/32')]
         self.assertEqual(list(reduce_group(cases)),[cases[i] for i in (0,2,4,6)])
 
+class CoverageTests(unittest.TestCase):
+    def test_boundaries(self):
+        from build.coverage_map import compare
+        d, s = 'DOMAIN', 'DOMAIN-SUFFIX'
+        rows = {(d,'badexample.org'), (s,'example.org'), (d,'example.org'), (d,'a.example.org')}
+        narrow = ('login', {(d,'a.example.org')})
+        broad = ('base', {(s,'example.org')})
+        def check(order):
+            return {row:(status, full, part) for row,status,full,part in compare(rows,order)}
+        result = check([narrow])
+        self.assertEqual(result[s,'example.org'][0], 'partial')
+        self.assertEqual(result[d,'example.org'][0], 'absent')
+        result = check([narrow,broad])
+        self.assertEqual(result[d,'badexample.org'][0], 'absent')
+        self.assertEqual(result[d,'a.example.org'][1][1], 'login')
+        self.assertEqual(result[s,'example.org'][2][1], 'login')
+        self.assertIsNone(check([broad,narrow])[s,'example.org'][2])
+        self.assertEqual(check([('root',{(d,'example.org')})])[s,'example.org'][0], 'partial')
+
+    def test_regional_delta(self):
+        from build.coverage_map import report
+        manifest = read(root/'manifest.json')
+        ids = sorted(k for k,d in manifest['services'].items() if 'profile' in d)
+        ids += sorted(d['id'] for d in manifest['files'].values()
+                      if d.get('client')=='Loon' and d.get('format')=='combined'
+                      and d['id'].startswith('compat-'))
+        baseline = {
+            'mainland-plus':'233b8a47bdbadcb32a57a4dd0d44995b7de62dae3d15b00430e156530c2eba79',
+            'mainland-regional':'fb38f1ba0160cd546545125fd115195f6517519eb558eecc30a46a00747a8a3d',
+            'global-plus':'87bc0debe6a5eb1fa617cd10f36c29635aff0f527ec6c759ecd349f14187e90e',
+            'overseas-regional':'990e2dc2b22c98adfd7281c722d1f79201668e6876c3369caff24fc55b3d3dc3',
+        }
+        for side, old in [('mainland','mainland-plus'),('overseas','global-plus')]:
+            regional = side+'-regional'
+            for target, selected in [(old,[regional]),(regional,ids+[side+'-fallback'])]:
+                with self.subTest(target=target):
+                    result = report(root,target,selected,True)
+                    delta = [(row,status) for row,status,*_ in result['rows'] if status!='covered']
+                    actual = digest(json.dumps(delta).encode())
+                    self.assertEqual(actual, baseline[target],
+                                     f"Review {target} migration before updating baseline: {delta[:3]}")
+
 if __name__=='__main__':unittest.main(verbosity=2)
