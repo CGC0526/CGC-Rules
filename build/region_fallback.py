@@ -3,7 +3,13 @@ import json,re,unicodedata
 from pathlib import Path as P
 ROOT=P('sources/region-fallback')
 LOCK=ROOT/'lock.json'
-CLASSES={'mainland-fallback':('国内兜底','GEOLOCATION-CN'), 'overseas-fallback':('海外兜底','GEOLOCATION-!CN')}
+CLASSES={
+    'mainland-regional':('国内地区','GEOLOCATION-CN'),
+    'overseas-regional':('海外地区','GEOLOCATION-!CN'),
+    'mainland-fallback':('国内兜底补集','GEOLOCATION-CN'),
+    'overseas-fallback':('海外兜底补集','GEOLOCATION-!CN'),
+}
+SAME_REGION=(('mainland-regional','mainland-fallback'),('overseas-regional','overseas-fallback'))
 PIN_REGISTRY='https://github.com/v2fly/domain-list-community/releases/download/'
 CHECK_HOSTS={
  'apple.com','accounts.google.com','account.apple.com','chatgpt.com','qlogo.cn','paypal.com','alipay.com','tencent.com','steamcontent.com','api.openai.com',
@@ -46,11 +52,20 @@ def load(core, existing=()):
             need(t in ('full','domain') and '.' in v and host(v)==v and re.fullmatch(r'[a-z0-9!_\-]+(?:,[a-z0-9!_\-]+)*',src),('regional row',l))
             rows.append(('DOMAIN' if t=='full' else 'DOMAIN-SUFFIX',v))
         need(len(rows)==len(set(rows))==rec['rows'] and rows,'region list inventory')
-        need(not intersects(rows,protected),('regional overlaps protected',k,sorted(intersects(rows,protected))[:6]))
+        if k.endswith('-fallback'):
+            overlap=intersects(rows,protected)
+            need(not overlap,('regional remainder overlaps protected',k,sorted(overlap)[:6]))
+        else:
+            need(not intersects(rows,{('DOMAIN-SUFFIX',v) for v in SHARED}),('independent regional contains shared namespace',k))
         suffix={v for t,v in rows if t=='DOMAIN-SUFFIX'}
         need(not any(any(x in suffix for x in tails(v)[t=='DOMAIN-SUFFIX':]) for t,v in rows),'redundant regional row')
         sets[k]=(path,raw,rows)
-    need(not intersects(sets['mainland-fallback'][2],sets['overseas-fallback'][2]),'cross-region intersection')
+    for complete,remainder in SAME_REGION:
+        full=sets[complete][2];subset=sets[remainder][2]
+        entries=set(full);suffix={v for t,v in full if t=='DOMAIN-SUFFIX'}
+        need(len(full)>len(subset) and all((t,v) in entries or any(s in suffix for s in tails(v)) for t,v in subset),
+             ('remainder not a coverage subset',remainder))
+    need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'cross-region intersection')
     return r,sets
 def existing_domains(files,out):
     for p,d in files.items():
@@ -61,21 +76,26 @@ def existing_domains(files,out):
 def add(info,write,index,core,formats,files,out):
     from build.compile import digest
     r,sets=load(core,existing_domains(files,out))
-    cat=index['ai/catalog.json'];primary={'id':'regional-fallback','label':'可选地区兜底'}
+    cat=index['ai/catalog.json'];primary={'id':'regional-fallback','label':'地区规则与兜底'}
     cat['categories'][primary['id']]=primary['label']
     write(str(LOCK),LOCK.read_text())
     for k,(p,raw,rows) in sets.items():
         title,label=CLASSES[k]; path=str(ROOT/(k+'.list'))
+        variant='remainder' if k.endswith('-fallback') else 'standalone'
+        partner=k.replace('-fallback','-regional') if variant=='remainder' else k.replace('-regional','-fallback')
         reasons=['optional-special','policy-sensitive','region-boundary']
-        cl=dict(primary=primary,categories=[primary],reviewReasons=reasons,role='地区域名兜底',roleEvidence='explicit')
+        cl=dict(primary=primary,categories=[primary],reviewReasons=reasons,role='专项后的地区补集' if variant=='remainder' else '可独立订阅的地区域名',roleEvidence='explicit')
         plain=''.join(t+','+v+'\n' for t,v in rows)
         write(path,plain);write(str(p),raw.decode())
         src=PIN_REGISTRY+r['releaseTag']+'/dlc.dat_plain.yml'
         bulk=dict(license='MIT',version=r['sourceCommit'], sourceUrl=src, sourceCategory=label,
             licensePath='sources/LICENSE.v2fly', matchesPath=path, rowProvenancePath=str(p),
             sha256=digest(plain.encode()),defaultEnabled=False,scope='regional-fallback',requiresReview=True,
-            precedence='after local/explicit service subscriptions and before final fallback; never auto-assign policy')
-        aliases=[title,'Mainland Fallback' if label=='GEOLOCATION-CN' else 'Overseas Fallback']
+            variant=variant,exclusiveWith=[partner],precedence='after explicit policies, before final; never auto-assign policy',
+            usage='complements published project specialists; only use when the relevant specialist subscriptions are already loaded'
+                if variant=='remainder' else 'use for broad coverage without assuming any private configuration; overlaps specialists intentionally')
+        aliases=[title,('Mainland' if label=='GEOLOCATION-CN' else 'Overseas')+
+                 (' Remainder' if variant=='remainder' else ' Regional')]
         info[k]=dict(aliases=aliases,source='@regional-fallback',count=len(rows),bulk=bulk)
         forms={}
         for client,fmt,part,data in formats(rows):

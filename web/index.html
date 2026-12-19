@@ -48,7 +48,7 @@ let m,ref,client='Surge',timer,limit=36,icons={},iconMeta={},rows={},info={},pat
 const featured=['apple','google','microsoft','ai-tools','openai','gemini','anthropic','deepseek','youtube','telegram','netflix','disney','wechat','onedrive','emby','apple-family','google-family','ms-family','medicine','academic','translate','payment','email','game','lan','basic'];
 const label={rsna:'RSNA',acr:'ACR',ajr:'AJR',jama:'JAMA',bmj:'BMJ',doi:'DOI',nccn:'NCCN',pubmed:'PubMed',cnki:'CNKI',ieee:'IEEE',radiopaedia:'Radiopaedia',arxiv:'arXiv',uptodate:'UpToDate',icloudprivaterelay:'iCloud Private Relay',appstore:'App Store',googlefcm:'Google FCM',itunes:'iTunes',msn:'MSN',xbox:'Xbox',gitlab:'GitLab',npmjs:'npm',playstation:'PlayStation',chatgpt:'ChatGPT',ai:'AI',openai:'OpenAI',google:'Google',apple:'Apple',microsoft:'Microsoft',onedrive:'OneDrive',youtube:'YouTube',netflix:'Netflix',disney:'Disney+',wechat:'WeChat',tiktok:'TikTok',icloud:'iCloud',github:'GitHub',emby:'Emby',deepseek:'DeepSeek',apns:'APNs',lan:'LAN',pcdn:'PCDN',httpdns:'HTTPDNS',vscode:'VS Code',xai:'xAI',gemini:'Gemini',anthropic:'Anthropic',telegram:'Telegram',translate:'Google Translate',testflight:'TestFlight',qwen:'Qwen',paypal:'PayPal'};
 const upstreamScope=s=>s==='surge-native'||s==='loon-native';
-const risk=k=>/^(ads($|-)|tracking($|-)|basic$|enhanced$|pcdn$|httpdns$|privacy$|ad-extended$|dns-bogus-ip$|sukka-reject-ip$|mainland-fallback$|overseas-fallback$|compat-)/.test(k);
+const risk=k=>/^(ads($|-)|tracking($|-)|basic$|enhanced$|pcdn$|httpdns$|privacy$|ad-extended$|dns-bogus-ip$|sukka-reject-ip$|mainland-(fallback|regional)$|overseas-(fallback|regional)$|compat-)/.test(k);
 const clean=x=>x.toLowerCase().replace(/[\s_-]/g,'');
 const pretty=k=>m?.services?.[k]?.displayName||label[k]||k.split('-').map(x=>x.charAt(0).toUpperCase()+x.slice(1)).join(' ');
 const node=(t,v)=>{let e=document.createElement(t);e.textContent=v;return e};
@@ -203,7 +203,7 @@ function card(p,d){
  else if(parents.length)detail.append(node('div','分类 · '+parents.map(pretty).join('、')));
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
  if(v.members)detail.append(node('div','为成员使用同一策略时选用。请勿与成员重复导入。'));
- if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':v.bulk.scope==='regional-fallback'?'地区兜底 · 排在专项规则之后 · ':'精确域名 · ')+ '不自动合并；需单独测试。'))}
+ if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':v.bulk.scope==='regional-fallback'?(v.bulk.variant==='standalone'?'独立地区 · 同地区版本择一 · ':'地区补集 · 排在专项规则之后 · '):'精确域名 · ')+ '不自动合并；需单独测试。'))}
  if(!v.members&&!v.bulk)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
@@ -250,6 +250,7 @@ function batch(){
   up.onclick=()=>{[ids[i-1],ids[i]]=[ids[i],ids[i-1]];picked.clear();ids.forEach(x=>picked.add(x));batch()};
   del.onclick=()=>{picked.delete(k);draw()};
   line.append(node('strong',(i+1)+' · '+pretty(k)),up,del);list.append(line);
+  for(const n of m.services[k].bulk?.exclusiveWith||[])if(seen.has(n))warn.add(pretty(k)+' 和 '+pretty(n)+' 是同地区不同口径，请只选一种');
   const members=m.services[k].members||[k];
   let found=false;
   for(const id of members){

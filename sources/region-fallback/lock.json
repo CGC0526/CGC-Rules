@@ -13,10 +13,20 @@
       "rows": 4602,
       "sha256": "a4725e083b9a9b1139bca93420cd99b3f2e74d58c1d9049e948b77debab2790e"
     },
+    "mainland-regional": {
+      "category": "GEOLOCATION-CN",
+      "rows": 7989,
+      "sha256": "9612abb8e477bcea87f887a42cef2966d2d8163479735c8c041868bb7f8d410a"
+    },
     "overseas-fallback": {
       "category": "GEOLOCATION-!CN",
       "rows": 9755,
       "sha256": "631185d75fb3820585ac0a066208b8e27ab761e5c9045bb3cf980fe28716bb5d"
+    },
+    "overseas-regional": {
+      "category": "GEOLOCATION-!CN",
+      "rows": 23275,
+      "sha256": "d58de68f09a989c04f04aa128f1e44a1eb895e05d492b7b0012835ee5d243e1f"
     }
   },
   "sourceCommit": "eed93f0164d3309ec4e987dbac484223820e1b14"

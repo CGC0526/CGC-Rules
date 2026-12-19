@@ -15,7 +15,7 @@ if ai_paths:
         if digest(src/path)!=m['files'][path]['sha256']:raise ValueError('AI digest '+path)
 bulk_paths=[v['bulk']['matchesPath'] for v in m['services'].values() if 'bulk' in v]
 for path in bulk_paths:
-    if (path not in ('sources/bulk/hagezi-light.txt','sources/native/sukka-reject-ip.txt') and not re.fullmatch(r'sources/compat/data/compat-[a-z0-9-]+\.txt',path) and path not in ('sources/region-fallback/mainland-fallback.list','sources/region-fallback/overseas-fallback.list')) or digest(src/path)!=m['files'][path]['sha256']:raise ValueError('bulk digest '+path)
+    if (path not in ('sources/bulk/hagezi-light.txt','sources/native/sukka-reject-ip.txt') and not re.fullmatch(r'sources/compat/data/compat-[a-z0-9-]+\.txt',path) and not re.fullmatch(r'sources/region-fallback/(mainland|overseas)-(fallback|regional)\.list',path)) or digest(src/path)!=m['files'][path]['sha256']:raise ValueError('bulk digest '+path)
 from icon_map import resolve
 active=json.loads(P(sys.argv[4]).read_text()) if len(sys.argv)>4 else None
 source=json.loads(P(sys.argv[5]).read_text()) if len(sys.argv)>5 else None

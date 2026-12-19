@@ -69,7 +69,11 @@ class Test(unittest.TestCase):
             self.assertEqual(meta['scope'],'regional-fallback')
             self.assertFalse(meta['defaultEnabled'])
             self.assertFalse(any(k in members for members in self.groups.values()))
-            self.assertFalse(intersects(rows,[('DOMAIN',x) for x in CHECK_HOSTS]))
+            self.assertEqual(meta['variant'],'remainder' if k.endswith('-fallback') else 'standalone')
+            self.assertTrue(meta['exclusiveWith'])
+            self.assertIn(k,self.m['services'][meta['exclusiveWith'][0]]['bulk']['exclusiveWith'])
+            if meta['variant']=='remainder':
+                self.assertFalse(intersects(rows,[('DOMAIN',x) for x in CHECK_HOSTS]))
             self.assertEqual((root/meta['matchesPath']).read_text().splitlines(),[t+','+v for t,v in rows])
             for c,f,part,data in formats(rows):
                 p=f'{c}/{f}/{k}.'+('yaml' if c in ('Stash','mihomo') else 'list')
@@ -77,7 +81,21 @@ class Test(unittest.TestCase):
                 self.assertEqual(self.f[p]['count'],len(rows))
             for t,v in rows[::127]:
                 self.assertEqual(hit(rows,'z.'+v),t=='DOMAIN-SUFFIX')
-        self.assertFalse(intersects(sets['mainland-fallback'][2],sets['overseas-fallback'][2]))
+        self.assertFalse(intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]))
+        standalone={
+            'mainland':('www.baidu.com','www.jd.com','open.douyin.com','www.alipay.com'),
+            'overseas':('www.youtube.com','chatgpt.com','github.com','www.netflix.com'),
+        }
+        for area,probes in standalone.items():
+            full=sets[area+'-regional'][2]
+            other=sets[('overseas' if area=='mainland' else 'mainland')+'-regional'][2]
+            for hostname in probes:
+                self.assertTrue(hit(full,hostname),(area,hostname))
+                self.assertFalse(hit(other,hostname),(area,hostname))
+            self.assertFalse(hit(sets[area+'-fallback'][2],probes[0]))
+        # Standalone coverage is not merely a remainder of this repository's other rules.
+        for k in ('mainland','overseas'):
+            self.assertGreater(len(sets[k+'-regional'][2]),len(sets[k+'-fallback'][2]))
     def test_short_domain_names_all_clients(self):
         manifest=read(root/'manifest.json')
         files=manifest['files']; paths=manifest['shortPaths']

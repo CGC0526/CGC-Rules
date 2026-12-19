@@ -2,7 +2,7 @@
 
 本项目只提供中立的外部规则集。不创建、读取或修改用户私人配置，不提供节点、机场订阅、DNS、凭据或策略。AI 生成链接清单时不要推断用户的策略选择。
 
-独立地区兜底 `mainland-fallback` / `overseas-fallback` 的 `scope=regional-fallback`；`matchesPath` 为原生 DOMAIN / DOMAIN-SUFFIX 行，`rowProvenancePath` 提供来源分类。默认关闭，不参与普通服务反查或自动合并，只可以排在明确业务规则之后。具体策略由使用者指定。
+地区集 `scope=regional-fallback`：`mainland-regional` / `overseas-regional` 为可独立订阅的域名型地区覆盖；`mainland-fallback` / `overseas-fallback` 是配合专项使用的补集。同一地区选一种（`bulk.exclusiveWith`），不能重复加入。 `matchesPath` 为 DOMAIN / DOMAIN-SUFFIX 行，`rowProvenancePath` 提供来源。默认关闭，不参与普通服务反查或自动合并；明确业务规则先于地区规则，策略由使用者选。
 
 ## 入口
 
