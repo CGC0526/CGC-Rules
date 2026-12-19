@@ -1,4 +1,4 @@
-# 服务目录 · 3.2.2
+# 服务目录 · 3.2.3
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -302,7 +302,7 @@
 | clubhouse | Clubhouse | 2 | 独立规则 |
 | cmb | 招商银行 | 3 | 独立规则 |
 | cmbc | Cmbc | 1 | 独立规则 |
-| cn-bgp-ip | CN Bgp IP | 5452 | 独立规则 |
+| cn-bgp-ip | CN Bgp IP | 5438 | 独立规则 |
 | cn-social | 中文社区 | 84 | 聚合 · 32 项 |
 | cn-video | 国内影音 | 66 | 聚合 · 22 项 |
 | cnbc | Cnbc | 1 | 独立规则 |
