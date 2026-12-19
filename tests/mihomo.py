@@ -1,10 +1,12 @@
 """Load each YAML provider with a local mihomo executable, without starting a proxy."""
-import time,sys,subprocess,shutil,json,tempfile,re
+import time,sys,subprocess,shutil,json,tempfile,re,os
 from pathlib import Path as P
 core=P(sys.argv[1]).resolve()
 print(subprocess.check_output([core,'-v'],text=True))
 with tempfile.TemporaryDirectory() as tmp:
     root=P(tmp)
+    if os.environ.get('CGC_TEST_ASN_DB'):
+        shutil.copyfile(os.environ['CGC_TEST_ASN_DB'],root/'ASN.mmdb')
     shutil.copytree('dist/mihomo',root/'lists')
     files=sorted((root/'lists').glob('*/*.yaml'))
     expected=[p for p in json.load(open('dist/manifest.json'))['files'] if p.startswith('mihomo/')]

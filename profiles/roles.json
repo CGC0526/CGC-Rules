@@ -803,5 +803,9 @@
     "related": [
       "google"
     ]
+  },
+  "dns-bogus-ip": {
+    "role": "DNS 异常应答地址（非通用恶意 IP）",
+    "related": []
   }
 }

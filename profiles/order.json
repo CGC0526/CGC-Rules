@@ -1336,6 +1336,7 @@
   "chatgpt-voice-ip",
   "twitter-ip-selected",
   "netflix-ip-selected",
+  "dns-bogus-ip",
   "cn-bgp-ip",
   "ads-tencent-endpoints",
   "ads-kuaishou-endpoints",

@@ -45,3 +45,7 @@ Verify 始终运行同名检查。只有 README 纯文字修改、链接及声�
 ### 独立大型过滤包
 
 依 [HaGeZi Light](docs/HAGEZI-LIGHT.md) 的隔离维护流程，每日 Verify 检查源及许可变化。只在完成全量语义与保护主机验证后提交候选，不自动改变任何 Stable 引用。
+
+[Sukka IP 原生专项](docs/SUKKA-IP.md) 随每日 Verify 只读检查，严格复核来源时效、许可、原始选项及 ASN；不自动提升 Stable。禁止把原生包转换为丢失语义的 IP-only 数据。
+
+[上游原生兼容层](docs/COMPAT-INGEST.md) 复用每日 Verify：逐源核对、原生类型与选项验证、隔离候选、审批发布，不容许自动扩充或覆盖既有主库。

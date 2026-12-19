@@ -36,6 +36,16 @@ def network_rows(key,record):
         need(doc['creationTime']==record['version'],key)
         values=[next(iter(x.values())) for x in doc['prefixes'] if len(x)==1 and set(x)<= {'ipv4Prefix','ipv6Prefix'}]
         need(len(values)==len(doc['prefixes']),key)
+    elif record['format']=='bogus-nxdomain':
+        values=[]
+        for line in raw.decode().splitlines():
+            if not line.strip() or line.lstrip().startswith('#'):continue
+            need(line.startswith('bogus-nxdomain='),key)
+            value=line.split('=',1)[1].split('#',1)[0].strip()
+            need('/' not in value,key)
+            values.append(str(ipaddress.ip_network(value)))
+        protected={'1.1.1.1','1.0.0.1','8.8.8.8','8.8.4.4','9.9.9.9','149.112.112.112','223.5.5.5','223.6.6.6','114.114.114.114','119.29.29.29','2606:4700:4700::1111','2001:4860:4860::8888'}
+        need(not {str(ipaddress.ip_network(v).network_address) for v in values}&protected,'protected DNS server')
     else:
         need(record['format']=='lines',key)
         values=raw.decode().splitlines()
@@ -241,6 +251,10 @@ def compile_all(sha,incremental=False):
     from build import bulk
     bulk.add(info,catalog,write,files,formats,services)
     bulk.ai_entry(info,files,index)
+    from build import native
+    native.add(info,write,files,index,services)
+    from build import compat
+    compat.add(info,write,files,index,out)
     for path,data in index.items():
         write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:

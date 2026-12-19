@@ -30,6 +30,10 @@ class Network(unittest.TestCase):
             with patch('build.network_watch.probe',side_effect=lambda k,r:(k,'source changed; review')):
                 self.assertEqual(main(False),0)
                 self.assertEqual(main(True),1)
+    def test_bogus(self):
+        self.assertEqual(extract(b'# test\nbogus-nxdomain=8.8.8.8\n','bogus-nxdomain'),{'8.8.8.8/32'})
+        for raw in (b'bad=8.8.8.8\n',b'bogus-nxdomain=8.8.8.8/24\n',b'bogus-nxdomain=10.0.0.1\n'):
+            with self.assertRaises(ValueError):extract(raw,'bogus-nxdomain')
     def test_invalid(self):
         for raw in (b'',b'10.0.0.0/8\n',b'127.0.0.1/32\n',b'8.8.8.1/24\n',b'8.8.8.8/32\n8.8.8.8/32\n'):
             with self.assertRaises(ValueError):extract(raw,'lines')
