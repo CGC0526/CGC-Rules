@@ -7,9 +7,9 @@ class Compat(unittest.TestCase):
     def test_all(self):
         reg,projects,snap=load()
         m=json.loads(P('dist/manifest.json').read_text())
-        self.assertEqual(len(reg),85)
+        self.assertEqual(len(reg),87)
         self.assertEqual(sum(v['reusePath'] is not None for v in reg.values()),5)
-        self.assertEqual(len(snap),80)
+        self.assertEqual(len(snap),82)
         for k,r in reg.items():
             self.assertIn(r['outputPath'],m['files'])
             raw=(P('dist')/r['outputPath']).read_bytes();_,rr=parse(raw,r['ruleType'])
@@ -32,11 +32,25 @@ class Compat(unittest.TestCase):
             for path,b in expected.items():self.assertEqual((P('dist')/path).read_bytes(),b)
             self.assertFalse(m['services'][k]['bulk']['defaultEnabled'])
         self.assertEqual(set(snap)&set(json.loads(P('profiles/order.json').read_text())),set())
+    def test_loon_native_scope(self):
+        reg,projects,snap=load()
+        native={k:r for k,r in reg.items() if r.get('nativeClient')=='Loon'}
+        self.assertEqual(set(native),{'compat-loon-advertising-lite','compat-loon-ai-non-cn'})
+        for k,r in native.items():
+            raw=snap[k]
+            _,rows=parse(raw,'RULE-SET')
+            self.assertEqual(list(forms(r,raw,rows)),[('Loon','combined',raw)])
+            if k.endswith('advertising-lite'):
+                self.assertEqual(sum(t=='URL-REGEX' for t,v,o in rows),2)
+                self.assertEqual(sum(o==('no-resolve',) for t,v,o in rows),187)
+            else:
+                self.assertEqual(len(rows),241)
+                self.assertTrue(all(t in ('DOMAIN','DOMAIN-SUFFIX') and not o for t,v,o in rows))
     def test_primary(self):
         from build.geox_primary import verify_locked,decode,transform
         lock,projects,snap=load()
         evidence=verify_locked(lock,snap,P('dist'))
-        self.assertEqual(len(evidence['geosite']['comparison']),54)
+        self.assertEqual(len(evidence['geosite']['comparison']),55)
         self.assertEqual(len(evidence['geoip']['entries']),2)
         # wire-level fixture: root domain example.org tagged cn; regex omitted.
         def msg(tag,v):return bytes([tag,len(v)])+v

@@ -16,6 +16,9 @@ for p in P('dist').rglob('*'):
     if p.is_file():require(not re.search(patterns,p.read_bytes()),p)
 for k,obj in m['services'].items():
     entries=[d for d in m['files'].values() if d.get('id')==k]
+    if obj.get('bulk',{}).get('scope')=='loon-native':
+        require(len(entries)==1 and entries[0]['client']=='Loon' and entries[0]['format']=='combined' and entries[0]['count']==obj['count'],k)
+        continue
     if obj.get('bulk',{}).get('scope')=='surge-native':
         require(any(x['client']=='Surge' and x['count']==obj['count'] for x in entries),k)
         require(all(x['count']==obj['count'] for x in entries),k)

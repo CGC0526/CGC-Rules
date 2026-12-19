@@ -62,10 +62,16 @@ def load():
     for k,r in lock.items():
         require(re.fullmatch('[a-z0-9-]+',k) and r['project'] in projects,k)
         require(r['liveUrl'].startswith(('https://cdn.jsdelivr.net/gh/','https://ruleset.skk.moe/List/')),k)
+        native=r.get('nativeClient','Surge')
+        require(native in ('Surge','Loon'),(k,'native client'))
+        if native=='Loon':
+            require(k.startswith('compat-loon-') and not r['reusePath'] and r['ruleType']=='RULE-SET' and r['pinnedExact'],k)
+            require(r['outputPath']==f'Loon/combined/{k}.list',k)
         if not r['reusePath']:
             b=snaps[k];require(digest(b)==r['sha256'],k)
             ls,rs=parse(b,r['ruleType'])
             require(len(ls)==r['count'] and digest(('\n'.join(ls)+'\n').encode())==r['selectorSha256'],k)
+            if native=='Loon':require(all(t in COMMON|{'DOMAIN-KEYWORD','URL-REGEX'} for t,v,o in rs),(k,'unverified Loon predicate'))
             expected={'DOMAIN-SET':len(rs)} if r['ruleType']=='DOMAIN-SET' else types(rs)
             require(expected==r['types'],k)
     return lock,projects,snaps
@@ -73,6 +79,9 @@ def forms(r,raw,rs):
     # Native Surge output is always byte-identical. Other clients only when every
     # predicate is in the common static grammar; no dropping native features.
     kind=r['ruleType']
+    if r.get('nativeClient')=='Loon':
+        yield 'Loon','combined',raw
+        return
     yield 'Surge','domain' if kind=='DOMAIN-SET' else 'combined',raw
     if not all(t in COMMON for t,v,o in rs):return
     lines=[','.join([t,v,*o]) for t,v,o in rs]
@@ -107,7 +116,8 @@ def add(info,write,files,index,out):
         project=projects[r['project']]
         label=r['path'].split('/')[-1].rsplit('.',1)[0]
         aliases=[label+' · '+r['project'].split('/')[0]+' 兼容原版',k]
-        bulk=dict(scope='surge-native',sourceUrl=r['sourceUrl'],sourceRevision=r['sourceRevision'],sourceProject=r['project'],matchesPath=rawpath,sha256=r['sha256'],version=r['sourceRevision'] or r['sha256'][:12],license=project['declaredRepositoryLicense'],defaultEnabled=False,requiresReview=True,ruleType=r['ruleType'],types=r['types'],pinnedExact=r['pinnedExact'])
+        native=r.get('nativeClient','Surge'); scope=native.lower()+'-native'
+        bulk=dict(scope=scope,sourceUrl=r['sourceUrl'],sourceRevision=r['sourceRevision'],sourceProject=r['project'],matchesPath=rawpath,sha256=r['sha256'],version=r['sourceRevision'] or r['sha256'][:12],license=project['declaredRepositoryLicense'],defaultEnabled=False,requiresReview=True,ruleType=r['ruleType'],types=r['types'],pinnedExact=r['pinnedExact'])
         if 'licensePath' in project:bulk['licensePath']=project['licensePath']
         info[k]=dict(aliases=aliases,source='@'+k,count=r['count'],bulk=bulk)
         fm={}
@@ -116,11 +126,11 @@ def add(info,write,files,index,out):
             write(pth,b.decode('utf-8'),id=k,client=c,format=f,count=r['count'],license=bulk['license'])
             fm.setdefault(c,{})[f]=pth
         bulk['availableClients']=sorted(fm)
-        require(fm['Surge']['domain' if r['ruleType']=='DOMAIN-SET' else 'combined']==r['outputPath'],k)
+        require(fm[native]['domain' if r['ruleType']=='DOMAIN-SET' else 'combined']==r['outputPath'],k)
         reasons=['optional-special','upstream-original-compatibility','native-predicate-review']
         cl=dict(primary=category,categories=[category],reviewReasons=reasons,role='来源原生语义兼容',roleEvidence='explicit')
         recommended={c:('domain' if c=='Surge' and r['ruleType']=='DOMAIN-SET' else 'classical' if c in ('Stash','mihomo') else 'combined') for c in fm}
-        detail=dict(kind='special',aliases=aliases,count=r['count'],requiresReview=True,device='unverified',classification=cl,coverageBoundary=dict(shape='source-native',business='unverified',device='unverified',depthReviewSuggested=False,evidence='snapshot'),recommended=recommended,formats=fm,bulk=bulk,sourceReferences={'@'+k:[r['sourceUrl'],r['liveUrl'],project['repository']]},scope='surge-native',matchesPath=rawpath)
+        detail=dict(kind='special',aliases=aliases,count=r['count'],requiresReview=True,device='unverified',classification=cl,coverageBoundary=dict(shape='source-native',business='unverified',device='unverified',depthReviewSuggested=False,evidence='snapshot'),recommended=recommended,formats=fm,bulk=bulk,sourceReferences={'@'+k:[r['sourceUrl'],r['liveUrl'],project['repository']]},scope=scope,matchesPath=rawpath)
         bucket='ai/details/c.json'
         index.setdefault(bucket,dict(schema=1,releaseVersion=cat['releaseVersion'],ids={}))['ids'][k]=detail
         cat['ids'][k]=dict(kind='special',aliases=aliases,count=r['count'],detail=bucket,groups=[],requiresReview=True,primaryCategory=category['id'],reviewReasons=reasons)
