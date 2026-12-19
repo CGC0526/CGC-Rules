@@ -1,9 +1,184 @@
 {
-  "translate": {"role":"翻译接口","related":["google"]},
-  "auth": {"role":"共享身份认证","related":["google","apple","microsoft"]},
-  "apns": {"role":"系统推送","related":["apple"]},
-  "wechat-pay-api": {"role":"商户支付接口","related":["weixin"]},
-  "youtube": {"role":"音视频服务","related":["google","auth"]},
-  "openai": {"role":"AI 服务","related":[]},
-  "telegram": {"role":"消息与媒体","related":[]}
+  "translate": {
+    "role": "翻译接口",
+    "related": [
+      "google"
+    ]
+  },
+  "auth": {
+    "role": "共享身份认证",
+    "related": [
+      "google",
+      "apple",
+      "microsoft"
+    ]
+  },
+  "apns": {
+    "role": "系统推送",
+    "related": [
+      "apple"
+    ]
+  },
+  "wechat-pay-api": {
+    "role": "商户支付接口",
+    "related": [
+      "weixin"
+    ]
+  },
+  "youtube": {
+    "role": "音视频服务",
+    "related": [
+      "google",
+      "auth"
+    ]
+  },
+  "openai": {
+    "role": "AI 服务",
+    "related": []
+  },
+  "telegram": {
+    "role": "消息与媒体",
+    "related": []
+  },
+  "google-meet": {
+    "role": "会议与媒体",
+    "related": [
+      "google",
+      "auth"
+    ]
+  },
+  "testflight": {
+    "role": "应用测试分发",
+    "related": [
+      "apple",
+      "apple-account"
+    ]
+  },
+  "youtube-music": {
+    "role": "音乐",
+    "related": [
+      "youtube",
+      "auth"
+    ]
+  },
+  "apple-account": {
+    "role": "账户",
+    "related": [
+      "apple",
+      "auth"
+    ]
+  },
+  "apple-intelligence": {
+    "role": "智能服务",
+    "related": [
+      "apple"
+    ]
+  },
+  "apple-music": {
+    "role": "音乐",
+    "related": [
+      "apple",
+      "apple-account"
+    ]
+  },
+  "apple-tvplus": {
+    "role": "影视",
+    "related": [
+      "apple",
+      "apple-account"
+    ]
+  },
+  "icloud": {
+    "role": "云同步",
+    "related": [
+      "apple",
+      "apple-account"
+    ]
+  },
+  "google-play": {
+    "role": "应用分发",
+    "related": [
+      "google",
+      "auth"
+    ]
+  },
+  "google-scholar": {
+    "role": "学术检索",
+    "related": [
+      "google"
+    ]
+  },
+  "googlefcm": {
+    "role": "消息推送",
+    "related": [
+      "google"
+    ]
+  },
+  "google-drive": {
+    "role": "云存储",
+    "related": [
+      "google",
+      "auth"
+    ]
+  },
+  "google-news": {
+    "role": "新闻",
+    "related": [
+      "google"
+    ]
+  },
+  "gmail": {
+    "role": "邮箱",
+    "related": [
+      "google",
+      "auth"
+    ]
+  },
+  "gemini": {
+    "role": "AI对话",
+    "related": [
+      "google",
+      "auth"
+    ]
+  },
+  "copilot": {
+    "role": "AI助手",
+    "related": [
+      "microsoft",
+      "auth"
+    ]
+  },
+  "github-copilot": {
+    "role": "编程助手",
+    "related": [
+      "github"
+    ]
+  },
+  "onedrive": {
+    "role": "云存储",
+    "related": [
+      "microsoft",
+      "auth"
+    ]
+  },
+  "ms-teams": {
+    "role": "协作会议",
+    "related": [
+      "microsoft",
+      "auth"
+    ]
+  },
+  "outlook": {
+    "role": "邮箱",
+    "related": [
+      "microsoft",
+      "auth"
+    ]
+  },
+  "weixin": {
+    "role": "微信接口",
+    "related": [
+      "wechat"
+    ]
+  }
 }
