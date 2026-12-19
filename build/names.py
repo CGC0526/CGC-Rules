@@ -91,13 +91,13 @@ def build(info,files,index,out,write):
         require(len(former)==len(set(former)),k)
         variants=[default,*[parent+'/'+legacy+('-ip' if f in ('ip','ipcidr') and not legacy.endswith('-ip') else '')+'.'+tail for legacy in former if NAME_RE.fullmatch(legacy)]]
         require(len(variants)==len(former)+1,k)
-        # Surge's external resource list displays the filename. Keep the original
-        # short spelling live, but use a format-specific namespace to avoid
-        # overwriting an older standalone service with a different rule scope.
+        # Keep the old spelling live for existing subscriptions. A separate
+        # client/format namespace prevents overwriting a standalone service
+        # whose shorter basename is already in use for different rules.
         preferred=default
-        if c=='Surge' and stem.endswith('-domains'):
-            require(f in {'combined','non-ip','domain'},(p,'unsupported Surge domain alias format'))
-            preferred=f'Surge/short-{f}/{stem.removesuffix("-domains")}.{tail}'
+        if stem.endswith('-domains'):
+            require(f in {'combined','non-ip','domain','classical'},(p,'unsupported domain alias format'))
+            preferred=f'{c}/short-{f}/{stem.removesuffix("-domains")}.{tail}'
             variants.append(preferred)
         for alias in set(variants)-{p}:
             require(alias not in files,(p,alias,'subscription alias collision'))

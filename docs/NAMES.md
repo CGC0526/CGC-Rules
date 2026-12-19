@@ -2,12 +2,11 @@
 
 显示名和新订阅文件名只写服务、类别、区域或匹配范围，不在名称中堆叠来源或原生兼容标签。例如：
 
-- `speedtest-domains.list`、`spotify-domains.list`：域名范围；同服务独立版本继续可单独使用。
-- `netflix-domains.list` 与 `netflix-ip.list`：区分匹配范围，不把两种规则互换。
-- `microsoft-cdn.list`、`stream-us.list`、`domestic-ip.list`。下载域名和通配／正则分别是 `download-domains.list`、`download-patterns.list`。
-- 原来已经简洁的名称继续使用。其他端保留其原有可导入格式和后缀。
+- 首选链接的文件名不必再重复写 `-domains`，例如 `netflix.list`、`spotify.list`。IP 文件保留 `-ip`，不能与域名规则互换。
+- `microsoft-cdn.list`、`stream-us.list`、`domestic-ip.list` 这类已经清晰的名称不动；下载域名和通配／正则仍按不同格式引用。
+- 五个客户端的首选地址遵守同一原则，客户端格式由目录及扩展名区分；规则内容、匹配类型和既有路径不变。
 
-从 v3.2.3 起，Surge 订阅优先用不带 `-domains` 的文件名。例如 `Surge/short-combined/netflix.list`，以及 `Surge/short-domain/download.list`。不同格式目录分开，旧组合目录下的全部规则和旧 `-domains` 路径保留；IP 命名和其他客户端不变。
+从 v3.2.3 起，Surge、Loon、Stash、Shadowrocket、Mihomo 的首选订阅不再使用 `-domains` 文件名后缀。例如 `Surge/short-combined/netflix.list`、`Surge/short-domain/download.list` 和 `Stash/short-classical/netflix.yaml`。首选地址分客户端和格式目录，避免覆盖已存在但覆盖范围不同的同名规则。原 `-domains` 链接继续兼容。
 
 短地址与同一客户端、同一格式的旧地址逐字节相同。旧路径、永久 ID、以前的 Fixed 版本全部保留；旧配置不必换链。网站默认复制短地址，详情保留旧地址。AI 目录优先选同端同格式的 `shortFormats`，原 `formats` 长期稳定；CSV 的 `Name`、`ShortStable`、`ShortFixed` 是显示与短地址列。
 
