@@ -80,6 +80,7 @@ async function init(){
  catch{ref=meta.ref;m=validate(await verified('./fallback.json',meta.hash));prov=await verified('./provenance.json',m.files['provenance.json'].sha256)}
  }
  const records=JSON.parse(prov);
+ if(fallback)$('manifest').title='固定快照';
  for(const r of records)(rows[r.owner]??=[]).push(r);
  const groups=Object.keys(m.services).filter(k=>m.services[k].members);
  for(const [k,d] of Object.entries(m.services)){
@@ -113,7 +114,7 @@ function card(p,d){
  box.append(line,node('p',(risk(k)?'按需启用 · ':'')+d.format+' · '+source));
  let actions=node('div',''),detail=node('details','');actions.className='actions';detail.append(node('summary','查看规则、链接与摘要'));
  for(const [label,branch] of [['Stable','stable'],['Fixed',ref]]){
- let url=root+branch+'/'+p,b=node('button','复制 '+label),a=node('a',url);if(label===(fallback?'Fixed':'Stable'))b.className='primary';b.onclick=()=>copy(url);actions.append(b);a.href=url;detail.append(a)}
+ let url=root+branch+'/'+p,b=node('button','复制 '+label),a=node('a',url);if(label===(fallback?'Fixed':'Stable'))b.className='primary';b.disabled=fallback&&branch==='stable';b.onclick=()=>copy(url);actions.append(b);a.href=url;detail.append(a)}
  detail.append(node('code','SHA-256 '+d.sha256));
  if(v.members)detail.append(node('div','成员 · '+members.join('、')));
  else if(parents.length)detail.append(node('div','分类 · '+parents.map(g=>m.services[g].aliases[0]).join('、')));
@@ -125,7 +126,11 @@ function card(p,d){
  const add=node('button',picked.has(k)?'移出组合':'加入组合');
  add.onclick=()=>{if(picked.has(k))picked.delete(k);else picked.add(k);draw()};
  actions.append(add);
- if(v.profile)detail.append(node('div',v.profile.role+' · 业务与真机待核 · 关联不自动导入 '+v.profile.related.join('、')));
+ if(v.profile){
+  const a=v.profile,level={local:'本地标准',reference:'附参考链接',snapshot:'锁定上游'}[a.evidence]||'来源已登记';
+  detail.append(node('div',a.role+' · '+level+' · 业务与真机待核'));
+  if(a.related.length)detail.append(node('div','关联服务（不自动导入） · '+a.related.join('、')));
+ }
  box.append(actions,detail);return box
 }
 const picked=new Set();

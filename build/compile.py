@@ -108,10 +108,17 @@ def reduce_group(rows):
 def annotate(services,info,records,order,groups,overlaps):
     roles=read('profiles/roles.json')
     need(roles.keys()<=services.keys(),'unknown role')
+    evidence=read('overrides/evidence.json')
     for rank,k in enumerate(order):
+        source=info[k]['source']
+        links=[url for url in evidence.get(source,[]) if url.startswith('https://')]
+        level='reference' if links else 'local' if source=='@lan' else 'snapshot'
+        scope='exact' if all(t==D for t,_ in services[k]) else 'network' if any(t in (I,V) for t,_ in services[k]) else 'suffix'
+
         role=roles.get(k,dict(role='服务',related=[]))
         need(set(role['related'])<=services.keys()-{k},k)
         info[k]['profile']=dict(**role,priority=rank,parents=[],before=[],types={},sources={},
+                                evidence=level,scope=scope,referenceCount=len(links),
                                 business='unverified',device='unverified')
     for g,members in groups.items():
         for k in members:info[k]['profile']['parents'].append(g)

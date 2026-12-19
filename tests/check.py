@@ -104,6 +104,9 @@ class V3(unittest.TestCase):
             self.assertEqual(i,a['priority'])
             self.assertEqual(sum(a['types'].values()),v['count'])
             self.assertTrue(a['sources'])
+            self.assertEqual(a['evidence']=='reference',a['referenceCount']>0)
+            self.assertEqual(a['scope']=='exact',set(a['types'])=={'DOMAIN'})
+            self.assertEqual(a['device'],'unverified')
             self.assertEqual(set(a['parents']),{g for g in groups if k in groups[g]})
             for j,_,_ in a['before']:
                 self.assertLess(i,m['services'][j]['profile']['priority'])
