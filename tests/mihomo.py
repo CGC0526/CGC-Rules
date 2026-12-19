@@ -8,9 +8,16 @@ with tempfile.TemporaryDirectory() as tmp:
     if os.environ.get('CGC_TEST_ASN_DB'):
         shutil.copyfile(os.environ['CGC_TEST_ASN_DB'],root/'ASN.mmdb')
     shutil.copytree('dist/mihomo',root/'lists')
-    files=sorted((root/'lists').glob('*/*.yaml'))
-    expected=[p for p in json.load(open('dist/manifest.json'))['files'] if p.startswith('mihomo/')]
-    if not files or len(files)!=len(expected):raise ValueError('missing providers')
+    files=sorted((root/'lists').rglob('*.yaml'))
+    manifest=json.load(open('dist/manifest.json'))['files']
+    expected={p for p in manifest if p.startswith('mihomo/')}
+    actual={'mihomo/'+p.relative_to(root/'lists').as_posix() for p in files}
+    if not files or actual!=expected:raise ValueError('provider inventory mismatch')
+    for p in files:
+        rel='mihomo/'+p.relative_to(root/'lists').as_posix()
+        canonical=manifest.get(manifest[rel].get('aliasOf',rel),{})
+        if canonical.get('client')!='mihomo' or canonical.get('format')!=p.parent.name:
+            raise ValueError(('provider behavior differs from canonical format',rel))
     for start in range(0,len(files),32):
         batch=files[start:start+32]
         provider={f'p{i}':dict(type='file',behavior=p.parent.name,path=str(p.relative_to(root))) for i,p in enumerate(batch)}

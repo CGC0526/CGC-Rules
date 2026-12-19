@@ -60,6 +60,24 @@ class Test(unittest.TestCase):
                 else:
                     for h in (v,'a.'+v,'fake'+v,v+'.invalid'):
                         self.assertEqual(hit(rows,h),hit(source,h),(p,h))
+    def test_short_domain_names_all_clients(self):
+        manifest=read(root/'manifest.json')
+        files=manifest['files']; paths=manifest['shortPaths']
+        clients=set()
+        for p,d in files.items():
+            if not d.get('client'):continue
+            self.assertFalse(P(paths.get(p,p)).stem.endswith('-domains'),p)
+            stem=manifest['services'][d['id']]['shortStem']
+            if d['format'] not in {'combined','non-ip','domain','classical'} or not stem.endswith('-domains'):continue
+            ext=P(p).suffix
+            old=str(P(p).parent/f'{stem}{ext}')
+            q=f'{d["client"]}/short/{d["format"]}/{stem.removesuffix("-domains")}{ext}'
+            self.assertEqual(paths[p],q)
+            self.assertEqual(files[q]['aliasOf'],p)
+            self.assertEqual((root/q).read_bytes(),(root/p).read_bytes())
+            self.assertEqual((root/old).read_bytes(),(root/p).read_bytes())
+            clients.add(d['client'])
+        self.assertEqual(clients,{'Surge','Loon','Stash','Shadowrocket','mihomo'})
     def test_priority(self):
         for client in ('Surge','Loon','Stash','Shadowrocket','mihomo'):
             sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id') not in ('ads-hagezi-light','sukka-reject-ip') and not d.get('id','').startswith('compat-')}

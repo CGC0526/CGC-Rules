@@ -91,13 +91,21 @@ def build(info,files,index,out,write):
         require(len(former)==len(set(former)),k)
         variants=[default,*[parent+'/'+legacy+('-ip' if f in ('ip','ipcidr') and not legacy.endswith('-ip') else '')+'.'+tail for legacy in former if NAME_RE.fullmatch(legacy)]]
         require(len(variants)==len(former)+1,k)
+        # Keep the old spelling live for existing subscriptions. A separate
+        # client/format namespace prevents overwriting a standalone service
+        # whose shorter basename is already in use for different rules.
+        preferred=default
+        if stem.endswith('-domains'):
+            require(f in {'combined','non-ip','domain','classical'},(p,'unsupported domain alias format'))
+            preferred=f'{c}/short/{f}/{stem.removesuffix("-domains")}.{tail}'
+            variants.append(preferred)
         for alias in set(variants)-{p}:
             require(alias not in files,(p,alias,'subscription alias collision'))
             raw=(out/p).read_bytes()
             write(alias,raw.decode('utf-8'),aliasOf=p)
             require(files[alias]['sha256']==d['sha256'] and files[alias]['bytes']==d['bytes'],alias)
-        if default!=p:targets[p]=default
+        if preferred!=p:targets[p]=preferred
         row=catalog['ids'][k];detail=index[row['detail']]['ids'][k]
-        detail['shortFormats'].setdefault(c,{})[f]=default
+        detail['shortFormats'].setdefault(c,{})[f]=preferred
     catalog['refResolution']['shortFormats']='Prefer the matching client/format in shortFormats; fall back to formats. Both are byte-identical; existing IDs and URLs remain permanent.'
     return targets
