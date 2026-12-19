@@ -111,6 +111,63 @@ class V3(unittest.TestCase):
             for j,_,_ in a['before']:
                 self.assertLess(i,m['services'][j]['profile']['priority'])
 
+    def test_ai_discovery(self):
+        import unicodedata
+        m=read(root/'manifest.json')
+        index=read(root/'ai/catalog.json')
+        self.assertEqual(index['releaseVersion'],m['version'])
+        self.assertEqual(set(index['ids']),set(m['services']))
+        self.assertEqual(index['refResolution']['stable'],'stable')
+        self.assertIn('Never use manifest.source as Fixed',index['refResolution']['fixed'])
+        aliases={}
+        domains={t:{} for t in ('DOMAIN','DOMAIN-SUFFIX','IP-CIDR','IP-CIDR6')}
+        source_rows={}
+        for r in read(root/'provenance.json'):
+            source_rows.setdefault(r['owner'],[]).append([r['type'],r['value']])
+            domains[r['type']][r['value']]=r['owner']
+        self.assertEqual(read(root/'ai/domains.json')['matches'],domains)
+        detail_cache={}
+        for k, v in index['ids'].items():
+            official=m['services'][k]
+            self.assertEqual(v['count'],official['count'])
+            self.assertEqual(v['aliases'],official['aliases'])
+            p=v['detail']
+            if p not in detail_cache:
+                x=read(root/p)
+                self.assertEqual(x['releaseVersion'],m['version'])
+                detail_cache[p]=x['ids']
+            d=detail_cache[p][k]
+            self.assertEqual(d['count'],v['count'])
+            self.assertEqual(d['requiresReview'],v['requiresReview'])
+            self.assertEqual(d['device'],'unverified')
+            for a in [k,*v['aliases']]:
+                aliases.setdefault(unicodedata.normalize('NFKC',a).casefold().strip(),set()).add(k)
+            expected={}
+            for p,f in m['files'].items():
+                if f.get('id')==k:expected.setdefault(f['client'],{})[f['format']]=p
+            self.assertEqual(d['formats'],expected)
+            for client,fmt in d['recommended'].items():
+                self.assertIn(fmt,expected[client])
+                if client=='Surge':
+                    self.assertEqual(fmt,'combined' if 'ip' in expected[client] else 'domain')
+                elif client in ('Stash','mihomo'):self.assertEqual(fmt,'classical')
+                else:self.assertEqual(fmt,'combined')
+            if 'members' in official:
+                self.assertEqual(d['members'],official['members'])
+                self.assertEqual(d['kind'],'aggregate')
+            else:
+                self.assertEqual(d['matches'],source_rows[k])
+                profile=official['profile']
+                self.assertEqual(d['priority'],profile['priority'])
+                self.assertEqual(d['groups'],profile['parents'])
+                self.assertEqual(d['source'],profile['sources'])
+                self.assertEqual(d['before'],sorted({x[0] for x in profile['before']}))
+        self.assertEqual(index['aliases'],{k:sorted(v) for k,v in aliases.items()})
+        self.assertTrue(index['ids']['pcdn']['requiresReview'])
+        self.assertTrue(index['ids']['enhanced']['requiresReview'])
+        self.assertFalse(index['ids']['medical-imaging']['requiresReview'])
+        self.assertEqual(sum(len(v) for v in detail_cache.values()),len(m['services']))
+
     def test_reduction(self):
         from build.compile import reduce_group
         cases=[('DOMAIN','badexample.org'),('DOMAIN','a.example.org'),('DOMAIN-SUFFIX','example.org'),

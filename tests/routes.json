@@ -2344,5 +2344,11 @@
   "duowan.com": null,
   "dwstatic.com": null,
   "uat.9news.com.au": null,
-  "tenant.avito.com": null
+  "tenant.avito.com": null,
+  "orthanc.uclouvain.be": "orthanc",
+  "slicer.cdash.org": "3dslicer",
+  "uclouvain.be": null,
+  "unrelated.uclouvain.be": null,
+  "cdash.org": null,
+  "unrelated.cdash.org": null
 }

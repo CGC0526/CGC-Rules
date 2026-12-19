@@ -1152,10 +1152,10 @@ reolink Reolink @reolink reolink.com
 dynamed DynaMed @dynamed dynamed.com
 auntminnie AuntMinnie @auntminnie auntminnie.com
 radiologyinfo RadiologyInfo @radiologyinfo radiologyinfo.org
-orthanc Orthanc @orthanc orthanc-server.com
+orthanc Orthanc @orthanc orthanc-server.com =orthanc.uclouvain.be
 ohif OHIF @ohif ohif.org
 mimsoftware MIMSoftware @mimsoftware mimsoftware.com
-3dslicer 3DSlicer @3dslicer slicer.org
+3dslicer 3DSlicer @3dslicer slicer.org =slicer.cdash.org
 mayoclinic MayoClinic @mayoclinic mayoclinic.org
 clevelandclinic ClevelandClinic @clevelandclinic my.clevelandclinic.org
 msdmanuals 默沙东诊疗手册|MSDManuals @msdmanuals msdmanuals.com

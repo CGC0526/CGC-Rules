@@ -613,7 +613,9 @@
     "https://www.radiologyinfo.org/"
   ],
   "@orthanc": [
-    "https://www.orthanc-server.com/"
+    "https://www.orthanc-server.com/",
+    "https://orthanc.uclouvain.be/book/users/quick-start-windows.html",
+    "https://orthanc.uclouvain.be/downloads/sources/index.html"
   ],
   "@ohif": [
     "https://ohif.org/"
@@ -622,7 +624,9 @@
     "https://www.mimsoftware.com/"
   ],
   "@3dslicer": [
-    "https://www.slicer.org/"
+    "https://www.slicer.org/",
+    "https://www.slicer.org/wiki/Documentation/Nightly/Developers/ReleaseProcess",
+    "https://discourse.slicer.org/t/no-extensions-are-being-built-for-linux-stable-5-8/41357"
   ],
   "@mayoclinic": [
     "https://www.mayoclinic.org/"

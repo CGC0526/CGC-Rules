@@ -39,7 +39,7 @@ footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-si
 <div class="actions"><button id="bs">复制全部 Stable</button><button id="bf">复制全部 Fixed</button></div>
 </details>
 <div id="grid"></div><button id="more" hidden>显示更多</button>
-<footer>CGC0526 · 主要为个人自用<a id="manifest">发布清单</a><a id="evidence">来源记录</a><a href="https://github.com/CGC0526/CGC-Icons">CGC Icons ↗</a><a href="https://github.com/CGC0526/CGC-Rules/issues">反馈问题 ↗</a></footer></main>
+<footer>CGC0526 · 主要为个人自用<a id="manifest">发布清单</a><a id="evidence">来源记录</a><a id="aiIndex" hidden>AI 调用目录</a><a href="https://github.com/CGC0526/CGC-Icons">CGC Icons ↗</a><a href="https://github.com/CGC0526/CGC-Rules/issues">反馈问题 ↗</a></footer></main>
 <div id="note" role="status"></div>
 <script>
 'use strict';
@@ -90,7 +90,7 @@ async function init(){
  paths=Object.entries(m.files).filter(([p,d])=>d.client);
  $('ver').textContent='v'+m.version;
  $('status').textContent=(fallback?'备用快照 · 请优先使用 Fixed · ':'')+Object.keys(rows).length+' 个单项 · '+groups.length+' 个组合 · '+new Date(m.generated).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
- $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';
+ $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
  opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,m.services[k].aliases[0]+' / '+k])]);
  for(const c of clients){let b=node('button',c);b.onclick=()=>choose(c);$('tabs').append(b)}
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;
