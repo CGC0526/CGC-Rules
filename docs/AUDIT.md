@@ -1,12 +1,21 @@
 # 正式验收与历史索引
 
-## 当前正式版本：v3.1.0
+## 本页最新验收：v3.2.4
+
+- [正式发布](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.2.4) · [候选 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/50491529271) · [正式发布与签名](https://github.com/CGC0526/CGC-Rules/actions/runs/50492981017) · [正式目录](CATALOG.md) · [发布后在线目录](https://cgc-rules.pristinegenet1.chatgpt.site)。
+- 源码：`659c5d1cda0dc8388b1cbb32bd2ea32ae71f0c6c`；产物：`ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c`；正式清单 SHA-256：`2da2caa1e21a15130ca26444d6ee5c896f5d28f21312a371d2e677ac961bea8d`。候选、已验证分支、Stable、Fixed 标签指向同一产物。部署后独立验证清单签名和 CSV 摘要；CSV 共 13,202 个订阅路径。
+- 主分支候选通过五端静态验证和 Linux Mihomo 3,010 个文件 provider 配置检查。正式成品核对 13,815 个清单条目，另以 1,611 次在线请求独立核验变更、替换、历史 Fixed 与负例；公开目录 130 个文件读回一致。
+- 按[迁移清单](../profiles/retired-short-paths.json)停用 278 条旧 Stable 别名，替换入口字节核对一致；保留其余 13,769 条旧路径、1,505 个旧 ID，以及历史 Fixed。两地区均提供独立版与补充版，详见正式目录；不把两者相加。
+- 新流程在本次正式运行通过；同一产物恢复在隔离环境演练，未在生产环境制造故障。iOS 真机导入、真实业务分流、DNS 表现以及设备性能仍未验收。
+- 现用操作见 [交接](../HANDOFF.md)、[验收标准](ACCEPTANCE.md) 和 [发布与回退](../RELEASE.md)。历史段中的数字和版本只代表当次验收。
+
+## v3.1.0 正式验收（历史）
 
 - 源码：`f6f4a4b72eeaa7aa4b9042c3defab27eec068d44`；产物：`02af85297473b76d6b8689a28626abb02fec728b`。
 - 1300 独立服务、63 聚合包、3678 条有效规则、12287 份五端订阅、36 份 AI 索引文件，共 12328 个清单条目（另含清单本身）。
 - [正式发布](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.1.0) · [发布及签名流程](https://github.com/CGC0526/CGC-Rules/actions/runs/50428627019) · [发布前质量证据](OPTIMIZATION-V31.md) · [覆盖深度复核](DEPTH-V31.md) · [正式目录](CATALOG.md)。
 - iOS 真机导入、真实网络行为及部分性能和独立备用托管仍待实测，不把静态或内核验收等同真机验收。
-- 现用操作统一由 [交接基线](../HANDOFF.md)、[维护](../MAINTENANCE.md)、[发布](../RELEASE.md) 规定。下列旧版记录仅作历史证据，不改变 Stable、Fixed 或审批制度。
+- 交接操作现统一由 [交接基线](../HANDOFF.md)、[维护](../MAINTENANCE.md)、[发布](../RELEASE.md) 规定。下列旧版记录仅作历史证据，不改变 Stable、Fixed 或审批制度。
 
 # 3.0.0 正式验收（历史） · 2026-12-19
 
