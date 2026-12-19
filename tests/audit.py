@@ -12,6 +12,13 @@ if sys.argv[1:] == ['--source-only']:
     print('Source sensitive-pattern tests passed')
     sys.exit(0)
 m=json.loads(P('dist/manifest.json').read_text())
+for alias,a in m['files'].items():
+    if 'aliasOf' in a:
+        p=a['aliasOf'];v=m['files'].get(p,{})
+        require(alias!=p and v.get('client') and not a.get('client') and v['sha256']==a['sha256'] and v['bytes']==a['bytes'],alias)
+        require((P('dist')/alias).read_bytes()==(P('dist')/p).read_bytes(),alias)
+for p,alias in m.get('shortPaths',{}).items():
+    require(m['files'][alias].get('aliasOf')==p,(p,alias))
 for p in P('dist').rglob('*'):
     if p.is_file():require(not re.search(patterns,p.read_bytes()),p)
 for k,obj in m['services'].items():

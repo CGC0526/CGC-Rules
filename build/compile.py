@@ -255,13 +255,15 @@ def compile_all(sha,incremental=False):
     native.add(info,write,files,index,services)
     from build import compat
     compat.add(info,write,files,index,out)
+    from build import names
+    short_paths=names.build(info,files,index,out,write)
     for path,data in index.items():
         write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:
         for f in out.rglob('*'):
             if f.is_file() and f.relative_to(out).as_posix() not in files and f.name!='manifest.json':
                 f.unlink()
-    manifest=dict(schema=3,version=version,source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,files=files)
+    manifest=dict(schema=3,version=version,source=sha,generated=datetime.datetime.now(datetime.timezone.utc).isoformat(),services=info,shortPaths=short_paths,files=files)
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=1)+'\n')
     print(len(services),'services',len(records),'rules',len(groups),'groups',len(files),'files',len(overlaps),'reviewed overlaps')
 if __name__=='__main__':

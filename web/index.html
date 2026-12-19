@@ -50,7 +50,7 @@ const label={rsna:'RSNA',acr:'ACR',ajr:'AJR',jama:'JAMA',bmj:'BMJ',doi:'DOI',ncc
 const upstreamScope=s=>s==='surge-native'||s==='loon-native';
 const risk=k=>/^(ads($|-)|tracking($|-)|basic$|enhanced$|pcdn$|httpdns$|privacy$|ad-extended$|dns-bogus-ip$|sukka-reject-ip$|compat-)/.test(k);
 const clean=x=>x.toLowerCase().replace(/[\s_-]/g,'');
-const pretty=k=>label[k]||k.split('-').map(x=>x.charAt(0).toUpperCase()+x.slice(1)).join(' ');
+const pretty=k=>m?.services?.[k]?.displayName||label[k]||k.split('-').map(x=>x.charAt(0).toUpperCase()+x.slice(1)).join(' ');
 const node=(t,v)=>{let e=document.createElement(t);e.textContent=v;return e};
 const opts=(key,data)=>$(key).replaceChildren(...data.map(([v,t])=>new Option(t||v,v)));
 async function get(url){const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(13000)});if(!r.ok)throw Error();return r.text()}
@@ -61,6 +61,7 @@ function validate(raw){
  if(!/^\d+\.\d+\.\d+$/.test(obj.version)||!obj.generated||!obj.services||!entries.length||!obj.files['provenance.json'])throw Error();
  for(const [p,d] of entries){
  if(!/^[a-zA-Z0-9._/-]+$/.test(p)||p.includes('..')||!/^[a-f0-9]{64}$/.test(d.sha256)||d.id&&(!obj.services[d.id]?.aliases?.length||!clients.includes(d.client)||!Number.isInteger(d.count)||d.count<1))throw Error()}
+ for(const [p,q] of Object.entries(obj.shortPaths||{})){const a=obj.files[p],b=obj.files[q];if(!a?.client||b?.aliasOf!==p||b.sha256!==a.sha256||b.bytes!==a.bytes)throw Error() }
  for(const d of Object.values(obj.services))if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
  for(const c of clients){
   const candidates=entries.filter(([p,d])=>d.client===c&&['combined','classical'].includes(d.format));
@@ -156,7 +157,7 @@ async function init(){
  $('status').textContent=(fallback?'备用快照 · 请优先使用 Fixed · ':'')+Object.keys(rows).length+' 个单项 · '+groups.length+' 个组合 · '+new Date(m.generated).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
  $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=meta?.aiMirror===true&&meta.ref===ref?'./ai/catalog.json':root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
  for(const [k,v] of Object.entries(m.services))if(v.bulk?.scope==='exact')loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
- opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,m.services[k].aliases[0]+' / '+k])]);
+ opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,pretty(k)])]);
  for(const c of clients){let b=node('button',c);b.onclick=()=>choose(c);$('tabs').append(b)}
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;
  $('clear').onclick=()=>{$('q').value='';$('category').value='all';$('fmt').value='auto';reset()};
@@ -189,21 +190,20 @@ function card(p,d){
  if(kind==='category'&&!v.members)ico.classList.add('category-mini');
  if(im.kind)ico.title=kind==='category'?'类别标记 · '+(im.category||im.name||''):kind==='brand'?'关联品牌图标 · '+im.name:kind==='product'?'同一应用图标 · '+im.name:'暂未有对应图标 · '+(im.category||'');
  if(icons[k]?.startsWith('https://raw.githubusercontent.com/CGC0526/CGC-Icons/')){let img=new Image();img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();img.src=icons[k];ico.append(img)}
- labels.append(node('strong',v.members?aliases[0]:pretty(k)),node('small',v.members?k:aliases.join(' · ')||k));title.append(ico,labels);line.append(title,node('em',d.count+' 条'));
- let source=v.bulk?(v.bulk.scope==='native-ip-asn'?'Sukka · AGPL-3.0':upstreamScope(v.bulk.scope)?v.bulk.sourceProject+' · 原始语义':'HaGeZi · GPL-3.0'):v.members?'聚合 '+members.length+' 项':v.source.startsWith('@')?'人工审校':'v2fly / '+v.source;
- if(d.count===1)source+=' · 单条匹配';
- if(members.includes('telegram')&&!['domain','non-ip'].includes(d.format))source+=' + Telegram IP';
- box.append(line,node('p',(risk(k)?'按需启用 · ':'')+d.format+' · '+source));
+ const named=m.shortPaths?.[p]||p;
+ labels.append(node('strong',pretty(k)),node('small',named.split('/').at(-1)));title.append(ico,labels);line.append(title,node('em',d.count+' 条'));
+ box.append(line,node('p',(risk(k)?'按需启用 · ':'')+({domain:'域名',ip:'IP',ipcidr:'IP','non-ip':'域名规则'}[d.format]||'规则集')+(v.members?' · '+members.length+' 个服务':'')));
  let actions=node('div',''),detail=node('details','');actions.className='actions';detail.append(node('summary','查看规则、链接与摘要'));
  for(const [label,branch] of [['Stable','stable'],['Fixed',ref]]){
- let url=root+branch+'/'+p,b=node('button','复制 '+label),a=node('a',url);if(label===(fallback?'Fixed':'Stable'))b.className='primary';b.disabled=fallback&&branch==='stable';b.onclick=()=>copy(url);actions.append(b);a.href=url;detail.append(a)}
+ let url=root+branch+'/'+named,b=node('button','复制 '+label),a=node('a',url);if(label===(fallback?'Fixed':'Stable'))b.className='primary';b.disabled=fallback&&branch==='stable';b.onclick=()=>copy(url);actions.append(b);a.href=url;detail.append(a)}
+ if(named!==p){const old=node('a','旧订阅地址');old.href=root+(fallback?ref:'stable')+'/'+p;detail.append(old)}
  detail.append(node('code','SHA-256 '+d.sha256));
  if(im.kind)detail.append(node('div',ico.title));
- if(v.members)detail.append(node('div','成员 · '+members.join('、')));
- else if(parents.length)detail.append(node('div','分类 · '+parents.map(g=>m.services[g].aliases[0]).join('、')));
+ if(v.members)detail.append(node('div','成员 · '+members.map(pretty).join('、')));
+ else if(parents.length)detail.append(node('div','分类 · '+parents.map(pretty).join('、')));
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
  if(v.members)detail.append(node('div','为成员使用同一策略时选用。请勿与成员重复导入。'));
- if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':'精确域名 · ')+v.bulk.version+' · 不自动合并；需单独测试。'))}
+ if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':'精确域名 · ')+ '不自动合并；需单独测试。'))}
  if(!v.members&&!v.bulk)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
@@ -249,24 +249,24 @@ function batch(){
   line.className='row';up.disabled=!i;
   up.onclick=()=>{[ids[i-1],ids[i]]=[ids[i],ids[i-1]];picked.clear();ids.forEach(x=>picked.add(x));batch()};
   del.onclick=()=>{picked.delete(k);draw()};
-  line.append(node('strong',(i+1)+' · '+k),up,del);list.append(line);
+  line.append(node('strong',(i+1)+' · '+pretty(k)),up,del);list.append(line);
   const members=m.services[k].members||[k];
   let found=false;
   for(const id of members){
-   if(seen.has(id))warn.add('重复成员 '+id);
-   if(valid&&!found){if(m.services[id].bulk){if(m.services[id].bulk.scope!=='exact')warn.add(id+' 需要客户端 ASN/DNS 数据，静态模拟不完整');else if(!bulkSets.has(id))warn.add(id+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
+   if(seen.has(id))warn.add('重复成员 '+pretty(id));
+   if(valid&&!found){if(m.services[id].bulk){if(m.services[id].bulk.scope!=='exact')warn.add(pretty(id)+' 需要客户端 ASN/DNS 数据，静态模拟不完整');else if(!bulkSets.has(id))warn.add(pretty(id)+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
   }
   if(found)hits.push(k);
   for(const id of members){
-   for(const [parent] of m.services[id].profile?.before||[])if(seen.has(parent))warn.add(parent+' 可能遮蔽 '+id);
+   for(const [parent] of m.services[id].profile?.before||[])if(seen.has(parent))warn.add(pretty(parent)+' 可能遮蔽 '+pretty(id));
   }
   members.forEach(x=>seen.add(x));
  }
  $('warn').textContent=[...warn].slice(0,6).join(' · ')+(warn.size>6?' … 共 '+warn.size+' 项':'');
- $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'专项数据尚未验证或需客户端 ASN/DNS，无法确定未命中':'所选组合未命中'):'首次命中 '+hits[0]+(hits.length>1?' · 后续匹配 '+hits.slice(1).join('、'):'');
+ $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'专项数据尚未验证或需客户端 ASN/DNS，无法确定未命中':'所选组合未命中'):'首次命中 '+pretty(hits[0])+(hits.length>1?' · 后续匹配 '+hits.slice(1).map(pretty).join('、'):'');
  for(const [b,branch] of [['bs','stable'],['bf',ref]]){
   $(b).disabled=!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
-  $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+map.get(k)).join('\n'));
+  $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+(m.shortPaths?.[map.get(k)]||map.get(k))).join('\n'));
  }
 }
 $('empty').onclick=()=>{picked.clear();draw()};
@@ -280,7 +280,7 @@ function draw(){
  if(d.client!==client||d.format!==f)continue;const k=d.id,v=m.services[k],a=info[k];
  if(g==='single'&&v.members||g==='groups'&&!v.members||g==='special'&&!risk(k)||m.services[g]?.members&&g!==k&&!a.parents.includes(g))continue;
  let score=featured.includes(k)?featured.indexOf(k):100;
- if(q){let service=key===clean(k)||v.aliases.some(x=>clean(x)===key);
+ if(q){let service=key===clean(k)||key===clean(pretty(k))||v.aliases.some(x=>clean(x)===key);
  const rs=(rows[k]||[]).filter(r=>!(['domain','non-ip'].includes(f)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(f)&&!r.type.startsWith('IP')));
  const hostname=(v.bulk&&bulkSets.get(k)?.has(q))||rs.some(r=>r.value===q||r.type==='DOMAIN-SUFFIX'&&q.endsWith('.'+r.value));
  if(!service&&!hostname&&!a.query.includes(key)&&!rs.some(r=>r.value.includes(q)))continue;

@@ -39,7 +39,7 @@ if git show-ref --verify --quiet refs/remotes/origin/stable; then
     git show origin/stable:manifest.json > .audit/prior.json
     python tests/continuity.py --prior .audit/prior.json
     python build/report.py .audit/baseline.json --gate
-    git show origin/stable:manifest.json | python -c 'import sys,json; a=json.load(sys.stdin); b=json.load(open("dist/manifest.json")); assert a["files"].keys()<=b["files"].keys() and any(a["files"].get(k)!=v for k,v in b["files"].items() if v.get("client")) and tuple(map(int,a["version"].split(".")))<tuple(map(int,b["version"].split(".")))'
+    git show origin/stable:manifest.json | python -c 'import sys,json; a=json.load(sys.stdin); b=json.load(open("dist/manifest.json")); assert a["files"].keys()<=b["files"].keys() and any(a["files"].get(k)!=v for k,v in b["files"].items() if v.get("client") or (v.get("aliasOf") and b["files"].get(v["aliasOf"],{}).get("client") and b["files"][v["aliasOf"]]["sha256"]==v["sha256"] and b["shortPaths"].get(v["aliasOf"])==k)) and tuple(map(int,a["version"].split(".")))<tuple(map(int,b["version"].split(".")))'
 fi
 if [[ $1 == prepare ]]; then
     mkdir -p .audit
