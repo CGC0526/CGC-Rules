@@ -147,6 +147,7 @@ async function init(){
  $('ver').textContent='v'+m.version;
  $('status').textContent=(fallback?'备用快照 · 请优先使用 Fixed · ':'')+Object.keys(rows).length+' 个单项 · '+groups.length+' 个组合 · '+new Date(m.generated).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
  $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=meta?.aiMirror===true&&meta.ref===ref?'./ai/catalog.json':root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
+ for(const [k,v] of Object.entries(m.services))if(v.bulk)loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
  opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,m.services[k].aliases[0]+' / '+k])]);
  for(const c of clients){let b=node('button',c);b.onclick=()=>choose(c);$('tabs').append(b)}
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;
@@ -157,6 +158,20 @@ async function init(){
 function choose(c){client=c;for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.textContent===c);
  opts('fmt',[['auto','推荐格式'],...Array.from(new Set(paths.filter(([p,d])=>d.client===c).map(([p,d])=>d.format))).map(x=>[x,x])]);reset()}
 function reset(){limit=36;draw()}
+const bulkSets=new Map(),bulkFailed=new Set();
+async function loadBulk(k,v,meta){
+ const p=v.bulk.matchesPath,d=m.files[p];
+ if(p!=='sources/bulk/hagezi-light.txt'||!d||d.sha256!==v.bulk.sha256){bulkFailed.add(k);return}
+ try{
+  let raw;try{raw=await verified(root+ref+'/'+p,d.sha256)}catch(e){
+   if(meta?.ref!==ref)throw e;
+   raw=await verified('./'+p,d.sha256);
+  }
+  const vals=raw.split(/\r?\n/).filter(x=>x&&!x.startsWith('#'));
+  const set=new Set(vals);if(set.size!==v.count||vals.length!==set.size)throw Error('bulk count');
+  bulkSets.set(k,set);
+ }catch{bulkFailed.add(k)}
+}
 async function copy(url){try{await navigator.clipboard.writeText(url);$('note').textContent='已复制 '+client+' 链接';clearTimeout(timer);timer=setTimeout(()=>$('note').textContent='',1700)}catch{prompt('复制规则地址',url)}}
 function card(p,d){
  const k=d.id,v=m.services[k],{parents,aliases}=info[k],members=v.members||[k];
@@ -167,7 +182,7 @@ function card(p,d){
  if(im.kind)ico.title=kind==='category'?'类别标记 · '+(im.category||im.name||''):kind==='brand'?'关联品牌图标 · '+im.name:kind==='product'?'同一应用图标 · '+im.name:'暂未有对应图标 · '+(im.category||'');
  if(icons[k]?.startsWith('https://raw.githubusercontent.com/CGC0526/CGC-Icons/')){let img=new Image();img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();img.src=icons[k];ico.append(img)}
  labels.append(node('strong',v.members?aliases[0]:pretty(k)),node('small',v.members?k:aliases.join(' · ')||k));title.append(ico,labels);line.append(title,node('em',d.count+' 条'));
- let source=v.members?'聚合 '+members.length+' 项':v.source.startsWith('@')?'人工审校':'v2fly / '+v.source;
+ let source=v.bulk?'HaGeZi · GPL-3.0':v.members?'聚合 '+members.length+' 项':v.source.startsWith('@')?'人工审校':'v2fly / '+v.source;
  if(d.count===1)source+=' · 单条匹配';
  if(members.includes('telegram')&&!['domain','non-ip'].includes(d.format))source+=' + Telegram IP';
  box.append(line,node('p',(risk(k)?'按需启用 · ':'')+d.format+' · '+source));
@@ -180,7 +195,8 @@ function card(p,d){
  else if(parents.length)detail.append(node('div','分类 · '+parents.map(g=>m.services[g].aliases[0]).join('、')));
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
  if(v.members)detail.append(node('div','为成员使用同一策略时选用。请勿与成员重复导入。'));
- if(!v.members)for(const r of rows[k]||[]){
+ if(v.bulk){const a=node('a','查看完整原始域名清单');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div','精确域名 · '+v.bulk.version+' · 不自动合并；需单独测试。'))}
+ if(!v.members&&!v.bulk)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
  const add=node('button',picked.has(k)?'移出组合':'加入组合');
@@ -230,7 +246,7 @@ function batch(){
   let found=false;
   for(const id of members){
    if(seen.has(id))warn.add('重复成员 '+id);
-   if(valid&&!found)found=rows[id].some(r=>matches(r,q,addr));
+   if(valid&&!found){if(m.services[id].bulk){if(!bulkSets.has(id))warn.add(id+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
   }
   if(found)hits.push(k);
   for(const id of members){
@@ -239,7 +255,7 @@ function batch(){
   members.forEach(x=>seen.add(x));
  }
  $('warn').textContent=[...warn].slice(0,6).join(' · ')+(warn.size>6?' … 共 '+warn.size+' 项':'');
- $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?'所选组合未命中':'首次命中 '+hits[0]+(hits.length>1?' · 后续匹配 '+hits.slice(1).join('、'):'');
+ $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'大型过滤数据尚未验证，无法确定未命中':'所选组合未命中'):'首次命中 '+hits[0]+(hits.length>1?' · 后续匹配 '+hits.slice(1).join('、'):'');
  for(const [b,branch] of [['bs','stable'],['bf',ref]]){
   $(b).disabled=!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
   $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+map.get(k)).join('\n'));
@@ -258,7 +274,7 @@ function draw(){
  let score=featured.includes(k)?featured.indexOf(k):100;
  if(q){let service=key===clean(k)||v.aliases.some(x=>clean(x)===key);
  const rs=(rows[k]||[]).filter(r=>!(['domain','non-ip'].includes(f)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(f)&&!r.type.startsWith('IP')));
- const hostname=rs.some(r=>r.value===q||r.type==='DOMAIN-SUFFIX'&&q.endsWith('.'+r.value));
+ const hostname=(v.bulk&&bulkSets.get(k)?.has(q))||rs.some(r=>r.value===q||r.type==='DOMAIN-SUFFIX'&&q.endsWith('.'+r.value));
  if(!service&&!hostname&&!a.query.includes(key)&&!rs.some(r=>r.value.includes(q)))continue;
  score+=service?-500:hostname?-300:clean(k).includes(key)?-150:0}
  hits.push([p,d,score])}

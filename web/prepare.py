@@ -13,6 +13,9 @@ if ai_paths:
     for path in ai_paths:
         if not re.fullmatch(r'ai/(catalog|domains|details/[a-z0-9]+)\.json',path):raise ValueError(path)
         if digest(src/path)!=m['files'][path]['sha256']:raise ValueError('AI digest '+path)
+bulk_paths=[v['bulk']['matchesPath'] for v in m['services'].values() if 'bulk' in v]
+for path in bulk_paths:
+    if path!='sources/bulk/hagezi-light.txt' or digest(src/path)!=m['files'][path]['sha256']:raise ValueError('bulk digest '+path)
 from icon_map import resolve
 active=json.loads(P(sys.argv[4]).read_text()) if len(sys.argv)>4 else None
 source=json.loads(P(sys.argv[5]).read_text()) if len(sys.argv)>5 else None
@@ -24,7 +27,7 @@ shutil.copy(P(__file__).with_name('index.html'),target/'index.html')
 shutil.copy(src/'manifest.json',target/'fallback.json')
 shutil.copy(src/'provenance.json',target/'provenance.json')
 if (target/'ai').exists():shutil.rmtree(target/'ai')
-for path in ai_paths:
+for path in ai_paths+bulk_paths:
     dest=target/path;dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy(src/path,dest)
 (target/'icons.json').write_text(json.dumps(icons,ensure_ascii=False))
 (target/'icon-meta.json').write_text(json.dumps(icon_meta,ensure_ascii=False))

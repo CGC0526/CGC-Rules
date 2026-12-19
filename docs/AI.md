@@ -24,3 +24,5 @@
 聚合名称按用途区分：ai 是原人工智能精选组合，ai-tools 为扩展 AI 工具及平台；medicine 为医学健康与临床，medical-imaging 为专门医学影像与放射学。永久 ID、旧订阅路径不变。
 
 优先按 primaryCategory 查找机器目录（所有单项都有分类，不必进入组合才可检索）。roleEvidence 明确区分人工角色与由聚合分类推导的通用标签，不自动推断服务依赖。检索站同步正式产物后提供同 SHA 的 AI 目录备用文件；备用元数据不是订阅镜像，链接仍按正式 Stable/Fixed 生成。
+
+大型独立过滤包（如 ads-hagezi-light）不占用普通服务的域名所有权：若目录存在 refResolution.bulkMatches，按对应 matchesPath 从同一已验证产物读取完整原始名单，校验 manifest 哈希，逐个精确匹配。此类包始终需要明确启用，不自动追加到任何服务或组合。

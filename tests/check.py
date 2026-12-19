@@ -43,7 +43,7 @@ class Test(unittest.TestCase):
         for p,d in self.f.items():
             b=(root/p).read_bytes()
             self.assertEqual((len(b),digest(b)),(d['bytes'],d['sha256']))
-            if 'client' not in d:continue
+            if 'client' not in d or d.get('id')=='ads-hagezi-light':continue
             rows=decode(p,b)
             self.assertTrue(rows)
             self.assertEqual(len(set(rows)),len(rows))
@@ -62,7 +62,7 @@ class Test(unittest.TestCase):
                         self.assertEqual(hit(rows,h),hit(source,h),(p,h))
     def test_priority(self):
         for client in ('Surge','Loon','Stash','Shadowrocket','mihomo'):
-            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical')}
+            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id')!='ads-hagezi-light'}
             self.assertEqual(set(sets),set(self.s)|set(self.groups))
             for h,k in read('tests/routes.json').items():
                 self.assertEqual(next((x for x in read('profiles/order.json') if hit(sets[x],h)),None),k,(client,h))
@@ -162,6 +162,11 @@ class V3(unittest.TestCase):
                     self.assertEqual(fmt,'combined' if 'ip' in expected[client] else 'domain')
                 elif client in ('Stash','mihomo'):self.assertEqual(fmt,'classical')
                 else:self.assertEqual(fmt,'combined')
+            if 'bulk' in official:
+                self.assertTrue(d['requiresReview'])
+                self.assertEqual(d['bulk'],official['bulk'])
+                self.assertEqual(d['matchesPath'],official['bulk']['matchesPath'])
+                continue
             if 'members' in official:
                 self.assertEqual(d['members'],official['members'])
                 self.assertEqual(d['kind'],'aggregate')
