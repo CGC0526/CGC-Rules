@@ -21,12 +21,24 @@ def decode(p,b):
             elif net(v)==(t,v):out.append((t,v))
             else:raise ValueError(line)
     return out
+from functools import lru_cache
+
+@lru_cache(maxsize=8192)
+def parsed_network(value):
+    return ipaddress.ip_network(value)
+
+@lru_cache(maxsize=8192)
+def parsed_address(h):
+    try:
+        return ipaddress.ip_address(h)
+    except ValueError:
+        return None
+
 def hit(rows,h):
-    try: addr=ipaddress.ip_address(h)
-    except ValueError: addr=None
+    addr=parsed_address(h)
     for t,v in rows:
         if addr is not None:
-            if t.startswith('IP-') and addr in ipaddress.ip_network(v):return True
+            if t.startswith('IP-') and addr in parsed_network(v):return True
         elif t=='DOMAIN' and v==h:return True
         elif t=='DOMAIN-SUFFIX' and (v==h or h.endswith('.'+v)):return True
     return False
@@ -311,5 +323,79 @@ class V3(unittest.TestCase):
                ('IP-CIDR','10.0.0.0/9'),('IP-CIDR','10.0.0.0/8'),
                ('IP-CIDR6','2001:db8::/48'),('IP-CIDR6','2001:db8::/32')]
         self.assertEqual(list(reduce_group(cases)),[cases[i] for i in (0,2,4,6)])
+
+class CoverageTests(unittest.TestCase):
+    def test_boundaries(self):
+        from build.coverage_map import compare
+        d, s = 'DOMAIN', 'DOMAIN-SUFFIX'
+        rows = {(d,'badexample.org'), (s,'example.org'), (d,'example.org'), (d,'a.example.org')}
+        narrow = ('login', {(d,'a.example.org')})
+        broad = ('base', {(s,'example.org')})
+        def check(order):
+            return {row:(status, full, part) for row,status,full,part in compare(rows,order)}
+        result = check([narrow])
+        self.assertEqual(result[s,'example.org'][0], 'partial')
+        self.assertEqual(result[d,'example.org'][0], 'absent')
+        result = check([narrow,broad])
+        self.assertEqual(result[d,'badexample.org'][0], 'absent')
+        self.assertEqual(result[d,'a.example.org'][1][1], 'login')
+        self.assertEqual(result[s,'example.org'][2][1], 'login')
+        self.assertIsNone(check([broad,narrow])[s,'example.org'][2])
+        self.assertEqual(check([('root',{(d,'example.org')})])[s,'example.org'][0], 'partial')
+
+    def test_client_consistency(self):
+        import subprocess
+        result = json.loads(subprocess.check_output([sys.executable, 'build/service_review.py']))
+        self.assertEqual(len(result['services']), 300)
+        self.assertEqual(result['verifiedFiles'], 5*result['verifiedSets'])
+        from build.coverage_map import CLIENTS, report, decode_combined
+        for client in CLIENTS:
+            summary = report(root, 'mainland-plus', ['mainland-regional'], client=client)
+            self.assertEqual(summary['targetRows'], sum(summary[key] for key in ('covered','partial','absent')))
+            self.assertRaises(ValueError, report, root, 'telegram', ['../unknown'], client=client)
+        for bad in (b'payload: []', b'payload:\n  - "DOMAIN,sample.org,option"', b'payload:\n  - DOMAIN,x'):
+            with self.assertRaises(ValueError):
+                list(decode_combined(bad, True))
+
+    def test_portal_boundaries(self):
+        m = read(root/'manifest.json')
+        catalog = read(root/'ai/catalog.json')['ids']
+        evidence = read('overrides/evidence.json')
+        for group in ('uni-portals','med-portals','markets-portals','public-portals'):
+            for k in [group]+m['services'][group]['members']:
+                self.assertEqual(catalog[k]['reviewReasons'], ['website-entry-only'])
+                if k == group:
+                    continue
+                path = 'Loon/combined/'+k+'.list'
+                rows = decode(path,(root/path).read_bytes())
+                self.assertTrue(rows)
+                for kind, name in rows:
+                    self.assertEqual(kind, 'DOMAIN')
+                    self.assertIn('https://'+name+'/', evidence[m['services'][k]['source']])
+                    self.assertFalse(hit(rows,'sub.'+name))
+                    self.assertFalse(hit(rows,name+'.invalid'))
+
+    def test_regional_delta(self):
+        from build.coverage_map import report
+        manifest = read(root/'manifest.json')
+        ids = sorted(k for k,d in manifest['services'].items() if 'profile' in d)
+        ids += sorted(d['id'] for d in manifest['files'].values()
+                      if d.get('client')=='Loon' and d.get('format')=='combined'
+                      and d['id'].startswith('compat-'))
+        baseline = {
+            'mainland-plus':'233b8a47bdbadcb32a57a4dd0d44995b7de62dae3d15b00430e156530c2eba79',
+            'mainland-regional':'fb38f1ba0160cd546545125fd115195f6517519eb558eecc30a46a00747a8a3d',
+            'global-plus':'87bc0debe6a5eb1fa617cd10f36c29635aff0f527ec6c759ecd349f14187e90e',
+            'overseas-regional':'973891ac4a339129cc0c3962cb6f99153d4f4e2d30fdae6d0ebd785d3230bb66',
+        }
+        for side, old in [('mainland','mainland-plus'),('overseas','global-plus')]:
+            regional = side+'-regional'
+            for target, selected in [(old,[regional]),(regional,ids+[side+'-fallback'])]:
+                with self.subTest(target=target):
+                    result = report(root,target,selected,True)
+                    delta = [(row,status) for row,status,*_ in result['rows'] if status!='covered']
+                    actual = digest(json.dumps(delta).encode())
+                    self.assertEqual(actual, baseline[target],
+                                     f"Review {target} migration before updating baseline: {delta[:3]}")
 
 if __name__=='__main__':unittest.main(verbosity=2)

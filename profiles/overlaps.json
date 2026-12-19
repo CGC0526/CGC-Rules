@@ -889,7 +889,37 @@
   ],
   [
     "apple-update",
+    "fcs-keys-pub-prod.cdn-apple.com",
+    "apple",
+    "cdn-apple.com"
+  ],
+  [
+    "apple-update",
+    "gdmf-ados.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
     "gdmf.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
+    "gg.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
+    "gs.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
+    "gsra.apple.com",
     "apple",
     "apple.com"
   ],
@@ -920,6 +950,24 @@
   [
     "apple-update",
     "swscan.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
+    "updates-http.cdn-apple.com",
+    "apple",
+    "cdn-apple.com"
+  ],
+  [
+    "apple-update",
+    "updates.cdn-apple.com",
+    "apple",
+    "cdn-apple.com"
+  ],
+  [
+    "apple-update",
+    "wkms-public.apple.com",
     "apple",
     "apple.com"
   ],
