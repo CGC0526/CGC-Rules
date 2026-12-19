@@ -1137,6 +1137,52 @@
       "DOMAIN-SUFFIX": 178
     }
   },
+  "compat-loon-advertising-lite": {
+    "count": 376,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Loon/AdvertisingLite/AdvertisingLite.list",
+    "nativeClient": "Loon",
+    "outputPath": "Loon/combined/compat-loon-advertising-lite.list",
+    "path": "rule/Loon/AdvertisingLite/AdvertisingLite.list",
+    "pinnedExact": true,
+    "project": "blackmatrix7/ios_rule_script",
+    "ref": "master",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "ef9404496360a44ee30bfc88cc87bcbbd4e294252a843e5a9867989f15c289d2",
+    "semanticSha256": "1fb5a17a5405230dd5a8adf79de97ca43f7b6039e40acf9b9f0eedeb62563371",
+    "sha256": "613a96d2485716a9bdb663844d947267cd6c344d6d7461ad3b579c3c4f5aea41",
+    "sourceRevision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+    "sourceUrl": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Loon/AdvertisingLite/AdvertisingLite.list",
+    "types": {
+      "DOMAIN-KEYWORD": 187,
+      "IP-CIDR": 186,
+      "IP-CIDR6": 1,
+      "URL-REGEX": 2
+    }
+  },
+  "compat-loon-ai-non-cn": {
+    "count": 241,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/category-ai-!cn.conf",
+    "nativeClient": "Loon",
+    "outputPath": "Loon/combined/compat-loon-ai-non-cn.list",
+    "path": "geo/geosite/category-ai-!cn.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "06c1a73ab83392613122818d9fa384cebbd4ee1d41ba4dc7409b02061f1e4bc5",
+    "semanticSha256": "509c84be41ee1f16034f886e8dad443f2dc4850ded915c00bfc909066b3be42a",
+    "sha256": "06c1a73ab83392613122818d9fa384cebbd4ee1d41ba4dc7409b02061f1e4bc5",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/category-ai-!cn.conf",
+    "types": {
+      "DOMAIN": 45,
+      "DOMAIN-SUFFIX": 196
+    }
+  },
   "compat-moli-game-rules": {
     "count": 612,
     "liveUrl": "https://cdn.jsdelivr.net/gh/Moli-X/Tool@X/Surge/Rules/Game.list",
