@@ -7,6 +7,11 @@
 .live.net
 .microsoftonline.cn
 .microsoftonline-p.com
+.cloud.microsoft
+.static.microsoft
+.usercontent.microsoft
+.mx.microsoft
+.svc.ms
 .1drv.com
 .1drv.ms
 .livefilestore.com
@@ -15,6 +20,7 @@
 .onedrive.eu
 .onedrive.co.uk
 .onedrive.org
+oneclient.sfx.ms
 .outlook.com
 .hotmail.com
 .outlook.cn

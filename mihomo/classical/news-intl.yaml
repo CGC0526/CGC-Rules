@@ -12,6 +12,7 @@ payload:
   - "DOMAIN-SUFFIX,wsj.net"
   - "DOMAIN-SUFFIX,wsj.jobs"
   - "DOMAIN-SUFFIX,theguardian.com"
+  - "DOMAIN,content.guardianapis.com"
   - "DOMAIN-SUFFIX,reuters.com"
   - "DOMAIN-SUFFIX,reutersmedia.net"
   - "DOMAIN-SUFFIX,reuters.tv"

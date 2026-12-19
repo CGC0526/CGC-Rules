@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,10010.com
 DOMAIN-SUFFIX,cbn.cn
 DOMAIN-SUFFIX,10099.com.cn
 DOMAIN-SUFFIX,china-tower.com
+DOMAIN-SUFFIX,chinatowercom.cn
 DOMAIN-SUFFIX,att.com
 DOMAIN-SUFFIX,att.cn
 DOMAIN-SUFFIX,att.net
@@ -32,6 +33,9 @@ DOMAIN-SUFFIX,softbank.tv
 DOMAIN-SUFFIX,smartone.com
 DOMAIN-SUFFIX,hinet.net
 DOMAIN-SUFFIX,hkt.com
+DOMAIN-SUFFIX,hkcsl.com
+DOMAIN-SUFFIX,1010.com.hk
+DOMAIN-SUFFIX,netvigator.com
 DOMAIN-SUFFIX,pccw.com
 DOMAIN-SUFFIX,pccwglobal.com
 DOMAIN-SUFFIX,hkbn.net
@@ -65,3 +69,6 @@ DOMAIN-SUFFIX,rogers.com
 DOMAIN-SUFFIX,bell.ca
 DOMAIN-SUFFIX,telus.com
 DOMAIN-SUFFIX,orange.com
+DOMAIN-SUFFIX,cricketwireless.com
+DOMAIN-SUFFIX,optus.com.au
+DOMAIN-SUFFIX,starhub.com

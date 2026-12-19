@@ -49,6 +49,7 @@ payload:
   - "+.haveibeenpwned.com"
   - "api.pwnedpasswords.com"
   - "+.hcaptcha.com"
+  - "+.hcaptchastatus.com"
   - "+.geetest.com"
   - "geetest.datasink.sensorsdata.cn"
   - "+.eset.com"

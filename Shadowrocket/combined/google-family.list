@@ -117,6 +117,7 @@ DOMAIN-SUFFIX,kaggle.com
 DOMAIN-SUFFIX,kaggle.net
 DOMAIN-SUFFIX,kaggle.io
 DOMAIN,maps.google.cn
+DOMAIN-SUFFIX,googledrive.com
 DOMAIN,meet.turns.goog
 DOMAIN,workspace.turns.goog
 DOMAIN,notebooklm.google

@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN-SUFFIX,my.clevelandclinic.org"
+  - "DOMAIN,mychart.clevelandclinic.org"
+  - "DOMAIN,assets.clevelandclinic.org"

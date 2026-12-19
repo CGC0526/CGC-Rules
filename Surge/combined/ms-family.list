@@ -7,7 +7,11 @@ DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,live.net
 DOMAIN-SUFFIX,microsoftonline.cn
 DOMAIN-SUFFIX,microsoftonline-p.com
-DOMAIN,copilot.cloud.microsoft
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,static.microsoft
+DOMAIN-SUFFIX,usercontent.microsoft
+DOMAIN-SUFFIX,mx.microsoft
+DOMAIN-SUFFIX,svc.ms
 DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,outlook.cn
@@ -19,6 +23,7 @@ DOMAIN-SUFFIX,onedrive.net
 DOMAIN-SUFFIX,onedrive.eu
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.org
+DOMAIN,oneclient.sfx.ms
 DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubassets.com
 DOMAIN-SUFFIX,githubusercontent.com
@@ -57,11 +62,12 @@ DOMAIN-SUFFIX,nuget.org
 DOMAIN-SUFFIX,msn.com
 DOMAIN-SUFFIX,msn.cn
 DOMAIN-SUFFIX,mojang.com
+DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,minecraft-services.net
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,linkedin.cn
 DOMAIN,linkedin.sc.omtrdc.net
 DOMAIN-SUFFIX,linkedin.at
-DOMAIN,teams.cloud.microsoft
 DOMAIN-SUFFIX,microsoftteams.com
 DOMAIN-SUFFIX,microsoft365.com
 DOMAIN-SUFFIX,office365.com
@@ -69,3 +75,4 @@ DOMAIN-SUFFIX,office365.cn
 DOMAIN-SUFFIX,sharepoint.com
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,sharepointonline.com
+DOMAIN,spoprod-a.akamaihd.net

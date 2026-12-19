@@ -9,6 +9,7 @@ DOMAIN-SUFFIX,apple.ca
 DOMAIN-SUFFIX,apple.com.au
 DOMAIN-SUFFIX,apple.de
 DOMAIN-SUFFIX,apple.fr
+DOMAIN,app-site-association.networking.apple
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,icloud-content.com
@@ -18,6 +19,7 @@ DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN,apple-relay.cloudflare.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple-relay.mask.apple-dns.net
+DOMAIN,cp4.cloudflare.com
 DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,musickit.net
 DOMAIN-SUFFIX,applepodcasts.com

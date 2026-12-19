@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,storage.live.com
 DOMAIN-SUFFIX,onedrive.eu
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.org
+DOMAIN,oneclient.sfx.ms
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,icloud-content.com
@@ -15,3 +16,9 @@ DOMAIN-SUFFIX,icloud-content.com.cn
 DOMAIN-SUFFIX,dropbox.com
 DOMAIN-SUFFIX,dropboxapi.com
 DOMAIN-SUFFIX,dropboxusercontent.com
+DOMAIN-SUFFIX,dropboxstatic.com
+DOMAIN-SUFFIX,dropboxcaptcha.com
+DOMAIN-SUFFIX,db.tt
+DOMAIN-SUFFIX,getdropbox.com
+DOMAIN,paper-attachments.s3.amazonaws.com
+DOMAIN,dropbox.zendesk.com

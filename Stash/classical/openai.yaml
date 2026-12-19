@@ -9,3 +9,4 @@ payload:
   - "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net"
   - "DOMAIN,openaiapi-site.azureedge.net"
   - "DOMAIN,openaiassets.blob.core.windows.net"
+  - "DOMAIN,cdn.openaimerge.com"

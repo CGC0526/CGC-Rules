@@ -2,3 +2,4 @@ payload:
   - "DOMAIN-SUFFIX,sharepoint.com"
   - "DOMAIN-SUFFIX,sharepoint.cn"
   - "DOMAIN-SUFFIX,sharepointonline.com"
+  - "DOMAIN,spoprod-a.akamaihd.net"

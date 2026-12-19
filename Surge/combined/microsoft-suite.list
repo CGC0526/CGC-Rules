@@ -7,6 +7,11 @@ DOMAIN-SUFFIX,windowsupdate.com
 DOMAIN-SUFFIX,live.net
 DOMAIN-SUFFIX,microsoftonline.cn
 DOMAIN-SUFFIX,microsoftonline-p.com
+DOMAIN-SUFFIX,cloud.microsoft
+DOMAIN-SUFFIX,static.microsoft
+DOMAIN-SUFFIX,usercontent.microsoft
+DOMAIN-SUFFIX,mx.microsoft
+DOMAIN-SUFFIX,svc.ms
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,livefilestore.com
@@ -15,6 +20,7 @@ DOMAIN-SUFFIX,onedrive.net
 DOMAIN-SUFFIX,onedrive.eu
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.org
+DOMAIN,oneclient.sfx.ms
 DOMAIN-SUFFIX,outlook.com
 DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,outlook.cn

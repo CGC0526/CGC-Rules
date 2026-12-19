@@ -1,2 +1,5 @@
 payload:
   - "+.go.drugbank.com"
+  - "api.drugbank.com"
+  - "docs.drugbank.com"
+  - "dev.drugbank.com"

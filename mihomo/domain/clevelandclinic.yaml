@@ -1,2 +1,4 @@
 payload:
   - "+.my.clevelandclinic.org"
+  - "mychart.clevelandclinic.org"
+  - "assets.clevelandclinic.org"

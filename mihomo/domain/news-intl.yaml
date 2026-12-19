@@ -12,6 +12,7 @@ payload:
   - "+.wsj.net"
   - "+.wsj.jobs"
   - "+.theguardian.com"
+  - "content.guardianapis.com"
   - "+.reuters.com"
   - "+.reutersmedia.net"
   - "+.reuters.tv"

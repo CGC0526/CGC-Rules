@@ -1,2 +1,4 @@
 payload:
   - "+.mojang.com"
+  - "+.minecraft.net"
+  - "+.minecraft-services.net"

@@ -19,6 +19,7 @@ payload:
   - "DOMAIN-SUFFIX,deepin.org"
   - "DOMAIN-SUFFIX,deepin.io"
   - "DOMAIN-SUFFIX,flatpak.org"
+  - "DOMAIN-SUFFIX,flathub.org"
   - "DOMAIN-SUFFIX,snapcraft.io"
   - "DOMAIN-SUFFIX,f-droid.com"
   - "DOMAIN-SUFFIX,fdroid.org"

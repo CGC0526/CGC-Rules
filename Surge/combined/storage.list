@@ -1,6 +1,12 @@
 DOMAIN-SUFFIX,dropbox.com
 DOMAIN-SUFFIX,dropboxapi.com
 DOMAIN-SUFFIX,dropboxusercontent.com
+DOMAIN-SUFFIX,dropboxstatic.com
+DOMAIN-SUFFIX,dropboxcaptcha.com
+DOMAIN-SUFFIX,db.tt
+DOMAIN-SUFFIX,getdropbox.com
+DOMAIN,paper-attachments.s3.amazonaws.com
+DOMAIN,dropbox.zendesk.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,livefilestore.com
@@ -11,6 +17,7 @@ DOMAIN-SUFFIX,storage.live.com
 DOMAIN-SUFFIX,onedrive.eu
 DOMAIN-SUFFIX,onedrive.co.uk
 DOMAIN-SUFFIX,onedrive.org
+DOMAIN,oneclient.sfx.ms
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,icloud-content.com
@@ -32,10 +39,13 @@ DOMAIN-SUFFIX,lanzou.com
 DOMAIN-SUFFIX,cowtransfer.com
 DOMAIN-SUFFIX,wenshushu.com
 DOMAIN-SUFFIX,wenshushu.cn
-DOMAIN,drive.google.com
 DOMAIN,drive.usercontent.google.com
 DOMAIN,drive.googleapis.com
 DOMAIN,drive.googleusercontent.com
+DOMAIN-SUFFIX,googledrive.com
+DOMAIN-SUFFIX,drive.google.com
+DOMAIN,drive-data-export.usercontent.google.com
+DOMAIN,drive-data-export-eu.usercontent.google.com
 DOMAIN,pan.baidu.com
 DOMAIN,yun.baidu.com
 DOMAIN,pcs.baidu.com

@@ -19,6 +19,7 @@ payload:
   - "+.deepin.org"
   - "+.deepin.io"
   - "+.flatpak.org"
+  - "+.flathub.org"
   - "+.snapcraft.io"
   - "+.f-droid.com"
   - "+.fdroid.org"

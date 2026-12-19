@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN-SUFFIX,fal.ai"
+  - "DOMAIN,fal.run"
+  - "DOMAIN,queue.fal.run"

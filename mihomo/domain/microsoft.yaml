@@ -8,3 +8,8 @@ payload:
   - "+.live.net"
   - "+.microsoftonline.cn"
   - "+.microsoftonline-p.com"
+  - "+.cloud.microsoft"
+  - "+.static.microsoft"
+  - "+.usercontent.microsoft"
+  - "+.mx.microsoft"
+  - "+.svc.ms"

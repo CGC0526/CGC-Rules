@@ -91,7 +91,8 @@
     "https://drive.google.com/",
     "https://drive.usercontent.google.com/",
     "https://drive.googleapis.com/",
-    "https://drive.googleusercontent.com/"
+    "https://drive.googleusercontent.com/",
+    "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings"
   ],
   "@google-photos": [
     "https://photos.google.com/",
@@ -104,7 +105,8 @@
     "https://forms.google.com/",
     "https://docs.googleapis.com/",
     "https://sheets.googleapis.com/",
-    "https://slides.googleapis.com/"
+    "https://slides.googleapis.com/",
+    "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings"
   ],
   "@google-meet": [
     "https://meet.google.com/",
@@ -137,7 +139,8 @@
     "https://teams.microsoft.com/",
     "https://teams.cloud.microsoft/",
     "https://teams.live.com/",
-    "https://microsoftteams.com/"
+    "https://microsoftteams.com/",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
   ],
   "@windows-update": [
     "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
@@ -166,20 +169,24 @@
     "https://www.qianwen.com/",
     "https://bailian.console.aliyun.com/",
     "https://dashscope.aliyuncs.com/",
-    "https://dashscope-intl.aliyuncs.com/"
+    "https://dashscope-intl.aliyuncs.com/",
+    "https://www.alibabacloud.com/help/en/model-studio/base-url"
   ],
   "@zhipu": [
     "https://chatglm.cn/",
     "https://open.bigmodel.cn/",
     "https://z.ai/",
     "https://api.z.ai/",
-    "https://chat.z.ai/"
+    "https://chat.z.ai/",
+    "https://docs.bigmodel.cn/cn/guide/start/introduction"
   ],
   "@minimax": [
     "https://www.minimax.io/",
     "https://api.minimax.io/",
     "https://www.minimaxi.com/",
-    "https://hailuoai.video/"
+    "https://hailuoai.video/",
+    "https://platform.minimax.io/protocol/terms-of-service",
+    "https://platform.minimaxi.com/document/T2A%20V2?key=66719005a427f0c8a5701643"
   ],
   "@mistral": [
     "https://mistral.ai/"
@@ -431,7 +438,8 @@
     "https://www.xiamenair.com/"
   ],
   "@abc-bank": [
-    "https://www.abchina.com/"
+    "https://www.abchina.com/",
+    "https://www.abchina.com/cn/personalservices/zcxy221101/ls221101/202612/t20261203_2717851.htm"
   ],
   "@spdb": [
     "https://www.spdb.com.cn/"
@@ -613,7 +621,9 @@
     "https://www.radiologyinfo.org/"
   ],
   "@orthanc": [
-    "https://www.orthanc-server.com/"
+    "https://www.orthanc-server.com/",
+    "https://orthanc.uclouvain.be/book/users/quick-start-windows.html",
+    "https://orthanc.uclouvain.be/downloads/sources/index.html"
   ],
   "@ohif": [
     "https://ohif.org/"
@@ -622,13 +632,18 @@
     "https://www.mimsoftware.com/"
   ],
   "@3dslicer": [
-    "https://www.slicer.org/"
+    "https://www.slicer.org/",
+    "https://www.slicer.org/wiki/Documentation/Nightly/Developers/ReleaseProcess",
+    "https://discourse.slicer.org/t/no-extensions-are-being-built-for-linux-stable-5-8/41357"
   ],
   "@mayoclinic": [
     "https://www.mayoclinic.org/"
   ],
   "@clevelandclinic": [
-    "https://my.clevelandclinic.org/"
+    "https://my.clevelandclinic.org/",
+    "https://my.clevelandclinic.org/online-services/mychart",
+    "https://mychart.clevelandclinic.org/public/AppInfo.html",
+    "https://my.clevelandclinic.org/resources/mychart-central"
   ],
   "@msdmanuals": [
     "https://www.msdmanuals.com/"
@@ -637,7 +652,9 @@
     "https://www.mdcalc.com/"
   ],
   "@drugbank": [
-    "https://go.drugbank.com/"
+    "https://go.drugbank.com/",
+    "https://docs.drugbank.com/api-docs",
+    "https://dev.drugbank.com/guides/tutorials/api_authentication"
   ],
   "@healthline": [
     "https://www.healthline.com/"
@@ -718,7 +735,9 @@
     "https://wallabag.org/"
   ],
   "@protonvpn": [
-    "https://protonvpn.com/"
+    "https://protonvpn.com/",
+    "https://protonvpn.com/de/blog/bug-bounty-program",
+    "https://github.com/ProtonVPN/android-app/blob/master/release_tests/src/main/java/com/protonvpn/android/release_tests/helpers/TestApiClient.kt"
   ],
   "@mullvad": [
     "https://mullvad.net/"
@@ -831,5 +850,447 @@
   "@umetrip": [
     "https://www.umetrip.com/webStatic/about/profile.html",
     "https://ume1.umetrip.com/umetrip/outDownload/app.html"
+  ],
+  "@semanticscholar": [
+    "https://api.semanticscholar.org/api-docs/",
+    "https://webflow.semanticscholar.org/faq/open-data"
+  ],
+  "@figshare": [
+    "https://docs.figshare.com/v2/",
+    "https://info.figshare.com/about/"
+  ],
+  "@zenodo": [
+    "https://developers.zenodo.org/",
+    "https://about.zenodo.org/"
+  ],
+  "@osf": [
+    "https://developer.osf.io/",
+    "https://help.osf.io/article/377-add-ons-api-home-page"
+  ],
+  "@biorxiv": [
+    "https://www.biorxiv.org/about-biorxiv"
+  ],
+  "@medrxiv": [
+    "https://www.medrxiv.org/content/about-medrxiv",
+    "https://www.medrxiv.org/submit-a-manuscript"
+  ],
+  "@dicomstandard": [
+    "https://dicom.nema.org/Medical/dicom/2026c/output/html/part01.html",
+    "https://dicom.nema.org/medical/DICOM/Supps/Slides/status.html"
+  ],
+  "@grubhub": [
+    "https://developer.grubhub.com/api/endpoints",
+    "https://get.grubhub.com/products/grubhub-direct/"
+  ],
+  "@fedex": [
+    "https://developer.fedex.com/api/en-cd/catalog/track/docs.html",
+    "https://developer.fedex.com/api/en-us/support.html"
+  ],
+  "@delta": [
+    "https://www.delta.com/us/en/check-in-security/check-in-time-requirements/delta-shuttle-check-in",
+    "https://www.delta.com/us/en/delta-digital/mobile"
+  ],
+  "@kayak": [
+    "https://affiliates.kayak.com/apis",
+    "https://developers.kayak.com/"
+  ],
+  "@chinaeastern": [
+    "https://app.ceair.com/",
+    "https://globalgt.ceair.com/global/static/Announcement/AnnouncementMessage/notices/202507/t20250728_28652.html"
+  ],
+  "@chinasouthern": [
+    "https://www.csair.com/cn/tourguide/faq/mobile-service/mobile_platform.shtml",
+    "https://mobile.csair.com/touch/com.csair.mbp.index/index.html"
+  ],
+  "@bankcomm": [
+    "https://www.bankcomm.com/BankCommSite/html/44560/mobile/include/sryh/Apple.html",
+    "https://m.bankcomm.com/"
+  ],
+  "@psbc": [
+    "https://www.psbc.com/cn/grfw/grdzyh/sjyh/sjyhxz/",
+    "https://www.psbc.com/cn/common/lxwm/"
+  ],
+  "@hxb": [
+    "https://wap.hxb.com.cn/wap/khdxz/ydkhindex.shtml",
+    "https://sbank.hxb.com.cn/easybanking/PLoginRegister/PLoginRegisterAction.do?actionType=entry"
+  ],
+  "@cgb": [
+    "https://www.cgbchina.com.cn/Channel/22494364",
+    "https://www.cgbchina.com.cn/Info/11645540"
+  ],
+  "@shbank": [
+    "https://static.cninfo.com.cn/finalpage/2025-08-29/1224614104.PDF",
+    "https://static.cninfo.com.cn/finalpage/2017-04-24/1203361962.PDF"
+  ],
+  "@cricketwireless": [
+    "https://www.cricketwireless.com/support/apps-and-services/mycricket-app",
+    "https://www.cricketwireless.com/manageaccount"
+  ],
+  "@optus": [
+    "https://optus.com.au/customer-extras/mobile-apps/my-optus-app",
+    "https://optus.com.au/support/account-settings"
+  ],
+  "@starhub": [
+    "https://www.starhub.com/personal/apps/starhub-app",
+    "https://www.starhub.com/personal/my-account/e-bill.html"
+  ],
+  "@roborock": [
+    "https://support.roborock.com/hc/en-us/articles/10752008947609-Download-links-and-QR-code-of-Roborock-App"
+  ],
+  "@epocrates": [
+    "https://www.epocrates.com/login",
+    "https://discover.epocrates.com/"
+  ],
+  "@webmd": [
+    "https://customercare.webmd.com/hc/en-us/articles/55721913007892-Tell-me-about-the-core-WebMD-App",
+    "https://www.webmd.com/drugs/2/index"
+  ],
+  "@ivpn": [
+    "https://www.ivpn.net/privacy-guides/self-audit-series-part2/",
+    "https://www.ivpn.net/"
+  ],
+  "@firecrawl": [
+    "https://www.firecrawl.dev/blog/mastering-firecrawl-search-endpoint",
+    "https://www.firecrawl.dev/web-data-api"
+  ],
+  "@tavily": [
+    "https://docs.tavily.com/",
+    "https://help.tavily.com/articles/4840311948-tavily-search-api"
+  ],
+  "@exa": [
+    "https://github.com/exa-labs/agent-skills/blob/main/skills/build-with-exa/references/search.md",
+    "https://tpc-search.exa.ai/search-the-web-and-extract-page-content-in-a-single-api-call"
+  ],
+  "@browserbase": [
+    "https://www.browserbase.com/blog/what-is-a-browserbase-browser"
+  ],
+  "@togetherai": [
+    "https://docs.together.ai/docs/administration/api-keys",
+    "https://support.together.ai/articles/7147082565-how-to-regenerate-my-api-key"
+  ],
+  "@fireworksai": [
+    "https://docs.fireworks.ai/getting-started/quickstart",
+    "https://docs.fireworks.ai/tools-sdks/openai-compatibility"
+  ],
+  "@baseten": [
+    "https://www.baseten.co/blog/ci-cd-for-ai-model-deployments/",
+    "https://docs.baseten.co/reference/inference-api/chat-completions",
+    "https://docs.baseten.co/status/status"
+  ],
+  "@replicate": [
+    "https://replicate.com/docs/reference/http",
+    "https://replicate.com/docs/reference/openapi"
+  ],
+  "@falai": [
+    "https://fal.ai/docs/api-reference/inference-api",
+    "https://fal.ai/docs/documentation/quickstart"
+  ],
+  "@modal": [
+    "https://modal.com/docs/guide/endpoints",
+    "https://modal.com/docs/guide/webhook-urls"
+  ],
+  "@heygen": [
+    "https://help.heygen.com/en/articles/10060327-heygen-api-pricing-credits-explained",
+    "https://www.heygen.com/blog/heygen-api-guide"
+  ],
+  "@synthesia": [
+    "https://developers.synthesia.io/docs/introduction",
+    "https://help.synthesia.io/en/articles/6341327-how-do-i-use-the-synthesia-api"
+  ],
+  "@lovable": [
+    "https://docs.lovable.dev/features/custom-domain"
+  ],
+  "@bolt": [
+    "https://support.bolt.new/building/intro-bolt"
+  ],
+  "@v0": [
+    "https://vercel.com/blog/v0-app",
+    "https://v0.app/docs/api/v1/quickstart"
+  ],
+  "@ideogram": [
+    "https://developer.ideogram.ai/ideogram-api/quickstart",
+    "https://developer.ideogram.ai/ideogram-api/api-overview"
+  ],
+  "@leonardo": [
+    "https://docs.leonardo.ai/docs/getting-started",
+    "https://leonardo.ai/api"
+  ],
+  "@krea": [
+    "https://www.krea.ai/app/api/quickstart",
+    "https://www.krea.ai/blog/krea-2-api-launch"
+  ],
+  "@pika": [
+    "https://pika.art/blog/welcome-to-the-new-pika",
+    "https://experiment.pika.art/dev/"
+  ],
+  "@lumaai": [
+    "https://docs.lumalabs.ai/docs/welcome",
+    "https://lumalabs.ai/api"
+  ],
+  "@gamma": [
+    "https://help.gamma.app/en/articles/11962420-does-gamma-have-an-api",
+    "https://developers.gamma.app/"
+  ],
+  "@youcom": [
+    "https://you.com/docs/quickstart",
+    "https://you.com/docs/choose-the-right-api"
+  ],
+  "@basecamp": [
+    "https://github.com/basecamp/bc-api",
+    "https://github.com/basecamp/bc-api/blob/master/sections/authentication.md"
+  ],
+  "@teamwork": [
+    "https://apidocs.teamwork.com/docs/teamwork",
+    "https://apidocs.teamwork.com/guides/teamwork/developer-portal"
+  ],
+  "@smartsheet": [
+    "https://developers.smartsheet.com/api/smartsheet/introduction",
+    "https://developers.smartsheet.com/api/smartsheet/openapi/home"
+  ],
+  "@wrike": [
+    "https://developers.wrike.com/docs/overview",
+    "https://developers.wrike.com/docs/faq"
+  ],
+  "@xmind": [
+    "https://xmind.app/faq/question/activate-xmind-desktop/",
+    "https://xmind.app/mas/getting-help/"
+  ],
+  "@mindmeister": [
+    "https://support.mindmeister.com/hc/en-us/articles/360017491680-About-MindMeister",
+    "https://support.mindmeister.com/hc/en-us/articles/360017492920-Getting-Started-with-MindMeister"
+  ],
+  "@drawio": [
+    "https://www.drawio.com/docs/about/",
+    "https://www.drawio.com/blog/move-diagrams-net/"
+  ],
+  "@lucid": [
+    "https://help.lucid.co/hc/en-us/articles/360051732252-Prepare-your-network-for-Lucid-users"
+  ],
+  "@whimsical": [
+    "https://whimsical.com/learn/integrations/api",
+    "https://whimsical.com/integrations"
+  ],
+  "@descript": [
+    "https://www.descript.com/api/",
+    "https://www.descript.com/"
+  ],
+  "@loom": [
+    "https://support.atlassian.com/loom/kb/domains-protocols-and-ports-required-for-loom-to-work-on-your-servers",
+    "https://support.atlassian.com/loom/docs/loom-device-compatibility/"
+  ],
+  "@calendly": [
+    "https://developer.calendly.com/docs/webhooks/overview",
+    "https://developer.calendly.com/docs/getting-started/introduction"
+  ],
+  "@doodle": [
+    "https://doodle.com/en/product/mobile/",
+    "https://doodle.com/en/scheduling-app/"
+  ],
+  "@typeform": [
+    "https://www.typeform.com/developers/get-started/",
+    "https://www.typeform.com/developers/get-started/responses-data-center/"
+  ],
+  "@jotform": [
+    "https://www.jotform.com/developers/api/",
+    "https://www.jotform.com/developers/libraries/"
+  ],
+  "@tally": [
+    "https://tally.so/help/api",
+    "https://developers.tally.so/api-reference/introduction"
+  ],
+  "@capacities": [
+    "https://developers.capacities.io/"
+  ],
+  "@logseq": [
+    "https://logseq.com/",
+    "https://discuss.logseq.com/t/whats-new-with-logseq-db-may-16th-2026/35020"
+  ],
+  "@anytype": [
+    "https://anytype.io/faq/",
+    "https://download.anytype.io/"
+  ],
+  "@excalidraw": [
+    "https://plus.excalidraw.com/excalidraw-for-teams",
+    "https://plus.excalidraw.com/pricing"
+  ],
+  "@tldraw": [
+    "https://try.tldraw.com/"
+  ],
+  "@kagi": [
+    "https://help.kagi.com/kagi/api/api-portal.html",
+    "https://help.kagi.com/kagi/api/search.html"
+  ],
+  "@brave": [
+    "https://brave.com/search/api/",
+    "https://api-dashboard.search.brave.com/documentation/services/web-search"
+  ],
+  "@ecosia": [
+    "https://support.ecosia.org/article/657-installing-ecosia-on-3rd-browser",
+    "https://support.ecosia.org/article/630-ecosia-accounts"
+  ],
+  "@bankofningbo": [
+    "https://www.nbcb.com.cn/download_center/APP/nbbankAPP/",
+    "https://www.nbcb.com.cn/mobile/download/"
+  ],
+  "@bankofjiangsu": [
+    "https://mobile.jsbchina.cn/data/tosend/resource/upload/20260428/36401777359058726.pdf"
+  ],
+  "@bankofnanjing": [
+    "https://www.njcb.com.cn/njcb/_300966/_303119/sjyxxkt86/bbjs/index.html",
+    "https://www.njcb.com.cn/njcb/_300966/_303119/sjyxxkt66/bbjs/index.html"
+  ],
+  "@bankofhangzhou": [
+    "https://www.hzbank.com.cn/hzyh/dzyx/sjyx/sjyxjs/index.html",
+    "https://ebank-public.hzbank.com.cn/hzpbDEMO/"
+  ],
+  "@bankofchengdu": [
+    "https://www.bocd.com.cn/personal-jtcf-dzbank-sjyh.html",
+    "https://www.bocd.com.cn/personal-jtcf-dzbank-zcjxy-fwxys.html"
+  ],
+  "@bankofchongqing": [
+    "https://cqcbank.com/cn/dzyh/fwjcp/sjyh/index.html",
+    "https://cqcbank.com/cn/dzyh/fwjcp/dhyh/index.html"
+  ],
+  "@huishangbank": [
+    "https://www.hsbank.com.cn/Channel/27832",
+    "https://www.hsbank.com.cn/Channel/17680"
+  ],
+  "@czbank": [
+    "https://www.czbank.com/cn/personal/ebank/fwjs/web1_4405/",
+    "https://m.czbank.com/dx?menuId=2107000&op=mobapp&type=cusJump"
+  ],
+  "@cpic": [
+    "https://www.cpic.com.cn/",
+    "https://www.cpic.com.cn/xrsbx/"
+  ],
+  "@picc": [
+    "https://ec.picc.com/cms/default/webfile/ywgg1/20261207/1314563371919474688.html",
+    "https://ec.picc.com/cms/default/webfile/ywgg1/20260921/1286748684406489088.html"
+  ],
+  "@chinalife": [
+    "https://www.chinalife.com.cn/chinalife/2020-07/20/article_2025112411344663707.html",
+    "https://www.chinalife.com.cn/chinalife/xytk/yhysbhzc/"
+  ],
+  "@geico": [
+    "https://www.geico.com/mobileapp/",
+    "https://www.geico.com/web-and-mobile/"
+  ],
+  "@europepmc": [
+    "https://dev.europepmc.org/RestfulWebService",
+    "https://dev.europepmc.org/developers"
+  ],
+  "@esr": [
+    "https://www.myesr.org/education/",
+    "https://www.myesr.org/about/"
+  ],
+  "@ismrm": [
+    "https://www.ismrm.org/membership/",
+    "https://www.ismrm.org/journals/"
+  ],
+  "@snmmi": [
+    "https://snmmi.org/Patients/Web/About/About-SNMMI/Default.aspx",
+    "https://snmmi.org/Web/Web/Media-Kit/print-advertising.aspx"
+  ],
+  "@siim": [
+    "https://siim.org/communication/what-is-imaging-informatics/",
+    "https://siim.org/learning/dicom-introduction-package/"
+  ],
+  "@aapm": [
+    "https://www.aapm.org/pubs/",
+    "https://www.aapm.org/pubs/MPPG/"
+  ],
+  "@radiologyassistant": [
+    "https://radiologyassistant.nl/about-us",
+    "https://radiologyassistant.nl/more/apps/radiology-assistant-2-0-app"
+  ],
+  "@doaj": [
+    "https://doaj.org/",
+    "https://doaj.org/docs/journal-csv"
+  ],
+  "@unpaywall": [
+    "https://unpaywall.org/products/api"
+  ],
+  "@lens": [
+    "https://docs.api.lens.org/getting-started.html",
+    "https://about.lens.org/lens-apis/"
+  ],
+  "@haodf": [
+    "https://my.haodf.com/user/mobileappealtoapp",
+    "https://www.haodf.com/neirong/wenzhang/7072712913.html"
+  ],
+  "@chunyuyisheng": [
+    "https://www.chunyuyisheng.com/download",
+    "https://api.chunyuyisheng.com/about_us/"
+  ],
+  "@guahao": [
+    "https://sm.guahao.com/intro/userapp",
+    "https://help.guahao.com/agreement/doctor"
+  ],
+  "@medlive": [
+    "https://medapp.medlive.cn/",
+    "https://app.medlive.cn/"
+  ],
+  "@yiigle": [
+    "https://www.yiigle.com/",
+    "https://medpress.yiigle.com/index.html"
+  ],
+  "@overleaf": [
+    "https://docs.overleaf.com/getting-started/how-do-i-use-overleaf",
+    "https://www.overleaf.com/about/features-overview"
+  ],
+  "@paperpile": [
+    "https://paperpile.com/features/reference-manager/",
+    "https://paperpile.com/h/get-help/"
+  ],
+  "@theguardian": [
+    "https://www.theguardian.com/",
+    "https://open-platform.theguardian.com/documentation/",
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/theguardian"
+  ],
+  "@openai-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/openai",
+    "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps"
+  ],
+  "@outlook-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/microsoft",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@onedrive-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/onedrive",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@apple-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/apple",
+    "https://support.apple.com/en-us/101555"
+  ],
+  "@microsoft-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/microsoft",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@apple-intelligence-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/apple-intelligence",
+    "https://support.apple.com/en-us/101555"
+  ],
+  "@sharepoint-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/microsoft",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@dropbox-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/dropbox",
+    "https://help.dropbox.com/security/official-domains"
+  ],
+  "@huya-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/huya",
+    "https://blog.huya.com/news/50089"
+  ],
+  "@hcaptcha-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/hcaptcha",
+    "https://www.hcaptcha.com/terms",
+    "https://docs.hcaptcha.com/"
+  ],
+  "@qcc-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/qcc",
+    "https://openapi.qcc.com/dataApi/515",
+    "https://openapi.qcc.com/dataApi/410"
   ]
 }

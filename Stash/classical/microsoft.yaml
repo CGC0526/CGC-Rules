@@ -8,3 +8,8 @@ payload:
   - "DOMAIN-SUFFIX,live.net"
   - "DOMAIN-SUFFIX,microsoftonline.cn"
   - "DOMAIN-SUFFIX,microsoftonline-p.com"
+  - "DOMAIN-SUFFIX,cloud.microsoft"
+  - "DOMAIN-SUFFIX,static.microsoft"
+  - "DOMAIN-SUFFIX,usercontent.microsoft"
+  - "DOMAIN-SUFFIX,mx.microsoft"
+  - "DOMAIN-SUFFIX,svc.ms"

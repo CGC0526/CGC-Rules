@@ -6,6 +6,7 @@ DOMAIN-SUFFIX,chinapost.com.cn
 DOMAIN-SUFFIX,chinapostnews.cn
 DOMAIN-SUFFIX,chinapostnews.com.cn
 DOMAIN-SUFFIX,sf-express.com
+DOMAIN-SUFFIX,sf-international.com
 DOMAIN-SUFFIX,sto-express.com
 DOMAIN-SUFFIX,sto-express.cn
 DOMAIN-SUFFIX,sto-express.com.cn
@@ -38,3 +39,4 @@ DOMAIN-SUFFIX,usps.com
 DOMAIN-SUFFIX,ups.com
 DOMAIN-SUFFIX,dhl.com
 DOMAIN-SUFFIX,95306.cn
+DOMAIN-SUFFIX,fedex.com

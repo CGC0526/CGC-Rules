@@ -1,6 +1,12 @@
 .dropbox.com
 .dropboxapi.com
 .dropboxusercontent.com
+.dropboxstatic.com
+.dropboxcaptcha.com
+.db.tt
+.getdropbox.com
+paper-attachments.s3.amazonaws.com
+dropbox.zendesk.com
 .1drv.com
 .1drv.ms
 .livefilestore.com
@@ -11,6 +17,7 @@
 .onedrive.eu
 .onedrive.co.uk
 .onedrive.org
+oneclient.sfx.ms
 .icloud.com
 .icloud.com.cn
 .icloud-content.com
@@ -32,10 +39,13 @@
 .cowtransfer.com
 .wenshushu.com
 .wenshushu.cn
-drive.google.com
 drive.usercontent.google.com
 drive.googleapis.com
 drive.googleusercontent.com
+.googledrive.com
+.drive.google.com
+drive-data-export.usercontent.google.com
+drive-data-export-eu.usercontent.google.com
 pan.baidu.com
 yun.baidu.com
 pcs.baidu.com

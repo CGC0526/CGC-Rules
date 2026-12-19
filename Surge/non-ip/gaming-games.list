@@ -66,6 +66,7 @@ DOMAIN-SUFFIX,cdprojekt.com
 DOMAIN-SUFFIX,cdprojekt.red
 DOMAIN-SUFFIX,take2games.com
 DOMAIN-SUFFIX,2kgames.com
+DOMAIN-SUFFIX,2k.com
 DOMAIN-SUFFIX,roblox.com
 DOMAIN-SUFFIX,ro-blox.com
 DOMAIN-SUFFIX,roblox-api.arkoselabs.com
@@ -98,6 +99,8 @@ DOMAIN-SUFFIX,forgecdn.net
 DOMAIN-SUFFIX,nexusmods.com
 DOMAIN,files.nexus-cdn.com
 DOMAIN-SUFFIX,mojang.com
+DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,minecraft-services.net
 DOMAIN-SUFFIX,pubg.com
 DOMAIN-SUFFIX,wargaming.com
 DOMAIN-SUFFIX,wargaming.net

@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN-SUFFIX,mojang.com"
+  - "DOMAIN-SUFFIX,minecraft.net"
+  - "DOMAIN-SUFFIX,minecraft-services.net"

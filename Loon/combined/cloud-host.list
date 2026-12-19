@@ -116,3 +116,10 @@ DOMAIN-SUFFIX,supabase.com
 DOMAIN-SUFFIX,railway.com
 DOMAIN-SUFFIX,render.com
 DOMAIN-SUFFIX,neon.tech
+DOMAIN,baseten.co
+DOMAIN,www.baseten.co
+DOMAIN,docs.baseten.co
+DOMAIN,api.baseten.co
+DOMAIN,inference.baseten.co
+DOMAIN,app.baseten.co
+DOMAIN-SUFFIX,modal.com

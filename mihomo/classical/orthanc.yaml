@@ -1,2 +1,3 @@
 payload:
   - "DOMAIN-SUFFIX,orthanc-server.com"
+  - "DOMAIN,orthanc.uclouvain.be"

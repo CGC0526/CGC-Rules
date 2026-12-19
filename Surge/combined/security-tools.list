@@ -48,6 +48,7 @@ DOMAIN-SUFFIX,lastpass.eu
 DOMAIN-SUFFIX,haveibeenpwned.com
 DOMAIN,api.pwnedpasswords.com
 DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,hcaptchastatus.com
 DOMAIN-SUFFIX,geetest.com
 DOMAIN,geetest.datasink.sensorsdata.cn
 DOMAIN-SUFFIX,eset.com

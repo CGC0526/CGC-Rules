@@ -21,6 +21,7 @@ payload:
   - "DOMAIN-SUFFIX,pca.st"
   - "DOMAIN-SUFFIX,musixmatch.com"
   - "DOMAIN-SUFFIX,ximalaya.com"
+  - "DOMAIN-SUFFIX,xmcdn.com"
   - "DOMAIN-SUFFIX,xiaoyuzhoufm.com"
   - "DOMAIN-SUFFIX,xyzfm.link"
   - "DOMAIN-SUFFIX,xyzcdn.net"

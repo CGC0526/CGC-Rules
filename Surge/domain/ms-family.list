@@ -7,7 +7,11 @@
 .live.net
 .microsoftonline.cn
 .microsoftonline-p.com
-copilot.cloud.microsoft
+.cloud.microsoft
+.static.microsoft
+.usercontent.microsoft
+.mx.microsoft
+.svc.ms
 .outlook.com
 .hotmail.com
 .outlook.cn
@@ -19,6 +23,7 @@ copilot.cloud.microsoft
 .onedrive.eu
 .onedrive.co.uk
 .onedrive.org
+oneclient.sfx.ms
 .github.com
 .githubassets.com
 .githubusercontent.com
@@ -57,11 +62,12 @@ copilotprodattachments.blob.core.windows.net
 .msn.com
 .msn.cn
 .mojang.com
+.minecraft.net
+.minecraft-services.net
 .linkedin.com
 .linkedin.cn
 linkedin.sc.omtrdc.net
 .linkedin.at
-teams.cloud.microsoft
 .microsoftteams.com
 .microsoft365.com
 .office365.com
@@ -69,3 +75,4 @@ teams.cloud.microsoft
 .sharepoint.com
 .sharepoint.cn
 .sharepointonline.com
+spoprod-a.akamaihd.net

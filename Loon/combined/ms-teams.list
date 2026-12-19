@@ -1,4 +1,4 @@
-DOMAIN,teams.microsoft.com
-DOMAIN,teams.cloud.microsoft
 DOMAIN,teams.live.com
 DOMAIN-SUFFIX,microsoftteams.com
+DOMAIN-SUFFIX,teams.cloud.microsoft
+DOMAIN-SUFFIX,teams.microsoft.com
