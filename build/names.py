@@ -91,13 +91,21 @@ def build(info,files,index,out,write):
         require(len(former)==len(set(former)),k)
         variants=[default,*[parent+'/'+legacy+('-ip' if f in ('ip','ipcidr') and not legacy.endswith('-ip') else '')+'.'+tail for legacy in former if NAME_RE.fullmatch(legacy)]]
         require(len(variants)==len(former)+1,k)
+        # Surge's external resource list displays the filename. Keep the original
+        # short spelling live, but use a format-specific namespace to avoid
+        # overwriting an older standalone service with a different rule scope.
+        preferred=default
+        if c=='Surge' and stem.endswith('-domains'):
+            require(f in {'combined','non-ip','domain'},(p,'unsupported Surge domain alias format'))
+            preferred=f'Surge/short-{f}/{stem.removesuffix("-domains")}.{tail}'
+            variants.append(preferred)
         for alias in set(variants)-{p}:
             require(alias not in files,(p,alias,'subscription alias collision'))
             raw=(out/p).read_bytes()
             write(alias,raw.decode('utf-8'),aliasOf=p)
             require(files[alias]['sha256']==d['sha256'] and files[alias]['bytes']==d['bytes'],alias)
-        if default!=p:targets[p]=default
+        if preferred!=p:targets[p]=preferred
         row=catalog['ids'][k];detail=index[row['detail']]['ids'][k]
-        detail['shortFormats'].setdefault(c,{})[f]=default
+        detail['shortFormats'].setdefault(c,{})[f]=preferred
     catalog['refResolution']['shortFormats']='Prefer the matching client/format in shortFormats; fall back to formats. Both are byte-identical; existing IDs and URLs remain permanent.'
     return targets

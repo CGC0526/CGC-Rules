@@ -35,7 +35,7 @@ const cid='compat-geox-netflix-rules',cp='Surge/combined/'+cid+'.list';
 info[cid]={parents:[],aliases:m.services[cid].aliases};
 client='Surge';
 const bcard=card(cp,m.files[cp]);
-assert.ok(JSON.stringify(bcard).includes('netflix-domains.list'));
+assert.ok(JSON.stringify(bcard).includes('Surge/short-combined/netflix.list'));
 assert.ok(!JSON.stringify(bcard).includes('NSZA156'));
 assert.equal(m.files[m.shortPaths[cp]].aliasOf,cp);
 bcard.children[2].children[0].onclick();assert.equal(copied,root+'stable/'+m.shortPaths[cp]);

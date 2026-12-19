@@ -60,6 +60,22 @@ class Test(unittest.TestCase):
                 else:
                     for h in (v,'a.'+v,'fake'+v,v+'.invalid'):
                         self.assertEqual(hit(rows,h),hit(source,h),(p,h))
+    def test_surge_short_domain_names(self):
+        manifest=read(root/'manifest.json')
+        files=manifest['files']; paths=manifest['shortPaths']
+        count=0
+        for p,d in files.items():
+            if d.get('client')!='Surge':continue
+            stem=manifest['services'][d['id']]['shortStem']
+            if d['format'] not in {'combined','non-ip','domain'} or not stem.endswith('-domains'):continue
+            old=str(P(p).parent/f'{stem}.list')
+            q=f'Surge/short-{d["format"]}/{stem.removesuffix("-domains")}.list'
+            self.assertEqual(paths[p],q)
+            self.assertEqual(files[q]['aliasOf'],p)
+            self.assertEqual((root/q).read_bytes(),(root/p).read_bytes())
+            self.assertEqual((root/old).read_bytes(),(root/p).read_bytes())
+            count+=1
+        self.assertGreater(count,0)
     def test_priority(self):
         for client in ('Surge','Loon','Stash','Shadowrocket','mihomo'):
             sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id') not in ('ads-hagezi-light','sukka-reject-ip') and not d.get('id','').startswith('compat-')}

@@ -7,6 +7,8 @@
 - `microsoft-cdn.list`、`stream-us.list`、`domestic-ip.list`。下载域名和通配／正则分别是 `download-domains.list`、`download-patterns.list`。
 - 原来已经简洁的名称继续使用。其他端保留其原有可导入格式和后缀。
 
+从 v3.2.3 起，Surge 订阅优先用不带 `-domains` 的文件名。例如 `Surge/short-combined/netflix.list`，以及 `Surge/short-domain/download.list`。不同格式目录分开，旧组合目录下的全部规则和旧 `-domains` 路径保留；IP 命名和其他客户端不变。
+
 短地址与同一客户端、同一格式的旧地址逐字节相同。旧路径、永久 ID、以前的 Fixed 版本全部保留；旧配置不必换链。网站默认复制短地址，详情保留旧地址。AI 目录优先选同端同格式的 `shortFormats`，原 `formats` 长期稳定；CSV 的 `Name`、`ShortStable`、`ShortFixed` 是显示与短地址列。
 
 来源、许可证和匹配资料仍保存在源锁、版本清单、规则原文及审计文档。**应用自身显示的 URL 域名不是规则名，仓库不能替应用隐藏它。**
