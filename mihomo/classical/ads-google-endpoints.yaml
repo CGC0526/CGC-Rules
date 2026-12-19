@@ -1,0 +1,9 @@
+payload:
+  - "DOMAIN,googleadapis.com"
+  - "DOMAIN,googleadapis.l.google.com"
+  - "DOMAIN,googleads-cn.com"
+  - "DOMAIN,googleadservices.com"
+  - "DOMAIN,googleadservices-cn.com"
+  - "DOMAIN,googleadsserving.cn"
+  - "DOMAIN,googlevads-cn.com"
+  - "DOMAIN,mail-ads.google.com"

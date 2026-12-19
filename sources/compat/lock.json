@@ -1,0 +1,1917 @@
+{
+  "compat-bm7-crypto-rules": {
+    "count": 201,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/Crypto/Crypto.list",
+    "outputPath": "Surge/combined/compat-bm7-crypto-rules.list",
+    "path": "rule/Surge/Crypto/Crypto.list",
+    "pinnedExact": true,
+    "project": "blackmatrix7/ios_rule_script",
+    "ref": "master",
+    "references": [
+      "https://github.com/blackmatrix7/ios_rule_script"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "8ffcab8939b25f612d2396375201ba18c5f5147b91d098419d7c77a28ec489e9",
+    "semanticSha256": "c1db105161e9eb2f42ee3a441884f7f326f4346de264d1b4844ab83ba8a680e2",
+    "sha256": "4fe49a0fd839fe32a88640ee891197bfd926faf70c2ea1c812383d02f16184e7",
+    "sourceRevision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+    "sourceUrl": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Surge/Crypto/Crypto.list",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-KEYWORD": 4,
+      "DOMAIN-SUFFIX": 196
+    }
+  },
+  "compat-bm7-google-rules": {
+    "count": 703,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Surge/Google/Google.list",
+    "outputPath": "Surge/combined/compat-bm7-google-rules.list",
+    "path": "rule/Surge/Google/Google.list",
+    "pinnedExact": true,
+    "project": "blackmatrix7/ios_rule_script",
+    "ref": "master",
+    "references": [
+      "https://github.com/blackmatrix7/ios_rule_script"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "01e72a7d6892c1bb40013819fbc24b9a83c2c5b4151936a57b3319c4ded5f405",
+    "semanticSha256": "56d982e208b9798a7b7532d801ba439298e7d35a1b5697e8210eb4d601606d03",
+    "sha256": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
+    "sourceRevision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
+    "sourceUrl": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Surge/Google/Google.list",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-KEYWORD": 5,
+      "DOMAIN-SUFFIX": 684,
+      "IP-CIDR": 4,
+      "IP-CIDR6": 1,
+      "PROCESS-NAME": 5,
+      "USER-AGENT": 3
+    }
+  },
+  "compat-geox-abema-rules": {
+    "count": 21,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/abema.conf",
+    "outputPath": "Surge/combined/compat-geox-abema-rules.list",
+    "path": "geo/geosite/abema.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "448ab3d3c23c423329f549bcc3f09be3a94b28cb970d8f542f9c41c70575dd7d",
+    "semanticSha256": "5f8a51543ba725aab3ebd031ecafa0231e86348b89ae8cb7118b6826708883f2",
+    "sha256": "448ab3d3c23c423329f549bcc3f09be3a94b28cb970d8f542f9c41c70575dd7d",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/abema.conf",
+    "types": {
+      "DOMAIN": 5,
+      "DOMAIN-SUFFIX": 16
+    }
+  },
+  "compat-geox-adobe-rules": {
+    "count": 129,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/adobe.conf",
+    "outputPath": "Surge/combined/compat-geox-adobe-rules.list",
+    "path": "geo/geosite/adobe.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "89539cc643f1c94b67b0df36ab9f12391a635124bb224a208438901841baaefb",
+    "semanticSha256": "b2362b63da9ba7e7f6701bd6407441ccba3fc2acb1ddb1aca587409fac3eddfc",
+    "sha256": "89539cc643f1c94b67b0df36ab9f12391a635124bb224a208438901841baaefb",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/adobe.conf",
+    "types": {
+      "DOMAIN": 3,
+      "DOMAIN-SUFFIX": 126
+    }
+  },
+  "compat-geox-atlassian-rules": {
+    "count": 11,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/atlassian.conf",
+    "outputPath": "Surge/combined/compat-geox-atlassian-rules.list",
+    "path": "geo/geosite/atlassian.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "f7610759304bfefa1f7cef9cc8e01af281a25bd3aa05c8ba1cb27e0bc8a64190",
+    "semanticSha256": "16a4ac87a23bdc0c3c46586c1a2701ab200654b057179d642a633dff357d2852",
+    "sha256": "f7610759304bfefa1f7cef9cc8e01af281a25bd3aa05c8ba1cb27e0bc8a64190",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/atlassian.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 11
+    }
+  },
+  "compat-geox-baidu-rules": {
+    "count": 132,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/baidu.conf",
+    "outputPath": "Surge/combined/compat-geox-baidu-rules.list",
+    "path": "geo/geosite/baidu.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "000fd9866e7b1205810e661cf0e62543b77ce3072c3aa3cee843ec7e83170fe8",
+    "semanticSha256": "16633b4614df690f69e962b4e32a5bc802c00af47fd16a04b501910b7b3f9365",
+    "sha256": "000fd9866e7b1205810e661cf0e62543b77ce3072c3aa3cee843ec7e83170fe8",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/baidu.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 132
+    }
+  },
+  "compat-geox-boc-rules": {
+    "count": 20,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/boc.conf",
+    "outputPath": "Surge/combined/compat-geox-boc-rules.list",
+    "path": "geo/geosite/boc.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "a5169da66e6f9aa8bd7e3630953a032c492d4de826ba6f942785179653946a10",
+    "semanticSha256": "71c08f12b032e210f39265991a42e785f3d680da8441a81ddc1d36ffdd4243d3",
+    "sha256": "a5169da66e6f9aa8bd7e3630953a032c492d4de826ba6f942785179653946a10",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/boc.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 20
+    }
+  },
+  "compat-geox-bytedance-rules": {
+    "count": 949,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/bytedance.conf",
+    "outputPath": "Surge/combined/compat-geox-bytedance-rules.list",
+    "path": "geo/geosite/bytedance.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "cb5dbccf685a048751f1682b555e4e40a6260ee82320f934d8b45634791c5203",
+    "semanticSha256": "6be1fa3aa772af03ad56a773dab59013ad7950978153507e6cbfea223b463c93",
+    "sha256": "cb5dbccf685a048751f1682b555e4e40a6260ee82320f934d8b45634791c5203",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/bytedance.conf",
+    "types": {
+      "DOMAIN": 21,
+      "DOMAIN-SUFFIX": 928
+    }
+  },
+  "compat-geox-category-game-platforms-download-cn-rules": {
+    "count": 24,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/category-game-platforms-download@cn.conf",
+    "outputPath": "Surge/combined/compat-geox-category-game-platforms-download-cn-rules.list",
+    "path": "geo/geosite/category-game-platforms-download@cn.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "bd4735521bae1f550e39437d08c5e962f2c23522ce99d19e5cda711ce07a2c41",
+    "semanticSha256": "5410f1470e44fb3d0ca67df83840926dd6e9c0da3aa244305fef740c9b436625",
+    "sha256": "bd4735521bae1f550e39437d08c5e962f2c23522ce99d19e5cda711ce07a2c41",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/category-game-platforms-download@cn.conf",
+    "types": {
+      "DOMAIN": 24
+    }
+  },
+  "compat-geox-cbs-rules": {
+    "count": 29,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/cbs.conf",
+    "outputPath": "Surge/combined/compat-geox-cbs-rules.list",
+    "path": "geo/geosite/cbs.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "442006eeda0840b23c367bcd2bf36820a5be344f6ef49604c5bc45375b123925",
+    "semanticSha256": "7dfc128a78d049ae78d4662a9448da5a9da66bb805e82f69542d90c2cc7b6f27",
+    "sha256": "442006eeda0840b23c367bcd2bf36820a5be344f6ef49604c5bc45375b123925",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/cbs.conf",
+    "types": {
+      "DOMAIN": 4,
+      "DOMAIN-SUFFIX": 25
+    }
+  },
+  "compat-geox-cmb-rules": {
+    "count": 22,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/cmb.conf",
+    "outputPath": "Surge/combined/compat-geox-cmb-rules.list",
+    "path": "geo/geosite/cmb.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "ff966e134960ef75f7241c6350696810f54a8430bd8e70862d30a3c6aa2f46ea",
+    "semanticSha256": "87639a7714abc6dfa94c97ffbf2da46270916783d8fed0c19010830e955f5abf",
+    "sha256": "ff966e134960ef75f7241c6350696810f54a8430bd8e70862d30a3c6aa2f46ea",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/cmb.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 22
+    }
+  },
+  "compat-geox-dazn-rules": {
+    "count": 8,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/dazn.conf",
+    "outputPath": "Surge/combined/compat-geox-dazn-rules.list",
+    "path": "geo/geosite/dazn.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "7878c444b1c0bfd367e27cb9c6b6b3c43e0cbf672603d9721b3b31c1f0eb8e00",
+    "semanticSha256": "79b24e5c2aa6486bf5c439790ae4195f5f979b8459c0d9c5d9b702ad43b9a660",
+    "sha256": "7878c444b1c0bfd367e27cb9c6b6b3c43e0cbf672603d9721b3b31c1f0eb8e00",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/dazn.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 8
+    }
+  },
+  "compat-geox-discord-rules": {
+    "count": 28,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/discord.conf",
+    "outputPath": "Surge/combined/compat-geox-discord-rules.list",
+    "path": "geo/geosite/discord.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "303f294387b8589171b756e247f0b4cd242b8c6d678704ecd01234cc431d67c0",
+    "semanticSha256": "d3768b7881051e33d34c0bd125645a93924f8b261ce032471a35c4a4aa625489",
+    "sha256": "303f294387b8589171b756e247f0b4cd242b8c6d678704ecd01234cc431d67c0",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/discord.conf",
+    "types": {
+      "DOMAIN": 2,
+      "DOMAIN-SUFFIX": 26
+    }
+  },
+  "compat-geox-discoveryplus-rules": {
+    "count": 3,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/discoveryplus.conf",
+    "outputPath": "Surge/combined/compat-geox-discoveryplus-rules.list",
+    "path": "geo/geosite/discoveryplus.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "68fe1bbfad6e895a75a32cbdc4bef56ea0ebb12bf8a4268be8f04611f3236bab",
+    "semanticSha256": "a721caaf3d28fabd0f94ad9253805313a7e456991d246377b0bd28f25dbc3aab",
+    "sha256": "68fe1bbfad6e895a75a32cbdc4bef56ea0ebb12bf8a4268be8f04611f3236bab",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/discoveryplus.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 3
+    }
+  },
+  "compat-geox-disney-rules": {
+    "count": 222,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/disney.conf",
+    "outputPath": "Surge/combined/compat-geox-disney-rules.list",
+    "path": "geo/geosite/disney.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "2df34797d2b12cdfb4148045f20dba27a55876cb828ec27637949028d8c496fb",
+    "semanticSha256": "f25daf5fb76156dd0133065f0a2d437673519715234c8d2e3250c8a08284fb62",
+    "sha256": "2df34797d2b12cdfb4148045f20dba27a55876cb828ec27637949028d8c496fb",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/disney.conf",
+    "types": {
+      "DOMAIN": 4,
+      "DOMAIN-SUFFIX": 218
+    }
+  },
+  "compat-geox-docker-rules": {
+    "count": 6,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/docker.conf",
+    "outputPath": "Surge/combined/compat-geox-docker-rules.list",
+    "path": "geo/geosite/docker.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "2f93cc8850f67c32bc6be3e3f9716b933da43db7362c3a9d258e830927c05168",
+    "semanticSha256": "40d8f77690122dd86135f8d38986085f51e5e85f03b05f6c38791378cac5a77a",
+    "sha256": "2f93cc8850f67c32bc6be3e3f9716b933da43db7362c3a9d258e830927c05168",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/docker.conf",
+    "types": {
+      "DOMAIN": 2,
+      "DOMAIN-SUFFIX": 4
+    }
+  },
+  "compat-geox-dropbox-rules": {
+    "count": 25,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/dropbox.conf",
+    "outputPath": "Surge/combined/compat-geox-dropbox-rules.list",
+    "path": "geo/geosite/dropbox.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "7bfeb26b00bb3a3eaed30add9bb3049f58767d62e8b3347729db6ba1e8aafa34",
+    "semanticSha256": "ad955fd42c0160ff38dbc2a3e956dc31ce89c2fc47680ca9a438b3d7e9988287",
+    "sha256": "7bfeb26b00bb3a3eaed30add9bb3049f58767d62e8b3347729db6ba1e8aafa34",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/dropbox.conf",
+    "types": {
+      "DOMAIN": 2,
+      "DOMAIN-SUFFIX": 23
+    }
+  },
+  "compat-geox-espn-rules": {
+    "count": 11,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/espn.conf",
+    "outputPath": "Surge/combined/compat-geox-espn-rules.list",
+    "path": "geo/geosite/espn.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "3d53a1f7341fccd237dd45ff80061c5a954c48493825d60d51323223b7f503e4",
+    "semanticSha256": "4fb672c24c873960b02ba616149ae9b76d8e28a0ddac8088c42eec26644aad1c",
+    "sha256": "3d53a1f7341fccd237dd45ff80061c5a954c48493825d60d51323223b7f503e4",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/espn.conf",
+    "types": {
+      "DOMAIN": 3,
+      "DOMAIN-SUFFIX": 8
+    }
+  },
+  "compat-geox-facebook-rules": {
+    "count": 397,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/facebook.conf",
+    "outputPath": "Surge/combined/compat-geox-facebook-rules.list",
+    "path": "geo/geosite/facebook.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "5fa2e2c5ba24ffa27a0d1c4a70cb231acb5530e0f138656beb81424167163340",
+    "semanticSha256": "cc74053ce56b9c03932591787a5e57b6f160f6ffa697e322a8f6260ab9ea75ef",
+    "sha256": "5fa2e2c5ba24ffa27a0d1c4a70cb231acb5530e0f138656beb81424167163340",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/facebook.conf",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 396
+    }
+  },
+  "compat-geox-github-rules": {
+    "count": 64,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/github.conf",
+    "outputPath": "Surge/combined/compat-geox-github-rules.list",
+    "path": "geo/geosite/github.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "7ad33ca31e5787ce90203fb3351eb427f54ee2c737c7003fd6b3739e6ba83c90",
+    "semanticSha256": "8954aab874c2fff8d8ed5fe8308967c4031e22c8a7b8e96d483f110d6afe7ea5",
+    "sha256": "7ad33ca31e5787ce90203fb3351eb427f54ee2c737c7003fd6b3739e6ba83c90",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/github.conf",
+    "types": {
+      "DOMAIN": 31,
+      "DOMAIN-SUFFIX": 33
+    }
+  },
+  "compat-geox-gitlab-rules": {
+    "count": 5,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/gitlab.conf",
+    "outputPath": "Surge/combined/compat-geox-gitlab-rules.list",
+    "path": "geo/geosite/gitlab.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "979c0a1c9f1e151df8a5364da732939a6a475fa4af3d04baf945381e7e0d008e",
+    "semanticSha256": "2a6909e3fe97150fea57300a50bf85789f1408d9958b3867f4d450fbb18c63d5",
+    "sha256": "979c0a1c9f1e151df8a5364da732939a6a475fa4af3d04baf945381e7e0d008e",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/gitlab.conf",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 4
+    }
+  },
+  "compat-geox-hbo-rules": {
+    "count": 65,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/hbo.conf",
+    "outputPath": "Surge/combined/compat-geox-hbo-rules.list",
+    "path": "geo/geosite/hbo.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323",
+    "semanticSha256": "d38d1c9d761d5b1ba2ad08b275afa82968226340cb621acf7e0bdccfca48a680",
+    "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/hbo.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 65
+    }
+  },
+  "compat-geox-hulu-rules": {
+    "count": 48,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/hulu.conf",
+    "outputPath": "Surge/combined/compat-geox-hulu-rules.list",
+    "path": "geo/geosite/hulu.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "07c316deb8abb21c62f006d7bb8461e09ed8d48a88e0340c2d09253e06052390",
+    "semanticSha256": "c002f0163584fba1698c67474ec3a6725d3d8c99ccebd4350d1bd723766f5dd5",
+    "sha256": "07c316deb8abb21c62f006d7bb8461e09ed8d48a88e0340c2d09253e06052390",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/hulu.conf",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 47
+    }
+  },
+  "compat-geox-instagram-rules": {
+    "count": 74,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/instagram.conf",
+    "outputPath": "Surge/combined/compat-geox-instagram-rules.list",
+    "path": "geo/geosite/instagram.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7",
+    "semanticSha256": "c1756d6a251f51a8f8a768b2ac2b0ce2cb240a06b2231770513a43a74b3faae3",
+    "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/instagram.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 74
+    }
+  },
+  "compat-geox-jetbrains-rules": {
+    "count": 24,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/jetbrains.conf",
+    "outputPath": "Surge/combined/compat-geox-jetbrains-rules.list",
+    "path": "geo/geosite/jetbrains.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "993c8ce7a139507ef0f82b0b298a8693de3c38d37ea9a24c572a884666f9054a",
+    "semanticSha256": "b9a910cf4a2c140152014d68cc0a12d6b99f2c3f93304d805f63d36dbd48e719",
+    "sha256": "993c8ce7a139507ef0f82b0b298a8693de3c38d37ea9a24c572a884666f9054a",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/jetbrains.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 24
+    }
+  },
+  "compat-geox-line-rules": {
+    "count": 20,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/line.conf",
+    "outputPath": "Surge/combined/compat-geox-line-rules.list",
+    "path": "geo/geosite/line.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "8a09d3807e9ccadefec03c8f77840017922dfc0093270862e9ce8e5726ac2fb2",
+    "semanticSha256": "c1e3ead73416e641ca88dadfbe0ed0d504f7c6968d6254ad5df34eba872028fe",
+    "sha256": "8a09d3807e9ccadefec03c8f77840017922dfc0093270862e9ce8e5726ac2fb2",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/line.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 20
+    }
+  },
+  "compat-geox-linkedin-rules": {
+    "count": 12,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/linkedin.conf",
+    "outputPath": "Surge/combined/compat-geox-linkedin-rules.list",
+    "path": "geo/geosite/linkedin.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "1a78f337e1459d8f8081b801baefa2efec0523b776a63d6260ecf1a1099552f7",
+    "semanticSha256": "0e21c3fa00bcb527a79f101cf3615c154b4d53b34194ea1f7ddae832cfcf3ac0",
+    "sha256": "1a78f337e1459d8f8081b801baefa2efec0523b776a63d6260ecf1a1099552f7",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/linkedin.conf",
+    "types": {
+      "DOMAIN": 3,
+      "DOMAIN-SUFFIX": 9
+    }
+  },
+  "compat-geox-mastercard-rules": {
+    "count": 184,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/mastercard.conf",
+    "outputPath": "Surge/combined/compat-geox-mastercard-rules.list",
+    "path": "geo/geosite/mastercard.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "7efce68e595fa09db7f486516961e02a399f690d561eb8c4e338dfe516797974",
+    "semanticSha256": "1a80bfbde4131309ea4f6eb06e9de35aeddd4c61c71c2f2c0a64a632eb90d1ec",
+    "sha256": "7efce68e595fa09db7f486516961e02a399f690d561eb8c4e338dfe516797974",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/mastercard.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 184
+    }
+  },
+  "compat-geox-mega-rules": {
+    "count": 7,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/mega.conf",
+    "outputPath": "Surge/combined/compat-geox-mega-rules.list",
+    "path": "geo/geosite/mega.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "de87ea6d231b5fc304bb3cc2fe9f4afae32f4e5f2981e901bab49adf68abb960",
+    "semanticSha256": "9b71c22d6de32d2f5a06632a3ae04594295ea796903d190a7f1e119c39b47610",
+    "sha256": "de87ea6d231b5fc304bb3cc2fe9f4afae32f4e5f2981e901bab49adf68abb960",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/mega.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 7
+    }
+  },
+  "compat-geox-netflix-ip": {
+    "count": 122,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geoip/netflix.txt",
+    "outputPath": "Surge/combined/compat-geox-netflix-ip.list",
+    "path": "geo/geoip/netflix.txt",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "d20a5528cf77cd967ca088f916df530e2575d073e1b0cbda928a275cb0e35b41",
+    "semanticSha256": "6b12f0bdf286978d4082af96b5b56cfbb2ce6ff486f0d4d1c55fdc48ac64bcc0",
+    "sha256": "d20a5528cf77cd967ca088f916df530e2575d073e1b0cbda928a275cb0e35b41",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geoip/netflix.txt",
+    "types": {
+      "IP-CIDR": 36,
+      "IP-CIDR6": 86
+    }
+  },
+  "compat-geox-netflix-rules": {
+    "count": 24,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/netflix.conf",
+    "outputPath": "Surge/combined/compat-geox-netflix-rules.list",
+    "path": "geo/geosite/netflix.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd",
+    "semanticSha256": "cabc3aa3369891e2a376b43b0153595a93cbdca2fb74e4f965f17cf42841b6c2",
+    "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/netflix.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 24
+    }
+  },
+  "compat-geox-notion-rules": {
+    "count": 7,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/notion.conf",
+    "outputPath": "Surge/combined/compat-geox-notion-rules.list",
+    "path": "geo/geosite/notion.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f",
+    "semanticSha256": "b0cb3dc65ef1d0f9d5da5b5e846ea1ea0080efd8e27b10cff8f5e1b3bfc9649d",
+    "sha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/notion.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 7
+    }
+  },
+  "compat-geox-onedrive-rules": {
+    "count": 11,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/onedrive.conf",
+    "outputPath": "Surge/combined/compat-geox-onedrive-rules.list",
+    "path": "geo/geosite/onedrive.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097",
+    "semanticSha256": "2ae93c1c69d5ee094b317c677bdf2e1c892e59f377356163bc1d11e09e6967b8",
+    "sha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/onedrive.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 11
+    }
+  },
+  "compat-geox-paypal-rules": {
+    "count": 245,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/paypal.conf",
+    "outputPath": "Surge/combined/compat-geox-paypal-rules.list",
+    "path": "geo/geosite/paypal.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "b4b4b5e0c0bc9c3e27cdfc01d7d3252821eaa22779af4b0504e42ceee5cb9bfb",
+    "semanticSha256": "c73c2e3020c14124a8f89c9b0013285013d7640773533123b7399b9e49f0445b",
+    "sha256": "b4b4b5e0c0bc9c3e27cdfc01d7d3252821eaa22779af4b0504e42ceee5cb9bfb",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/paypal.conf",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 244
+    }
+  },
+  "compat-geox-pikpak-rules": {
+    "count": 7,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/pikpak.conf",
+    "outputPath": "Surge/combined/compat-geox-pikpak-rules.list",
+    "path": "geo/geosite/pikpak.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "6c3f30dddc4b2527cfaffb1acd317fef9fe29e4f3a70c96e2432095499081422",
+    "semanticSha256": "b4583aed5207badead611348293f8dd5b61207dad4d3437dbb66561801167a90",
+    "sha256": "6c3f30dddc4b2527cfaffb1acd317fef9fe29e4f3a70c96e2432095499081422",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/pikpak.conf",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 6
+    }
+  },
+  "compat-geox-pinterest-rules": {
+    "count": 52,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/pinterest.conf",
+    "outputPath": "Surge/combined/compat-geox-pinterest-rules.list",
+    "path": "geo/geosite/pinterest.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9",
+    "semanticSha256": "97089e4f164a580cfbf1bfe9fcd6a1a5a08a06902bd144d3934c5f3ae29e7854",
+    "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/pinterest.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 52
+    }
+  },
+  "compat-geox-primevideo-rules": {
+    "count": 24,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/primevideo.conf",
+    "outputPath": "Surge/combined/compat-geox-primevideo-rules.list",
+    "path": "geo/geosite/primevideo.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "293abbf3541dcf8fdb8fa478be829eb4810d5d3e222d11bc9495ce54d290e287",
+    "semanticSha256": "1dcbda90b40a70003f053110ba1ee752eab00f5166ed596fe3506211a765e775",
+    "sha256": "293abbf3541dcf8fdb8fa478be829eb4810d5d3e222d11bc9495ce54d290e287",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/primevideo.conf",
+    "types": {
+      "DOMAIN": 10,
+      "DOMAIN-SUFFIX": 14
+    }
+  },
+  "compat-geox-protonmail-rules": {
+    "count": 9,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/protonmail.conf",
+    "outputPath": "Surge/combined/compat-geox-protonmail-rules.list",
+    "path": "geo/geosite/protonmail.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "6377078f33b43c7b6ac57ed631bec4db00d073a0c9bd4f6a0eb9fbddb24b68f3",
+    "semanticSha256": "458e2e2d52c59e054d6814b21a67508e6d32d2781beb93d0087f7035e4a9fcb9",
+    "sha256": "6377078f33b43c7b6ac57ed631bec4db00d073a0c9bd4f6a0eb9fbddb24b68f3",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/protonmail.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 9
+    }
+  },
+  "compat-geox-reddit-rules": {
+    "count": 12,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/reddit.conf",
+    "outputPath": "Surge/combined/compat-geox-reddit-rules.list",
+    "path": "geo/geosite/reddit.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e",
+    "semanticSha256": "aec94b42c0b05f94cd7e8146ed28ee595d7b0332edf2fd00ffb4b4cf4c2a273b",
+    "sha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/reddit.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 12
+    }
+  },
+  "compat-geox-slack-rules": {
+    "count": 11,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/slack.conf",
+    "outputPath": "Surge/combined/compat-geox-slack-rules.list",
+    "path": "geo/geosite/slack.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "05632eb394c666dab81931b8794a6eb00acb76459df085ed0ffffc6b2625a4c0",
+    "semanticSha256": "8b72766cf1faeaaa0fae5a9877d02437ce127b0e92b98bb114172cbc4fbf3b69",
+    "sha256": "05632eb394c666dab81931b8794a6eb00acb76459df085ed0ffffc6b2625a4c0",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/slack.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 11
+    }
+  },
+  "compat-geox-speedtest-rules": {
+    "count": 20,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/speedtest.conf",
+    "outputPath": "Surge/combined/compat-geox-speedtest-rules.list",
+    "path": "geo/geosite/speedtest.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "87943d419852803d7bb3007e4a59bdc90874ca3d5654aa599487ead3f201541b",
+    "semanticSha256": "3d20a3f854fdb72dc8f15b9c0292874ef47980e99f03fd2b61f1488811024a13",
+    "sha256": "87943d419852803d7bb3007e4a59bdc90874ca3d5654aa599487ead3f201541b",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/speedtest.conf",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 19
+    }
+  },
+  "compat-geox-spotify-rules": {
+    "count": 28,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/spotify.conf",
+    "outputPath": "Surge/combined/compat-geox-spotify-rules.list",
+    "path": "geo/geosite/spotify.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "585b01b320b785774f911f88ce79151d2917e931ce2a1f1eb593787666f49c89",
+    "semanticSha256": "7bc9eca64a18533a1b87488a23a24f786783b3ae8df26a2e9b5171381c8ce8e8",
+    "sha256": "585b01b320b785774f911f88ce79151d2917e931ce2a1f1eb593787666f49c89",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/spotify.conf",
+    "types": {
+      "DOMAIN": 10,
+      "DOMAIN-SUFFIX": 18
+    }
+  },
+  "compat-geox-steam-rules": {
+    "count": 61,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/steam.conf",
+    "outputPath": "Surge/combined/compat-geox-steam-rules.list",
+    "path": "geo/geosite/steam.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "0972fc979ed578a46bee732218c63451cc3ab28a3c17cdaf96b4393e93f775b2",
+    "semanticSha256": "00892bc78795fce9458779499a92bb0eafe6d433cbe287d7920a42a044e950cf",
+    "sha256": "0972fc979ed578a46bee732218c63451cc3ab28a3c17cdaf96b4393e93f775b2",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/steam.conf",
+    "types": {
+      "DOMAIN": 19,
+      "DOMAIN-SUFFIX": 42
+    }
+  },
+  "compat-geox-stripe-rules": {
+    "count": 8,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/stripe.conf",
+    "outputPath": "Surge/combined/compat-geox-stripe-rules.list",
+    "path": "geo/geosite/stripe.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515",
+    "semanticSha256": "ddd228c00b3e28894c0fd1fadadc716d049bb4acf3e90c6e4f68a0d67e51e580",
+    "sha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/stripe.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 8
+    }
+  },
+  "compat-geox-teamviewer-rules": {
+    "count": 5,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/teamviewer.conf",
+    "outputPath": "Surge/combined/compat-geox-teamviewer-rules.list",
+    "path": "geo/geosite/teamviewer.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "fdc451aaae5de9d0a22201893ff77820e0a34f36a13921dca3f98b105cc56ad9",
+    "semanticSha256": "f7bc0e95bda5bf2d18c0b1ad4d8266b34d278c47a9659d4bb9165dda13823a9c",
+    "sha256": "fdc451aaae5de9d0a22201893ff77820e0a34f36a13921dca3f98b105cc56ad9",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/teamviewer.conf",
+    "types": {
+      "DOMAIN": 2,
+      "DOMAIN-SUFFIX": 3
+    }
+  },
+  "compat-geox-tiktok-rules": {
+    "count": 40,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/tiktok.conf",
+    "outputPath": "Surge/combined/compat-geox-tiktok-rules.list",
+    "path": "geo/geosite/tiktok.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "1177036b96a18473dec8cbe2b1442165ddf22fefc46cb7087830c2c2ba2dc097",
+    "semanticSha256": "ceed316929349bcf59fe1c137392c35fd9913e107694780d4b416f48c5b7b29a",
+    "sha256": "1177036b96a18473dec8cbe2b1442165ddf22fefc46cb7087830c2c2ba2dc097",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/tiktok.conf",
+    "types": {
+      "DOMAIN": 6,
+      "DOMAIN-SUFFIX": 34
+    }
+  },
+  "compat-geox-twitch-rules": {
+    "count": 35,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/twitch.conf",
+    "outputPath": "Surge/combined/compat-geox-twitch-rules.list",
+    "path": "geo/geosite/twitch.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "b8a96541dafdf2e2e4e8f522d139d537e3469895383e655d9d4b4fe4b89db1d3",
+    "semanticSha256": "eef0f2067c9b82a5e6fae39dbc963074284f94754209c85948f58b1cfa59b23f",
+    "sha256": "b8a96541dafdf2e2e4e8f522d139d537e3469895383e655d9d4b4fe4b89db1d3",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/twitch.conf",
+    "types": {
+      "DOMAIN": 27,
+      "DOMAIN-SUFFIX": 8
+    }
+  },
+  "compat-geox-twitter-ip": {
+    "count": 20,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geoip/twitter.txt",
+    "outputPath": "Surge/combined/compat-geox-twitter-ip.list",
+    "path": "geo/geoip/twitter.txt",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "3442719417a6e4038882b8c4922124bdfe4f6a45197b81819cce007601b60675",
+    "semanticSha256": "3a985c5af641ccb4cf63c9ae26507b6eb1eece44f65088218e526610aae4de77",
+    "sha256": "3442719417a6e4038882b8c4922124bdfe4f6a45197b81819cce007601b60675",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geoip/twitter.txt",
+    "types": {
+      "IP-CIDR": 17,
+      "IP-CIDR6": 3
+    }
+  },
+  "compat-geox-twitter-rules": {
+    "count": 24,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/twitter.conf",
+    "outputPath": "Surge/combined/compat-geox-twitter-rules.list",
+    "path": "geo/geosite/twitter.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef",
+    "semanticSha256": "69119f5a953ab8da473fec2d7f78126e234365e15c7896360bdb9fe84c7158c8",
+    "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/twitter.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 24
+    }
+  },
+  "compat-geox-unionpay-rules": {
+    "count": 14,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/unionpay.conf",
+    "outputPath": "Surge/combined/compat-geox-unionpay-rules.list",
+    "path": "geo/geosite/unionpay.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "ad4ca448680af85a1377392607a84dcc729f1f8a34c086fdbbeaced3cd3386d0",
+    "semanticSha256": "5fcbb40003dc8ae67be4a190d09d9e9d435c8d7cdad804cd543c1aa7060de852",
+    "sha256": "ad4ca448680af85a1377392607a84dcc729f1f8a34c086fdbbeaced3cd3386d0",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/unionpay.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 14
+    }
+  },
+  "compat-geox-vercel-rules": {
+    "count": 27,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/vercel.conf",
+    "outputPath": "Surge/combined/compat-geox-vercel-rules.list",
+    "path": "geo/geosite/vercel.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d",
+    "semanticSha256": "abf6eac0363457d2a79f6894da7a1c35d9ccc0cf87f55afced9938c101eab699",
+    "sha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/vercel.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 27
+    }
+  },
+  "compat-geox-visa-rules": {
+    "count": 160,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/visa.conf",
+    "outputPath": "Surge/combined/compat-geox-visa-rules.list",
+    "path": "geo/geosite/visa.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "b3b32655dafaa799004bd14e75ddc40413341e6f15959a4a108ec76c9da7c7a5",
+    "semanticSha256": "807563de8502427ef4223a2d161147f51f1b3122c97ae3b0a9cc490c3593c072",
+    "sha256": "b3b32655dafaa799004bd14e75ddc40413341e6f15959a4a108ec76c9da7c7a5",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/visa.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 160
+    }
+  },
+  "compat-geox-webex-rules": {
+    "count": 16,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/webex.conf",
+    "outputPath": "Surge/combined/compat-geox-webex-rules.list",
+    "path": "geo/geosite/webex.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "aeb4f1876f393afd3525454b5185c6567b6e3aed4ae42ad09b2a6dbfa47858c6",
+    "semanticSha256": "2d58a1c6eba5bbedc0612bbc200fc1f9fbdf25a13090bf40418c507d8542e969",
+    "sha256": "aeb4f1876f393afd3525454b5185c6567b6e3aed4ae42ad09b2a6dbfa47858c6",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/webex.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 16
+    }
+  },
+  "compat-geox-whatsapp-rules": {
+    "count": 11,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/whatsapp.conf",
+    "outputPath": "Surge/combined/compat-geox-whatsapp-rules.list",
+    "path": "geo/geosite/whatsapp.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27",
+    "semanticSha256": "cf97dd978243bb1000cca47fcec241efeb04e56ae9bbcdb420b36bc30a9fc5a8",
+    "sha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/whatsapp.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 11
+    }
+  },
+  "compat-geox-youtube-rules": {
+    "count": 179,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/youtube.conf",
+    "outputPath": "Surge/combined/compat-geox-youtube-rules.list",
+    "path": "geo/geosite/youtube.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "8f127ef27e3dbda21c96ad08da8265d2bbaff33b253d4c85f96a3e3a45b2c5b2",
+    "semanticSha256": "5db8cf49a6a8501d57b7e649baa0ef2c607ee666aef413a1f8cf1dcb82e940a1",
+    "sha256": "8f127ef27e3dbda21c96ad08da8265d2bbaff33b253d4c85f96a3e3a45b2c5b2",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/youtube.conf",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 178
+    }
+  },
+  "compat-moli-game-rules": {
+    "count": 612,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/Moli-X/Tool@X/Surge/Rules/Game.list",
+    "outputPath": "Surge/combined/compat-moli-game-rules.list",
+    "path": "Surge/Rules/Game.list",
+    "pinnedExact": true,
+    "project": "Moli-X/Tool",
+    "ref": "X",
+    "references": [
+      "https://github.com/blackmatrix7/ios_rule_script"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "048d2f5076e91c82d9f4e58836a68e5d707f229e7b64edbd642ab7264ef6d86e",
+    "semanticSha256": "133c36ab8f3f2e5f48f1b5292df6e5a617367c8769d4f4e7eee8a2b985a8553f",
+    "sha256": "c74c7fe6e1880ff7ce8ab448efaa9b538c94e73dfdd940c4fa770d78dfc9d174",
+    "sourceRevision": "9b0e8e3916e89a954acee7bfd816812694fcd9d9",
+    "sourceUrl": "https://raw.githubusercontent.com/Moli-X/Tool/9b0e8e3916e89a954acee7bfd816812694fcd9d9/Surge/Rules/Game.list",
+    "types": {
+      "DOMAIN": 8,
+      "DOMAIN-KEYWORD": 4,
+      "DOMAIN-SUFFIX": 542,
+      "IP-CIDR": 58
+    }
+  },
+  "compat-popular-emby-rules": {
+    "count": 51,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/cn-wanmei/Popular-Rules-Collection@main/generated/surge/emby/emby/emby.list",
+    "outputPath": "Surge/combined/compat-popular-emby-rules.list",
+    "path": "generated/surge/emby/emby/emby.list",
+    "pinnedExact": true,
+    "project": "cn-wanmei/Popular-Rules-Collection",
+    "ref": "main",
+    "references": [],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "7aea26bb26d56e8bfb7ffdaece4b6b014303ba583a7e55601f939afc83539631",
+    "semanticSha256": "87bd30998cc6a769920127f95754594bb61cd6522293fcd5740ab142e01361a4",
+    "sha256": "7aea26bb26d56e8bfb7ffdaece4b6b014303ba583a7e55601f939afc83539631",
+    "sourceRevision": "0bfa7df63b06cea0308d4064193c4bd77ec86bc0",
+    "sourceUrl": "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/0bfa7df63b06cea0308d4064193c4bd77ec86bc0/generated/surge/emby/emby/emby.list",
+    "types": {
+      "DOMAIN": 3,
+      "DOMAIN-KEYWORD": 3,
+      "DOMAIN-SUFFIX": 45
+    }
+  },
+  "compat-sukka-ai-ip": {
+    "count": 854,
+    "liveUrl": "https://ruleset.skk.moe/List/ip/ai.conf",
+    "outputPath": "Surge/combined/compat-sukka-ai-ip.list",
+    "path": "List/ip/ai.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://openai.com/chatgpt-voice.json",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "0f269b300776bbdc0398a808b36044cf8f9ef1060f9c5280a53a9ac924fffc0e",
+    "semanticSha256": "938b1b1e9d563dc130a78312fa8abbae275d9fd3160177346c8f6c16724beda3",
+    "sha256": "5d0063d282edad19846b238d57af942a629b8b922ba46c84a817c15f7ba2f69d",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/ip/ai.conf",
+    "types": {
+      "IP-ASN": 1,
+      "IP-CIDR": 853
+    }
+  },
+  "compat-sukka-ai-rules": {
+    "count": 60,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/ai.conf",
+    "outputPath": "Surge/combined/compat-sukka-ai-rules.list",
+    "path": "List/non_ip/ai.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "10c78cf18a1e7d20b1fd6b07fc5a4d9c3cb1989427477b4f233eae103d58694c",
+    "semanticSha256": "c62997f0a4f71f42d2c366ea4653cbf859b71005d2dcf4714ab508a15f9ba467",
+    "sha256": "cecfa96f2a39520713944b1779abeb576168547297087bc589b8c36c3b120c89",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/ai.conf",
+    "types": {
+      "DOMAIN": 20,
+      "DOMAIN-KEYWORD": 2,
+      "DOMAIN-SUFFIX": 37,
+      "URL-REGEX": 1
+    }
+  },
+  "compat-sukka-apple-cdn-domainset": {
+    "count": 159,
+    "liveUrl": "https://ruleset.skk.moe/List/domainset/apple_cdn.conf",
+    "outputPath": "Surge/domain/compat-sukka-apple-cdn-domainset.list",
+    "path": "List/domainset/apple_cdn.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://github.com/felixonmars/dnsmasq-china-list",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "DOMAIN-SET",
+    "selectorSha256": "c1d8dc4ffb026447e20799b2634126f9c0bc79bd65455c21018783155b57736a",
+    "semanticSha256": "3df246e9497df5c4cfde0ed82de926ad54a1f60564bd8870382289482cd0cc81",
+    "sha256": "3fcd3f734f8b5a2a28f03dfdd3d3f02391a9ca0fdd02631494d45d798c42cce5",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/domainset/apple_cdn.conf",
+    "types": {
+      "DOMAIN-SET": 159
+    }
+  },
+  "compat-sukka-apple-cn-rules": {
+    "count": 9,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/apple_cn.conf",
+    "outputPath": "Surge/combined/compat-sukka-apple-cn-rules.list",
+    "path": "List/non_ip/apple_cn.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "cdc137c551bee2cf909168ec78d79c611042bb4effcdb0e18212ee6045e034f6",
+    "semanticSha256": "0516475766c66bb448d1769670d06df122eadea9e08afd7a77b37ab54949dd25",
+    "sha256": "dab7ab087fa610067ac0c936ba9a27dde6a1a0a8d8580c3b8fb2933e78a4c815",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/apple_cn.conf",
+    "types": {
+      "DOMAIN": 3,
+      "DOMAIN-SUFFIX": 6
+    }
+  },
+  "compat-sukka-apple-intelligence-rules": {
+    "count": 5,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/apple_intelligence.conf",
+    "outputPath": "Surge/combined/compat-sukka-apple-intelligence-rules.list",
+    "path": "List/non_ip/apple_intelligence.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "b95bf545f595cd7d4a2cee64cb7a0555d236d10dfca08d53f2b9d3024d1d599e",
+    "semanticSha256": "05e2cf10b505090d7f58cf560ec8d47372ba8347fd841c08fedcab0816ed3c19",
+    "sha256": "f154b0909bb142758839d02ef916c263200ff76dd88bc5d45751d6585d934eb9",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/apple_intelligence.conf",
+    "types": {
+      "DOMAIN": 5
+    }
+  },
+  "compat-sukka-apple-services-rules": {
+    "count": 25,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/apple_services.conf",
+    "outputPath": "Surge/combined/compat-sukka-apple-services-rules.list",
+    "path": "List/non_ip/apple_services.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "626abb70267eaa0c99d0f6d6e982e24cadb9205f356a0aa5bbc368067ecf4083",
+    "semanticSha256": "68b125f539ea9cbb6cb14adf3212fffa07a790ed5f8adebb152fad761a7f4a92",
+    "sha256": "1762d571b77f8a9024a7b9111141ee30bdbcb9407e50a064d32f1a0f15904995",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/apple_services.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 16,
+      "IP-CIDR": 1,
+      "PROCESS-NAME": 8
+    }
+  },
+  "compat-sukka-cdn-domainset": {
+    "count": 4703,
+    "liveUrl": "https://ruleset.skk.moe/List/domainset/cdn.conf",
+    "outputPath": "Surge/domain/compat-sukka-cdn-domainset.list",
+    "path": "List/domainset/cdn.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "DOMAIN-SET",
+    "selectorSha256": "42ccd82cab6febca6d1dad6949982016aa1c8b2f666cf5dc622895d332d7f095",
+    "semanticSha256": "93810b15fb36308dbc0d0773207456025aedd1c462a4117b520eaed759cf4823",
+    "sha256": "3eecf3e62a29461a9e764c14a99f116515b8c31680f417a96a4db91273b98350",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/domainset/cdn.conf",
+    "types": {
+      "DOMAIN-SET": 4703
+    }
+  },
+  "compat-sukka-cdn-rules": {
+    "count": 85,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/cdn.conf",
+    "outputPath": "Surge/combined/compat-sukka-cdn-rules.list",
+    "path": "List/non_ip/cdn.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "9f230308b73289ccbfb3f7a286fee5b68134e289518e7b19242c17ed830bdc2e",
+    "semanticSha256": "2ecd13025c63fd1711e96e5d2cf86ac9fe535b26bed08533cbc76acb11e08536",
+    "sha256": "faa6940497c73a0a3b24ea794f717ac25f7c8e9e13469bf830541fa3e31522e0",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/cdn.conf",
+    "types": {
+      "DOMAIN": 4,
+      "DOMAIN-KEYWORD": 20,
+      "DOMAIN-WILDCARD": 61
+    }
+  },
+  "compat-sukka-domestic-ip": {
+    "count": 2,
+    "liveUrl": "https://ruleset.skk.moe/List/ip/domestic.conf",
+    "outputPath": "Surge/combined/compat-sukka-domestic-ip.list",
+    "path": "List/ip/domestic.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "53377623a3c17d5cc6b2283a64e7e41316e4e0737719a30e77c2def5240557c8",
+    "semanticSha256": "aaf2dceda4476c387533c8af7392b0edad4fd0aa9d8d6cd95033cc75a73b271d",
+    "sha256": "042b560a7d04f7be709ca69a1d3fbbb994e520c730a6844ba2e3e950f1dfb9cb",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/ip/domestic.conf",
+    "types": {
+      "IP-CIDR": 2
+    }
+  },
+  "compat-sukka-domestic-rules": {
+    "count": 878,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/domestic.conf",
+    "outputPath": "Surge/combined/compat-sukka-domestic-rules.list",
+    "path": "List/non_ip/domestic.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "71eb46b874d07268ae7e2c755d66a6739dc0604ab589a1389bf331df9a0574e8",
+    "semanticSha256": "35472afd3447723042de60e04f72a5762f1602b49ec269aa4ef0c1efa4810e4c",
+    "sha256": "4dbdd0c96a5469bc8edb84f9b8adce7429d0d35ef14654b736c3e2c5e744676e",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/domestic.conf",
+    "types": {
+      "DOMAIN": 29,
+      "DOMAIN-SUFFIX": 845,
+      "DOMAIN-WILDCARD": 1,
+      "USER-AGENT": 3
+    }
+  },
+  "compat-sukka-download-domainset": {
+    "count": 1971,
+    "liveUrl": "https://ruleset.skk.moe/List/domainset/download.conf",
+    "outputPath": "Surge/domain/compat-sukka-download-domainset.list",
+    "path": "List/domainset/download.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "DOMAIN-SET",
+    "selectorSha256": "6db69f5865c0826cf027054b744e868f1d760b4630b8cc39e083326d75c4fb44",
+    "semanticSha256": "c0af756f74f5eda47efb1ad73e3ea64ffe89fdeda20ead73e85cd7cf0839a902",
+    "sha256": "227a08c667cec2ec1d7d8254bda53ad9bfc47432103d2bb198b04446f3f8dabc",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/domainset/download.conf",
+    "types": {
+      "DOMAIN-SET": 1971
+    }
+  },
+  "compat-sukka-download-rules": {
+    "count": 10,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/download.conf",
+    "outputPath": "Surge/combined/compat-sukka-download-rules.list",
+    "path": "List/non_ip/download.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "3dab5a1bd6e0261fa71e90e27711e6ee7bc126ec754f8565d9914a949a70f746",
+    "semanticSha256": "ccc72d356962d55090b1462a702c1b8184df8dc01182fe113158db362b5b1d67",
+    "sha256": "0dfb995b8f74970e405cf470035cf794f4c9d8bfd540a2652698a1b6aa8bf8d3",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/download.conf",
+    "types": {
+      "DOMAIN-WILDCARD": 9,
+      "URL-REGEX": 1
+    }
+  },
+  "compat-sukka-global-rules": {
+    "count": 1278,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/global.conf",
+    "outputPath": "Surge/combined/compat-sukka-global-rules.list",
+    "path": "List/non_ip/global.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "fe8bbb009259364e19032fa2d4e322fe9facb030f4b5186fd1b16fe836c70050",
+    "semanticSha256": "8239a73a612d60b08cfc274fe74dc0793befb3a0ddc7d7d95599ead9becff533",
+    "sha256": "8dc7d11d7ef2bc1e600001be99aa15bf95bf4752362a9ffcfd7c32a7df13626c",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/global.conf",
+    "types": {
+      "DOMAIN": 7,
+      "DOMAIN-KEYWORD": 9,
+      "DOMAIN-SUFFIX": 1261,
+      "USER-AGENT": 1
+    }
+  },
+  "compat-sukka-microsoft-cdn-rules": {
+    "count": 49,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf",
+    "outputPath": "Surge/combined/compat-sukka-microsoft-cdn-rules.list",
+    "path": "List/non_ip/microsoft_cdn.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://github.com/felixonmars/dnsmasq-china-list",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "a59570b0f1bd3f5c45071030e65bf3eda04d95f0f3d423e7eb902e7750408c20",
+    "semanticSha256": "ca2fff952c949c5b24697808148055f4db85706350273ff79d4601483a4aaa17",
+    "sha256": "68589d7872476205662523dd28306a66e3267d09ba6f7208ca766355f6f32579",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/microsoft_cdn.conf",
+    "types": {
+      "DOMAIN": 5,
+      "DOMAIN-SUFFIX": 42,
+      "URL-REGEX": 2
+    }
+  },
+  "compat-sukka-reject-rules": {
+    "count": 377,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/reject.conf",
+    "outputPath": "Surge/combined/compat-sukka-reject-rules.list",
+    "path": "List/non_ip/reject.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+      "https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/GameConsoleAdblockList.txt",
+      "https://cdn.jsdelivr.net/gh/hoshsadiq/adblock-nocoin-list@master/nocoin.txt",
+      "https://easylist-downloads.adblockplus.org/antiadblockfilters.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/14_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/224_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/250_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/7_optimized.txt",
+      "https://github.com/SukkaW/Surge",
+      "https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt",
+      "https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt",
+      "https://ruleset.skk.moe",
+      "https://ublockorigin.pages.dev/filters/annoyances.min.txt",
+      "https://ublockorigin.pages.dev/filters/badware.min.txt",
+      "https://ublockorigin.pages.dev/filters/filters.min.txt",
+      "https://ublockorigin.pages.dev/filters/privacy.min.txt",
+      "https://ublockorigin.pages.dev/filters/unbreak.min.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-annoyances.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-cookies.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "4c99070cc12a1ffb967a33ac37aa104f62c7f8918074c9abc37e38a3b68262dd",
+    "semanticSha256": "32f65cec22cd14256434079f19cd612e192294788b74cedeccb4f66ed55b37a9",
+    "sha256": "e35d7d685c4bdf41d92fbe798fa5c61b4658b69438dc69f689c716b94951c1b5",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/reject.conf",
+    "types": {
+      "DOMAIN": 69,
+      "DOMAIN-KEYWORD": 151,
+      "DOMAIN-SUFFIX": 88,
+      "DOMAIN-WILDCARD": 15,
+      "IP-CIDR": 47,
+      "IP-CIDR6": 4,
+      "URL-REGEX": 3
+    }
+  },
+  "compat-sukka-stream-us-rules": {
+    "count": 49,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/stream_us.conf",
+    "outputPath": "Surge/combined/compat-sukka-stream-us-rules.list",
+    "path": "List/non_ip/stream_us.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "0879f14aa56a88fa138f97331612149ad1a58e0847d9bfdd5dade59688bac5ae",
+    "semanticSha256": "a55c91b4aa830e1aeccef34eab7db6100ea5682513d89c316bd070b445938035",
+    "sha256": "1d8e897bc37d0e7d5c12d1fa721c43d63b4a722e91fb01874ef9f4210cdaef04",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/stream_us.conf",
+    "types": {
+      "DOMAIN": 14,
+      "DOMAIN-SUFFIX": 25,
+      "PROCESS-NAME": 1,
+      "USER-AGENT": 9
+    }
+  },
+  "compat-sukka-telegram-ip": {
+    "count": 13,
+    "liveUrl": "https://ruleset.skk.moe/List/ip/telegram.conf",
+    "outputPath": "Surge/combined/compat-sukka-telegram-ip.list",
+    "path": "List/ip/telegram.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://core.telegram.org/resources/cidr.txt",
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "b66e0185e31e074409f19f9b68593de00e32c19e9b78ecf7c5df03dbcfcf8bdf",
+    "semanticSha256": "9e67677af3e13396ee20e48f679be3e44c6a68e256574c657532c0e5a97f5ea5",
+    "sha256": "0490dffd73c34bee99c6dcc5ee23dace25a6ec85a142e5ab9e27644ebcad7986",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/ip/telegram.conf",
+    "types": {
+      "IP-CIDR": 9,
+      "IP-CIDR6": 4
+    }
+  },
+  "compat-sukka-telegram-rules": {
+    "count": 14,
+    "liveUrl": "https://ruleset.skk.moe/List/non_ip/telegram.conf",
+    "outputPath": "Surge/combined/compat-sukka-telegram-rules.list",
+    "path": "List/non_ip/telegram.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://github.com/SukkaW/Surge",
+      "https://ruleset.skk.moe"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "499be7d3c31b5c17c5b31589fac1cfd6191a2b3fe684301ce168fd3523d26d99",
+    "semanticSha256": "80955a2d901c08d575864642f908d0f4778e0125b3c215f7051d706ec5067247",
+    "sha256": "eed101296c0c10c7d7644e9cbb9966eccd3559174d736c1cfcb2f8f719eddea7",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/telegram.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 14
+    }
+  },
+  "compat-synlence-alipay-rules": {
+    "count": 21,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/SynlenceLab/SynlenceRule@main/Rules/Surge/AliPay/AliPay.list",
+    "outputPath": "Surge/combined/compat-synlence-alipay-rules.list",
+    "path": "Rules/Surge/AliPay/AliPay.list",
+    "pinnedExact": true,
+    "project": "SynlenceLab/SynlenceRule",
+    "ref": "main",
+    "references": [
+      "https://github.com/SynlenceLab/SynlenceRule",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/f1/85/36f185b3-29e5-37a1-9c1d-07ea18a67949/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "7b220f98eb4b21f77f874ed8c0079526f6e98f500814deda09d79a9e8d5d4dc5",
+    "semanticSha256": "dbec7d2ef5a2a2d39dd94944132fd37c7add47027e5b800dd25692fe705cc800",
+    "sha256": "5bafb9713b706f8e86fe8bed64520c5b2239f4973e632d174d9bf4ff59df6cba",
+    "sourceRevision": "8ab612919ae542d9f92d4ccfdb7f005f71537340",
+    "sourceUrl": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/8ab612919ae542d9f92d4ccfdb7f005f71537340/Rules/Surge/AliPay/AliPay.list",
+    "types": {
+      "DOMAIN-SUFFIX": 21
+    }
+  },
+  "compat-synlence-chinamedia-rules": {
+    "count": 446,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/SynlenceLab/SynlenceRule@main/Rules/Surge/ChinaMedia/ChinaMedia.list",
+    "outputPath": "Surge/combined/compat-synlence-chinamedia-rules.list",
+    "path": "Rules/Surge/ChinaMedia/ChinaMedia.list",
+    "pinnedExact": true,
+    "project": "SynlenceLab/SynlenceRule",
+    "ref": "main",
+    "references": [
+      "https://github.com/SynlenceLab/SynlenceRule",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/55/bf/b2/55bfb278-62d9-5194-f358-b30626e149e7/AppIcon-0-1x_U007emarketing-0-0-85-220-0-5.png/512x512bb.jpg"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "ccc68fc384faecec5297e57d3b8da24a478ce4eda40e63310540213313ef5f22",
+    "semanticSha256": "97be65ccc0073be2a9e44b49446b4aeb590c0081710664904f6704b3e90c91a0",
+    "sha256": "db1ab680e08dc05ee6ad4e42299e597f68830eb4c204d2ce32edf91d605ee2dd",
+    "sourceRevision": "8ab612919ae542d9f92d4ccfdb7f005f71537340",
+    "sourceUrl": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/8ab612919ae542d9f92d4ccfdb7f005f71537340/Rules/Surge/ChinaMedia/ChinaMedia.list",
+    "types": {
+      "DOMAIN": 67,
+      "DOMAIN-KEYWORD": 2,
+      "DOMAIN-SUFFIX": 252,
+      "IP-CIDR": 55,
+      "IP-CIDR6": 29,
+      "PROCESS-NAME": 6,
+      "USER-AGENT": 35
+    }
+  },
+  "compat-synlence-mail-rules": {
+    "count": 12,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/SynlenceLab/SynlenceRule@main/Rules/Surge/Mail/Mail.list",
+    "outputPath": "Surge/combined/compat-synlence-mail-rules.list",
+    "path": "Rules/Surge/Mail/Mail.list",
+    "pinnedExact": true,
+    "project": "SynlenceLab/SynlenceRule",
+    "ref": "main",
+    "references": [
+      "https://github.com/SynlenceLab/SynlenceRule"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "8b633c14da1a8b7759adec7bbccf21d2b1f55da03860b047643a3a30d66e8d8b",
+    "semanticSha256": "1e4c858dca808d50e6bce3181ef6bd1a4bee88d3b16f66ff5fd53c13741b4665",
+    "sha256": "1ea256edb06766cc32127371139c36f9d3e3e0b2c98b670123729c3e5960ba60",
+    "sourceRevision": "8ab612919ae542d9f92d4ccfdb7f005f71537340",
+    "sourceUrl": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/8ab612919ae542d9f92d4ccfdb7f005f71537340/Rules/Surge/Mail/Mail.list",
+    "types": {
+      "DOMAIN": 9,
+      "DOMAIN-SUFFIX": 3
+    }
+  },
+  "compat-synlence-teams-rules": {
+    "count": 4,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/SynlenceLab/SynlenceRule@main/Rules/Surge/Teams/Teams.list",
+    "outputPath": "Surge/combined/compat-synlence-teams-rules.list",
+    "path": "Rules/Surge/Teams/Teams.list",
+    "pinnedExact": true,
+    "project": "SynlenceLab/SynlenceRule",
+    "ref": "main",
+    "references": [
+      "https://github.com/SynlenceLab/SynlenceRule"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "bd7adf3e7e854122d67b3a9f6295a21b75f54b62be712f71e8448d4b93cac90e",
+    "semanticSha256": "9386fe6e40af8a559d7b97f264642ff29dd1a4d4b072a379d8bf169a895aa4ae",
+    "sha256": "8c8bddb8265d15fc655a2b220ff2abd1e67d890e21f00d61e060fde9bd012137",
+    "sourceRevision": "8ab612919ae542d9f92d4ccfdb7f005f71537340",
+    "sourceUrl": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/8ab612919ae542d9f92d4ccfdb7f005f71537340/Rules/Surge/Teams/Teams.list",
+    "types": {
+      "DOMAIN": 1,
+      "DOMAIN-SUFFIX": 3
+    }
+  },
+  "compat-synlence-wechat-rules": {
+    "count": 342,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/SynlenceLab/SynlenceRule@main/Rules/Surge/WeChat/WeChat.list",
+    "outputPath": "Surge/combined/compat-synlence-wechat-rules.list",
+    "path": "Rules/Surge/WeChat/WeChat.list",
+    "pinnedExact": true,
+    "project": "SynlenceLab/SynlenceRule",
+    "ref": "main",
+    "references": [
+      "https://github.com/SynlenceLab/SynlenceRule",
+      "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/4f/16/e44f16cb-0a64-464e-13f2-05091f930c79/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/512x512bb.jpg"
+    ],
+    "reusePath": null,
+    "ruleType": "RULE-SET",
+    "selectorSha256": "0875acf2e344f9cc311026bae4d1d39068dc60e7b398da4a5e089a4900cf0c2d",
+    "semanticSha256": "78d2f6f9804fc4626c2eeecc4482e22efa4e881e1bcee485e0ac9c87a3d8c5df",
+    "sha256": "9e3bc924f9f02f5c5d81b15fbe7a4be53b1caf45cc05d45fde78b32dd77bfa46",
+    "sourceRevision": "8ab612919ae542d9f92d4ccfdb7f005f71537340",
+    "sourceUrl": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/8ab612919ae542d9f92d4ccfdb7f005f71537340/Rules/Surge/WeChat/WeChat.list",
+    "types": {
+      "DOMAIN": 8,
+      "DOMAIN-KEYWORD": 233,
+      "DOMAIN-SUFFIX": 22,
+      "IP-ASN": 1,
+      "IP-CIDR": 12,
+      "IP-CIDR6": 64,
+      "USER-AGENT": 2
+    }
+  },
+  "equivalent-ads-hagezi-light-hagezi": {
+    "count": 91845,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/light-onlydomains.txt",
+    "outputPath": "Surge/domain/ads-hagezi-light.list",
+    "path": "wildcard/light-onlydomains.txt",
+    "pinnedExact": true,
+    "project": "hagezi/dns-blocklists",
+    "ref": "main",
+    "references": [
+      "https://github.com/hagezi/dns-blocklists",
+      "https://github.com/hagezi/dns-blocklists/blob/main/LICENSE",
+      "https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer",
+      "https://github.com/hagezi/dns-blocklists/issues"
+    ],
+    "reusePath": "Surge/domain/ads-hagezi-light.list",
+    "ruleType": "DOMAIN-SET",
+    "selectorSha256": "146e28b9bd4c53af417ab9f063eaf6e30eefabf573a5b45762076a3c10edb7c1",
+    "semanticSha256": "e2203ae0a5d131252f6cd2eac94dcc0063fe07433a8c1983ec748fe4c5eae30f",
+    "sha256": "905154869f8c7a2168ce740e3e4e7533ef76f102da0b54e1ae364bd7b06f2e42",
+    "sourceRevision": "659e8fd9cf23b80009bc71ef2a008e8ef27aa2f2",
+    "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/659e8fd9cf23b80009bc71ef2a008e8ef27aa2f2/wildcard/light-onlydomains.txt",
+    "types": {
+      "DOMAIN-SET": 91845
+    }
+  },
+  "equivalent-apple-tvplus-nsza156": {
+    "count": 8,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/apple-tvplus.conf",
+    "outputPath": "Surge/non-ip/apple-tvplus.list",
+    "path": "geo/geosite/apple-tvplus.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": "Surge/non-ip/apple-tvplus.list",
+    "ruleType": "RULE-SET",
+    "selectorSha256": "fec50a193e8b010cf7d78beae36aacb79baa15d6468e0ab3973cedc63a2b6da8",
+    "semanticSha256": "f69f5bf79c1363b7c5af5556460c57e59fbaf8661d1f4aa6e284b5674e3cdeb3",
+    "sha256": "fec50a193e8b010cf7d78beae36aacb79baa15d6468e0ab3973cedc63a2b6da8",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/apple-tvplus.conf",
+    "types": {
+      "DOMAIN": 7,
+      "DOMAIN-SUFFIX": 1
+    }
+  },
+  "equivalent-signal-nsza156": {
+    "count": 8,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/signal.conf",
+    "outputPath": "Surge/non-ip/signal.list",
+    "path": "geo/geosite/signal.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": "Surge/non-ip/signal.list",
+    "ruleType": "RULE-SET",
+    "selectorSha256": "d404ebe1a0340d346680483db81f22ccf0a147fe441624d09ca55b1aba1ae2e0",
+    "semanticSha256": "0656a0cb1839b5a0a050ed4b93008d3de4820f82a7fc900ec5e390e53d25cb72",
+    "sha256": "d404ebe1a0340d346680483db81f22ccf0a147fe441624d09ca55b1aba1ae2e0",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/signal.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 8
+    }
+  },
+  "equivalent-sukka-reject-ip-sukkalab": {
+    "count": 780,
+    "liveUrl": "https://ruleset.skk.moe/List/ip/reject.conf",
+    "outputPath": "Surge/combined/sukka-reject-ip.list",
+    "path": "List/ip/reject.conf",
+    "pinnedExact": true,
+    "project": "SukkaLab/ruleset.skk.moe",
+    "ref": "master",
+    "references": [
+      "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+      "https://cdn.jsdelivr.net/gh/DandelionSprout/adfilt@master/GameConsoleAdblockList.txt",
+      "https://cdn.jsdelivr.net/gh/hoshsadiq/adblock-nocoin-list@master/nocoin.txt",
+      "https://easylist-downloads.adblockplus.org/antiadblockfilters.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/11_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/14_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/224_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/250_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/2_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/3_optimized.txt",
+      "https://filters.adtidy.org/extension/ublock/filters/7_optimized.txt",
+      "https://github.com/SukkaW/Surge",
+      "https://github.com/curbengh/botnet-filter",
+      "https://github.com/felixonmars/dnsmasq-china-list",
+      "https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt",
+      "https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt",
+      "https://ruleset.skk.moe",
+      "https://ublockorigin.pages.dev/filters/annoyances.min.txt",
+      "https://ublockorigin.pages.dev/filters/badware.min.txt",
+      "https://ublockorigin.pages.dev/filters/filters.min.txt",
+      "https://ublockorigin.pages.dev/filters/privacy.min.txt",
+      "https://ublockorigin.pages.dev/filters/unbreak.min.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-annoyances.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-cookies.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt",
+      "https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt"
+    ],
+    "reusePath": "Surge/combined/sukka-reject-ip.list",
+    "ruleType": "RULE-SET",
+    "selectorSha256": "c16a006085f9dd0001f0b005ad401e3307fb9d2cc2af11233810e125b314753c",
+    "semanticSha256": "8cd28020829e56880380c3f0b9b18d35fb37ad1e9001a79bd634451fd53adaf5",
+    "sha256": "313124d1ead6dafadad17238c406416bdd83745518c11d65c73dafd880099a5a",
+    "sourceRevision": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+    "sourceUrl": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/ip/reject.conf",
+    "types": {
+      "IP-ASN": 15,
+      "IP-CIDR": 763,
+      "IP-CIDR6": 2
+    }
+  },
+  "equivalent-threads-nsza156": {
+    "count": 2,
+    "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/threads.conf",
+    "outputPath": "Surge/non-ip/threads.list",
+    "path": "geo/geosite/threads.conf",
+    "pinnedExact": true,
+    "project": "NSZA156/surge-geox-rules",
+    "ref": "release",
+    "references": [],
+    "reusePath": "Surge/non-ip/threads.list",
+    "ruleType": "RULE-SET",
+    "selectorSha256": "2884fee9f55049d733de02c661f25fcbf2ce8ce75418a87dfbd282c90c7a703a",
+    "semanticSha256": "4248dd94163993dc3d92e4154448d65aa70d5af4f7271bbde1cf3c46db0bb71f",
+    "sha256": "2884fee9f55049d733de02c661f25fcbf2ce8ce75418a87dfbd282c90c7a703a",
+    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/threads.conf",
+    "types": {
+      "DOMAIN-SUFFIX": 2
+    }
+  }
+}

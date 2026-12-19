@@ -1,0 +1,511 @@
+{
+  "geoip": {
+    "entries": {
+      "compat-geox-netflix-ip": {
+        "path": "surge/netflix.txt",
+        "sha256": "d20a5528cf77cd967ca088f916df530e2575d073e1b0cbda928a275cb0e35b41"
+      },
+      "compat-geox-twitter-ip": {
+        "path": "surge/twitter.txt",
+        "sha256": "3442719417a6e4038882b8c4922124bdfe4f6a45197b81819cce007601b60675"
+      }
+    },
+    "revision": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
+  },
+  "geosite": {
+    "assetUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612182203/geosite.dat",
+    "comparison": {
+      "compat-geox-abema-rules": {
+        "added": 0,
+        "baselineCount": 21,
+        "name": "abema",
+        "removed": 0,
+        "selectorSha256": "448ab3d3c23c423329f549bcc3f09be3a94b28cb970d8f542f9c41c70575dd7d",
+        "sourceCount": 21,
+        "status": "exact"
+      },
+      "compat-geox-adobe-rules": {
+        "added": 0,
+        "baselineCount": 129,
+        "name": "adobe",
+        "removed": 0,
+        "selectorSha256": "89539cc643f1c94b67b0df36ab9f12391a635124bb224a208438901841baaefb",
+        "sourceCount": 129,
+        "status": "exact"
+      },
+      "compat-geox-atlassian-rules": {
+        "added": 0,
+        "baselineCount": 11,
+        "name": "atlassian",
+        "removed": 0,
+        "selectorSha256": "f7610759304bfefa1f7cef9cc8e01af281a25bd3aa05c8ba1cb27e0bc8a64190",
+        "sourceCount": 11,
+        "status": "exact"
+      },
+      "compat-geox-baidu-rules": {
+        "added": 0,
+        "baselineCount": 132,
+        "name": "baidu",
+        "removed": 0,
+        "selectorSha256": "000fd9866e7b1205810e661cf0e62543b77ce3072c3aa3cee843ec7e83170fe8",
+        "sourceCount": 132,
+        "status": "exact"
+      },
+      "compat-geox-boc-rules": {
+        "added": 0,
+        "baselineCount": 20,
+        "name": "boc",
+        "removed": 0,
+        "selectorSha256": "a5169da66e6f9aa8bd7e3630953a032c492d4de826ba6f942785179653946a10",
+        "sourceCount": 20,
+        "status": "exact"
+      },
+      "compat-geox-bytedance-rules": {
+        "added": 0,
+        "baselineCount": 949,
+        "name": "bytedance",
+        "removed": 0,
+        "selectorSha256": "0e4aa4e13e26b2a726e924ed69a31bb5d1d5951ec0e898e59b07e2096df4e86f",
+        "sourceCount": 949,
+        "status": "same-set"
+      },
+      "compat-geox-category-game-platforms-download-cn-rules": {
+        "added": 0,
+        "baselineCount": 24,
+        "name": "category-game-platforms-download@cn",
+        "removed": 0,
+        "selectorSha256": "bd4735521bae1f550e39437d08c5e962f2c23522ce99d19e5cda711ce07a2c41",
+        "sourceCount": 24,
+        "status": "exact"
+      },
+      "compat-geox-cbs-rules": {
+        "added": 0,
+        "baselineCount": 29,
+        "name": "cbs",
+        "removed": 0,
+        "selectorSha256": "442006eeda0840b23c367bcd2bf36820a5be344f6ef49604c5bc45375b123925",
+        "sourceCount": 29,
+        "status": "exact"
+      },
+      "compat-geox-cmb-rules": {
+        "added": 0,
+        "baselineCount": 22,
+        "name": "cmb",
+        "removed": 0,
+        "selectorSha256": "ff966e134960ef75f7241c6350696810f54a8430bd8e70862d30a3c6aa2f46ea",
+        "sourceCount": 22,
+        "status": "exact"
+      },
+      "compat-geox-dazn-rules": {
+        "added": 0,
+        "baselineCount": 8,
+        "name": "dazn",
+        "removed": 0,
+        "selectorSha256": "7878c444b1c0bfd367e27cb9c6b6b3c43e0cbf672603d9721b3b31c1f0eb8e00",
+        "sourceCount": 8,
+        "status": "exact"
+      },
+      "compat-geox-discord-rules": {
+        "added": 0,
+        "baselineCount": 28,
+        "name": "discord",
+        "removed": 0,
+        "selectorSha256": "303f294387b8589171b756e247f0b4cd242b8c6d678704ecd01234cc431d67c0",
+        "sourceCount": 28,
+        "status": "exact"
+      },
+      "compat-geox-discoveryplus-rules": {
+        "added": 0,
+        "baselineCount": 3,
+        "name": "discoveryplus",
+        "removed": 0,
+        "selectorSha256": "68fe1bbfad6e895a75a32cbdc4bef56ea0ebb12bf8a4268be8f04611f3236bab",
+        "sourceCount": 3,
+        "status": "exact"
+      },
+      "compat-geox-disney-rules": {
+        "added": 0,
+        "baselineCount": 222,
+        "name": "disney",
+        "removed": 0,
+        "selectorSha256": "2df34797d2b12cdfb4148045f20dba27a55876cb828ec27637949028d8c496fb",
+        "sourceCount": 222,
+        "status": "exact"
+      },
+      "compat-geox-docker-rules": {
+        "added": 0,
+        "baselineCount": 6,
+        "name": "docker",
+        "removed": 0,
+        "selectorSha256": "2f93cc8850f67c32bc6be3e3f9716b933da43db7362c3a9d258e830927c05168",
+        "sourceCount": 6,
+        "status": "exact"
+      },
+      "compat-geox-dropbox-rules": {
+        "added": 0,
+        "baselineCount": 25,
+        "name": "dropbox",
+        "removed": 0,
+        "selectorSha256": "7bfeb26b00bb3a3eaed30add9bb3049f58767d62e8b3347729db6ba1e8aafa34",
+        "sourceCount": 25,
+        "status": "exact"
+      },
+      "compat-geox-espn-rules": {
+        "added": 0,
+        "baselineCount": 11,
+        "name": "espn",
+        "removed": 0,
+        "selectorSha256": "3d53a1f7341fccd237dd45ff80061c5a954c48493825d60d51323223b7f503e4",
+        "sourceCount": 11,
+        "status": "exact"
+      },
+      "compat-geox-facebook-rules": {
+        "added": 0,
+        "baselineCount": 397,
+        "name": "facebook",
+        "removed": 0,
+        "selectorSha256": "5fa2e2c5ba24ffa27a0d1c4a70cb231acb5530e0f138656beb81424167163340",
+        "sourceCount": 397,
+        "status": "exact"
+      },
+      "compat-geox-github-rules": {
+        "added": 0,
+        "baselineCount": 64,
+        "name": "github",
+        "removed": 0,
+        "selectorSha256": "7ad33ca31e5787ce90203fb3351eb427f54ee2c737c7003fd6b3739e6ba83c90",
+        "sourceCount": 64,
+        "status": "exact"
+      },
+      "compat-geox-gitlab-rules": {
+        "added": 0,
+        "baselineCount": 5,
+        "name": "gitlab",
+        "removed": 0,
+        "selectorSha256": "979c0a1c9f1e151df8a5364da732939a6a475fa4af3d04baf945381e7e0d008e",
+        "sourceCount": 5,
+        "status": "exact"
+      },
+      "compat-geox-hbo-rules": {
+        "added": 0,
+        "baselineCount": 65,
+        "name": "hbo",
+        "removed": 0,
+        "selectorSha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323",
+        "sourceCount": 65,
+        "status": "exact"
+      },
+      "compat-geox-hulu-rules": {
+        "added": 0,
+        "baselineCount": 48,
+        "name": "hulu",
+        "removed": 0,
+        "selectorSha256": "07c316deb8abb21c62f006d7bb8461e09ed8d48a88e0340c2d09253e06052390",
+        "sourceCount": 48,
+        "status": "exact"
+      },
+      "compat-geox-instagram-rules": {
+        "added": 0,
+        "baselineCount": 74,
+        "name": "instagram",
+        "removed": 0,
+        "selectorSha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7",
+        "sourceCount": 74,
+        "status": "exact"
+      },
+      "compat-geox-jetbrains-rules": {
+        "added": 0,
+        "baselineCount": 24,
+        "name": "jetbrains",
+        "removed": 0,
+        "selectorSha256": "993c8ce7a139507ef0f82b0b298a8693de3c38d37ea9a24c572a884666f9054a",
+        "sourceCount": 24,
+        "status": "exact"
+      },
+      "compat-geox-line-rules": {
+        "added": 0,
+        "baselineCount": 20,
+        "name": "line",
+        "removed": 0,
+        "selectorSha256": "8a09d3807e9ccadefec03c8f77840017922dfc0093270862e9ce8e5726ac2fb2",
+        "sourceCount": 20,
+        "status": "exact"
+      },
+      "compat-geox-linkedin-rules": {
+        "added": 0,
+        "baselineCount": 12,
+        "name": "linkedin",
+        "removed": 0,
+        "selectorSha256": "1a78f337e1459d8f8081b801baefa2efec0523b776a63d6260ecf1a1099552f7",
+        "sourceCount": 12,
+        "status": "exact"
+      },
+      "compat-geox-mastercard-rules": {
+        "added": 0,
+        "baselineCount": 184,
+        "name": "mastercard",
+        "removed": 0,
+        "selectorSha256": "7efce68e595fa09db7f486516961e02a399f690d561eb8c4e338dfe516797974",
+        "sourceCount": 184,
+        "status": "exact"
+      },
+      "compat-geox-mega-rules": {
+        "added": 0,
+        "baselineCount": 7,
+        "name": "mega",
+        "removed": 0,
+        "selectorSha256": "de87ea6d231b5fc304bb3cc2fe9f4afae32f4e5f2981e901bab49adf68abb960",
+        "sourceCount": 7,
+        "status": "exact"
+      },
+      "compat-geox-netflix-rules": {
+        "added": 0,
+        "baselineCount": 24,
+        "name": "netflix",
+        "removed": 0,
+        "selectorSha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd",
+        "sourceCount": 24,
+        "status": "exact"
+      },
+      "compat-geox-notion-rules": {
+        "added": 0,
+        "baselineCount": 7,
+        "name": "notion",
+        "removed": 0,
+        "selectorSha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f",
+        "sourceCount": 7,
+        "status": "exact"
+      },
+      "compat-geox-onedrive-rules": {
+        "added": 0,
+        "baselineCount": 11,
+        "name": "onedrive",
+        "removed": 0,
+        "selectorSha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097",
+        "sourceCount": 11,
+        "status": "exact"
+      },
+      "compat-geox-paypal-rules": {
+        "added": 0,
+        "baselineCount": 245,
+        "name": "paypal",
+        "removed": 0,
+        "selectorSha256": "b4b4b5e0c0bc9c3e27cdfc01d7d3252821eaa22779af4b0504e42ceee5cb9bfb",
+        "sourceCount": 245,
+        "status": "exact"
+      },
+      "compat-geox-pikpak-rules": {
+        "added": 0,
+        "baselineCount": 7,
+        "name": "pikpak",
+        "removed": 0,
+        "selectorSha256": "6c3f30dddc4b2527cfaffb1acd317fef9fe29e4f3a70c96e2432095499081422",
+        "sourceCount": 7,
+        "status": "exact"
+      },
+      "compat-geox-pinterest-rules": {
+        "added": 0,
+        "baselineCount": 52,
+        "name": "pinterest",
+        "removed": 0,
+        "selectorSha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9",
+        "sourceCount": 52,
+        "status": "exact"
+      },
+      "compat-geox-primevideo-rules": {
+        "added": 0,
+        "baselineCount": 24,
+        "name": "primevideo",
+        "removed": 0,
+        "selectorSha256": "293abbf3541dcf8fdb8fa478be829eb4810d5d3e222d11bc9495ce54d290e287",
+        "sourceCount": 24,
+        "status": "exact"
+      },
+      "compat-geox-protonmail-rules": {
+        "added": 0,
+        "baselineCount": 9,
+        "name": "protonmail",
+        "removed": 0,
+        "selectorSha256": "6377078f33b43c7b6ac57ed631bec4db00d073a0c9bd4f6a0eb9fbddb24b68f3",
+        "sourceCount": 9,
+        "status": "exact"
+      },
+      "compat-geox-reddit-rules": {
+        "added": 0,
+        "baselineCount": 12,
+        "name": "reddit",
+        "removed": 0,
+        "selectorSha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e",
+        "sourceCount": 12,
+        "status": "exact"
+      },
+      "compat-geox-slack-rules": {
+        "added": 0,
+        "baselineCount": 11,
+        "name": "slack",
+        "removed": 0,
+        "selectorSha256": "05632eb394c666dab81931b8794a6eb00acb76459df085ed0ffffc6b2625a4c0",
+        "sourceCount": 11,
+        "status": "exact"
+      },
+      "compat-geox-speedtest-rules": {
+        "added": 0,
+        "baselineCount": 20,
+        "name": "speedtest",
+        "removed": 0,
+        "selectorSha256": "87943d419852803d7bb3007e4a59bdc90874ca3d5654aa599487ead3f201541b",
+        "sourceCount": 20,
+        "status": "exact"
+      },
+      "compat-geox-spotify-rules": {
+        "added": 0,
+        "baselineCount": 28,
+        "name": "spotify",
+        "removed": 0,
+        "selectorSha256": "585b01b320b785774f911f88ce79151d2917e931ce2a1f1eb593787666f49c89",
+        "sourceCount": 28,
+        "status": "exact"
+      },
+      "compat-geox-steam-rules": {
+        "added": 0,
+        "baselineCount": 61,
+        "name": "steam",
+        "removed": 0,
+        "selectorSha256": "0972fc979ed578a46bee732218c63451cc3ab28a3c17cdaf96b4393e93f775b2",
+        "sourceCount": 61,
+        "status": "exact"
+      },
+      "compat-geox-stripe-rules": {
+        "added": 0,
+        "baselineCount": 8,
+        "name": "stripe",
+        "removed": 0,
+        "selectorSha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515",
+        "sourceCount": 8,
+        "status": "exact"
+      },
+      "compat-geox-teamviewer-rules": {
+        "added": 0,
+        "baselineCount": 5,
+        "name": "teamviewer",
+        "removed": 0,
+        "selectorSha256": "fdc451aaae5de9d0a22201893ff77820e0a34f36a13921dca3f98b105cc56ad9",
+        "sourceCount": 5,
+        "status": "exact"
+      },
+      "compat-geox-tiktok-rules": {
+        "added": 0,
+        "baselineCount": 40,
+        "name": "tiktok",
+        "removed": 0,
+        "selectorSha256": "f66f985efde4f71648e9176fd6bb952d906a18ef6a0d2e919f4cd561a8a80e57",
+        "sourceCount": 40,
+        "status": "same-set"
+      },
+      "compat-geox-twitch-rules": {
+        "added": 0,
+        "baselineCount": 35,
+        "name": "twitch",
+        "removed": 0,
+        "selectorSha256": "b8a96541dafdf2e2e4e8f522d139d537e3469895383e655d9d4b4fe4b89db1d3",
+        "sourceCount": 35,
+        "status": "exact"
+      },
+      "compat-geox-twitter-rules": {
+        "added": 0,
+        "baselineCount": 24,
+        "name": "twitter",
+        "removed": 0,
+        "selectorSha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef",
+        "sourceCount": 24,
+        "status": "exact"
+      },
+      "compat-geox-unionpay-rules": {
+        "added": 0,
+        "baselineCount": 14,
+        "name": "unionpay",
+        "removed": 0,
+        "selectorSha256": "ad4ca448680af85a1377392607a84dcc729f1f8a34c086fdbbeaced3cd3386d0",
+        "sourceCount": 14,
+        "status": "exact"
+      },
+      "compat-geox-vercel-rules": {
+        "added": 0,
+        "baselineCount": 27,
+        "name": "vercel",
+        "removed": 0,
+        "selectorSha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d",
+        "sourceCount": 27,
+        "status": "exact"
+      },
+      "compat-geox-visa-rules": {
+        "added": 0,
+        "baselineCount": 160,
+        "name": "visa",
+        "removed": 0,
+        "selectorSha256": "b3b32655dafaa799004bd14e75ddc40413341e6f15959a4a108ec76c9da7c7a5",
+        "sourceCount": 160,
+        "status": "exact"
+      },
+      "compat-geox-webex-rules": {
+        "added": 0,
+        "baselineCount": 16,
+        "name": "webex",
+        "removed": 0,
+        "selectorSha256": "aeb4f1876f393afd3525454b5185c6567b6e3aed4ae42ad09b2a6dbfa47858c6",
+        "sourceCount": 16,
+        "status": "exact"
+      },
+      "compat-geox-whatsapp-rules": {
+        "added": 0,
+        "baselineCount": 11,
+        "name": "whatsapp",
+        "removed": 0,
+        "selectorSha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27",
+        "sourceCount": 11,
+        "status": "exact"
+      },
+      "compat-geox-youtube-rules": {
+        "added": 0,
+        "baselineCount": 179,
+        "name": "youtube",
+        "removed": 0,
+        "selectorSha256": "8f127ef27e3dbda21c96ad08da8265d2bbaff33b253d4c85f96a3e3a45b2c5b2",
+        "sourceCount": 179,
+        "status": "exact"
+      },
+      "equivalent-apple-tvplus-nsza156": {
+        "added": 0,
+        "baselineCount": 8,
+        "name": "apple-tvplus",
+        "removed": 0,
+        "selectorSha256": "fec50a193e8b010cf7d78beae36aacb79baa15d6468e0ab3973cedc63a2b6da8",
+        "sourceCount": 8,
+        "status": "same-set"
+      },
+      "equivalent-signal-nsza156": {
+        "added": 0,
+        "baselineCount": 8,
+        "name": "signal",
+        "removed": 0,
+        "selectorSha256": "d404ebe1a0340d346680483db81f22ccf0a147fe441624d09ca55b1aba1ae2e0",
+        "sourceCount": 8,
+        "status": "same-set"
+      },
+      "equivalent-threads-nsza156": {
+        "added": 0,
+        "baselineCount": 2,
+        "name": "threads",
+        "removed": 0,
+        "selectorSha256": "2884fee9f55049d733de02c661f25fcbf2ce8ce75418a87dfbd282c90c7a703a",
+        "sourceCount": 2,
+        "status": "exact"
+      }
+    },
+    "extractSha256": "267c6fbc4ceb634a349ac3f2c77b9b75c5fc5954c447c3ed53f2b69cac313185",
+    "published": "2026-12-18T22:04:04Z",
+    "release": "202612182203",
+    "schema": "https://github.com/v2fly/v2ray-core/blob/master/app/router/routercommon/common.proto",
+    "sha256": "c2ca0b42b2589dc224db3c9d7edc98c724b27e728b54207866a0689383b3a174"
+  }
+}

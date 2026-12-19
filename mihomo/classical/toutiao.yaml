@@ -1,0 +1,11 @@
+payload:
+  - "DOMAIN-SUFFIX,toutiao.com"
+  - "DOMAIN-SUFFIX,toutiaoapi.com"
+  - "DOMAIN-SUFFIX,toutiaocdn.com"
+  - "DOMAIN-SUFFIX,toutiaocdn.cn"
+  - "DOMAIN-SUFFIX,toutiaocdn.net"
+  - "DOMAIN-SUFFIX,toutiaoimg.cn"
+  - "DOMAIN-SUFFIX,toutiaoimg.com"
+  - "DOMAIN-SUFFIX,toutiaoimg.net"
+  - "DOMAIN-SUFFIX,toutiaostatic.com"
+  - "DOMAIN-SUFFIX,toutiaovod.com"

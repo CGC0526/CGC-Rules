@@ -1,0 +1,3261 @@
+{
+  "commit": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "groups": {
+    "mainland-reviewed-expanded": {
+      "aiqicha": [
+        "geolocation-cn",
+        "category-enterprise-query-platform-cn",
+        "aiqicha"
+      ],
+      "baidu": [
+        "geolocation-cn",
+        "baidu"
+      ],
+      "zhihu": [
+        "geolocation-cn",
+        "category-social-media-cn",
+        "zhihu"
+      ],
+      "xiaomi-ai": [
+        "geolocation-cn",
+        "category-ai-cn",
+        "xiaomi-ai"
+      ],
+      "iflytek": [
+        "geolocation-cn",
+        "iflytek"
+      ],
+      "gitee": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "oschina",
+        "gitee"
+      ],
+      "coding": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "tencent-dev",
+        "coding"
+      ],
+      "lenovo": [
+        "geolocation-cn",
+        "lenovo"
+      ],
+      "aliyun-drive": [
+        "geolocation-cn",
+        "category-netdisk-cn",
+        "aliyun-drive"
+      ],
+      "115": [
+        "geolocation-cn",
+        "category-netdisk-cn",
+        "115"
+      ],
+      "lanzou": [
+        "geolocation-cn",
+        "category-netdisk-cn",
+        "lanzou"
+      ],
+      "cowtransfer": [
+        "geolocation-cn",
+        "category-netdisk-cn",
+        "cowtransfer"
+      ],
+      "wenshushu": [
+        "geolocation-cn",
+        "category-netdisk-cn",
+        "wenshushu"
+      ],
+      "wps": [
+        "geolocation-cn",
+        "kingsoft",
+        "wps"
+      ],
+      "intsig": [
+        "geolocation-cn",
+        "intsig"
+      ],
+      "apifox": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "apifox"
+      ],
+      "apipost": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "apipost"
+      ],
+      "wolai": [
+        "geolocation-cn",
+        "wolai"
+      ],
+      "flowus": [
+        "geolocation-cn",
+        "flowus"
+      ],
+      "jinshuju": [
+        "geolocation-cn",
+        "jinshuju"
+      ],
+      "wjx": [
+        "geolocation-cn",
+        "wjx"
+      ],
+      "unitychina": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "unitychina"
+      ],
+      "chaoxing": [
+        "geolocation-cn",
+        "category-scholar-cn",
+        "chaoxing"
+      ],
+      "cas": [
+        "geolocation-cn",
+        "category-scholar-cn",
+        "cas"
+      ],
+      "xueersi": [
+        "geolocation-cn",
+        "category-education-cn",
+        "xueersi"
+      ],
+      "yuanfudao": [
+        "geolocation-cn",
+        "category-education-cn",
+        "yuanfudao"
+      ],
+      "zuoyebang": [
+        "geolocation-cn",
+        "category-education-cn",
+        "zuoyebang"
+      ],
+      "shanbay": [
+        "geolocation-cn",
+        "category-education-cn",
+        "shanbay"
+      ],
+      "hujiang": [
+        "geolocation-cn",
+        "category-education-cn",
+        "hujiang"
+      ],
+      "17zuoye": [
+        "geolocation-cn",
+        "category-education-cn",
+        "17zuoye"
+      ],
+      "ximalaya": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "tencent-tme",
+        "ximalaya"
+      ],
+      "xiaoyuzhou": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "xiaoyuzhou"
+      ],
+      "kugou": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "tencent-tme",
+        "kugou"
+      ],
+      "kuwo": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "tencent-tme",
+        "kuwo"
+      ],
+      "qingtingfm": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "qingtingfm"
+      ],
+      "lizhi": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "lizhi"
+      ],
+      "douban": [
+        "geolocation-cn",
+        "category-social-media-cn",
+        "douban"
+      ],
+      "hupu": [
+        "geolocation-cn",
+        "category-social-media-cn",
+        "hupu"
+      ],
+      "nga": [
+        "geolocation-cn",
+        "nga"
+      ],
+      "coolapk": [
+        "geolocation-cn",
+        "category-social-media-cn",
+        "coolapk"
+      ],
+      "jianshu": [
+        "geolocation-cn",
+        "jianshu"
+      ],
+      "cnblogs": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "cnblogs"
+      ],
+      "csdn": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "csdn"
+      ],
+      "segmentfault": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "segmentfault"
+      ],
+      "oschina": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "oschina"
+      ],
+      "okjike": [
+        "geolocation-cn",
+        "category-social-media-cn",
+        "okjike"
+      ],
+      "stage1st": [
+        "geolocation-cn",
+        "stage1st"
+      ],
+      "guokr": [
+        "geolocation-cn",
+        "guokr"
+      ],
+      "smzdm": [
+        "geolocation-cn",
+        "smzdm"
+      ],
+      "pinduoduo": [
+        "geolocation-cn",
+        "pinduoduo"
+      ],
+      "suning": [
+        "geolocation-cn",
+        "suning"
+      ],
+      "dangdang": [
+        "geolocation-cn",
+        "dangdang"
+      ],
+      "lkcoffee": [
+        "geolocation-cn",
+        "category-food-cn",
+        "lkcoffee"
+      ],
+      "meituan": [
+        "geolocation-cn",
+        "meituan"
+      ],
+      "hainanairlines": [
+        "geolocation-cn",
+        "hainanairlines"
+      ],
+      "mafengwo": [
+        "geolocation-cn",
+        "mafengwo"
+      ],
+      "tongcheng": [
+        "geolocation-cn",
+        "tongcheng"
+      ],
+      "lianjia": [
+        "geolocation-cn",
+        "lianjia"
+      ],
+      "ziroom": [
+        "geolocation-cn",
+        "ziroom"
+      ],
+      "qweather": [
+        "geolocation-cn",
+        "qweather"
+      ],
+      "moji": [
+        "geolocation-cn",
+        "moji"
+      ],
+      "cainiao": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "cainiao"
+      ],
+      "chinapost": [
+        "geolocation-cn",
+        "chinapost"
+      ],
+      "sf-express": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "sf-express"
+      ],
+      "sto-express": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "sto-express"
+      ],
+      "yto-express": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "yto-express"
+      ],
+      "zto-express": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "zto-express"
+      ],
+      "yundaex": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "yundaex"
+      ],
+      "jtexpress": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "jtexpress"
+      ],
+      "deppon": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "deppon"
+      ],
+      "kuaidi100": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "kuaidi100"
+      ],
+      "fcbox": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "fcbox"
+      ],
+      "800best": [
+        "geolocation-cn",
+        "category-logistics-cn",
+        "800best"
+      ],
+      "mihoyo-cn": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "category-games-cn",
+        "mihoyo-cn"
+      ],
+      "bilibili-game": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "category-games-cn",
+        "bilibili-game"
+      ],
+      "aligames": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "category-games-cn",
+        "aligames"
+      ],
+      "seasun": [
+        "geolocation-cn",
+        "kingsoft",
+        "seasun"
+      ],
+      "4399": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "category-games-cn",
+        "4399"
+      ],
+      "wanmei": [
+        "geolocation-cn",
+        "wanmei"
+      ],
+      "changyou": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "category-games-cn",
+        "changyou"
+      ],
+      "gamersky": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "gamersky"
+      ],
+      "xiaoheihe": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "xiaoheihe"
+      ],
+      "36kr": [
+        "geolocation-cn",
+        "category-media-cn",
+        "36kr"
+      ],
+      "jiemian": [
+        "geolocation-cn",
+        "category-media-cn",
+        "jiemian"
+      ],
+      "ifanr": [
+        "geolocation-cn",
+        "category-media-cn",
+        "ifanr"
+      ],
+      "tmtpost": [
+        "geolocation-cn",
+        "category-media-cn",
+        "tmtpost"
+      ],
+      "chinanews": [
+        "geolocation-cn",
+        "category-media-cn",
+        "chinanews"
+      ],
+      "phoenix": [
+        "geolocation-cn",
+        "category-media-cn",
+        "phoenix"
+      ],
+      "ruanmei": [
+        "geolocation-cn",
+        "category-media-cn",
+        "ruanmei"
+      ],
+      "qimao": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "qimao"
+      ],
+      "shuqi": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "shuqi"
+      ],
+      "dedao": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "dedao"
+      ],
+      "ciweimao": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "ciweimao"
+      ],
+      "kuaikan": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "kuaikan"
+      ],
+      "honor": [
+        "geolocation-cn",
+        "honor"
+      ],
+      "meizu": [
+        "geolocation-cn",
+        "meizu"
+      ],
+      "hisense": [
+        "geolocation-cn",
+        "hisense"
+      ],
+      "tcl": [
+        "geolocation-cn",
+        "tcl"
+      ],
+      "dji": [
+        "geolocation-cn",
+        "dji"
+      ],
+      "zte": [
+        "geolocation-cn",
+        "zte"
+      ],
+      "midea": [
+        "geolocation-cn",
+        "midea"
+      ],
+      "haier": [
+        "geolocation-cn",
+        "haier"
+      ],
+      "hikvision": [
+        "geolocation-cn",
+        "hikvision"
+      ],
+      "skyworth": [
+        "geolocation-cn",
+        "skyworth"
+      ],
+      "gree": [
+        "geolocation-cn",
+        "gree"
+      ],
+      "narwal": [
+        "geolocation-cn",
+        "narwal"
+      ],
+      "dongchedi": [
+        "geolocation-cn",
+        "category-automobile-cn",
+        "dongchedi"
+      ],
+      "bitauto": [
+        "geolocation-cn",
+        "category-automobile-cn",
+        "bitauto"
+      ],
+      "51job": [
+        "geolocation-cn",
+        "51job"
+      ],
+      "lagou": [
+        "geolocation-cn",
+        "lagou"
+      ],
+      "liepin": [
+        "geolocation-cn",
+        "liepin"
+      ],
+      "58tongcheng": [
+        "geolocation-cn",
+        "58tongcheng"
+      ],
+      "ganji": [
+        "geolocation-cn",
+        "58tongcheng",
+        "ganji"
+      ],
+      "tianyancha": [
+        "geolocation-cn",
+        "category-enterprise-query-platform-cn",
+        "tianyancha"
+      ],
+      "nowcoder": [
+        "geolocation-cn",
+        "nowcoder"
+      ],
+      "beisen": [
+        "geolocation-cn",
+        "beisen"
+      ],
+      "qixin": [
+        "geolocation-cn",
+        "category-enterprise-query-platform-cn",
+        "qixin"
+      ],
+      "afdian": [
+        "geolocation-cn",
+        "afdian"
+      ],
+      "colorfulclouds": [
+        "geolocation-cn",
+        "colorfulclouds"
+      ],
+      "keep": [
+        "geolocation-cn",
+        "keep"
+      ],
+      "koolearn": [
+        "geolocation-cn",
+        "category-education-cn",
+        "koolearn"
+      ],
+      "meipian": [
+        "geolocation-cn",
+        "category-social-media-cn",
+        "meipian"
+      ],
+      "meitu": [
+        "geolocation-cn",
+        "meitu"
+      ],
+      "mogujie": [
+        "geolocation-cn",
+        "mogujie"
+      ],
+      "pingcap": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "pingcap"
+      ],
+      "pgyer": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "pgyer"
+      ],
+      "vgtime": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "vgtime"
+      ],
+      "weathercn": [
+        "geolocation-cn",
+        "weathercn"
+      ],
+      "xunlei": [
+        "geolocation-cn",
+        "xunlei"
+      ],
+      "youzan": [
+        "geolocation-cn",
+        "youzan"
+      ],
+      "yuketang": [
+        "geolocation-cn",
+        "category-education-cn",
+        "yuketang"
+      ],
+      "aixcoder": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "aixcoder"
+      ],
+      "applysquare": [
+        "geolocation-cn",
+        "category-education-cn",
+        "applysquare"
+      ],
+      "bluepoch": [
+        "geolocation-cn",
+        "bluepoch"
+      ],
+      "chinaso": [
+        "geolocation-cn",
+        "chinaso"
+      ],
+      "chinaz": [
+        "geolocation-cn",
+        "chinaz"
+      ],
+      "duitang": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "duitang"
+      ],
+      "hanyi": [
+        "geolocation-cn",
+        "hanyi"
+      ],
+      "herogame": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "category-games-cn",
+        "herogame"
+      ],
+      "ihuman": [
+        "geolocation-cn",
+        "ihuman"
+      ],
+      "jlc": [
+        "geolocation-cn",
+        "category-electronic-cn",
+        "jlc"
+      ],
+      "landian": [
+        "geolocation-cn",
+        "category-media-cn",
+        "landian"
+      ],
+      "petrochina": [
+        "geolocation-cn",
+        "petrochina"
+      ],
+      "rubychina": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "rubychina"
+      ],
+      "sinopec": [
+        "geolocation-cn",
+        "sinopec"
+      ],
+      "tiancity": [
+        "geolocation-cn",
+        "category-entertainment-cn",
+        "category-games-cn",
+        "tiancity"
+      ],
+      "tongfang": [
+        "geolocation-cn",
+        "tongfang"
+      ],
+      "ubuntukylin": [
+        "geolocation-cn",
+        "category-dev-cn",
+        "ubuntukylin"
+      ],
+      "ynet": [
+        "geolocation-cn",
+        "category-media-cn",
+        "ynet"
+      ],
+      "zdns": [
+        "geolocation-cn",
+        "zdns"
+      ],
+      "zhubajie": [
+        "geolocation-cn",
+        "zhubajie"
+      ]
+    },
+    "global-reviewed-expanded": {
+      "gmail": [
+        "geolocation-!cn",
+        "category-companies",
+        "alphabet",
+        "google"
+      ],
+      "spotify": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "spotify"
+      ],
+      "xai": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "xai"
+      ],
+      "discord": [
+        "geolocation-!cn",
+        "category-communication",
+        "discord"
+      ],
+      "epicgames": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "epicgames"
+      ],
+      "playstation": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "playstation"
+      ],
+      "nintendo": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "nintendo"
+      ],
+      "amazon": [
+        "geolocation-!cn",
+        "category-companies",
+        "amazon"
+      ],
+      "apple-music": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "apple-music"
+      ],
+      "apple-podcasts": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "apple-podcasts"
+      ],
+      "itunes": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "itunes"
+      ],
+      "beats": [
+        "geolocation-!cn",
+        "category-companies",
+        "apple",
+        "beats"
+      ],
+      "swift": [
+        "geolocation-!cn",
+        "category-dev",
+        "apple-dev",
+        "swift"
+      ],
+      "android": [
+        "geolocation-!cn",
+        "category-dev",
+        "android"
+      ],
+      "flutter": [
+        "geolocation-!cn",
+        "category-dev",
+        "flutter"
+      ],
+      "dart": [
+        "geolocation-!cn",
+        "category-dev",
+        "dart"
+      ],
+      "golang": [
+        "geolocation-!cn",
+        "category-dev",
+        "golang"
+      ],
+      "kaggle": [
+        "geolocation-!cn",
+        "category-companies",
+        "alphabet",
+        "google",
+        "kaggle"
+      ],
+      "bing": [
+        "geolocation-!cn",
+        "category-companies",
+        "microsoft",
+        "bing"
+      ],
+      "xbox": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "xbox"
+      ],
+      "microsoft-dev": [
+        "geolocation-!cn",
+        "category-dev",
+        "microsoft-dev"
+      ],
+      "msn": [
+        "geolocation-!cn",
+        "category-companies",
+        "microsoft",
+        "msn"
+      ],
+      "mojang": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "xbox",
+        "mojang"
+      ],
+      "linkedin": [
+        "geolocation-!cn",
+        "category-social-media-!cn",
+        "linkedin"
+      ],
+      "perplexity": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "perplexity"
+      ],
+      "cursor": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "cursor"
+      ],
+      "windsurf": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "windsurf"
+      ],
+      "huggingface": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "huggingface"
+      ],
+      "elevenlabs": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "elevenlabs"
+      ],
+      "groq": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "groq"
+      ],
+      "cerebras": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "cerebras"
+      ],
+      "poe": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "poe"
+      ],
+      "manus": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "manus"
+      ],
+      "meta-ai": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "meta-ai"
+      ],
+      "jetbrains-ai": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "jetbrains-ai"
+      ],
+      "gitlab": [
+        "geolocation-!cn",
+        "category-dev",
+        "gitlab"
+      ],
+      "codeberg": [
+        "geolocation-!cn",
+        "category-dev",
+        "codeberg"
+      ],
+      "gitbook": [
+        "geolocation-!cn",
+        "category-dev",
+        "gitbook"
+      ],
+      "docker": [
+        "geolocation-!cn",
+        "category-dev",
+        "docker"
+      ],
+      "nodejs": [
+        "geolocation-!cn",
+        "category-dev",
+        "thelinuxfoundation",
+        "openjsfoundation",
+        "nodejs"
+      ],
+      "npmjs": [
+        "geolocation-!cn",
+        "category-dev",
+        "github",
+        "npmjs"
+      ],
+      "rust": [
+        "geolocation-!cn",
+        "category-dev",
+        "rust"
+      ],
+      "python": [
+        "geolocation-!cn",
+        "category-dev",
+        "python"
+      ],
+      "linux": [
+        "geolocation-!cn",
+        "category-dev",
+        "thelinuxfoundation",
+        "linux"
+      ],
+      "kernel": [
+        "geolocation-!cn",
+        "category-dev",
+        "thelinuxfoundation",
+        "kernel"
+      ],
+      "java": [
+        "geolocation-!cn",
+        "category-dev",
+        "java"
+      ],
+      "perl": [
+        "geolocation-!cn",
+        "category-dev",
+        "perl"
+      ],
+      "ruby": [
+        "geolocation-!cn",
+        "category-dev",
+        "ruby"
+      ],
+      "haskell": [
+        "geolocation-!cn",
+        "category-dev",
+        "haskell"
+      ],
+      "scala": [
+        "geolocation-!cn",
+        "category-dev",
+        "scala"
+      ],
+      "jetbrains": [
+        "geolocation-!cn",
+        "category-dev",
+        "jetbrains"
+      ],
+      "jfrog": [
+        "geolocation-!cn",
+        "category-dev",
+        "jfrog"
+      ],
+      "mongodb": [
+        "geolocation-!cn",
+        "category-dev",
+        "mongodb"
+      ],
+      "redis": [
+        "geolocation-!cn",
+        "category-dev",
+        "redis"
+      ],
+      "nginx": [
+        "geolocation-!cn",
+        "category-dev",
+        "nginx"
+      ],
+      "hashicorp": [
+        "geolocation-!cn",
+        "category-dev",
+        "hashicorp"
+      ],
+      "grafanalabs": [
+        "geolocation-!cn",
+        "category-dev",
+        "grafanalabs"
+      ],
+      "openwrt": [
+        "geolocation-!cn",
+        "category-dev",
+        "openwrt"
+      ],
+      "homebrew": [
+        "geolocation-!cn",
+        "category-dev",
+        "homebrew"
+      ],
+      "mdn": [
+        "geolocation-!cn",
+        "category-companies",
+        "mozilla",
+        "mdn"
+      ],
+      "jquery": [
+        "geolocation-!cn",
+        "category-dev",
+        "thelinuxfoundation",
+        "openjsfoundation",
+        "jquery"
+      ],
+      "bootstrap": [
+        "geolocation-!cn",
+        "category-dev",
+        "bootstrap"
+      ],
+      "fontawesome": [
+        "geolocation-!cn",
+        "category-dev",
+        "fontawesome"
+      ],
+      "discourse": [
+        "geolocation-!cn",
+        "category-dev",
+        "discourse"
+      ],
+      "electron": [
+        "geolocation-!cn",
+        "category-dev",
+        "thelinuxfoundation",
+        "openjsfoundation",
+        "electron"
+      ],
+      "freecodecamp": [
+        "geolocation-!cn",
+        "freecodecamp"
+      ],
+      "codeforces": [
+        "geolocation-!cn",
+        "codeforces"
+      ],
+      "readthedocs": [
+        "geolocation-!cn",
+        "category-dev",
+        "readthedocs"
+      ],
+      "stackexchange": [
+        "geolocation-!cn",
+        "category-dev",
+        "stackexchange"
+      ],
+      "sourceforge": [
+        "geolocation-!cn",
+        "category-dev",
+        "sourceforge"
+      ],
+      "sourcehut": [
+        "geolocation-!cn",
+        "category-dev",
+        "sourcehut"
+      ],
+      "qualcomm": [
+        "geolocation-!cn",
+        "category-companies",
+        "qualcomm"
+      ],
+      "teamviewer": [
+        "geolocation-!cn",
+        "category-companies",
+        "category-remote-control",
+        "teamviewer"
+      ],
+      "lastfm": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "lastfm"
+      ],
+      "pinterest": [
+        "geolocation-!cn",
+        "pinterest"
+      ],
+      "reddit": [
+        "geolocation-!cn",
+        "category-forums",
+        "reddit"
+      ],
+      "bahamut": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "bahamut"
+      ],
+      "protonmail": [
+        "geolocation-!cn",
+        "category-communication",
+        "protonmail"
+      ],
+      "tutanota": [
+        "geolocation-!cn",
+        "tutanota"
+      ],
+      "zoho": [
+        "geolocation-!cn",
+        "zoho"
+      ],
+      "mailcom": [
+        "geolocation-!cn",
+        "category-communication",
+        "mailcom"
+      ],
+      "mxroute": [
+        "geolocation-!cn",
+        "category-companies",
+        "mxroute"
+      ],
+      "mega": [
+        "geolocation-!cn",
+        "category-netdisk-!cn",
+        "mega"
+      ],
+      "pikpak": [
+        "geolocation-!cn",
+        "category-netdisk-!cn",
+        "pikpak"
+      ],
+      "terabox": [
+        "geolocation-!cn",
+        "category-netdisk-!cn",
+        "terabox"
+      ],
+      "ubuntu": [
+        "geolocation-!cn",
+        "category-dev",
+        "canonical",
+        "ubuntu"
+      ],
+      "debian": [
+        "geolocation-!cn",
+        "category-dev",
+        "debian"
+      ],
+      "archlinux": [
+        "geolocation-!cn",
+        "category-dev",
+        "archlinux"
+      ],
+      "fedora": [
+        "geolocation-!cn",
+        "category-dev",
+        "fedora"
+      ],
+      "redhat": [
+        "geolocation-!cn",
+        "category-dev",
+        "redhat"
+      ],
+      "canonical": [
+        "geolocation-!cn",
+        "category-dev",
+        "canonical"
+      ],
+      "nixos": [
+        "geolocation-!cn",
+        "category-dev",
+        "nixos"
+      ],
+      "flatpak": [
+        "geolocation-!cn",
+        "category-dev",
+        "flatpak"
+      ],
+      "snapcraft": [
+        "geolocation-!cn",
+        "category-dev",
+        "canonical",
+        "snapcraft"
+      ],
+      "f-droid": [
+        "geolocation-!cn",
+        "category-orgs",
+        "f-droid"
+      ],
+      "termux": [
+        "geolocation-!cn",
+        "category-dev",
+        "termux"
+      ],
+      "openjsfoundation": [
+        "geolocation-!cn",
+        "category-dev",
+        "thelinuxfoundation",
+        "openjsfoundation"
+      ],
+      "mozilla": [
+        "geolocation-!cn",
+        "category-companies",
+        "mozilla"
+      ],
+      "firefox": [
+        "geolocation-!cn",
+        "category-browser-!cn",
+        "firefox"
+      ],
+      "librewolf": [
+        "geolocation-!cn",
+        "category-browser-!cn",
+        "librewolf"
+      ],
+      "grapheneos": [
+        "geolocation-!cn",
+        "category-orgs",
+        "grapheneos"
+      ],
+      "launchpad": [
+        "geolocation-!cn",
+        "category-dev",
+        "canonical",
+        "launchpad"
+      ],
+      "thelinuxfoundation": [
+        "geolocation-!cn",
+        "category-dev",
+        "thelinuxfoundation"
+      ],
+      "notion": [
+        "geolocation-!cn",
+        "notion"
+      ],
+      "evernote": [
+        "geolocation-!cn",
+        "evernote"
+      ],
+      "slack": [
+        "geolocation-!cn",
+        "category-communication",
+        "slack"
+      ],
+      "trello": [
+        "geolocation-!cn",
+        "trello"
+      ],
+      "atlassian": [
+        "geolocation-!cn",
+        "category-companies",
+        "atlassian"
+      ],
+      "canva": [
+        "geolocation-!cn",
+        "category-companies",
+        "canva"
+      ],
+      "figma": [
+        "geolocation-!cn",
+        "figma"
+      ],
+      "framer": [
+        "geolocation-!cn",
+        "category-dev",
+        "framer"
+      ],
+      "supercell": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "supercell"
+      ],
+      "salesforce": [
+        "geolocation-!cn",
+        "category-companies",
+        "salesforce"
+      ],
+      "webex": [
+        "geolocation-!cn",
+        "category-companies",
+        "cisco",
+        "webex"
+      ],
+      "cloudconvert": [
+        "geolocation-!cn",
+        "cloudconvert"
+      ],
+      "quip": [
+        "geolocation-!cn",
+        "quip"
+      ],
+      "collabora": [
+        "geolocation-!cn",
+        "category-companies",
+        "collabora"
+      ],
+      "adobe": [
+        "geolocation-!cn",
+        "category-companies",
+        "adobe"
+      ],
+      "autodesk": [
+        "geolocation-!cn",
+        "category-companies",
+        "autodesk"
+      ],
+      "artstation": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "epicgames",
+        "artstation"
+      ],
+      "dribbble": [
+        "geolocation-!cn",
+        "dribbble"
+      ],
+      "deviantart": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "deviantart"
+      ],
+      "blender": [
+        "geolocation-!cn",
+        "blender"
+      ],
+      "pixiv": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "pixiv"
+      ],
+      "gettyimages": [
+        "geolocation-!cn",
+        "gettyimages"
+      ],
+      "flickr": [
+        "geolocation-!cn",
+        "category-companies",
+        "yahoo",
+        "flickr"
+      ],
+      "envato": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "envato"
+      ],
+      "unity": [
+        "geolocation-!cn",
+        "category-dev",
+        "unity"
+      ],
+      "corel": [
+        "geolocation-!cn",
+        "category-companies",
+        "corel"
+      ],
+      "typekit": [
+        "geolocation-!cn",
+        "category-companies",
+        "adobe",
+        "typekit"
+      ],
+      "inshot": [
+        "geolocation-!cn",
+        "category-companies",
+        "inshot"
+      ],
+      "webflow": [
+        "geolocation-!cn",
+        "category-dev",
+        "webflow"
+      ],
+      "zeplin": [
+        "geolocation-!cn",
+        "zeplin"
+      ],
+      "taylorfrancis": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "taylorfrancis"
+      ],
+      "proquest": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "proquest"
+      ],
+      "clarivate": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "clarivate"
+      ],
+      "cambridge": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-uk",
+        "cambridge"
+      ],
+      "oup": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-uk",
+        "oup"
+      ],
+      "pearson": [
+        "geolocation-!cn",
+        "pearson"
+      ],
+      "coursera": [
+        "geolocation-!cn",
+        "coursera"
+      ],
+      "udemy": [
+        "geolocation-!cn",
+        "udemy"
+      ],
+      "edx": [
+        "geolocation-!cn",
+        "edx"
+      ],
+      "udacity": [
+        "geolocation-!cn",
+        "udacity"
+      ],
+      "duolingo": [
+        "geolocation-!cn",
+        "category-companies",
+        "duolingo"
+      ],
+      "brilliant": [
+        "geolocation-!cn",
+        "brilliant"
+      ],
+      "chegg": [
+        "geolocation-!cn",
+        "category-companies",
+        "chegg"
+      ],
+      "codecademy": [
+        "geolocation-!cn",
+        "codecademy"
+      ],
+      "skillshare": [
+        "geolocation-!cn",
+        "skillshare"
+      ],
+      "masterclass": [
+        "geolocation-!cn",
+        "masterclass"
+      ],
+      "oreilly": [
+        "geolocation-!cn",
+        "oreilly"
+      ],
+      "ted": [
+        "geolocation-!cn",
+        "ted"
+      ],
+      "mit": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "mit"
+      ],
+      "hku": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-hk",
+        "hku"
+      ],
+      "hkust": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-hk",
+        "hkust"
+      ],
+      "cuhk": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-hk",
+        "cuhk"
+      ],
+      "cityu-hk": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-hk",
+        "cityu-hk"
+      ],
+      "hkbu": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-hk",
+        "hkbu"
+      ],
+      "polyu": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-hk",
+        "polyu"
+      ],
+      "imperialcollege": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-uk",
+        "imperialcollege"
+      ],
+      "cern": [
+        "geolocation-!cn",
+        "cern"
+      ],
+      "embl": [
+        "geolocation-!cn",
+        "embl"
+      ],
+      "wikimedia": [
+        "geolocation-!cn",
+        "wikimedia"
+      ],
+      "wikihow": [
+        "geolocation-!cn",
+        "wikihow"
+      ],
+      "internet-archive": [
+        "geolocation-!cn",
+        "category-web-archive",
+        "internet-archive"
+      ],
+      "creativecommons": [
+        "geolocation-!cn",
+        "category-orgs",
+        "creativecommons"
+      ],
+      "goodreads": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "goodreads"
+      ],
+      "imdb": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "imdb"
+      ],
+      "tmdb": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "tmdb"
+      ],
+      "tvdb": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "tvdb"
+      ],
+      "metacritic": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "metacritic"
+      ],
+      "emojipedia": [
+        "geolocation-!cn",
+        "category-orgs",
+        "emojipedia"
+      ],
+      "deezer": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "deezer"
+      ],
+      "tidal": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "tidal"
+      ],
+      "soundcloud": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "soundcloud"
+      ],
+      "bandcamp": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "bandcamp"
+      ],
+      "kkbox": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "kkbox"
+      ],
+      "musixmatch": [
+        "geolocation-!cn",
+        "category-companies",
+        "musixmatch"
+      ],
+      "abema": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "abema"
+      ],
+      "niconico": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "niconico"
+      ],
+      "unext": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "unext"
+      ],
+      "vimeo": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "vimeo"
+      ],
+      "hotstar": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "disney",
+        "hotstar"
+      ],
+      "starplus": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "disney",
+        "starplus"
+      ],
+      "mubi": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "mubi"
+      ],
+      "catchplay": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "catchplay"
+      ],
+      "litv": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "litv"
+      ],
+      "viu": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "viu"
+      ],
+      "mytvsuper": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "mytvsuper"
+      ],
+      "tvb": [
+        "geolocation-!cn",
+        "category-media",
+        "tvb"
+      ],
+      "kktv": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "kktv"
+      ],
+      "tver": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "tver"
+      ],
+      "radiko": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "radiko"
+      ],
+      "plex": [
+        "geolocation-!cn",
+        "category-companies",
+        "plex"
+      ],
+      "kodi": [
+        "geolocation-!cn",
+        "kodi"
+      ],
+      "iina": [
+        "geolocation-!cn",
+        "iina"
+      ],
+      "formula1": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "formula1"
+      ],
+      "wwe": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "wwe"
+      ],
+      "nhk": [
+        "geolocation-!cn",
+        "category-media",
+        "nhk"
+      ],
+      "bbc": [
+        "geolocation-!cn",
+        "category-media",
+        "bbc"
+      ],
+      "sonypictures": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "sonypictures"
+      ],
+      "bamtech": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "disney",
+        "bamtech"
+      ],
+      "signal": [
+        "geolocation-!cn",
+        "category-communication",
+        "signal"
+      ],
+      "messenger": [
+        "geolocation-!cn",
+        "category-communication",
+        "messenger"
+      ],
+      "threads": [
+        "geolocation-!cn",
+        "category-social-media-!cn",
+        "threads"
+      ],
+      "bluesky": [
+        "geolocation-!cn",
+        "category-social-media-!cn",
+        "bluesky"
+      ],
+      "clubhouse": [
+        "geolocation-!cn",
+        "category-communication",
+        "clubhouse"
+      ],
+      "matrix": [
+        "geolocation-!cn",
+        "category-communication",
+        "matrix"
+      ],
+      "line": [
+        "geolocation-!cn",
+        "category-communication",
+        "line"
+      ],
+      "kakao": [
+        "geolocation-!cn",
+        "category-companies",
+        "kakao"
+      ],
+      "viber": [
+        "geolocation-!cn",
+        "category-communication",
+        "viber"
+      ],
+      "snap": [
+        "geolocation-!cn",
+        "category-companies",
+        "snap"
+      ],
+      "tumblr": [
+        "geolocation-!cn",
+        "tumblr"
+      ],
+      "quora": [
+        "geolocation-!cn",
+        "category-forums",
+        "quora"
+      ],
+      "vk": [
+        "geolocation-!cn",
+        "category-social-media-!cn",
+        "vk"
+      ],
+      "teamspeak": [
+        "geolocation-!cn",
+        "category-communication",
+        "teamspeak"
+      ],
+      "keybase": [
+        "geolocation-!cn",
+        "category-communication",
+        "keybase"
+      ],
+      "dcard": [
+        "geolocation-!cn",
+        "category-forums",
+        "dcard"
+      ],
+      "ptt": [
+        "geolocation-!cn",
+        "category-forums",
+        "ptt"
+      ],
+      "lihkg": [
+        "geolocation-!cn",
+        "category-forums",
+        "lihkg"
+      ],
+      "bangumi": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "bangumi"
+      ],
+      "ebay": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "ebay"
+      ],
+      "walmart": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "walmart"
+      ],
+      "target": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "target"
+      ],
+      "bestbuy": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "bestbuy"
+      ],
+      "costco": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "costco"
+      ],
+      "homedepot": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "homedepot"
+      ],
+      "shopify": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "shopify"
+      ],
+      "shopee": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "shopee"
+      ],
+      "rakuten": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "rakuten"
+      ],
+      "coupang": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "coupang"
+      ],
+      "ikea": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "ikea"
+      ],
+      "muji": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "muji"
+      ],
+      "nike": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "nike"
+      ],
+      "adidas": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "adidas"
+      ],
+      "hm": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "hm"
+      ],
+      "farfetch": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "farfetch"
+      ],
+      "familymart": [
+        "geolocation-!cn",
+        "familymart"
+      ],
+      "miniso": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "miniso"
+      ],
+      "mcdonalds": [
+        "geolocation-!cn",
+        "mcdonalds"
+      ],
+      "starbucks": [
+        "geolocation-!cn",
+        "starbucks"
+      ],
+      "airbnb": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "airbnb"
+      ],
+      "booking": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "booking"
+      ],
+      "uber": [
+        "geolocation-!cn",
+        "category-companies",
+        "uber"
+      ],
+      "mapbox": [
+        "geolocation-!cn",
+        "mapbox"
+      ],
+      "openstreetmap": [
+        "geolocation-!cn",
+        "category-orgs",
+        "openstreetmap"
+      ],
+      "organicmaps": [
+        "geolocation-!cn",
+        "organicmaps"
+      ],
+      "accuweather": [
+        "geolocation-!cn",
+        "accuweather"
+      ],
+      "windy": [
+        "geolocation-!cn",
+        "windy"
+      ],
+      "openweather": [
+        "geolocation-!cn",
+        "category-companies",
+        "openweather"
+      ],
+      "hongkongpost": [
+        "geolocation-!cn",
+        "category-cas",
+        "hongkongpost"
+      ],
+      "ea": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "ea"
+      ],
+      "ubisoft": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "ubisoft"
+      ],
+      "rockstar": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "take-two",
+        "rockstar"
+      ],
+      "gog": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "gog"
+      ],
+      "riot": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "riot"
+      ],
+      "garena": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "garena"
+      ],
+      "blizzard": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "activision-blizzard",
+        "blizzard"
+      ],
+      "activision": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "activision-blizzard",
+        "activision"
+      ],
+      "bethesda": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "xbox",
+        "bethesda"
+      ],
+      "cdprojekt": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "cdprojekt"
+      ],
+      "take-two": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "take-two"
+      ],
+      "2kgames": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "take-two",
+        "2kgames"
+      ],
+      "roblox": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "roblox"
+      ],
+      "itchio": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "itchio"
+      ],
+      "humblebundle": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "humblebundle"
+      ],
+      "faceit": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "faceit"
+      ],
+      "konami": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "konami"
+      ],
+      "zynga": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "take-two",
+        "zynga"
+      ],
+      "modrinth": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "modrinth"
+      ],
+      "pubg": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "pubg"
+      ],
+      "wargaming": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "wargaming"
+      ],
+      "snk": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "snk"
+      ],
+      "vrchat": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "vrchat"
+      ],
+      "osu": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "osu"
+      ],
+      "kick": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "kick"
+      ],
+      "hoyoverse": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "hoyoverse"
+      ],
+      "yostar": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "yostar"
+      ],
+      "lowiro": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "lowiro"
+      ],
+      "cnn": [
+        "geolocation-!cn",
+        "category-media",
+        "cnn"
+      ],
+      "nytimes": [
+        "geolocation-!cn",
+        "category-media",
+        "nytimes"
+      ],
+      "wsj": [
+        "geolocation-!cn",
+        "category-media",
+        "newscorp",
+        "wsj"
+      ],
+      "reuters": [
+        "geolocation-!cn",
+        "category-media",
+        "thomsonreuters",
+        "reuters"
+      ],
+      "ap": [
+        "geolocation-!cn",
+        "category-media",
+        "ap"
+      ],
+      "afp": [
+        "geolocation-!cn",
+        "category-media",
+        "afp"
+      ],
+      "ft": [
+        "geolocation-!cn",
+        "category-media",
+        "ft"
+      ],
+      "bloomberg": [
+        "geolocation-!cn",
+        "category-media",
+        "bloomberg"
+      ],
+      "economist": [
+        "geolocation-!cn",
+        "category-media",
+        "economist"
+      ],
+      "forbes": [
+        "geolocation-!cn",
+        "category-media",
+        "forbes"
+      ],
+      "dowjones": [
+        "geolocation-!cn",
+        "category-media",
+        "newscorp",
+        "dowjones"
+      ],
+      "cnbc": [
+        "geolocation-!cn",
+        "category-media",
+        "cnbc"
+      ],
+      "barrons": [
+        "geolocation-!cn",
+        "category-media",
+        "newscorp",
+        "barrons"
+      ],
+      "thetimes": [
+        "geolocation-!cn",
+        "category-media",
+        "newscorp",
+        "thetimes"
+      ],
+      "thesun": [
+        "geolocation-!cn",
+        "category-media",
+        "newscorp",
+        "thesun"
+      ],
+      "dailymail": [
+        "geolocation-!cn",
+        "category-media",
+        "dailymail"
+      ],
+      "aljazeera": [
+        "geolocation-!cn",
+        "category-media",
+        "aljazeera"
+      ],
+      "dw": [
+        "geolocation-!cn",
+        "category-media",
+        "dw"
+      ],
+      "scmp": [
+        "geolocation-!cn",
+        "category-media",
+        "scmp"
+      ],
+      "nikkei": [
+        "geolocation-!cn",
+        "category-media",
+        "nikkei"
+      ],
+      "asahi": [
+        "geolocation-!cn",
+        "category-media",
+        "asahi"
+      ],
+      "sankei": [
+        "geolocation-!cn",
+        "category-media",
+        "sankei"
+      ],
+      "kyodonews": [
+        "geolocation-!cn",
+        "category-media",
+        "kyodonews"
+      ],
+      "mainichi": [
+        "geolocation-!cn",
+        "category-media",
+        "mainichi"
+      ],
+      "yomiuri": [
+        "geolocation-!cn",
+        "category-media",
+        "yomiuri"
+      ],
+      "zaobao": [
+        "geolocation-!cn",
+        "category-media",
+        "zaobao"
+      ],
+      "udn": [
+        "geolocation-!cn",
+        "category-media",
+        "udn"
+      ],
+      "voxmedia": [
+        "geolocation-!cn",
+        "category-media",
+        "voxmedia"
+      ],
+      "cnet": [
+        "geolocation-!cn",
+        "cnet"
+      ],
+      "anandtech": [
+        "geolocation-!cn",
+        "anandtech"
+      ],
+      "9to5": [
+        "geolocation-!cn",
+        "category-media",
+        "category-tech-media",
+        "9to5"
+      ],
+      "hketgroup": [
+        "geolocation-!cn",
+        "category-media",
+        "hketgroup"
+      ],
+      "medium": [
+        "geolocation-!cn",
+        "category-media",
+        "medium"
+      ],
+      "wordpress": [
+        "geolocation-!cn",
+        "category-dev",
+        "wordpress"
+      ],
+      "blogspot": [
+        "geolocation-!cn",
+        "category-companies",
+        "alphabet",
+        "google",
+        "blogspot"
+      ],
+      "patreon": [
+        "geolocation-!cn",
+        "patreon"
+      ],
+      "feedly": [
+        "geolocation-!cn",
+        "feedly"
+      ],
+      "inoreader": [
+        "geolocation-!cn",
+        "inoreader"
+      ],
+      "rsshub": [
+        "geolocation-!cn",
+        "rsshub"
+      ],
+      "kindle": [
+        "geolocation-!cn",
+        "category-companies",
+        "amazon",
+        "kindle"
+      ],
+      "samsung": [
+        "geolocation-!cn",
+        "category-companies",
+        "samsung"
+      ],
+      "sony": [
+        "geolocation-!cn",
+        "category-companies",
+        "sony"
+      ],
+      "hp": [
+        "geolocation-!cn",
+        "category-companies",
+        "hp"
+      ],
+      "dell": [
+        "geolocation-!cn",
+        "category-companies",
+        "dell"
+      ],
+      "asus": [
+        "geolocation-!cn",
+        "category-companies",
+        "asus"
+      ],
+      "acer": [
+        "geolocation-!cn",
+        "category-companies",
+        "acer"
+      ],
+      "msi": [
+        "geolocation-!cn",
+        "category-companies",
+        "msi"
+      ],
+      "gigabyte": [
+        "geolocation-!cn",
+        "category-companies",
+        "gigabyte"
+      ],
+      "amd": [
+        "geolocation-!cn",
+        "category-companies",
+        "amd"
+      ],
+      "intel": [
+        "geolocation-!cn",
+        "category-companies",
+        "intel"
+      ],
+      "nvidia": [
+        "geolocation-!cn",
+        "category-companies",
+        "nvidia"
+      ],
+      "broadcom": [
+        "geolocation-!cn",
+        "category-companies",
+        "broadcom"
+      ],
+      "cisco": [
+        "geolocation-!cn",
+        "category-companies",
+        "cisco"
+      ],
+      "canon": [
+        "geolocation-!cn",
+        "category-companies",
+        "canon"
+      ],
+      "logitech": [
+        "geolocation-!cn",
+        "category-companies",
+        "logitech"
+      ],
+      "razer": [
+        "geolocation-!cn",
+        "category-companies",
+        "razer"
+      ],
+      "panasonic": [
+        "geolocation-!cn",
+        "category-companies",
+        "panasonic"
+      ],
+      "lg": [
+        "geolocation-!cn",
+        "category-companies",
+        "lg"
+      ],
+      "motorola": [
+        "geolocation-!cn",
+        "category-companies",
+        "motorola"
+      ],
+      "westerndigital": [
+        "geolocation-!cn",
+        "category-companies",
+        "westerndigital"
+      ],
+      "synology": [
+        "geolocation-!cn",
+        "category-companies",
+        "synology"
+      ],
+      "qnap": [
+        "geolocation-!cn",
+        "category-companies",
+        "qnap"
+      ],
+      "mikrotik": [
+        "geolocation-!cn",
+        "category-companies",
+        "mikrotik"
+      ],
+      "ubiquiti": [
+        "geolocation-!cn",
+        "category-companies",
+        "ubiquiti"
+      ],
+      "hpe": [
+        "geolocation-!cn",
+        "category-companies",
+        "hpe"
+      ],
+      "vmware": [
+        "geolocation-!cn",
+        "category-companies",
+        "broadcom",
+        "vmware"
+      ],
+      "godaddy": [
+        "geolocation-!cn",
+        "category-cas",
+        "godaddy"
+      ],
+      "gandi": [
+        "geolocation-!cn",
+        "category-cas",
+        "gandi"
+      ],
+      "ngrok": [
+        "geolocation-!cn",
+        "category-proxy-tunnels",
+        "ngrok"
+      ],
+      "hurricaneelectric": [
+        "geolocation-!cn",
+        "hurricaneelectric"
+      ],
+      "tesla": [
+        "geolocation-!cn",
+        "tesla"
+      ],
+      "bmw": [
+        "geolocation-!cn",
+        "bmw"
+      ],
+      "volvo": [
+        "geolocation-!cn",
+        "volvo"
+      ],
+      "duckduckgo": [
+        "geolocation-!cn",
+        "duckduckgo"
+      ],
+      "startpage": [
+        "geolocation-!cn",
+        "startpage"
+      ],
+      "qwant": [
+        "geolocation-!cn",
+        "category-companies",
+        "qwant"
+      ],
+      "yahoo": [
+        "geolocation-!cn",
+        "category-companies",
+        "yahoo"
+      ],
+      "yandex": [
+        "geolocation-!cn",
+        "category-companies",
+        "yandex"
+      ],
+      "naver": [
+        "geolocation-!cn",
+        "category-companies",
+        "naver"
+      ],
+      "anaconda": [
+        "geolocation-!cn",
+        "category-dev",
+        "anaconda"
+      ],
+      "apkcombo": [
+        "geolocation-!cn",
+        "category-android-app-download",
+        "apkcombo"
+      ],
+      "apkmirror": [
+        "geolocation-!cn",
+        "category-android-app-download",
+        "apkmirror"
+      ],
+      "apkpure": [
+        "geolocation-!cn",
+        "category-android-app-download",
+        "apkpure"
+      ],
+      "aptoide": [
+        "geolocation-!cn",
+        "aptoide"
+      ],
+      "archiveofourown": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "archiveofourown"
+      ],
+      "bitly": [
+        "geolocation-!cn",
+        "category-urlshortner",
+        "bitly"
+      ],
+      "blurams": [
+        "geolocation-!cn",
+        "category-companies",
+        "blurams"
+      ],
+      "bohemia": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "bohemia"
+      ],
+      "buymeacoffee": [
+        "geolocation-!cn",
+        "buymeacoffee"
+      ],
+      "c-span": [
+        "geolocation-!cn",
+        "category-media",
+        "c-span"
+      ],
+      "chesscom": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "chesscom"
+      ],
+      "comfy": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "comfy"
+      ],
+      "contentful": [
+        "geolocation-!cn",
+        "contentful"
+      ],
+      "craigslist": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "craigslist"
+      ],
+      "cygames": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "cygames"
+      ],
+      "eduhk": [
+        "geolocation-!cn",
+        "category-scholar-!cn",
+        "category-scholar-hk",
+        "eduhk"
+      ],
+      "eneba": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "eneba"
+      ],
+      "esri": [
+        "geolocation-!cn",
+        "esri"
+      ],
+      "fandom": [
+        "geolocation-!cn",
+        "fandom"
+      ],
+      "fanfiction": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "fanfiction"
+      ],
+      "fastlane": [
+        "geolocation-!cn",
+        "category-dev",
+        "fastlane"
+      ],
+      "faststone": [
+        "geolocation-!cn",
+        "faststone"
+      ],
+      "fflogs": [
+        "geolocation-!cn",
+        "category-enhance-gaming",
+        "fflogs"
+      ],
+      "fontsinuse": [
+        "geolocation-!cn",
+        "fontsinuse"
+      ],
+      "gaijin": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "gaijin"
+      ],
+      "gamesplanet": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "gamesplanet"
+      ],
+      "glyphs": [
+        "geolocation-!cn",
+        "glyphs"
+      ],
+      "gravatar": [
+        "geolocation-!cn",
+        "gravatar"
+      ],
+      "harpercollins": [
+        "geolocation-!cn",
+        "category-media",
+        "newscorp",
+        "harpercollins"
+      ],
+      "laracasts": [
+        "geolocation-!cn",
+        "laracasts"
+      ],
+      "lifewire": [
+        "geolocation-!cn",
+        "lifewire"
+      ],
+      "likee": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "likee"
+      ],
+      "linguee": [
+        "geolocation-!cn",
+        "linguee"
+      ],
+      "deepl": [
+        "geolocation-!cn",
+        "linguee"
+      ],
+      "livejournal": [
+        "geolocation-!cn",
+        "category-forums",
+        "livejournal"
+      ],
+      "marvel": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "disney",
+        "marvel"
+      ],
+      "metabrainz": [
+        "geolocation-!cn",
+        "category-orgs",
+        "metabrainz"
+      ],
+      "mobile01": [
+        "geolocation-!cn",
+        "category-forums",
+        "mobile01"
+      ],
+      "monotype": [
+        "geolocation-!cn",
+        "monotype"
+      ],
+      "nationalgeographic": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "disney",
+        "nationalgeographic"
+      ],
+      "neowin": [
+        "geolocation-!cn",
+        "category-media",
+        "neowin"
+      ],
+      "nexon": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "nexon"
+      ],
+      "nordstrom": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "nordstrom"
+      ],
+      "opencollective": [
+        "geolocation-!cn",
+        "opencollective"
+      ],
+      "pastebin": [
+        "geolocation-!cn",
+        "pastebin"
+      ],
+      "pixnet": [
+        "geolocation-!cn",
+        "category-forums",
+        "pixnet"
+      ],
+      "playcover": [
+        "geolocation-!cn",
+        "playcover"
+      ],
+      "qt": [
+        "geolocation-!cn",
+        "category-dev",
+        "qt"
+      ],
+      "rumble": [
+        "geolocation-!cn",
+        "rumble"
+      ],
+      "ruten": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "ruten"
+      ],
+      "setapp": [
+        "geolocation-!cn",
+        "setapp"
+      ],
+      "sitepoint": [
+        "geolocation-!cn",
+        "sitepoint"
+      ],
+      "softether": [
+        "geolocation-!cn",
+        "category-anticensorship",
+        "softether"
+      ],
+      "spacex": [
+        "geolocation-!cn",
+        "category-companies",
+        "spacex"
+      ],
+      "spiceworks": [
+        "geolocation-!cn",
+        "spiceworks"
+      ],
+      "streamable": [
+        "geolocation-!cn",
+        "streamable"
+      ],
+      "technogym": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "technogym"
+      ],
+      "tinyurl": [
+        "geolocation-!cn",
+        "category-urlshortner",
+        "tinyurl"
+      ],
+      "tonec": [
+        "geolocation-!cn",
+        "category-companies",
+        "tonec"
+      ],
+      "trackernetwork": [
+        "geolocation-!cn",
+        "category-enhance-gaming",
+        "trackernetwork"
+      ],
+      "translatewiki": [
+        "geolocation-!cn",
+        "translatewiki"
+      ],
+      "twilio": [
+        "geolocation-!cn",
+        "twilio"
+      ],
+      "v8": [
+        "geolocation-!cn",
+        "category-dev",
+        "v8"
+      ],
+      "w3schools": [
+        "geolocation-!cn",
+        "w3schools"
+      ],
+      "wbgames": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "wbgames"
+      ],
+      "wholefoodsmarket": [
+        "geolocation-!cn",
+        "category-companies",
+        "amazon",
+        "wholefoodsmarket"
+      ],
+      "wix": [
+        "geolocation-!cn",
+        "category-dev",
+        "wix"
+      ],
+      "xda": [
+        "geolocation-!cn",
+        "category-forums",
+        "xda"
+      ],
+      "ycombinator": [
+        "geolocation-!cn",
+        "category-media",
+        "category-tech-media",
+        "ycombinator"
+      ],
+      "2gis": [
+        "geolocation-!cn",
+        "category-companies",
+        "2gis"
+      ],
+      "7tv": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "7tv"
+      ],
+      "arphic": [
+        "geolocation-!cn",
+        "arphic"
+      ],
+      "betterexplained": [
+        "geolocation-!cn",
+        "betterexplained"
+      ],
+      "bluearchive": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "bluearchive"
+      ],
+      "bridgestone": [
+        "geolocation-!cn",
+        "bridgestone"
+      ],
+      "bushiroad": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "bushiroad"
+      ],
+      "chatango": [
+        "geolocation-!cn",
+        "chatango"
+      ],
+      "cian": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "category-ecommerce-ru",
+        "cian"
+      ],
+      "cuttly": [
+        "geolocation-!cn",
+        "cuttly"
+      ],
+      "disqus": [
+        "geolocation-!cn",
+        "disqus"
+      ],
+      "dola": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "bytedance-ai-!cn",
+        "dola"
+      ],
+      "dslreports": [
+        "geolocation-!cn",
+        "category-forums",
+        "dslreports"
+      ],
+      "egghead": [
+        "geolocation-!cn",
+        "egghead"
+      ],
+      "embark": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "embark"
+      ],
+      "embedly": [
+        "geolocation-!cn",
+        "category-dev",
+        "embedly"
+      ],
+      "epicbrowser": [
+        "geolocation-!cn",
+        "category-anticensorship",
+        "epicbrowser"
+      ],
+      "escapefromtarkov": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "escapefromtarkov"
+      ],
+      "faronics": [
+        "geolocation-!cn",
+        "category-companies",
+        "faronics"
+      ],
+      "fluxer": [
+        "geolocation-!cn",
+        "category-communication",
+        "fluxer"
+      ],
+      "forza": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "xbox",
+        "forza"
+      ],
+      "ftv": [
+        "geolocation-!cn",
+        "category-media",
+        "ftv"
+      ],
+      "gemfury": [
+        "geolocation-!cn",
+        "category-dev",
+        "gemfury"
+      ],
+      "globalvoices": [
+        "geolocation-!cn",
+        "category-media",
+        "globalvoices"
+      ],
+      "globo": [
+        "geolocation-!cn",
+        "category-media",
+        "globo"
+      ],
+      "gucci": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "gucci"
+      ],
+      "habr": [
+        "geolocation-!cn",
+        "category-forums",
+        "habr"
+      ],
+      "hkedcity": [
+        "geolocation-!cn",
+        "hkedcity"
+      ],
+      "hkgolden": [
+        "geolocation-!cn",
+        "category-forums",
+        "hkgolden"
+      ],
+      "huffpost": [
+        "geolocation-!cn",
+        "category-media",
+        "huffpost"
+      ],
+      "imageshack": [
+        "geolocation-!cn",
+        "imageshack"
+      ],
+      "imgbb": [
+        "geolocation-!cn",
+        "imgbb"
+      ],
+      "imgur": [
+        "geolocation-!cn",
+        "imgur"
+      ],
+      "insider": [
+        "geolocation-!cn",
+        "category-media",
+        "insider"
+      ],
+      "intercom": [
+        "geolocation-!cn",
+        "category-communication",
+        "intercom"
+      ],
+      "intuit": [
+        "geolocation-!cn",
+        "category-companies",
+        "intuit"
+      ],
+      "isgd": [
+        "geolocation-!cn",
+        "isgd"
+      ],
+      "ixsystems": [
+        "geolocation-!cn",
+        "category-companies",
+        "ixsystems"
+      ],
+      "localizejs": [
+        "geolocation-!cn",
+        "localizejs"
+      ],
+      "louisvuitton": [
+        "geolocation-!cn",
+        "category-companies",
+        "louisvuitton"
+      ],
+      "ltn": [
+        "geolocation-!cn",
+        "category-media",
+        "ltn"
+      ],
+      "miraheze": [
+        "geolocation-!cn",
+        "miraheze"
+      ],
+      "misskey": [
+        "geolocation-!cn",
+        "category-social-media-!cn",
+        "misskey"
+      ],
+      "mixi": [
+        "geolocation-!cn",
+        "category-social-media-!cn",
+        "mixi"
+      ],
+      "momo": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "momo"
+      ],
+      "morisawa": [
+        "geolocation-!cn",
+        "morisawa"
+      ],
+      "newgrounds": [
+        "geolocation-!cn",
+        "category-porn",
+        "newgrounds"
+      ],
+      "newsmax": [
+        "geolocation-!cn",
+        "category-media",
+        "newsmax"
+      ],
+      "nicegram": [
+        "geolocation-!cn",
+        "category-communication",
+        "nicegram"
+      ],
+      "nikke": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "nikke"
+      ],
+      "now": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "now"
+      ],
+      "ok": [
+        "geolocation-!cn",
+        "category-social-media-!cn",
+        "ok"
+      ],
+      "ozon": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "category-ecommerce-ru",
+        "ozon"
+      ],
+      "pandanet": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "pandanet"
+      ],
+      "pchome": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "pchome"
+      ],
+      "polymer": [
+        "geolocation-!cn",
+        "category-dev",
+        "polymer"
+      ],
+      "postimages": [
+        "geolocation-!cn",
+        "postimages"
+      ],
+      "projectmoon": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "projectmoon"
+      ],
+      "projectsekai": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-games-!cn",
+        "projectsekai"
+      ],
+      "rebrandly": [
+        "geolocation-!cn",
+        "rebrandly"
+      ],
+      "reurl": [
+        "geolocation-!cn",
+        "reurl"
+      ],
+      "rthk": [
+        "geolocation-!cn",
+        "category-media",
+        "rthk"
+      ],
+      "rutube": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "category-entertainment-ru",
+        "rutube"
+      ],
+      "setn": [
+        "geolocation-!cn",
+        "category-media",
+        "setn"
+      ],
+      "singtaonewscorp": [
+        "geolocation-!cn",
+        "category-media",
+        "singtaonewscorp"
+      ],
+      "sky": [
+        "geolocation-!cn",
+        "category-media",
+        "sky"
+      ],
+      "slideshare": [
+        "geolocation-!cn",
+        "slideshare"
+      ],
+      "spacemail": [
+        "geolocation-!cn",
+        "category-companies",
+        "spaceship",
+        "spacemail"
+      ],
+      "steemit": [
+        "geolocation-!cn",
+        "steemit"
+      ],
+      "strikingly": [
+        "geolocation-!cn",
+        "category-dev",
+        "strikingly"
+      ],
+      "theboringcompany": [
+        "geolocation-!cn",
+        "category-companies",
+        "theboringcompany"
+      ],
+      "theinitium": [
+        "geolocation-!cn",
+        "category-media",
+        "theinitium"
+      ],
+      "tidelift": [
+        "geolocation-!cn",
+        "tidelift"
+      ],
+      "tilda": [
+        "geolocation-!cn",
+        "category-dev",
+        "tilda"
+      ],
+      "torproject": [
+        "geolocation-!cn",
+        "category-anticensorship",
+        "torproject"
+      ],
+      "visualarts": [
+        "geolocation-!cn",
+        "category-entertainment",
+        "visualarts"
+      ],
+      "wikidot": [
+        "geolocation-!cn",
+        "wikidot"
+      ],
+      "wish": [
+        "geolocation-!cn",
+        "category-ecommerce",
+        "wish"
+      ],
+      "youmind": [
+        "geolocation-!cn",
+        "category-ai-!cn",
+        "youmind"
+      ]
+    }
+  }
+}
