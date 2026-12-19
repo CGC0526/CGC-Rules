@@ -30,3 +30,31 @@ for(const [net,yes,no] of [['10.0.0.0/8','10.255.255.255','11.0.0.0'],['2001:db8
 fallback=true;batch();assert.ok($('bs').disabled);
 `,ctx);
 console.log('five clients, order, suffix boundary, IP and fallback passed');
+;(async()=>{
+ const crypto=require('node:crypto'),raw=fs.readFileSync('dist/manifest.json','utf8'),prov=fs.readFileSync('dist/provenance.json','utf8');
+ const H=x=>crypto.createHash('sha256').update(x).digest('hex');
+ const saved={raw,prov,ref:'b'.repeat(40),h:H(raw)},meta={ref:'c'.repeat(40),hash:H(raw),aiMirror:true};
+ const testCtx={...ctx,raw,prov,saved,meta,H,scenario:'offline',calls:[],console};
+ const source=script.slice(0,script.lastIndexOf('init().catch'))+`
+ hash=async x=>H(x);saveSnapshot=async()=>{};
+ readSnapshot=async()=>{calls.push('cache');return scenario==='bad-cache'?{...saved,h:'f'.repeat(64)}:saved};
+ get=async url=>{
+  calls.push(url);
+  if(url==='./release.json'&&scenario!=='offline')return JSON.stringify(meta);
+  if(url==='./fallback.json')return raw;
+  if(url==='./provenance.json')return prov;
+  throw Error('simulated network unavailable')
+ };
+ (async()=>{
+  const offline=await loadVerifiedSnapshot();
+  assert.ok(offline.fallback);assert.equal(offline.snapshot.ref,saved.ref);assert.ok(calls.includes('cache'));
+  scenario='bad-cache';calls.length=0;
+  const bundle=await loadVerifiedSnapshot();
+  assert.ok(bundle.fallback);assert.equal(bundle.snapshot.ref,meta.ref);
+  scenario='skew';calls.length=0;
+  const both=await loadVerifiedSnapshot();assert.equal(both.snapshot.ref,meta.ref);
+ })()
+ `;
+ await vm.runInNewContext(source,testCtx);
+ console.log('offline release metadata failure, corrupt cache, and verified bundle fallback passed');
+})().catch(e=>{console.error(e);process.exitCode=1});

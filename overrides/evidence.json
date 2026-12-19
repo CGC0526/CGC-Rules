@@ -91,7 +91,8 @@
     "https://drive.google.com/",
     "https://drive.usercontent.google.com/",
     "https://drive.googleapis.com/",
-    "https://drive.googleusercontent.com/"
+    "https://drive.googleusercontent.com/",
+    "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings"
   ],
   "@google-photos": [
     "https://photos.google.com/",
@@ -104,7 +105,8 @@
     "https://forms.google.com/",
     "https://docs.googleapis.com/",
     "https://sheets.googleapis.com/",
-    "https://slides.googleapis.com/"
+    "https://slides.googleapis.com/",
+    "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings"
   ],
   "@google-meet": [
     "https://meet.google.com/",
@@ -137,7 +139,8 @@
     "https://teams.microsoft.com/",
     "https://teams.cloud.microsoft/",
     "https://teams.live.com/",
-    "https://microsoftteams.com/"
+    "https://microsoftteams.com/",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
   ],
   "@windows-update": [
     "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
@@ -166,20 +169,24 @@
     "https://www.qianwen.com/",
     "https://bailian.console.aliyun.com/",
     "https://dashscope.aliyuncs.com/",
-    "https://dashscope-intl.aliyuncs.com/"
+    "https://dashscope-intl.aliyuncs.com/",
+    "https://www.alibabacloud.com/help/en/model-studio/base-url"
   ],
   "@zhipu": [
     "https://chatglm.cn/",
     "https://open.bigmodel.cn/",
     "https://z.ai/",
     "https://api.z.ai/",
-    "https://chat.z.ai/"
+    "https://chat.z.ai/",
+    "https://docs.bigmodel.cn/cn/guide/start/introduction"
   ],
   "@minimax": [
     "https://www.minimax.io/",
     "https://api.minimax.io/",
     "https://www.minimaxi.com/",
-    "https://hailuoai.video/"
+    "https://hailuoai.video/",
+    "https://platform.minimax.io/protocol/terms-of-service",
+    "https://platform.minimaxi.com/document/T2A%20V2?key=66719005a427f0c8a5701643"
   ],
   "@mistral": [
     "https://mistral.ai/"
@@ -431,7 +438,8 @@
     "https://www.xiamenair.com/"
   ],
   "@abc-bank": [
-    "https://www.abchina.com/"
+    "https://www.abchina.com/",
+    "https://www.abchina.com/cn/personalservices/zcxy221101/ls221101/202612/t20261203_2717851.htm"
   ],
   "@spdb": [
     "https://www.spdb.com.cn/"
@@ -727,7 +735,9 @@
     "https://wallabag.org/"
   ],
   "@protonvpn": [
-    "https://protonvpn.com/"
+    "https://protonvpn.com/",
+    "https://protonvpn.com/de/blog/bug-bounty-program",
+    "https://github.com/ProtonVPN/android-app/blob/master/release_tests/src/main/java/com/protonvpn/android/release_tests/helpers/TestApiClient.kt"
   ],
   "@mullvad": [
     "https://mullvad.net/"
@@ -1236,5 +1246,51 @@
     "https://www.theguardian.com/",
     "https://open-platform.theguardian.com/documentation/",
     "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/theguardian"
+  ],
+  "@openai-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/openai",
+    "https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps"
+  ],
+  "@outlook-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/microsoft",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@onedrive-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/onedrive",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@apple-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/apple",
+    "https://support.apple.com/en-us/101555"
+  ],
+  "@microsoft-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/microsoft",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@apple-intelligence-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/apple-intelligence",
+    "https://support.apple.com/en-us/101555"
+  ],
+  "@sharepoint-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/microsoft",
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+  ],
+  "@dropbox-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/dropbox",
+    "https://help.dropbox.com/security/official-domains"
+  ],
+  "@huya-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/huya",
+    "https://blog.huya.com/news/50089"
+  ],
+  "@hcaptcha-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/hcaptcha",
+    "https://www.hcaptcha.com/terms",
+    "https://docs.hcaptcha.com/"
+  ],
+  "@qcc-verified": [
+    "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/qcc",
+    "https://openapi.qcc.com/dataApi/515",
+    "https://openapi.qcc.com/dataApi/410"
   ]
 }

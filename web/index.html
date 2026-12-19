@@ -57,28 +57,84 @@ async function hash(txt){return Array.from(new Uint8Array(await crypto.subtle.di
 async function verified(url,digest){const t=await get(url);if(await hash(t)!==digest)throw Error();return t}
 function validate(raw){
  const obj=JSON.parse(raw),entries=Object.entries(obj.files);
- if(!obj.version||!obj.generated||!obj.services||!entries.length||!obj.files['provenance.json'])throw Error();
+ if(!/^\d+\.\d+\.\d+$/.test(obj.version)||!obj.generated||!obj.services||!entries.length||!obj.files['provenance.json'])throw Error();
  for(const [p,d] of entries){
  if(!/^[a-zA-Z0-9._/-]+$/.test(p)||p.includes('..')||!/^[a-f0-9]{64}$/.test(d.sha256)||d.id&&(!obj.services[d.id]?.aliases?.length||!clients.includes(d.client)||!Number.isInteger(d.count)||d.count<1))throw Error()}
  for(const d of Object.values(obj.services))if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
  for(const c of clients)if(entries.filter(([p,d])=>d.client===c&&['combined','classical'].includes(d.format)).length!==Object.keys(obj.services).length)throw Error();
  return obj
 }
-async function init(){
- let meta=JSON.parse(await get('./release.json')),raw,prov;
- if(!/^[0-9a-f]{40}$/.test(meta.ref))throw Error();
+// The backing store avoids localStorage's small synchronous string quota.
+function snapshotDB(mode, operation){
+ return new Promise((resolve,reject)=>{
+  if(!globalThis.indexedDB){reject(Error('IndexedDB unavailable'));return}
+  let finished=false,db,tx;
+  const timer=setTimeout(()=>finish(Error('Snapshot storage timeout')),2000);
+  function finish(error,value){if(finished)return;finished=true;clearTimeout(timer);if(db)db.close();error?reject(error):resolve(value)}
+  const req=indexedDB.open('CGC-Rules-cache',1);
+  req.onupgradeneeded=()=>req.result.createObjectStore('snapshots');
+  req.onerror=()=>finish(req.error||Error());req.onblocked=()=>finish(Error('blocked'));
+  req.onsuccess=()=>{
+   db=req.result;if(finished){db.close();return}
+   try{
+    tx=db.transaction('snapshots',mode);
+    const r=operation(tx.objectStore('snapshots'));
+    tx.oncomplete=()=>finish(null,r.result);tx.onerror=()=>finish(tx.error||Error());tx.onabort=()=>finish(tx.error||Error());
+   }catch(e){finish(e)}
+  }
+ });
+}
+async function saveSnapshot(s){
+ try{await snapshotDB('readwrite',store=>store.put(s,'verified'));return}catch{}
+ try{localStorage.setItem('v2snapshot',JSON.stringify(s))}catch{}
+}
+async function readSnapshot(){
+ try{const s=await snapshotDB('readonly',store=>store.get('verified'));if(s)return s}catch{}
+ try{return JSON.parse(localStorage.getItem('v2snapshot'))}catch{return null}
+}
+async function validateSnapshot(s){
+ if(!s||!/^[0-9a-f]{40}$/.test(s.ref)||!/^[0-9a-f]{64}$/.test(s.h)||typeof s.raw!=='string'||typeof s.prov!=='string'||await hash(s.raw)!==s.h)throw Error('snapshot manifest');
+ const obj=validate(s.raw);
+ if(await hash(s.prov)!==obj.files['provenance.json'].sha256)throw Error('snapshot provenance');
+ return {...s,obj};
+}
+function newer(a,b){
+ const va=a.obj.version.split('.').map(Number),vb=b.obj.version.split('.').map(Number);
+ for(let i=0;i<3;i++)if(va[i]!==vb[i])return va[i]>vb[i];
+ return false; // bundle wins a tie, as its metadata is the hosted reviewed copy.
+}
+async function loadVerifiedSnapshot(){
+ let meta=null;
  try{
- raw=await get(root+'stable/manifest.json');ref=meta.ref;
- if(await hash(raw)!==meta.hash){
- const a=JSON.parse(await get('https://api.github.com/repos/CGC0526/CGC-Rules/commits/stable'));
- if(!/^[0-9a-f]{40}$/.test(a.sha)||raw!==await get(root+a.sha+'/manifest.json'))throw Error();ref=a.sha}
- m=validate(raw);prov=await verified(root+ref+'/provenance.json',m.files['provenance.json'].sha256);
- try{localStorage.setItem('v2snapshot',JSON.stringify({raw,ref,h:await hash(raw),prov}))}catch{}
+  const a=JSON.parse(await get('./release.json'));
+  if(/^[0-9a-f]{40}$/.test(a.ref)&&/^[0-9a-f]{64}$/.test(a.hash))meta=a;
+ }catch{}
+ try{
+  const raw=await get(root+'stable/manifest.json'),h=await hash(raw);
+  let current=meta?.ref;
+  if(!meta||h!==meta.hash){
+   const a=JSON.parse(await get('https://api.github.com/repos/CGC0526/CGC-Rules/commits/stable'));
+   if(!/^[0-9a-f]{40}$/.test(a.sha)||raw!==await get(root+a.sha+'/manifest.json'))throw Error('stable reference');
+   current=a.sha;
+  }
+  const obj=validate(raw),prov=await verified(root+current+'/provenance.json',obj.files['provenance.json'].sha256);
+  const s={raw,ref:current,h,prov};await saveSnapshot(s);
+  return {snapshot:{...s,obj},meta,fallback:false};
  }catch{
- fallback=true;
- try{const saved=JSON.parse(localStorage.getItem('v2snapshot'));if(!/^[0-9a-f]{40}$/.test(saved.ref)||await hash(saved.raw)!==saved.h)throw Error();m=validate(saved.raw);ref=saved.ref;prov=saved.prov;if(await hash(prov)!==m.files['provenance.json'].sha256)throw Error()}
- catch{ref=meta.ref;m=validate(await verified('./fallback.json',meta.hash));prov=await verified('./provenance.json',m.files['provenance.json'].sha256)}
+  const [cached,bundled]=await Promise.allSettled([
+   readSnapshot().then(validateSnapshot),
+   (async()=>{if(!meta)throw Error('no trusted bundle metadata');const raw=await verified('./fallback.json',meta.hash),obj=validate(raw),prov=await verified('./provenance.json',obj.files['provenance.json'].sha256);return {...meta,raw,h:meta.hash,prov,obj}})()
+  ]);
+  const a=cached.status==='fulfilled'?cached.value:null,b=bundled.status==='fulfilled'?bundled.value:null;
+  const snapshot=a&&(!b||newer(a,b))?a:b;
+  if(!snapshot)throw Error('No complete verified catalog is available');
+  if(snapshot===b)await saveSnapshot({raw:b.raw,prov:b.prov,ref:b.ref,h:b.h});
+  return {snapshot,meta,fallback:true};
  }
+}
+async function init(){
+ const result=await loadVerifiedSnapshot(),meta=result.meta;
+ m=result.snapshot.obj;ref=result.snapshot.ref;const prov=result.snapshot.prov;fallback=result.fallback;
  const records=JSON.parse(prov);
  if(fallback)$('manifest').title='固定快照';
  for(const r of records)(rows[r.owner]??=[]).push(r);
@@ -90,7 +146,7 @@ async function init(){
  paths=Object.entries(m.files).filter(([p,d])=>d.client);
  $('ver').textContent='v'+m.version;
  $('status').textContent=(fallback?'备用快照 · 请优先使用 Fixed · ':'')+Object.keys(rows).length+' 个单项 · '+groups.length+' 个组合 · '+new Date(m.generated).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
- $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
+ $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=meta?.aiMirror===true&&meta.ref===ref?'./ai/catalog.json':root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
  opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,m.services[k].aliases[0]+' / '+k])]);
  for(const c of clients){let b=node('button',c);b.onclick=()=>choose(c);$('tabs').append(b)}
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;

@@ -176,11 +176,15 @@ OpenWrt 与 LEDE 的合并已有旧年官方公告，但当前未验证旧域仍
 ## 411 个基线单规则全量分诊
 
 以正式发布的 provenance 中的 411 项为基准，对每项核对原匹配是否仍保留、当前数量、锁定源显式条目是否已在本服务或其他服务覆盖，以及剩余候选。逐项表 [DEPTH-V31-TRIAGE.tsv](DEPTH-V31-TRIAGE.tsv)（候选例仅供继续核验，不具备发布资格）。结果：
-- `expanded-first-party`: 17
+- `expanded-first-party`: 22
 - `locked-no-uncovered-explicit-candidate`: 86
-- `locked-outside-candidates-need-evidence`: 128
-- `manual-source-needs-depth-followup`: 150
+- `locked-outside-candidates-need-evidence`: 125
+- `manual-source-needs-depth-followup`: 148
 - `protected-exact-boundary`: 14
 - `retained-first-party-checked`: 16
 
 这是逐项静态来源分诊，不是 411 个客户端的真机流量验收或每个潜在业务端点的官方验证。锁定来源无未覆盖显式候选不等于完整，更不等于无需维护；原为精确主机的专项及产品边界不扩大。后续按实际业务、共享基础设施及第一方证据持续补强。
+
+## 发布前全面复审
+
+详见 [3.1 发布前优化验收](OPTIMIZATION-V31.md)。上述逐项分诊表已同步最终复审中新增匹配的五个基线单规则服务。
