@@ -43,3 +43,7 @@ PCDN 仅提供 pcdn.biliapi.net 这一可选调度主机。证据见 [社区讨�
 ## 独立大型过滤数据
 
 [HaGeZi Multi LIGHT](HAGEZI-LIGHT.md)：GPL-3.0 原文随数据和转换产物发布，保留上游完整快照及声明。自有编译工具 MIT；不将第三方数据改标为 MIT。
+
+[Sukka IP 原生专项](SUKKA-IP.md)：AGPL-3.0 原始规则与出处单独保留，不覆盖自有 MIT 代码。
+
+[上游原生兼容订阅与依赖链](COMPAT-INGEST.md)：独立锁定第三方原始数据与适用许可，不并入 CGC 自有 MIT 数据。

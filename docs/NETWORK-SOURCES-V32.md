@@ -33,3 +33,9 @@ CI 的网络重叠检测改为区间包含算法；独立参考仍穷举全部�
 发布流程同时执行网络锁、地域分类路径测试，并以严格源漂移门槛检查实时网络来源与许可。源文件更改、撤回、不可用或许可变化将阻止候选提升，保留既有 Stable；每日巡检仍只报告，不自行更改。
 
 尚不能从本规则库完全替代的大型广告列表和恶意 IP 需要另一层数据治理。HaGeZi 原始大规模数据采用 GPL-3.0，不能改标 MIT；如采用，应明确独立数据许可、可追溯出处、独立构建与全量误伤测试。Spamhaus DROP 免费使用条件并非普遍再分发授权；不复制其数据作为自有列表。恶意地址需能每日核验时效和撤回，不能把归档 IP 或网络监测数据直接当作恶意名单。
+
+## 第五阶段：独立 DNS 异常应答地址
+
+`dns-bogus-ip` 使用 [felixonmars/dnsmasq-china-list](https://github.com/felixonmars/dnsmasq-china-list) 的固定版 `bogus-nxdomain.china.conf`，许可 WTFPL-2.0 原文随产物。165 个公开唯一地址（163 IPv4、2 IPv6），均可在 2026-12-17 更新的 Sukka [IP 拒绝表](https://ruleset.skk.moe/List/ip/reject.conf) 覆盖范围中交叉核验，但只从原始可授权数据源读取，保持单主机范围及 DNS 解析语义。原始条目不是普遍恶意 IP；可能随地址再分配失效。默认不启用，禁止合入通用地域规则。128 个与中国 BGP 网段交叉，作为可选精确匹配列于更宽网络之前；其他规则和聚合不动。禁止将这一专项当成 Sukka 780 条混合列表的等义替代。
+
+Sukka 原表包含 763 IPv4 CIDR、2 IPv6 CIDR、15 ASN；42 条带 no-resolve，3 条非全球可路由网段，另有多源广告及僵尸网络数据。完整上游授权未核清；例如 [Binary Defense 原始数据条款](https://binarydefense.com/banlist.txt) 限制商业使用，[botnet-filter](https://github.com/curbengh/botnet-filter) 仅是多源聚合，并不单独证明全部第三方许可。后续完整公开分发已确认，故另建原生包，保留 AGPL 来源声明及实际适用许可，不剥除 ASN 或解析选项、不使用过去地址作为实时威胁证据。五端设备验证仍待测。

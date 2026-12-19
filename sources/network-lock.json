@@ -184,5 +184,19 @@
     "attribution": "OpenAI ChatGPT Voice official firewall endpoint publication; destination scope only; no license claim on underlying publisher content",
     "format": "voice-json",
     "selection": "all"
+  },
+  "dns-bogus-ip": {
+    "path": "sources/network-data/dns-bogus-ip.txt",
+    "sha256": "cc201dbb4c5d301621d24a025ab5b1e3f8c436f2c9f57efeed35e9afc26fa34b",
+    "url": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/2aec127fbbdd827ef30c363ff1fec4d1c818c650/bogus-nxdomain.china.conf",
+    "liveUrl": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/bogus-nxdomain.china.conf",
+    "version": "2aec127fbbdd827ef30c363ff1fec4d1c818c650",
+    "license": "WTFPL-2.0",
+    "attribution": "felixonmars/dnsmasq-china-list bogus-nxdomain; known false DNS response addresses only, not general malicious IP",
+    "format": "bogus-nxdomain",
+    "selection": "all",
+    "licensePath": "sources/network-data/LICENSE.dnsmasq-WTFPL-2.0",
+    "licenseUrl": "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/master/LICENSE",
+    "licenseSha256": "f9e00539c44942d94e3c6d20f0c90e63e810ea181b10f16a252c93e4ea5cefd7"
   }
 }

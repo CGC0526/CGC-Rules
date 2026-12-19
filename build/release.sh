@@ -15,12 +15,17 @@ python tests/check.py
 python tests/audit.py
 python tests/independent.py
 python tests/bulk.py
+python tests/native.py
+python tests/compat.py
 python tests/networks.py
 python tests/region_membership.py
 node tests/site.cjs && python tests/site_prepare.py
 python -c 'import sys;sys.path.insert(0,"build");import monitor;sys.exit(bool(monitor.monitor()))'
 python build/network_watch.py --strict
 python build/bulk_watch.py --strict
+python build/native_watch.py --strict
+python build/compat_watch.py --strict
+python build/geox_watch.py --strict
 fi
 export GIT_AUTHOR_NAME=CGC-Rules GIT_AUTHOR_EMAIL=CGC0526@users.noreply.github.com
 export GIT_COMMITTER_NAME=$GIT_AUTHOR_NAME GIT_COMMITTER_EMAIL=$GIT_AUTHOR_EMAIL

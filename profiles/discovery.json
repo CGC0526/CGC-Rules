@@ -120,6 +120,10 @@
     "chatgpt-voice-ip": {
       "id": "network-ip-special",
       "label": "网络地址专项"
+    },
+    "dns-bogus-ip": {
+      "id": "dns-security-special",
+      "label": "DNS 安全专项"
     }
   },
   "reviewOverrides": {
@@ -314,6 +318,12 @@
     "google-download-cn-selected": [
       "policy-sensitive",
       "shared-infrastructure"
+    ],
+    "dns-bogus-ip": [
+      "optional-special",
+      "policy-sensitive",
+      "network-scope",
+      "dns-false-response"
     ]
   },
   "reviewCategories": {

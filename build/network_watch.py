@@ -13,6 +13,14 @@ def extract(raw,fmt):
         if not isinstance(doc['creationTime'],str):raise ValueError('missing version')
         vals=[next(iter(x.values())) for x in doc['prefixes'] if len(x)==1 and set(x)<= {'ipv4Prefix','ipv6Prefix'}]
         if len(vals)!=len(doc['prefixes']):raise ValueError('bad voice prefix')
+    elif fmt=='bogus-nxdomain':
+        vals=[]
+        for line in raw.decode().splitlines():
+            if not line.strip() or line.lstrip().startswith('#'):continue
+            prefix,sep,value=line.partition('=')
+            if prefix!='bogus-nxdomain' or not sep:raise ValueError('invalid directive')
+            addr=ipaddress.ip_address(value.split('#',1)[0].strip())
+            vals.append(str(ipaddress.ip_network(addr)))
     elif fmt=='lines':vals=raw.decode().splitlines()
     else:raise ValueError('unknown format')
     if not vals or len(vals)!=len(set(vals)):raise ValueError('empty or duplicate prefixes')

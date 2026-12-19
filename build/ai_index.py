@@ -9,7 +9,7 @@ def normalized(value):
     return unicodedata.normalize('NFKC', value).casefold().strip()
 
 def special(id_):
-    return (id_ in {'httpdns', 'pcdn', 'lan', 'basic', 'enhanced', 'privacy', 'ad-extended'}
+    return (id_ in {'httpdns', 'pcdn', 'lan', 'basic', 'enhanced', 'privacy', 'ad-extended', 'dns-bogus-ip'}
             or id_ == 'ads' or id_.startswith(('ads-', 'tracking-')) or id_ == 'tracking')
 
 def make_index(version, info, catalog, files, evidence, lock, taxonomy):
