@@ -22,21 +22,21 @@ onedrive 微软云盘 @onedrive-verified 1drv.com 1drv.ms livefilestore.com oned
 icloud 苹果云盘 icloud icloud.com icloud.com.cn icloud-content.com icloud-content.com.cn
 dropbox 云存储 @dropbox-verified dropbox.com dropboxapi.com dropboxusercontent.com dropboxstatic.com dropboxcaptcha.com db.tt getdropbox.com =paper-attachments.s3.amazonaws.com =dropbox.zendesk.com
 youtube 油管|YT youtube youtube.com youtube-nocookie.com googlevideo.com youtu.be youtube.googleapis.com youtubei.googleapis.com ytimg.com youtube.co.jp youtube.com.hk youtube.com.tw youtube.co.uk youtube.ca youtube.de youtube.fr youtube.kr youtube.com.au youtube.in youtube.co.in youtube.com.sg youtube-ui.l.google.com
-netflix 奈飞|网飞 netflix netflix.com netflix.net nflxext.com nflximg.com nflximg.net nflxso.net nflxvideo.net nflxsearch.net netflix.ca netflixtechblog.com netflixdnstest0.com netflixdnstest1.com netflixdnstest2.com netflixdnstest3.com netflixdnstest4.com netflixdnstest5.com netflixdnstest6.com netflixdnstest7.com netflixdnstest8.com netflixdnstest9.com
+netflix 奈飞|网飞 netflix netflix.com netflix.net nflxext.com nflximg.com nflximg.net nflxso.net nflxvideo.net nflxsearch.net netflix.ca netflixtechblog.com netflixdnstest0.com netflixdnstest1.com netflixdnstest2.com netflixdnstest3.com netflixdnstest4.com netflixdnstest5.com netflixdnstest6.com netflixdnstest7.com netflixdnstest8.com netflixdnstest9.com netflixdnstest10.com
 disney 迪士尼|Disney+ disney disneyplus.com disney-plus.net dssott.com
-spotify 声破天 spotify spotify.com scdn.co spotifycdn.com spotifycdn.net spotifycharts.com spotifycodes.com spoti.fi spotify.link
+spotify 声破天 spotify spotify.com scdn.co spotifycdn.com spotifycdn.net spotifycharts.com spotifycodes.com spoti.fi spotify.link byspotify.com spotify-everywhere.com
 hulu 葫芦 hulu hulu.com huluim.com
 twitch 直播 twitch twitch.tv twitchcdn.net ttvnw.net jtvnw.net twitchsvc.net
-tiktok 国际抖音 tiktok tiktok.com tiktokcdn.com tiktokcdn-us.com tiktokcdn-eu.com tiktokv.com tik-tokapi.com tiktokv.us tiktokd.net tiktok-row.net tiktok-minis.com
+tiktok 国际抖音 tiktok tiktok.com tiktokcdn.com tiktokcdn-us.com tiktokcdn-eu.com tiktokv.com tik-tokapi.com tiktokv.us tiktokd.net tiktok-row.net tiktok-minis.com muscdn.com musical.ly
 bilibili 哔哩哔哩|B站 bilibili bilibili.com b23.tv
 iqiyi 爱奇艺 iqiyi iqiyi.com iqiyipic.com qiyi.com qiyipic.com
 douyin 抖音 douyin douyin.com douyincdn.com douyinpic.com douyinvod.com
-telegram 电报|TG telegram telegram.org telegram.me t.me telegra.ph tdesktop.com telegram-cdn.org cdn-telegram.org telegram.dog telegram.space telesco.pe
+telegram 电报|TG telegram telegram.org telegram.me t.me telegra.ph tdesktop.com telegram-cdn.org cdn-telegram.org telegram.dog telegram.space telesco.pe comments.app graph.org tg.dev
 whatsapp 瓦次普 whatsapp whatsapp.com whatsapp.net wa.me
 instagram 照片|IG instagram instagram.com cdninstagram.com ig.me
 facebook 脸书 facebook facebook.com fbcdn.net facebook.net fb.com fb.me
 twitter 推特|X twitter twitter.com x.com twimg.com t.co twitter.jp tweetdeck.com
-discord 社群 discord discord.com discord.gg discordapp.com discordapp.net discord.media discord.dev discord.gift discord.new discord.store discordactivities.com dis.gd
+discord 社群 discord discord.com discord.gg discordapp.com discordapp.net discord.media discord.dev discord.gift discord.new discord.store discordactivities.com dis.gd discordcdn.com discordstatus.com
 zoom 视频会议 @zoom zoom.us zoom.com zoom.com.cn zoomstatus.com zoomapp.cloud zoomonprem.com
 github 代码托管 github github.com githubassets.com githubusercontent.com ghcr.io github.dev github.blog github.community githubapp.com githubstatus.com gh.io
 steam 电玩|Valve steam steampowered.com steamcommunity.com steamcontent.com steamstatic.com steamusercontent.com steamserver.net steam-chat.com s.team steam.tv steamgames.com steamdeck.com valvesoftware.com valve.net steam-api.com
@@ -397,7 +397,7 @@ iina Iina iina iina.io
 formula1 Formula1 formula1 formula1.com
 wwe Wwe wwe wwe.com
 nhk Nhk nhk nhk.jp nhk.or.jp
-bbc Bbc bbc bbc.com bbc.mp-pxcdn.com bbc.co.uk bbc.net.uk bbc.in
+bbc Bbc bbc bbc.com bbc.mp-pxcdn.com bbc.co.uk bbc.net.uk bbc.in bbci.co.uk bbcmedia.co.uk
 cbs Cbs cbs cbs.com
 amc Amc amc amc.com
 pbs Pbs pbs pbs.org
@@ -406,19 +406,19 @@ fox Fox fox fox.com fox.tv
 nbcuniversal Nbcuniversal nbcuniversal nbcuniversal.com
 sonypictures Sonypictures sonypictures sonypictures.com
 bamtech Bamtech bamtech bamtech.net
-reddit Reddit reddit reddit.com redditinc.com redditmail.com redditmedia.com redditstatic.com reddit.map.fastly.net reddit.app.link
+reddit Reddit reddit reddit.com redditinc.com redditmail.com redditmedia.com redditstatic.com reddit.map.fastly.net reddit.app.link redd.it
 signal Signal signal signal.me signal.art signal.org signal.link signal.tube signal.group signalusers.org whispersystems.org
 messenger Messenger messenger messenger.com
 threads Threads threads threads.com threads.net
 bluesky Bluesky bluesky bsky.app bsky.social bsky.network
 clubhouse Clubhouse clubhouse clubhouse.com clubhouseapi.com
 matrix Matrix matrix matrix.org matrix.to
-line Line line linecorp.com linemobile.com line-cdn.net linegame.jp line.naver.jp line.me linetv.tw line.biz
+line Line line linecorp.com linemobile.com line-cdn.net linegame.jp line.naver.jp line.me linetv.tw line.biz lin.ee line-apps.com line-scdn.net
 kakao Kakao kakao kakao.com kakaopay.com kakaocorp.com kakaocloud.com kakaocdn.net kakao.vc kakao.co.kr
 viber Viber viber viber.com viber.co viber.me
 snap Snap snap snap.com snap-dev.net
 tumblr Tumblr tumblr tumblr.com
-pinterest Pinterest pinterest pinterest.com pinterestmail.com pinterest.net pinterest.map.fastly.net pinterest.co pinterest.de pinterest.fr pinterest.uk pinterest.co.uk
+pinterest Pinterest pinterest pinterest.com pinterestmail.com pinterest.net pinterest.map.fastly.net pinterest.co pinterest.de pinterest.fr pinterest.uk pinterest.co.uk pinimg.com
 quora Quora quora quora.com quoracdn.net
 vk Vk vk vk.com vk.me vk.ru vk.cc vk.link vk.design
 teamspeak Teamspeak teamspeak teamspeak.com teamspeak-services.com

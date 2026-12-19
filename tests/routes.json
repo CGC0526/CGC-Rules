@@ -3173,5 +3173,22 @@
   "dl.google.com": "google-download-cn-selected",
   "dl.l.google.com": "google-download-cn-selected",
   "download.mlcc.google.com": "google-download-cn-selected",
-  "download.tensorflow.google.com": "google-download-cn-selected"
+  "download.tensorflow.google.com": "google-download-cn-selected",
+  "ichef.bbci.co.uk": "bbc",
+  "www.bbcmedia.co.uk": "bbc",
+  "cdn.discordcdn.com": "discord",
+  "discordstatus.com": "discord",
+  "lin.ee": "line",
+  "www.line-apps.com": "line",
+  "cdn.line-scdn.net": "line",
+  "netflixdnstest10.com": "netflix",
+  "i.pinimg.com": "pinterest",
+  "i.redd.it": "reddit",
+  "spotify-everywhere.com": "spotify",
+  "byspotify.com": "spotify",
+  "comments.app": "telegram",
+  "graph.org": "telegram",
+  "tg.dev": "telegram",
+  "api.musical.ly": "tiktok",
+  "p16.muscdn.com": "tiktok"
 }
