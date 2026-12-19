@@ -255,6 +255,8 @@ def compile_all(sha,incremental=False):
     native.add(info,write,files,index,services)
     from build import compat
     compat.add(info,write,files,index,out)
+    from build import region_fallback
+    region_fallback.add(info,write,index,services,formats,files,out)
     from build import names
     short_paths=names.build(info,files,index,out,write)
     for path,data in index.items():

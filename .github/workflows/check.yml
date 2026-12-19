@@ -76,6 +76,7 @@ jobs:
           for gate in network_watch bulk_watch native_watch compat_watch geox_watch; do
             check "$gate" python "build/$gate.py" --strict
           done
+          check "official regional source" python tests/region_source.py --online
           exit "$rc"
       - if: github.event_name == 'schedule'  || github.event_name == 'workflow_dispatch'
         env:

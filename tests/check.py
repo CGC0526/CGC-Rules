@@ -43,7 +43,7 @@ class Test(unittest.TestCase):
         for p,d in self.f.items():
             b=(root/p).read_bytes()
             self.assertEqual((len(b),digest(b)),(d['bytes'],d['sha256']))
-            if 'client' not in d or d.get('id') in ('ads-hagezi-light','sukka-reject-ip') or d.get('id','').startswith('compat-'):continue
+            if 'client' not in d or d.get('id') in ('ads-hagezi-light','sukka-reject-ip') or d.get('id','').startswith('compat-') or self.m['services'][d['id']].get('bulk',{}).get('scope')=='regional-fallback':continue
             rows=decode(p,b)
             self.assertTrue(rows)
             self.assertEqual(len(set(rows)),len(rows))
@@ -60,6 +60,42 @@ class Test(unittest.TestCase):
                 else:
                     for h in (v,'a.'+v,'fake'+v,v+'.invalid'):
                         self.assertEqual(hit(rows,h),hit(source,h),(p,h))
+    def test_regional_fallback(self):
+        from build.region_fallback import CLASSES, CHECK_HOSTS, existing_domains, intersects, load
+        files={p:r for p,r in self.f.items() if r.get('id') not in CLASSES}
+        _,sets=load(self.s,existing_domains(files,root))
+        for k,(_,_,rows) in sets.items():
+            meta=self.m['services'][k]['bulk']
+            self.assertEqual(meta['scope'],'regional-fallback')
+            self.assertFalse(meta['defaultEnabled'])
+            self.assertFalse(any(k in members for members in self.groups.values()))
+            self.assertEqual(meta['variant'],'remainder' if k.endswith('-fallback') else 'standalone')
+            self.assertTrue(meta['exclusiveWith'])
+            self.assertIn(k,self.m['services'][meta['exclusiveWith'][0]]['bulk']['exclusiveWith'])
+            if meta['variant']=='remainder':
+                self.assertFalse(intersects(rows,[('DOMAIN',x) for x in CHECK_HOSTS]))
+            self.assertEqual((root/meta['matchesPath']).read_text().splitlines(),[t+','+v for t,v in rows])
+            for c,f,part,data in formats(rows):
+                p=f'{c}/{f}/{k}.'+('yaml' if c in ('Stash','mihomo') else 'list')
+                self.assertEqual(decode(p,(root/p).read_bytes()),rows)
+                self.assertEqual(self.f[p]['count'],len(rows))
+            for t,v in rows[::127]:
+                self.assertEqual(hit(rows,'z.'+v),t=='DOMAIN-SUFFIX')
+        self.assertFalse(intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]))
+        standalone={
+            'mainland':('www.baidu.com','www.jd.com','open.douyin.com','www.alipay.com'),
+            'overseas':('www.youtube.com','chatgpt.com','github.com','www.netflix.com'),
+        }
+        for area,probes in standalone.items():
+            full=sets[area+'-regional'][2]
+            other=sets[('overseas' if area=='mainland' else 'mainland')+'-regional'][2]
+            for hostname in probes:
+                self.assertTrue(hit(full,hostname),(area,hostname))
+                self.assertFalse(hit(other,hostname),(area,hostname))
+            self.assertFalse(hit(sets[area+'-fallback'][2],probes[0]))
+        # Standalone coverage is not merely a remainder of this repository's other rules.
+        for k in ('mainland','overseas'):
+            self.assertGreater(len(sets[k+'-regional'][2]),len(sets[k+'-fallback'][2]))
     def test_short_domain_names_all_clients(self):
         manifest=read(root/'manifest.json')
         files=manifest['files']; paths=manifest['shortPaths']
@@ -80,7 +116,7 @@ class Test(unittest.TestCase):
         self.assertEqual(clients,{'Surge','Loon','Stash','Shadowrocket','mihomo'})
     def test_priority(self):
         for client in ('Surge','Loon','Stash','Shadowrocket','mihomo'):
-            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id') not in ('ads-hagezi-light','sukka-reject-ip') and not d.get('id','').startswith('compat-')}
+            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id') not in ('ads-hagezi-light','sukka-reject-ip') and not d.get('id','').startswith('compat-') and self.m['services'][d['id']].get('bulk',{}).get('scope')!='regional-fallback'}
             self.assertEqual(set(sets),set(self.s)|set(self.groups))
             for h,k in read('tests/routes.json').items():
                 self.assertEqual(next((x for x in read('profiles/order.json') if hit(sets[x],h)),None),k,(client,h))

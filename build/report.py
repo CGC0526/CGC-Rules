@@ -40,7 +40,9 @@ if __name__=='__main__':
         bulk_changed={k:dict(before=old.get(k,{}).get('bulk'),after=new.get(k,{}).get('bulk')) for k in set(old)|set(new) if old.get(k,{}).get('bulk')!=new.get(k,{}).get('bulk')}
         if bulk_changed:
             diff['bulkChanges']=bulk_changed
-            diff['review'].append('optional bulk filter change')
+            regional={k for k,v in bulk_changed.items() if any(x and x.get('scope')=='regional-fallback' for x in v.values())}
+            if regional:diff['review'].append('optional regional fallback change')
+            if set(bulk_changed)-regional:diff['review'].append('optional bulk filter change')
             touched.update(bulk_changed)
         order=relative_order(old,new)
         diff['orderAudit']=order
