@@ -97,7 +97,7 @@ def build(info,files,index,out,write):
         preferred=default
         if stem.endswith('-domains'):
             require(f in {'combined','non-ip','domain','classical'},(p,'unsupported domain alias format'))
-            preferred=f'{c}/short-{f}/{stem.removesuffix("-domains")}.{tail}'
+            preferred=f'{c}/short/{f}/{stem.removesuffix("-domains")}.{tail}'
             variants.append(preferred)
         for alias in set(variants)-{p}:
             require(alias not in files,(p,alias,'subscription alias collision'))

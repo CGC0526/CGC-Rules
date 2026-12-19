@@ -6,7 +6,7 @@
 - `microsoft-cdn.list`、`stream-us.list`、`domestic-ip.list` 这类已经清晰的名称不动；下载域名和通配／正则仍按不同格式引用。
 - 五个客户端的首选地址遵守同一原则，客户端格式由目录及扩展名区分；规则内容、匹配类型和既有路径不变。
 
-从 v3.2.3 起，Surge、Loon、Stash、Shadowrocket、Mihomo 的首选订阅不再使用 `-domains` 文件名后缀。例如 `Surge/short-combined/netflix.list`、`Surge/short-domain/download.list` 和 `Stash/short-classical/netflix.yaml`。首选地址分客户端和格式目录，避免覆盖已存在但覆盖范围不同的同名规则。原 `-domains` 链接继续兼容。
+从 v3.2.3 起，Surge、Loon、Stash、Shadowrocket、Mihomo 的首选订阅不再使用 `-domains` 文件名后缀。例如 `Surge/short/combined/netflix.list`、`Surge/short/domain/download.list` 和 `Stash/short/classical/netflix.yaml`。首选地址分客户端和格式目录，避免覆盖已存在但覆盖范围不同的同名规则。原 `-domains` 链接继续兼容。
 
 短地址与同一客户端、同一格式的旧地址逐字节相同。旧路径、永久 ID、以前的 Fixed 版本全部保留；旧配置不必换链。网站默认复制短地址，详情保留旧地址。AI 目录优先选同端同格式的 `shortFormats`，原 `formats` 长期稳定；CSV 的 `Name`、`ShortStable`、`ShortFixed` 是显示与短地址列。
 

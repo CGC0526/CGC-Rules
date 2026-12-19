@@ -35,11 +35,11 @@ const cid='compat-geox-netflix-rules',cp='Surge/combined/'+cid+'.list';
 info[cid]={parents:[],aliases:m.services[cid].aliases};
 client='Surge';
 const bcard=card(cp,m.files[cp]);
-assert.ok(JSON.stringify(bcard).includes('Surge/short-combined/netflix.list'));
+assert.ok(JSON.stringify(bcard).includes('Surge/short/combined/netflix.list'));
 assert.ok(!JSON.stringify(bcard).includes('NSZA156'));
 assert.equal(m.files[m.shortPaths[cp]].aliasOf,cp);
 for(const c of ['Surge','Loon','Stash','Shadowrocket','mihomo']){
- const matched=Object.entries(m.shortPaths).filter(([p,q])=>p.startsWith(c+'/')&&m.services[m.files[p].id].shortStem.endsWith('-domains')&&q.includes('/short-'));
+ const matched=Object.entries(m.shortPaths).filter(([p,q])=>p.startsWith(c+'/')&&m.services[m.files[p].id].shortStem.endsWith('-domains')&&q.includes('/short/'));
  assert.ok(matched.length>0,c);
  for(const [p,q] of matched){assert.ok(!/-domains\.[^.]+$/.test(q),q);assert.equal(m.files[q].aliasOf,p)}
 }

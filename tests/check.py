@@ -71,7 +71,7 @@ class Test(unittest.TestCase):
             if d['format'] not in {'combined','non-ip','domain','classical'} or not stem.endswith('-domains'):continue
             ext=P(p).suffix
             old=str(P(p).parent/f'{stem}{ext}')
-            q=f'{d["client"]}/short-{d["format"]}/{stem.removesuffix("-domains")}{ext}'
+            q=f'{d["client"]}/short/{d["format"]}/{stem.removesuffix("-domains")}{ext}'
             self.assertEqual(paths[p],q)
             self.assertEqual(files[q]['aliasOf'],p)
             self.assertEqual((root/q).read_bytes(),(root/p).read_bytes())
