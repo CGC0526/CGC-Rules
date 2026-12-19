@@ -519,7 +519,9 @@
     "logseq",
     "anytype",
     "excalidraw",
-    "tldraw"
+    "tldraw",
+    "overleaf",
+    "paperpile"
   ],
   "creative": [
     "adobe",
@@ -634,7 +636,19 @@
     "psbc",
     "hxb",
     "cgb",
-    "shbank"
+    "shbank",
+    "bankofningbo",
+    "bankofjiangsu",
+    "bankofnanjing",
+    "bankofhangzhou",
+    "bankofchengdu",
+    "bankofchongqing",
+    "huishangbank",
+    "czbank",
+    "cpic",
+    "picc",
+    "chinalife",
+    "geico"
   ],
   "education": [
     "pubmed",
@@ -1443,7 +1457,19 @@
     "healthline",
     "medscape",
     "epocrates",
-    "webmd"
+    "webmd",
+    "europepmc",
+    "esr",
+    "ismrm",
+    "snmmi",
+    "siim",
+    "aapm",
+    "radiologyassistant",
+    "haodf",
+    "chunyuyisheng",
+    "guahao",
+    "medlive",
+    "yiigle"
   ],
   "research": [
     "nature",
@@ -1477,7 +1503,15 @@
     "osf",
     "biorxiv",
     "medrxiv",
-    "dicomstandard"
+    "dicomstandard",
+    "europepmc",
+    "doaj",
+    "unpaywall",
+    "lens",
+    "medlive",
+    "yiigle",
+    "overleaf",
+    "paperpile"
   ],
   "ad-extended": [
     "ads",
@@ -1518,7 +1552,15 @@
     "psbc",
     "hxb",
     "cgb",
-    "shbank"
+    "shbank",
+    "bankofningbo",
+    "bankofjiangsu",
+    "bankofnanjing",
+    "bankofhangzhou",
+    "bankofchengdu",
+    "bankofchongqing",
+    "huishangbank",
+    "czbank"
   ],
   "banks-us": [
     "chase",
@@ -1561,7 +1603,13 @@
     "ohif",
     "mimsoftware",
     "3dslicer",
-    "dicomstandard"
+    "dicomstandard",
+    "esr",
+    "ismrm",
+    "snmmi",
+    "siim",
+    "aapm",
+    "radiologyassistant"
   ],
   "vpn-services": [
     "nordvpn",

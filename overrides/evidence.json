@@ -1117,5 +1117,119 @@
   "@ecosia": [
     "https://support.ecosia.org/article/657-installing-ecosia-on-3rd-browser",
     "https://support.ecosia.org/article/630-ecosia-accounts"
+  ],
+  "@bankofningbo": [
+    "https://www.nbcb.com.cn/download_center/APP/nbbankAPP/",
+    "https://www.nbcb.com.cn/mobile/download/"
+  ],
+  "@bankofjiangsu": [
+    "https://mobile.jsbchina.cn/data/tosend/resource/upload/20260428/36401777359058726.pdf"
+  ],
+  "@bankofnanjing": [
+    "https://www.njcb.com.cn/njcb/_300966/_303119/sjyxxkt86/bbjs/index.html",
+    "https://www.njcb.com.cn/njcb/_300966/_303119/sjyxxkt66/bbjs/index.html"
+  ],
+  "@bankofhangzhou": [
+    "https://www.hzbank.com.cn/hzyh/dzyx/sjyx/sjyxjs/index.html",
+    "https://ebank-public.hzbank.com.cn/hzpbDEMO/"
+  ],
+  "@bankofchengdu": [
+    "https://www.bocd.com.cn/personal-jtcf-dzbank-sjyh.html",
+    "https://www.bocd.com.cn/personal-jtcf-dzbank-zcjxy-fwxys.html"
+  ],
+  "@bankofchongqing": [
+    "https://cqcbank.com/cn/dzyh/fwjcp/sjyh/index.html",
+    "https://cqcbank.com/cn/dzyh/fwjcp/dhyh/index.html"
+  ],
+  "@huishangbank": [
+    "https://www.hsbank.com.cn/Channel/27832",
+    "https://www.hsbank.com.cn/Channel/17680"
+  ],
+  "@czbank": [
+    "https://www.czbank.com/cn/personal/ebank/fwjs/web1_4405/",
+    "https://m.czbank.com/dx?menuId=2107000&op=mobapp&type=cusJump"
+  ],
+  "@cpic": [
+    "https://www.cpic.com.cn/",
+    "https://www.cpic.com.cn/xrsbx/"
+  ],
+  "@picc": [
+    "https://ec.picc.com/cms/default/webfile/ywgg1/20261207/1314563371919474688.html",
+    "https://ec.picc.com/cms/default/webfile/ywgg1/20260921/1286748684406489088.html"
+  ],
+  "@chinalife": [
+    "https://www.chinalife.com.cn/chinalife/2020-07/20/article_2025112411344663707.html",
+    "https://www.chinalife.com.cn/chinalife/xytk/yhysbhzc/"
+  ],
+  "@geico": [
+    "https://www.geico.com/mobileapp/",
+    "https://www.geico.com/web-and-mobile/"
+  ],
+  "@europepmc": [
+    "https://dev.europepmc.org/RestfulWebService",
+    "https://dev.europepmc.org/developers"
+  ],
+  "@esr": [
+    "https://www.myesr.org/education/",
+    "https://www.myesr.org/about/"
+  ],
+  "@ismrm": [
+    "https://www.ismrm.org/membership/",
+    "https://www.ismrm.org/journals/"
+  ],
+  "@snmmi": [
+    "https://snmmi.org/Patients/Web/About/About-SNMMI/Default.aspx",
+    "https://snmmi.org/Web/Web/Media-Kit/print-advertising.aspx"
+  ],
+  "@siim": [
+    "https://siim.org/communication/what-is-imaging-informatics/",
+    "https://siim.org/learning/dicom-introduction-package/"
+  ],
+  "@aapm": [
+    "https://www.aapm.org/pubs/",
+    "https://www.aapm.org/pubs/MPPG/"
+  ],
+  "@radiologyassistant": [
+    "https://radiologyassistant.nl/about-us",
+    "https://radiologyassistant.nl/more/apps/radiology-assistant-2-0-app"
+  ],
+  "@doaj": [
+    "https://doaj.org/",
+    "https://doaj.org/docs/journal-csv"
+  ],
+  "@unpaywall": [
+    "https://unpaywall.org/products/api"
+  ],
+  "@lens": [
+    "https://docs.api.lens.org/getting-started.html",
+    "https://about.lens.org/lens-apis/"
+  ],
+  "@haodf": [
+    "https://my.haodf.com/user/mobileappealtoapp",
+    "https://www.haodf.com/neirong/wenzhang/7072712913.html"
+  ],
+  "@chunyuyisheng": [
+    "https://www.chunyuyisheng.com/download",
+    "https://api.chunyuyisheng.com/about_us/"
+  ],
+  "@guahao": [
+    "https://sm.guahao.com/intro/userapp",
+    "https://help.guahao.com/agreement/doctor"
+  ],
+  "@medlive": [
+    "https://medapp.medlive.cn/",
+    "https://app.medlive.cn/"
+  ],
+  "@yiigle": [
+    "https://www.yiigle.com/",
+    "https://medpress.yiigle.com/index.html"
+  ],
+  "@overleaf": [
+    "https://docs.overleaf.com/getting-started/how-do-i-use-overleaf",
+    "https://www.overleaf.com/about/features-overview"
+  ],
+  "@paperpile": [
+    "https://paperpile.com/features/reference-manager/",
+    "https://paperpile.com/h/get-help/"
   ]
 }

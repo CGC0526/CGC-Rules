@@ -110,3 +110,39 @@ Semantic Scholar、Figshare、Zenodo、OSF：官方 API 及平台资料证明根
 | kagi | Kagi | search | kagi.com |
 | brave | Brave / BraveSearch | search,network | brave.com |
 | ecosia | Ecosia | search | ecosia.org |
+
+## 银行保险、医学影像与研究工具（29 项新增）
+
+新增8家银行（包括徽商银行）、4个保险服务、7项医学影像与医学研究服务、3个开放学术索引及7项国内医疗与科研工具。正式官方产品、学会、期刊和 API 文档作为证据。中国人寿官方核实其同品牌寿险、财险、养老各站点，未将已独立的广发银行域归入保险规则。Europe PMC 的公开 API 路径位于共享 www.ebi.ac.uk 下，域规则无法限制 URL 路径，不扩大整个 EBI 主机；不把学会外部共用 Wiley/Springer 期刊平台重分配。全部属于新独立ID而非已有组重名或重复服务。
+
+| ID | 名称 | 聚合组 | 匹配 |
+|---|---|---|---|
+| bankofningbo | 宁波银行 / BankOfNingbo | payments,banks-cn | nbcb.com.cn |
+| bankofjiangsu | 江苏银行 / BankOfJiangsu | payments,banks-cn | jsbchina.cn |
+| bankofnanjing | 南京银行 / BankOfNanjing | payments,banks-cn | njcb.com.cn |
+| bankofhangzhou | 杭州银行 / BankOfHangzhou | payments,banks-cn | hzbank.com.cn |
+| bankofchengdu | 成都银行 / BankOfChengdu | payments,banks-cn | bocd.com.cn |
+| bankofchongqing | 重庆银行 / BankOfChongqing | payments,banks-cn | cqcbank.com |
+| huishangbank | 徽商银行 / HuishangBank | payments,banks-cn | hsbank.com.cn |
+| czbank | 浙商银行 / ChinaZheshangBank | payments,banks-cn | czbank.com |
+| cpic | 中国太保 / 太平洋保险 / CPIC | payments | cpic.com.cn |
+| picc | 中国人保 / PICC | payments | picc.com |
+| chinalife | 中国人寿 / ChinaLife | payments | chinalife.com.cn e-chinalife.com chinalife-p.com.cn clpc.com.cn |
+| geico | GEICO | payments | geico.com |
+| europepmc | EuropePMC | research,medicine | europepmc.org |
+| esr | 欧洲放射学会 / ESR | medical-imaging,medicine | myesr.org |
+| ismrm | ISMRM / 国际磁共振医学学会 | medical-imaging,medicine | ismrm.org |
+| snmmi | SNMMI / 核医学与分子影像学会 | medical-imaging,medicine | snmmi.org |
+| siim | SIIM / 医学影像信息学会 | medical-imaging,medicine | siim.org |
+| aapm | AAPM / 美国医学物理学家协会 | medical-imaging,medicine | aapm.org |
+| radiologyassistant | RadiologyAssistant / 放射学助手 | medical-imaging,medicine | radiologyassistant.nl |
+| doaj | DOAJ / 开放获取期刊目录 | research | doaj.org |
+| unpaywall | Unpaywall | research | unpaywall.org |
+| lens | TheLens / Lens | research | lens.org |
+| haodf | 好大夫在线 | medicine | haodf.com |
+| chunyuyisheng | 春雨医生 | medicine | chunyuyisheng.com |
+| guahao | 微医 / 挂号网 | medicine | guahao.com |
+| medlive | 医脉通 | medicine,research | medlive.cn |
+| yiigle | 中华医学期刊 / 中华医学期刊全文数据库 / MedNexus | medicine,research | yiigle.com |
+| overleaf | Overleaf | research,office-tools | overleaf.com |
+| paperpile | Paperpile | research,office-tools | paperpile.com |
