@@ -345,6 +345,24 @@ class CoverageTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 list(decode_combined(bad, True))
 
+    def test_portal_boundaries(self):
+        m = read(root/'manifest.json')
+        catalog = read(root/'ai/catalog.json')['ids']
+        evidence = read('overrides/evidence.json')
+        for group in ('uni-portals','med-portals','markets-portals','public-portals'):
+            for k in [group]+m['services'][group]['members']:
+                self.assertEqual(catalog[k]['reviewReasons'], ['website-entry-only'])
+                if k == group:
+                    continue
+                path = 'Loon/combined/'+k+'.list'
+                rows = decode(path,(root/path).read_bytes())
+                self.assertTrue(rows)
+                for kind, name in rows:
+                    self.assertEqual(kind, 'DOMAIN')
+                    self.assertIn('https://'+name+'/', evidence[m['services'][k]['source']])
+                    self.assertFalse(hit(rows,'sub.'+name))
+                    self.assertFalse(hit(rows,name+'.invalid'))
+
     def test_regional_delta(self):
         from build.coverage_map import report
         manifest = read(root/'manifest.json')
@@ -356,7 +374,7 @@ class CoverageTests(unittest.TestCase):
             'mainland-plus':'233b8a47bdbadcb32a57a4dd0d44995b7de62dae3d15b00430e156530c2eba79',
             'mainland-regional':'fb38f1ba0160cd546545125fd115195f6517519eb558eecc30a46a00747a8a3d',
             'global-plus':'87bc0debe6a5eb1fa617cd10f36c29635aff0f527ec6c759ecd349f14187e90e',
-            'overseas-regional':'990e2dc2b22c98adfd7281c722d1f79201668e6876c3369caff24fc55b3d3dc3',
+            'overseas-regional':'973891ac4a339129cc0c3962cb6f99153d4f4e2d30fdae6d0ebd785d3230bb66',
         }
         for side, old in [('mainland','mainland-plus'),('overseas','global-plus')]:
             regional = side+'-regional'

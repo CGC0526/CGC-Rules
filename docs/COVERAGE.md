@@ -29,3 +29,13 @@ python build/service_review.py > review.json
 对全部核心服务、组合及地区表比对五端合并文件的行序、类型、值、数量和摘要。profiles/review-v4.json 固定首批 300 个永久 ID。earlierOverlaps 按 profiles/order.json 提供前置匹配证据，before 列出应当后置的服务。两者均不代表实际策略错误。
 
 sourceReview 仅对锁定原文件中的显式域名选择器作差集，保留属性。其他指令只计数，不展开 include。人工来源和网络项返回 null。不同服务可引用同一源，不能把条目之和当作缺失域名数。Google FCM 的 dev、staging 两个主机和 GitHub Copilot 的两条遥测主机保持隔离。Netflix 的 fast.com 需先复核测速归属，专属边缘主机需要独立业务证据。业务和设备状态保持未验证。
+
+## 4.0.0 开发基准
+
+与 3.2.4 对比，新增的 www.boj.or.jp 和 www.ucla.edu 让海外独立表的 boj.or.jp、ucla.edu 从无交集变为部分覆盖。对照两份逐行结果仅此两项不同。无交集调整为 9067，局部调整为 386。两个宽后缀均未加入单项。
+
+新增 173 个精确网站入口，分为医学 34、高校 79、金融与经济数据 35、国际组织和公共科研文化 25。按官网地址独立核定，不包含机构全部子域、登录跳转、App 或附属系统。仅加入新的可选组合，保留原组合的成员关系。来源见 overrides/evidence.json，分类标记为 website-entry-only。
+
+Apple 更新的 8 个精确主机对照锁定的 sources/data/apple-update 和 [Apple 官方主机表](https://support.apple.com/en-us/101555) 核定。更新目录、下载及附加组件的精确主机会先匹配 apple-update，子域仍由原有 Apple 规则处理。两个下载组合会随之改变。未指定用户策略。详见 tests/routes.json。
+
+生成格式继续兼容清单 schema 3，仓库版本与清单格式版本独立。发布须完成原审批和双地址回读。此文档仅描述开发分支，不能作为正式发布记录。

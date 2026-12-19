@@ -78,7 +78,11 @@
     "ads-vendor-reviewed",
     "tracking-vendor-reviewed",
     "game-download-cn-expanded",
-    "download-vendor-selected"
+    "download-vendor-selected",
+    "med-portals",
+    "uni-portals",
+    "markets-portals",
+    "public-portals"
   ],
   "categoryOverrides": {
     "auth": {
@@ -341,7 +345,11 @@
     "ads-reviewed-plus": "optional-special",
     "tracking-reviewed-plus": "optional-special",
     "cdn-cn-selected": "shared-infrastructure",
-    "cdn-global-selected": "shared-infrastructure"
+    "cdn-global-selected": "shared-infrastructure",
+    "med-portals": "website-entry-only",
+    "uni-portals": "website-entry-only",
+    "markets-portals": "website-entry-only",
+    "public-portals": "website-entry-only"
   },
   "aggregateReviewOverrides": {
     "mainland-reviewed-expanded": [

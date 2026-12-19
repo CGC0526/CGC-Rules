@@ -77,5 +77,9 @@
   "ads-vendor-reviewed": "厂商广告精确端点精选",
   "tracking-vendor-reviewed": "厂商统计与诊断精选",
   "game-download-cn-expanded": "国内游戏与共享交付端点精选",
-  "download-vendor-selected": "厂商软件下载端点精选"
+  "download-vendor-selected": "厂商软件下载端点精选",
+  "med-portals": "医学机构与数据库官网",
+  "uni-portals": "高校官网",
+  "markets-portals": "经济数据与金融机构官网",
+  "public-portals": "国际组织与公共科研文化官网"
 }

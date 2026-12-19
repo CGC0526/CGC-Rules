@@ -807,5 +807,697 @@
   "dns-bogus-ip": {
     "role": "DNS 异常应答地址（非通用恶意 IP）",
     "related": []
+  },
+  "nibib": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nci": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nhlbi": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "niddk": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "niams": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nichd": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nimh": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nei": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nidcd": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nigms": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nccih": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ncats": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nhgri": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "niehs": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ninr": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nimhd": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nidcr": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "niaaa": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nihcc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "fda": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "cdc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "iaea": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ecdc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ema": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nhs": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ahrq": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "medlineplus": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "uniprot": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ensembl": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "rcsb": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "imaios": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "radiologykey": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "snomed": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "asnr": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "worldbank": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "bis": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "adb": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "aiib": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "oecd": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "fed": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nyfed": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "fred": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "sec": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "cftc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "us-treasury": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "bea": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "bls": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "census": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "eia": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "iea": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "opec": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "wgc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lbma": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lme": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "cme": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ice": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nyse": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "cboe": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ecb": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "boe": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "boj": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "rba": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "boc-ca": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "mas": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "hkma": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "sgx": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "jpx": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "hkex": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "fca": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "unesco": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "unicef": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "fao": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "unep": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ilo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "icao": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "iata": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "iso": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "iec": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "icann": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ietf": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "rfc-editor": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "apnic": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "arin": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nasa": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "esa": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "noaa": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "usgs": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ecmwf": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "wmo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nsf": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "smithsonian": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "metmuseum": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "louvre": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "moma": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "harvard": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "stanford": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "princeton": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "berkeley": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ucla": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ucsf": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ucsd": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ucdavis": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "uci": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ucsb": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "usc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "caltech": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "upenn": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "pitt": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "columbia": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "jhu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "duke": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "emory": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "uchicago": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "bu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "tufts": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "brown": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "northwestern": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "umich": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "wustl": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "vanderbilt": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "cmu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "gatech": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "purdue": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "rice": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "utexas": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "tamu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "unc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "psu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "umn": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "wisc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "uwash": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ufl": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "utah": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "arizona": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "asu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ohsu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "oxford": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ucl": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "kcl": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "manchester": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "glasgow": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "bristol": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "warwick": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "leeds": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "birmingham": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "sheffield": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lse": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lshtm": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "utoronto": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ubc": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "mcgill": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "waterloo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "mcmaster": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ualberta": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "unimelb": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "sydney": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "monash": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "unsw": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "anu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nus": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ntu-sg": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "utokyo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "kyoto-u": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ethz": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "epfl": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "karolinska": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "tum": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ku-leuven": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "helsinki": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "leiden": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "uu-nl": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "erasmus": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "kth": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
   }
 }
