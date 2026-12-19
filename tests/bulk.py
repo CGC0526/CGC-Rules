@@ -38,4 +38,10 @@ class Bulk(unittest.TestCase):
         r,raw,lic,_=load()
         self.assertEqual(check(strict=True,fetch=lambda u:lic if u.endswith('LICENSE') else raw),0)
         self.assertEqual(check(strict=True,fetch=lambda u:lic+b'\n' if u.endswith('LICENSE') else raw),1)
+        for pin in (r['sourceUrl'], r['licenseSourceUrl']):
+            def wrong_pin(url):
+                self.assertIn(url,(r['liveUrl'],r['licenseUrl'],r['sourceUrl'],r['licenseSourceUrl']))
+                b=lic if url.endswith('LICENSE') else raw
+                return b+b'\n' if url==pin else b
+            self.assertEqual(check(strict=True,fetch=wrong_pin),1)
 if __name__=='__main__':unittest.main()

@@ -1827,7 +1827,7 @@
   },
   "equivalent-ads-hagezi-light-hagezi": {
     "count": 92088,
-    "liveUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/light-onlydomains.txt",
+    "liveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt",
     "outputPath": "Surge/domain/ads-hagezi-light.list",
     "path": "wildcard/light-onlydomains.txt",
     "pinnedExact": true,

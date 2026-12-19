@@ -61,7 +61,13 @@ def load():
             require(p['licensePath'].startswith('sources/compat/licenses/') and digest(P(p['licensePath']).read_bytes())==p['licenseSha256'],name)
     for k,r in lock.items():
         require(re.fullmatch('[a-z0-9-]+',k) and r['project'] in projects,k)
-        require(r['liveUrl'].startswith(('https://cdn.jsdelivr.net/gh/','https://ruleset.skk.moe/List/')),k)
+        if k=='equivalent-ads-hagezi-light-hagezi':
+            # This selector aliases the already-reviewed official bulk input, not a mutable CDN mirror.
+            bulk=json.loads(P('sources/bulk/lock.json').read_text())
+            require((r['liveUrl'],r['sourceUrl'],r['sourceRevision'],r['sha256'],r['count'])==
+                    (bulk['liveUrl'],bulk['sourceUrl'],bulk['commit'],bulk['sha256'],bulk['count']),(k,'official bulk lock mismatch'))
+        else:
+            require(r['liveUrl'].startswith(('https://cdn.jsdelivr.net/gh/','https://ruleset.skk.moe/List/')),k)
         native=r.get('nativeClient','Surge')
         require(native in ('Surge','Loon'),(k,'native client'))
         if native=='Loon':

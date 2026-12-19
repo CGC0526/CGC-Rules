@@ -27,6 +27,9 @@ def check(stage=False,strict=False,fetch=get):
             (target/'lock.json').write_text(json.dumps(r,indent=2)+'\n')
             (target/'changes.json').write_text(json.dumps(dict(added=sorted(b-a),removed=sorted(a-b)),indent=2)+'\n')
             print('isolated candidate only:',target)
+        if strict and same:
+            require(fetch(r['sourceUrl'])==raw and fetch(r['licenseSourceUrl'])==license,
+                    'reviewed official commit disagrees with locked data or license')
         if not same:print('::warning::HaGeZi Light requires review; no automatic publication')
         return int(strict and not same)
     except Exception as e:
