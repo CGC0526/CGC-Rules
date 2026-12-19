@@ -21,12 +21,24 @@ def decode(p,b):
             elif net(v)==(t,v):out.append((t,v))
             else:raise ValueError(line)
     return out
+from functools import lru_cache
+
+@lru_cache(maxsize=8192)
+def parsed_network(value):
+    return ipaddress.ip_network(value)
+
+@lru_cache(maxsize=8192)
+def parsed_address(h):
+    try:
+        return ipaddress.ip_address(h)
+    except ValueError:
+        return None
+
 def hit(rows,h):
-    try: addr=ipaddress.ip_address(h)
-    except ValueError: addr=None
+    addr=parsed_address(h)
     for t,v in rows:
         if addr is not None:
-            if t.startswith('IP-') and addr in ipaddress.ip_network(v):return True
+            if t.startswith('IP-') and addr in parsed_network(v):return True
         elif t=='DOMAIN' and v==h:return True
         elif t=='DOMAIN-SUFFIX' and (v==h or h.endswith('.'+v)):return True
     return False

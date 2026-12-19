@@ -37,6 +37,8 @@ footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-si
 <div id="queue"></div>
 <div class="row"><input id="probe" placeholder="域名、IPv4 或 IPv6" aria-label="待匹配地址" autocomplete="off" spellcheck="false"><button id="empty">清空组合</button></div>
 <p id="trace" aria-live="polite"></p><p id="warn"></p>
+<div class="row"><button id="compareCN">对照国内独立版</button><button id="compareGlobal">对照海外独立版</button></div>
+<p id="scopeResult" aria-live="polite"></p>
 <div class="actions"><button id="bs">复制全部 Stable</button><button id="bf">复制全部 Fixed</button></div>
 </details>
 <div id="grid"></div><button id="more" hidden>显示更多</button>
@@ -180,7 +182,7 @@ function regionalIndex(lines){
   if(!match)throw Error('invalid regional row');
   (match[1]==='DOMAIN'?exact:suffix).add(match[2]);
  }
- return {has(q){
+ return {exact,suffix,has(q){
   if(exact.has(q))return true;
   for(let name=q;name.includes('.');name=name.slice(name.indexOf('.')+1)){
    if(suffix.has(name))return true;
@@ -260,8 +262,52 @@ function matches(r,q,addr){
  const [net,len]=r.value.split('/'),base=ip(net);
  return base&&base[0]===addr[0]&&((base[1]^addr[1])>>BigInt(addr[0]-Number(len)))===0n;
 }
+// Explicit comparison keeps large set operations off the search keystroke path.
+function domainDelta(target,selected){
+ const children=new Set();
+ for(const names of [selected.exact,selected.suffix])for(let h of names){
+  while(h.includes('.')){h=h.slice(h.indexOf('.')+1);children.add(h)}
+ }
+ const count={covered:0,partial:0,absent:0};
+ for(const h of target.exact)count[selected.has(h)?'covered':'absent']++;
+ for(const h of target.suffix){
+  let name=h;
+  while(!selected.suffix.has(name)&&name.includes('.'))name=name.slice(name.indexOf('.')+1);
+  if(selected.suffix.has(name))count.covered++;
+  else if(children.has(h)||selected.exact.has(h))count.partial++;
+  else count.absent++;
+ }
+ return count;
+}
+function compareRegion(target,ids){
+ const baseline=bulkSets.get(target);
+ if(!baseline)return '地区表尚未完成校验，暂不能比较。';
+ const selected=regionalIndex([]),members=new Set();
+ for(const k of ids)for(const id of m.services[k].members||[k])members.add(id);
+ for(const id of members){
+  const v=m.services[id];
+  if(v.bulk){
+   const index=bulkSets.get(id);
+   if(!index||!['exact','regional-fallback'].includes(v.bulk.scope))return pretty(id)+' 未验证或使用专项语法，无法完整比较。';
+   for(const h of index.exact||index)selected.exact.add(h);
+   for(const h of index.suffix||[])selected.suffix.add(h);
+  }else for(const r of rows[id]||[]){
+   if(r.type==='DOMAIN')selected.exact.add(r.value);
+   if(r.type==='DOMAIN-SUFFIX')selected.suffix.add(r.value);
+  }
+ }
+ const delta=domainDelta(baseline,selected);
+ return pretty(target)+' · 完整覆盖 '+delta.covered+' · 局部 '+delta.partial+' · 无交集 '+delta.absent+'。按目标域名条目统计，不含 IP、DNS 和策略差异。';
+}
+let scopeKey='';
 function batch(){
  const ids=[...picked],list=$('queue'),seen=new Set(),warn=new Set(),hits=[];
+ const key=JSON.stringify([client,ids,bulkSets.size]);
+ if(key!==scopeKey){$('scopeResult').textContent='';scopeKey=key}
+ for(const [btn,target] of [['compareCN','mainland-regional'],['compareGlobal','overseas-regional']]){
+  $(btn).disabled=!ids.length||!m.services[target];
+  $(btn).onclick=()=>{$('scopeResult').textContent=compareRegion(target,ids)};
+ }
  list.replaceChildren();$('n').textContent=ids.length;
  const q=$('probe').value.toLowerCase().trim().replace(/\.$/,''),addr=ip(q);
  const valid=addr||(!/^[0-9.]+$/.test(q)&&q.length<=253&&q.split('.').every(x=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(x)));

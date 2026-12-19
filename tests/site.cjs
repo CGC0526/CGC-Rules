@@ -5,7 +5,12 @@ const script=html.split('<script>')[1].split('</script>')[0];
 const fields={};
 function el(){return {children:[],value:'',append(...x){this.children.push(...x)},replaceChildren(...x){this.children=x},setAttribute(){}}}
 for(const [,id] of html.matchAll(/id="([^"]+)"/g))fields[id]=el();
-const ctx={document:{getElementById:id=>fields[id],createElement:el},assert,
+const regions={};
+for(const side of ['mainland','overseas'])for(const variant of ['regional','fallback']){
+ const key=side+'-'+variant;
+ regions[key]=fs.readFileSync('dist/sources/region-fallback/'+key+'.list','utf8').trim().split(/\r?\n/);
+}
+const ctx={regions,document:{getElementById:id=>fields[id],createElement:el},assert,
  data:JSON.parse(fs.readFileSync('dist/manifest.json')),rules:JSON.parse(fs.readFileSync('dist/provenance.json'))};
 new vm.Script(script);
 vm.runInNewContext(script.slice(0,script.lastIndexOf('init().catch'))+`
@@ -31,16 +36,31 @@ picked.clear();picked.add('ads-hagezi-light');$('probe').value='telemetry.001-st
 bulkSets.set('ads-hagezi-light',new Set(['telemetry.001-studio.com']));batch();assert.ok($('trace').textContent.includes('首次命中 '+pretty('ads-hagezi-light')));
 $('probe').value='sub.telemetry.001-studio.com';batch();assert.match($('trace').textContent,/未命中/);
 picked.clear();picked.add('sukka-reject-ip');$('probe').value='192.0.2.1';batch();assert.match($('warn').textContent,/ASN/);assert.match($('trace').textContent,/无法确定/);
+for(const side of ['mainland','overseas']){
+ const full=regionalIndex(regions[side+'-regional']);
+ const part=regionalIndex(regions[side+'-fallback']);
+ const back=domainDelta(part,full);
+ assert.equal(back.covered,regions[side+'-fallback'].length);
+ assert.equal(back.partial+back.absent,0);
+ const front=domainDelta(full,part);
+ assert.equal(front.covered+front.partial+front.absent,regions[side+'-regional'].length);
+ assert.ok(front.absent+front.partial>0);
+}
 const region='mainland-regional';
 const index=regionalIndex(['DOMAIN,login.example.org','DOMAIN-SUFFIX,media.example.org']);
 assert.ok(index.has('login.example.org')&&!index.has('sub.login.example.org'));
 assert.ok(index.has('media.example.org')&&index.has('img.media.example.org')&&!index.has('badmedia.example.org'));
 assert.throws(()=>regionalIndex(['DOMAIN-KEYWORD,foo']));
+const d=domainDelta(regionalIndex(['DOMAIN,login.example.org','DOMAIN-SUFFIX,example.org','DOMAIN-SUFFIX,other.net','DOMAIN,cdn.media.example.org']),index);
+assert.equal(d.covered,2);assert.equal(d.partial,1);assert.equal(d.absent,1);
+assert.equal(domainDelta(regionalIndex(['DOMAIN-SUFFIX,login.example.org']),index).partial,1);
 picked.clear();picked.add(region);picked.add('translate');$('probe').value='translate.google.com';batch();
 assert.match($('trace').textContent,/前置规则未完整验证/);
 bulkSets.set(region,index);$('probe').value='img.media.example.org';batch();
 assert.ok($('trace').textContent.includes('首次命中 '+pretty(region)));
-picked.add('mainland-fallback');batch();assert.match($('warn').textContent,/只选一种/);
+$('compareCN').onclick();assert.match($('scopeResult').textContent,/完整覆盖 2/);
+picked.add('mainland-fallback');batch();assert.equal($('scopeResult').textContent,'');
+$('compareCN').onclick();assert.match($('scopeResult').textContent,/无法完整比较/);assert.match($('warn').textContent,/只选一种/);
 picked.clear();
 const cid='compat-geox-netflix-rules',cp='Surge/combined/'+cid+'.list';
 info[cid]={parents:[],aliases:m.services[cid].aliases};
