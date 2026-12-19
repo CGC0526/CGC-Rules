@@ -30,8 +30,23 @@ def monitor():
     if changes:print('::warning::Review upstream diff and licensing before changing lock. Retain approved snapshots.')
     return changes
 if __name__=='__main__':
+    locked_sha=lock['commit']
     changes=monitor()
+    outcome='No changes'
     if changes and '--candidate' in sys.argv:
         from refresh import stage
-        try:stage(repo,sha,lock)
-        except Exception as e:print('::warning::Candidate blocked, retain snapshots. Review the paths above.',type(e).__name__)
+        try:
+            staged=stage(repo,sha,lock)
+            outcome='Isolated candidate staged; inspect before adoption' if staged else 'No byte changes on retry; review original warnings'
+        except Exception as e:
+            outcome='Candidate blocked; retain approved snapshots'
+            print('::warning::Candidate blocked, retain snapshots. Review the paths above.',type(e).__name__)
+    elif changes:
+        outcome='Changes detected; review required'
+    summary=os.getenv('GITHUB_STEP_SUMMARY')
+    if summary:
+        with open(summary,'a',encoding='utf-8') as out:
+            print('## Upstream review',f'- Upstream commit: `{sha}`',
+                  f'- Locked inputs flagged: {len(changes)}',f'- Outcome: {outcome}',
+                  f'- [Compare locked and observed upstream](https://github.com/{repo}/compare/{locked_sha}...{sha})',
+                  '',sep='\n',file=out)
