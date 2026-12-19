@@ -1332,6 +1332,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "netflix",
+  "type": "DOMAIN-SUFFIX",
+  "value": "netflixdnstest10.com",
+  "options": [],
+  "source": "netflix",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
   "owner": "disney",
   "type": "DOMAIN-SUFFIX",
   "value": "disneyplus.com",
@@ -1425,6 +1434,24 @@
   "owner": "spotify",
   "type": "DOMAIN-SUFFIX",
   "value": "spotify.link",
+  "options": [],
+  "source": "spotify",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spotify",
+  "type": "DOMAIN-SUFFIX",
+  "value": "byspotify.com",
+  "options": [],
+  "source": "spotify",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "spotify",
+  "type": "DOMAIN-SUFFIX",
+  "value": "spotify-everywhere.com",
   "options": [],
   "source": "spotify",
   "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
@@ -1578,6 +1605,24 @@
   "owner": "tiktok",
   "type": "DOMAIN-SUFFIX",
   "value": "tiktok-minis.com",
+  "options": [],
+  "source": "tiktok",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tiktok",
+  "type": "DOMAIN-SUFFIX",
+  "value": "muscdn.com",
+  "options": [],
+  "source": "tiktok",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tiktok",
+  "type": "DOMAIN-SUFFIX",
+  "value": "musical.ly",
   "options": [],
   "source": "tiktok",
   "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
@@ -1758,6 +1803,33 @@
   "owner": "telegram",
   "type": "DOMAIN-SUFFIX",
   "value": "telesco.pe",
+  "options": [],
+  "source": "telegram",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "telegram",
+  "type": "DOMAIN-SUFFIX",
+  "value": "comments.app",
+  "options": [],
+  "source": "telegram",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "telegram",
+  "type": "DOMAIN-SUFFIX",
+  "value": "graph.org",
+  "options": [],
+  "source": "telegram",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "telegram",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tg.dev",
   "options": [],
   "source": "telegram",
   "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
@@ -2136,6 +2208,24 @@
   "owner": "discord",
   "type": "DOMAIN-SUFFIX",
   "value": "dis.gd",
+  "options": [],
+  "source": "discord",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "discord",
+  "type": "DOMAIN-SUFFIX",
+  "value": "discordcdn.com",
+  "options": [],
+  "source": "discord",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "discord",
+  "type": "DOMAIN-SUFFIX",
+  "value": "discordstatus.com",
   "options": [],
   "source": "discord",
   "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
@@ -12789,6 +12879,24 @@
   "status": "reviewed"
  },
  {
+  "owner": "bbc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bbci.co.uk",
+  "options": [],
+  "source": "bbc",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bbc",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bbcmedia.co.uk",
+  "options": [],
+  "source": "bbc",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
   "owner": "cbs",
   "type": "DOMAIN-SUFFIX",
   "value": "cbs.com",
@@ -12927,6 +13035,15 @@
   "owner": "reddit",
   "type": "DOMAIN-SUFFIX",
   "value": "reddit.app.link",
+  "options": [],
+  "source": "reddit",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "reddit",
+  "type": "DOMAIN-SUFFIX",
+  "value": "redd.it",
   "options": [],
   "source": "reddit",
   "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
@@ -13167,6 +13284,33 @@
   "status": "reviewed"
  },
  {
+  "owner": "line",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lin.ee",
+  "options": [],
+  "source": "line",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "line",
+  "type": "DOMAIN-SUFFIX",
+  "value": "line-apps.com",
+  "options": [],
+  "source": "line",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "line",
+  "type": "DOMAIN-SUFFIX",
+  "value": "line-scdn.net",
+  "options": [],
+  "source": "line",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
   "owner": "kakao",
   "type": "DOMAIN-SUFFIX",
   "value": "kakao.com",
@@ -13359,6 +13503,15 @@
   "owner": "pinterest",
   "type": "DOMAIN-SUFFIX",
   "value": "pinterest.co.uk",
+  "options": [],
+  "source": "pinterest",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pinterest",
+  "type": "DOMAIN-SUFFIX",
+  "value": "pinimg.com",
   "options": [],
   "source": "pinterest",
   "version": "eed93f0164d3309ec4e987dbac484223820e1b14",

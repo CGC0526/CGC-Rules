@@ -6,3 +6,4 @@ payload:
   - "DOMAIN-SUFFIX,redditstatic.com"
   - "DOMAIN-SUFFIX,reddit.map.fastly.net"
   - "DOMAIN-SUFFIX,reddit.app.link"
+  - "DOMAIN-SUFFIX,redd.it"

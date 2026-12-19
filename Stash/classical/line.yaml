@@ -7,3 +7,6 @@ payload:
   - "DOMAIN-SUFFIX,line.me"
   - "DOMAIN-SUFFIX,linetv.tw"
   - "DOMAIN-SUFFIX,line.biz"
+  - "DOMAIN-SUFFIX,lin.ee"
+  - "DOMAIN-SUFFIX,line-apps.com"
+  - "DOMAIN-SUFFIX,line-scdn.net"

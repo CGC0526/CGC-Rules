@@ -1,0 +1,1398 @@
+{
+ "paths": {
+  "Loon/combined/abema-domains.list": {
+   "canonical": "Loon/combined/compat-geox-abema-rules.list",
+   "replacement": "Loon/short/combined/abema.list",
+   "sha256": "448ab3d3c23c423329f549bcc3f09be3a94b28cb970d8f542f9c41c70575dd7d"
+  },
+  "Loon/combined/adobe-domains.list": {
+   "canonical": "Loon/combined/compat-geox-adobe-rules.list",
+   "replacement": "Loon/short/combined/adobe.list",
+   "sha256": "89539cc643f1c94b67b0df36ab9f12391a635124bb224a208438901841baaefb"
+  },
+  "Loon/combined/alipay-domains.list": {
+   "canonical": "Loon/combined/compat-synlence-alipay-rules.list",
+   "replacement": "Loon/short/combined/alipay.list",
+   "sha256": "7b220f98eb4b21f77f874ed8c0079526f6e98f500814deda09d79a9e8d5d4dc5"
+  },
+  "Loon/combined/apple-cdn-domains.list": {
+   "canonical": "Loon/combined/compat-sukka-apple-cdn-domainset.list",
+   "replacement": "Loon/short/combined/apple-cdn.list",
+   "sha256": "f21715ba8c7f7fb66cd38b5ef64e7daa3cbb26f03cb123d58212fd1ba6f231b7"
+  },
+  "Loon/combined/apple-intelligence-domains.list": {
+   "canonical": "Loon/combined/compat-sukka-apple-intelligence-rules.list",
+   "replacement": "Loon/short/combined/apple-intelligence.list",
+   "sha256": "b95bf545f595cd7d4a2cee64cb7a0555d236d10dfca08d53f2b9d3024d1d599e"
+  },
+  "Loon/combined/atlassian-domains.list": {
+   "canonical": "Loon/combined/compat-geox-atlassian-rules.list",
+   "replacement": "Loon/short/combined/atlassian.list",
+   "sha256": "f7610759304bfefa1f7cef9cc8e01af281a25bd3aa05c8ba1cb27e0bc8a64190"
+  },
+  "Loon/combined/baidu-domains.list": {
+   "canonical": "Loon/combined/compat-geox-baidu-rules.list",
+   "replacement": "Loon/short/combined/baidu.list",
+   "sha256": "000fd9866e7b1205810e661cf0e62543b77ce3072c3aa3cee843ec7e83170fe8"
+  },
+  "Loon/combined/boc-domains.list": {
+   "canonical": "Loon/combined/compat-geox-boc-rules.list",
+   "replacement": "Loon/short/combined/boc.list",
+   "sha256": "a5169da66e6f9aa8bd7e3630953a032c492d4de826ba6f942785179653946a10"
+  },
+  "Loon/combined/cbs-domains.list": {
+   "canonical": "Loon/combined/compat-geox-cbs-rules.list",
+   "replacement": "Loon/short/combined/cbs.list",
+   "sha256": "442006eeda0840b23c367bcd2bf36820a5be344f6ef49604c5bc45375b123925"
+  },
+  "Loon/combined/cdn-domains.list": {
+   "canonical": "Loon/combined/compat-sukka-cdn-domainset.list",
+   "replacement": "Loon/short/combined/cdn.list",
+   "sha256": "65fb867b7ed6c4b7dd979cf966a7245c3c3629ba4679263798efb4003df0ddce"
+  },
+  "Loon/combined/cmb-domains.list": {
+   "canonical": "Loon/combined/compat-geox-cmb-rules.list",
+   "replacement": "Loon/short/combined/cmb.list",
+   "sha256": "ff966e134960ef75f7241c6350696810f54a8430bd8e70862d30a3c6aa2f46ea"
+  },
+  "Loon/combined/dazn-domains.list": {
+   "canonical": "Loon/combined/compat-geox-dazn-rules.list",
+   "replacement": "Loon/short/combined/dazn.list",
+   "sha256": "7878c444b1c0bfd367e27cb9c6b6b3c43e0cbf672603d9721b3b31c1f0eb8e00"
+  },
+  "Loon/combined/discord-domains.list": {
+   "canonical": "Loon/combined/compat-geox-discord-rules.list",
+   "replacement": "Loon/short/combined/discord.list",
+   "sha256": "303f294387b8589171b756e247f0b4cd242b8c6d678704ecd01234cc431d67c0"
+  },
+  "Loon/combined/discoveryplus-domains.list": {
+   "canonical": "Loon/combined/compat-geox-discoveryplus-rules.list",
+   "replacement": "Loon/short/combined/discoveryplus.list",
+   "sha256": "68fe1bbfad6e895a75a32cbdc4bef56ea0ebb12bf8a4268be8f04611f3236bab"
+  },
+  "Loon/combined/disney-domains.list": {
+   "canonical": "Loon/combined/compat-geox-disney-rules.list",
+   "replacement": "Loon/short/combined/disney.list",
+   "sha256": "2df34797d2b12cdfb4148045f20dba27a55876cb828ec27637949028d8c496fb"
+  },
+  "Loon/combined/docker-domains.list": {
+   "canonical": "Loon/combined/compat-geox-docker-rules.list",
+   "replacement": "Loon/short/combined/docker.list",
+   "sha256": "2f93cc8850f67c32bc6be3e3f9716b933da43db7362c3a9d258e830927c05168"
+  },
+  "Loon/combined/download-domains.list": {
+   "canonical": "Loon/combined/compat-sukka-download-domainset.list",
+   "replacement": "Loon/short/combined/download.list",
+   "sha256": "258375bcf289f0b43cdbdd8b29925b1fb7f21569024147107a2dd9563888f979"
+  },
+  "Loon/combined/dropbox-domains.list": {
+   "canonical": "Loon/combined/compat-geox-dropbox-rules.list",
+   "replacement": "Loon/short/combined/dropbox.list",
+   "sha256": "7bfeb26b00bb3a3eaed30add9bb3049f58767d62e8b3347729db6ba1e8aafa34"
+  },
+  "Loon/combined/espn-domains.list": {
+   "canonical": "Loon/combined/compat-geox-espn-rules.list",
+   "replacement": "Loon/short/combined/espn.list",
+   "sha256": "3d53a1f7341fccd237dd45ff80061c5a954c48493825d60d51323223b7f503e4"
+  },
+  "Loon/combined/facebook-domains.list": {
+   "canonical": "Loon/combined/compat-geox-facebook-rules.list",
+   "replacement": "Loon/short/combined/facebook.list",
+   "sha256": "5fa2e2c5ba24ffa27a0d1c4a70cb231acb5530e0f138656beb81424167163340"
+  },
+  "Loon/combined/github-domains.list": {
+   "canonical": "Loon/combined/compat-geox-github-rules.list",
+   "replacement": "Loon/short/combined/github.list",
+   "sha256": "7ad33ca31e5787ce90203fb3351eb427f54ee2c737c7003fd6b3739e6ba83c90"
+  },
+  "Loon/combined/gitlab-domains.list": {
+   "canonical": "Loon/combined/compat-geox-gitlab-rules.list",
+   "replacement": "Loon/short/combined/gitlab.list",
+   "sha256": "979c0a1c9f1e151df8a5364da732939a6a475fa4af3d04baf945381e7e0d008e"
+  },
+  "Loon/combined/hbo-domains.list": {
+   "canonical": "Loon/combined/compat-geox-hbo-rules.list",
+   "replacement": "Loon/short/combined/hbo.list",
+   "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+  },
+  "Loon/combined/hulu-domains.list": {
+   "canonical": "Loon/combined/compat-geox-hulu-rules.list",
+   "replacement": "Loon/short/combined/hulu.list",
+   "sha256": "07c316deb8abb21c62f006d7bb8461e09ed8d48a88e0340c2d09253e06052390"
+  },
+  "Loon/combined/instagram-domains.list": {
+   "canonical": "Loon/combined/compat-geox-instagram-rules.list",
+   "replacement": "Loon/short/combined/instagram.list",
+   "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7"
+  },
+  "Loon/combined/jetbrains-domains.list": {
+   "canonical": "Loon/combined/compat-geox-jetbrains-rules.list",
+   "replacement": "Loon/short/combined/jetbrains.list",
+   "sha256": "993c8ce7a139507ef0f82b0b298a8693de3c38d37ea9a24c572a884666f9054a"
+  },
+  "Loon/combined/line-domains.list": {
+   "canonical": "Loon/combined/compat-geox-line-rules.list",
+   "replacement": "Loon/short/combined/line.list",
+   "sha256": "8a09d3807e9ccadefec03c8f77840017922dfc0093270862e9ce8e5726ac2fb2"
+  },
+  "Loon/combined/linkedin-domains.list": {
+   "canonical": "Loon/combined/compat-geox-linkedin-rules.list",
+   "replacement": "Loon/short/combined/linkedin.list",
+   "sha256": "1a78f337e1459d8f8081b801baefa2efec0523b776a63d6260ecf1a1099552f7"
+  },
+  "Loon/combined/mastercard-domains.list": {
+   "canonical": "Loon/combined/compat-geox-mastercard-rules.list",
+   "replacement": "Loon/short/combined/mastercard.list",
+   "sha256": "7efce68e595fa09db7f486516961e02a399f690d561eb8c4e338dfe516797974"
+  },
+  "Loon/combined/mega-domains.list": {
+   "canonical": "Loon/combined/compat-geox-mega-rules.list",
+   "replacement": "Loon/short/combined/mega.list",
+   "sha256": "de87ea6d231b5fc304bb3cc2fe9f4afae32f4e5f2981e901bab49adf68abb960"
+  },
+  "Loon/combined/netflix-domains.list": {
+   "canonical": "Loon/combined/compat-geox-netflix-rules.list",
+   "replacement": "Loon/short/combined/netflix.list",
+   "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
+  },
+  "Loon/combined/notion-domains.list": {
+   "canonical": "Loon/combined/compat-geox-notion-rules.list",
+   "replacement": "Loon/short/combined/notion.list",
+   "sha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f"
+  },
+  "Loon/combined/onedrive-domains.list": {
+   "canonical": "Loon/combined/compat-geox-onedrive-rules.list",
+   "replacement": "Loon/short/combined/onedrive.list",
+   "sha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097"
+  },
+  "Loon/combined/paypal-domains.list": {
+   "canonical": "Loon/combined/compat-geox-paypal-rules.list",
+   "replacement": "Loon/short/combined/paypal.list",
+   "sha256": "b4b4b5e0c0bc9c3e27cdfc01d7d3252821eaa22779af4b0504e42ceee5cb9bfb"
+  },
+  "Loon/combined/pikpak-domains.list": {
+   "canonical": "Loon/combined/compat-geox-pikpak-rules.list",
+   "replacement": "Loon/short/combined/pikpak.list",
+   "sha256": "6c3f30dddc4b2527cfaffb1acd317fef9fe29e4f3a70c96e2432095499081422"
+  },
+  "Loon/combined/pinterest-domains.list": {
+   "canonical": "Loon/combined/compat-geox-pinterest-rules.list",
+   "replacement": "Loon/short/combined/pinterest.list",
+   "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9"
+  },
+  "Loon/combined/primevideo-domains.list": {
+   "canonical": "Loon/combined/compat-geox-primevideo-rules.list",
+   "replacement": "Loon/short/combined/primevideo.list",
+   "sha256": "293abbf3541dcf8fdb8fa478be829eb4810d5d3e222d11bc9495ce54d290e287"
+  },
+  "Loon/combined/protonmail-domains.list": {
+   "canonical": "Loon/combined/compat-geox-protonmail-rules.list",
+   "replacement": "Loon/short/combined/protonmail.list",
+   "sha256": "6377078f33b43c7b6ac57ed631bec4db00d073a0c9bd4f6a0eb9fbddb24b68f3"
+  },
+  "Loon/combined/reddit-domains.list": {
+   "canonical": "Loon/combined/compat-geox-reddit-rules.list",
+   "replacement": "Loon/short/combined/reddit.list",
+   "sha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e"
+  },
+  "Loon/combined/slack-domains.list": {
+   "canonical": "Loon/combined/compat-geox-slack-rules.list",
+   "replacement": "Loon/short/combined/slack.list",
+   "sha256": "05632eb394c666dab81931b8794a6eb00acb76459df085ed0ffffc6b2625a4c0"
+  },
+  "Loon/combined/speedtest-domains.list": {
+   "canonical": "Loon/combined/compat-geox-speedtest-rules.list",
+   "replacement": "Loon/short/combined/speedtest.list",
+   "sha256": "87943d419852803d7bb3007e4a59bdc90874ca3d5654aa599487ead3f201541b"
+  },
+  "Loon/combined/spotify-domains.list": {
+   "canonical": "Loon/combined/compat-geox-spotify-rules.list",
+   "replacement": "Loon/short/combined/spotify.list",
+   "sha256": "585b01b320b785774f911f88ce79151d2917e931ce2a1f1eb593787666f49c89"
+  },
+  "Loon/combined/steam-domains.list": {
+   "canonical": "Loon/combined/compat-geox-steam-rules.list",
+   "replacement": "Loon/short/combined/steam.list",
+   "sha256": "0972fc979ed578a46bee732218c63451cc3ab28a3c17cdaf96b4393e93f775b2"
+  },
+  "Loon/combined/stripe-domains.list": {
+   "canonical": "Loon/combined/compat-geox-stripe-rules.list",
+   "replacement": "Loon/short/combined/stripe.list",
+   "sha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515"
+  },
+  "Loon/combined/teamviewer-domains.list": {
+   "canonical": "Loon/combined/compat-geox-teamviewer-rules.list",
+   "replacement": "Loon/short/combined/teamviewer.list",
+   "sha256": "fdc451aaae5de9d0a22201893ff77820e0a34f36a13921dca3f98b105cc56ad9"
+  },
+  "Loon/combined/telegram-domains.list": {
+   "canonical": "Loon/combined/compat-sukka-telegram-rules.list",
+   "replacement": "Loon/short/combined/telegram.list",
+   "sha256": "499be7d3c31b5c17c5b31589fac1cfd6191a2b3fe684301ce168fd3523d26d99"
+  },
+  "Loon/combined/tiktok-domains.list": {
+   "canonical": "Loon/combined/compat-geox-tiktok-rules.list",
+   "replacement": "Loon/short/combined/tiktok.list",
+   "sha256": "1177036b96a18473dec8cbe2b1442165ddf22fefc46cb7087830c2c2ba2dc097"
+  },
+  "Loon/combined/twitch-domains.list": {
+   "canonical": "Loon/combined/compat-geox-twitch-rules.list",
+   "replacement": "Loon/short/combined/twitch.list",
+   "sha256": "b8a96541dafdf2e2e4e8f522d139d537e3469895383e655d9d4b4fe4b89db1d3"
+  },
+  "Loon/combined/twitter-domains.list": {
+   "canonical": "Loon/combined/compat-geox-twitter-rules.list",
+   "replacement": "Loon/short/combined/twitter.list",
+   "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef"
+  },
+  "Loon/combined/unionpay-domains.list": {
+   "canonical": "Loon/combined/compat-geox-unionpay-rules.list",
+   "replacement": "Loon/short/combined/unionpay.list",
+   "sha256": "ad4ca448680af85a1377392607a84dcc729f1f8a34c086fdbbeaced3cd3386d0"
+  },
+  "Loon/combined/vercel-domains.list": {
+   "canonical": "Loon/combined/compat-geox-vercel-rules.list",
+   "replacement": "Loon/short/combined/vercel.list",
+   "sha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d"
+  },
+  "Loon/combined/visa-domains.list": {
+   "canonical": "Loon/combined/compat-geox-visa-rules.list",
+   "replacement": "Loon/short/combined/visa.list",
+   "sha256": "b3b32655dafaa799004bd14e75ddc40413341e6f15959a4a108ec76c9da7c7a5"
+  },
+  "Loon/combined/webex-domains.list": {
+   "canonical": "Loon/combined/compat-geox-webex-rules.list",
+   "replacement": "Loon/short/combined/webex.list",
+   "sha256": "aeb4f1876f393afd3525454b5185c6567b6e3aed4ae42ad09b2a6dbfa47858c6"
+  },
+  "Loon/combined/whatsapp-domains.list": {
+   "canonical": "Loon/combined/compat-geox-whatsapp-rules.list",
+   "replacement": "Loon/short/combined/whatsapp.list",
+   "sha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27"
+  },
+  "Loon/combined/youtube-domains.list": {
+   "canonical": "Loon/combined/compat-geox-youtube-rules.list",
+   "replacement": "Loon/short/combined/youtube.list",
+   "sha256": "8f127ef27e3dbda21c96ad08da8265d2bbaff33b253d4c85f96a3e3a45b2c5b2"
+  },
+  "Shadowrocket/combined/abema-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-abema-rules.list",
+   "replacement": "Shadowrocket/short/combined/abema.list",
+   "sha256": "448ab3d3c23c423329f549bcc3f09be3a94b28cb970d8f542f9c41c70575dd7d"
+  },
+  "Shadowrocket/combined/adobe-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-adobe-rules.list",
+   "replacement": "Shadowrocket/short/combined/adobe.list",
+   "sha256": "89539cc643f1c94b67b0df36ab9f12391a635124bb224a208438901841baaefb"
+  },
+  "Shadowrocket/combined/alipay-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-synlence-alipay-rules.list",
+   "replacement": "Shadowrocket/short/combined/alipay.list",
+   "sha256": "7b220f98eb4b21f77f874ed8c0079526f6e98f500814deda09d79a9e8d5d4dc5"
+  },
+  "Shadowrocket/combined/apple-cdn-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-sukka-apple-cdn-domainset.list",
+   "replacement": "Shadowrocket/short/combined/apple-cdn.list",
+   "sha256": "f21715ba8c7f7fb66cd38b5ef64e7daa3cbb26f03cb123d58212fd1ba6f231b7"
+  },
+  "Shadowrocket/combined/apple-intelligence-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-sukka-apple-intelligence-rules.list",
+   "replacement": "Shadowrocket/short/combined/apple-intelligence.list",
+   "sha256": "b95bf545f595cd7d4a2cee64cb7a0555d236d10dfca08d53f2b9d3024d1d599e"
+  },
+  "Shadowrocket/combined/atlassian-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-atlassian-rules.list",
+   "replacement": "Shadowrocket/short/combined/atlassian.list",
+   "sha256": "f7610759304bfefa1f7cef9cc8e01af281a25bd3aa05c8ba1cb27e0bc8a64190"
+  },
+  "Shadowrocket/combined/baidu-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-baidu-rules.list",
+   "replacement": "Shadowrocket/short/combined/baidu.list",
+   "sha256": "000fd9866e7b1205810e661cf0e62543b77ce3072c3aa3cee843ec7e83170fe8"
+  },
+  "Shadowrocket/combined/boc-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-boc-rules.list",
+   "replacement": "Shadowrocket/short/combined/boc.list",
+   "sha256": "a5169da66e6f9aa8bd7e3630953a032c492d4de826ba6f942785179653946a10"
+  },
+  "Shadowrocket/combined/cbs-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-cbs-rules.list",
+   "replacement": "Shadowrocket/short/combined/cbs.list",
+   "sha256": "442006eeda0840b23c367bcd2bf36820a5be344f6ef49604c5bc45375b123925"
+  },
+  "Shadowrocket/combined/cdn-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-sukka-cdn-domainset.list",
+   "replacement": "Shadowrocket/short/combined/cdn.list",
+   "sha256": "65fb867b7ed6c4b7dd979cf966a7245c3c3629ba4679263798efb4003df0ddce"
+  },
+  "Shadowrocket/combined/cmb-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-cmb-rules.list",
+   "replacement": "Shadowrocket/short/combined/cmb.list",
+   "sha256": "ff966e134960ef75f7241c6350696810f54a8430bd8e70862d30a3c6aa2f46ea"
+  },
+  "Shadowrocket/combined/dazn-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-dazn-rules.list",
+   "replacement": "Shadowrocket/short/combined/dazn.list",
+   "sha256": "7878c444b1c0bfd367e27cb9c6b6b3c43e0cbf672603d9721b3b31c1f0eb8e00"
+  },
+  "Shadowrocket/combined/discord-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-discord-rules.list",
+   "replacement": "Shadowrocket/short/combined/discord.list",
+   "sha256": "303f294387b8589171b756e247f0b4cd242b8c6d678704ecd01234cc431d67c0"
+  },
+  "Shadowrocket/combined/discoveryplus-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-discoveryplus-rules.list",
+   "replacement": "Shadowrocket/short/combined/discoveryplus.list",
+   "sha256": "68fe1bbfad6e895a75a32cbdc4bef56ea0ebb12bf8a4268be8f04611f3236bab"
+  },
+  "Shadowrocket/combined/disney-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-disney-rules.list",
+   "replacement": "Shadowrocket/short/combined/disney.list",
+   "sha256": "2df34797d2b12cdfb4148045f20dba27a55876cb828ec27637949028d8c496fb"
+  },
+  "Shadowrocket/combined/docker-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-docker-rules.list",
+   "replacement": "Shadowrocket/short/combined/docker.list",
+   "sha256": "2f93cc8850f67c32bc6be3e3f9716b933da43db7362c3a9d258e830927c05168"
+  },
+  "Shadowrocket/combined/download-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-sukka-download-domainset.list",
+   "replacement": "Shadowrocket/short/combined/download.list",
+   "sha256": "258375bcf289f0b43cdbdd8b29925b1fb7f21569024147107a2dd9563888f979"
+  },
+  "Shadowrocket/combined/dropbox-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-dropbox-rules.list",
+   "replacement": "Shadowrocket/short/combined/dropbox.list",
+   "sha256": "7bfeb26b00bb3a3eaed30add9bb3049f58767d62e8b3347729db6ba1e8aafa34"
+  },
+  "Shadowrocket/combined/espn-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-espn-rules.list",
+   "replacement": "Shadowrocket/short/combined/espn.list",
+   "sha256": "3d53a1f7341fccd237dd45ff80061c5a954c48493825d60d51323223b7f503e4"
+  },
+  "Shadowrocket/combined/facebook-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-facebook-rules.list",
+   "replacement": "Shadowrocket/short/combined/facebook.list",
+   "sha256": "5fa2e2c5ba24ffa27a0d1c4a70cb231acb5530e0f138656beb81424167163340"
+  },
+  "Shadowrocket/combined/github-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-github-rules.list",
+   "replacement": "Shadowrocket/short/combined/github.list",
+   "sha256": "7ad33ca31e5787ce90203fb3351eb427f54ee2c737c7003fd6b3739e6ba83c90"
+  },
+  "Shadowrocket/combined/gitlab-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-gitlab-rules.list",
+   "replacement": "Shadowrocket/short/combined/gitlab.list",
+   "sha256": "979c0a1c9f1e151df8a5364da732939a6a475fa4af3d04baf945381e7e0d008e"
+  },
+  "Shadowrocket/combined/hbo-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-hbo-rules.list",
+   "replacement": "Shadowrocket/short/combined/hbo.list",
+   "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+  },
+  "Shadowrocket/combined/hulu-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-hulu-rules.list",
+   "replacement": "Shadowrocket/short/combined/hulu.list",
+   "sha256": "07c316deb8abb21c62f006d7bb8461e09ed8d48a88e0340c2d09253e06052390"
+  },
+  "Shadowrocket/combined/instagram-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-instagram-rules.list",
+   "replacement": "Shadowrocket/short/combined/instagram.list",
+   "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7"
+  },
+  "Shadowrocket/combined/jetbrains-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-jetbrains-rules.list",
+   "replacement": "Shadowrocket/short/combined/jetbrains.list",
+   "sha256": "993c8ce7a139507ef0f82b0b298a8693de3c38d37ea9a24c572a884666f9054a"
+  },
+  "Shadowrocket/combined/line-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-line-rules.list",
+   "replacement": "Shadowrocket/short/combined/line.list",
+   "sha256": "8a09d3807e9ccadefec03c8f77840017922dfc0093270862e9ce8e5726ac2fb2"
+  },
+  "Shadowrocket/combined/linkedin-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-linkedin-rules.list",
+   "replacement": "Shadowrocket/short/combined/linkedin.list",
+   "sha256": "1a78f337e1459d8f8081b801baefa2efec0523b776a63d6260ecf1a1099552f7"
+  },
+  "Shadowrocket/combined/mastercard-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-mastercard-rules.list",
+   "replacement": "Shadowrocket/short/combined/mastercard.list",
+   "sha256": "7efce68e595fa09db7f486516961e02a399f690d561eb8c4e338dfe516797974"
+  },
+  "Shadowrocket/combined/mega-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-mega-rules.list",
+   "replacement": "Shadowrocket/short/combined/mega.list",
+   "sha256": "de87ea6d231b5fc304bb3cc2fe9f4afae32f4e5f2981e901bab49adf68abb960"
+  },
+  "Shadowrocket/combined/netflix-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-netflix-rules.list",
+   "replacement": "Shadowrocket/short/combined/netflix.list",
+   "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
+  },
+  "Shadowrocket/combined/notion-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-notion-rules.list",
+   "replacement": "Shadowrocket/short/combined/notion.list",
+   "sha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f"
+  },
+  "Shadowrocket/combined/onedrive-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-onedrive-rules.list",
+   "replacement": "Shadowrocket/short/combined/onedrive.list",
+   "sha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097"
+  },
+  "Shadowrocket/combined/paypal-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-paypal-rules.list",
+   "replacement": "Shadowrocket/short/combined/paypal.list",
+   "sha256": "b4b4b5e0c0bc9c3e27cdfc01d7d3252821eaa22779af4b0504e42ceee5cb9bfb"
+  },
+  "Shadowrocket/combined/pikpak-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-pikpak-rules.list",
+   "replacement": "Shadowrocket/short/combined/pikpak.list",
+   "sha256": "6c3f30dddc4b2527cfaffb1acd317fef9fe29e4f3a70c96e2432095499081422"
+  },
+  "Shadowrocket/combined/pinterest-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-pinterest-rules.list",
+   "replacement": "Shadowrocket/short/combined/pinterest.list",
+   "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9"
+  },
+  "Shadowrocket/combined/primevideo-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-primevideo-rules.list",
+   "replacement": "Shadowrocket/short/combined/primevideo.list",
+   "sha256": "293abbf3541dcf8fdb8fa478be829eb4810d5d3e222d11bc9495ce54d290e287"
+  },
+  "Shadowrocket/combined/protonmail-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-protonmail-rules.list",
+   "replacement": "Shadowrocket/short/combined/protonmail.list",
+   "sha256": "6377078f33b43c7b6ac57ed631bec4db00d073a0c9bd4f6a0eb9fbddb24b68f3"
+  },
+  "Shadowrocket/combined/reddit-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-reddit-rules.list",
+   "replacement": "Shadowrocket/short/combined/reddit.list",
+   "sha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e"
+  },
+  "Shadowrocket/combined/slack-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-slack-rules.list",
+   "replacement": "Shadowrocket/short/combined/slack.list",
+   "sha256": "05632eb394c666dab81931b8794a6eb00acb76459df085ed0ffffc6b2625a4c0"
+  },
+  "Shadowrocket/combined/speedtest-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-speedtest-rules.list",
+   "replacement": "Shadowrocket/short/combined/speedtest.list",
+   "sha256": "87943d419852803d7bb3007e4a59bdc90874ca3d5654aa599487ead3f201541b"
+  },
+  "Shadowrocket/combined/spotify-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-spotify-rules.list",
+   "replacement": "Shadowrocket/short/combined/spotify.list",
+   "sha256": "585b01b320b785774f911f88ce79151d2917e931ce2a1f1eb593787666f49c89"
+  },
+  "Shadowrocket/combined/steam-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-steam-rules.list",
+   "replacement": "Shadowrocket/short/combined/steam.list",
+   "sha256": "0972fc979ed578a46bee732218c63451cc3ab28a3c17cdaf96b4393e93f775b2"
+  },
+  "Shadowrocket/combined/stripe-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-stripe-rules.list",
+   "replacement": "Shadowrocket/short/combined/stripe.list",
+   "sha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515"
+  },
+  "Shadowrocket/combined/teamviewer-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-teamviewer-rules.list",
+   "replacement": "Shadowrocket/short/combined/teamviewer.list",
+   "sha256": "fdc451aaae5de9d0a22201893ff77820e0a34f36a13921dca3f98b105cc56ad9"
+  },
+  "Shadowrocket/combined/telegram-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-sukka-telegram-rules.list",
+   "replacement": "Shadowrocket/short/combined/telegram.list",
+   "sha256": "499be7d3c31b5c17c5b31589fac1cfd6191a2b3fe684301ce168fd3523d26d99"
+  },
+  "Shadowrocket/combined/tiktok-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-tiktok-rules.list",
+   "replacement": "Shadowrocket/short/combined/tiktok.list",
+   "sha256": "1177036b96a18473dec8cbe2b1442165ddf22fefc46cb7087830c2c2ba2dc097"
+  },
+  "Shadowrocket/combined/twitch-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-twitch-rules.list",
+   "replacement": "Shadowrocket/short/combined/twitch.list",
+   "sha256": "b8a96541dafdf2e2e4e8f522d139d537e3469895383e655d9d4b4fe4b89db1d3"
+  },
+  "Shadowrocket/combined/twitter-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-twitter-rules.list",
+   "replacement": "Shadowrocket/short/combined/twitter.list",
+   "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef"
+  },
+  "Shadowrocket/combined/unionpay-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-unionpay-rules.list",
+   "replacement": "Shadowrocket/short/combined/unionpay.list",
+   "sha256": "ad4ca448680af85a1377392607a84dcc729f1f8a34c086fdbbeaced3cd3386d0"
+  },
+  "Shadowrocket/combined/vercel-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-vercel-rules.list",
+   "replacement": "Shadowrocket/short/combined/vercel.list",
+   "sha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d"
+  },
+  "Shadowrocket/combined/visa-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-visa-rules.list",
+   "replacement": "Shadowrocket/short/combined/visa.list",
+   "sha256": "b3b32655dafaa799004bd14e75ddc40413341e6f15959a4a108ec76c9da7c7a5"
+  },
+  "Shadowrocket/combined/webex-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-webex-rules.list",
+   "replacement": "Shadowrocket/short/combined/webex.list",
+   "sha256": "aeb4f1876f393afd3525454b5185c6567b6e3aed4ae42ad09b2a6dbfa47858c6"
+  },
+  "Shadowrocket/combined/whatsapp-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-whatsapp-rules.list",
+   "replacement": "Shadowrocket/short/combined/whatsapp.list",
+   "sha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27"
+  },
+  "Shadowrocket/combined/youtube-domains.list": {
+   "canonical": "Shadowrocket/combined/compat-geox-youtube-rules.list",
+   "replacement": "Shadowrocket/short/combined/youtube.list",
+   "sha256": "8f127ef27e3dbda21c96ad08da8265d2bbaff33b253d4c85f96a3e3a45b2c5b2"
+  },
+  "Stash/classical/abema-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-abema-rules.yaml",
+   "replacement": "Stash/short/classical/abema.yaml",
+   "sha256": "6bb63cdca277d127e2e1145ad0ce82cb10a63046b6fbafc4441bde2676cfbbbd"
+  },
+  "Stash/classical/adobe-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-adobe-rules.yaml",
+   "replacement": "Stash/short/classical/adobe.yaml",
+   "sha256": "bafa59f882ef10923fc8a5ad83bd9ec888c902539aaa029427d7ced45964aca8"
+  },
+  "Stash/classical/alipay-domains.yaml": {
+   "canonical": "Stash/classical/compat-synlence-alipay-rules.yaml",
+   "replacement": "Stash/short/classical/alipay.yaml",
+   "sha256": "d6ee8d390c87711ba75ee81d6aae7cfe472e35b712e9453d91113a0e62511365"
+  },
+  "Stash/classical/apple-cdn-domains.yaml": {
+   "canonical": "Stash/classical/compat-sukka-apple-cdn-domainset.yaml",
+   "replacement": "Stash/short/classical/apple-cdn.yaml",
+   "sha256": "988edb6873ba94e347a4b04aedd68f13440ad22008442a6bc945236e89ad8f43"
+  },
+  "Stash/classical/apple-intelligence-domains.yaml": {
+   "canonical": "Stash/classical/compat-sukka-apple-intelligence-rules.yaml",
+   "replacement": "Stash/short/classical/apple-intelligence.yaml",
+   "sha256": "029658b1a716baf77a6a8a46976918e581af1387294303ecd995ab785416404b"
+  },
+  "Stash/classical/atlassian-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-atlassian-rules.yaml",
+   "replacement": "Stash/short/classical/atlassian.yaml",
+   "sha256": "68ae45cb0f0b8aaf8963d832f6ed83c4496b3c3559fc40fb25ea62ef5bdad251"
+  },
+  "Stash/classical/baidu-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-baidu-rules.yaml",
+   "replacement": "Stash/short/classical/baidu.yaml",
+   "sha256": "e17cab10117160e4d3d71579cfec3bd17d25b887563084c5793f6cf080d2029a"
+  },
+  "Stash/classical/boc-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-boc-rules.yaml",
+   "replacement": "Stash/short/classical/boc.yaml",
+   "sha256": "c365e46078c3d2ca830431123870551c3bdda0882eb286b5a2be76b165177792"
+  },
+  "Stash/classical/cbs-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-cbs-rules.yaml",
+   "replacement": "Stash/short/classical/cbs.yaml",
+   "sha256": "26c447f54c1a7957215560cef2446f561bf6627d7c15b379a937951e097ac585"
+  },
+  "Stash/classical/cdn-domains.yaml": {
+   "canonical": "Stash/classical/compat-sukka-cdn-domainset.yaml",
+   "replacement": "Stash/short/classical/cdn.yaml",
+   "sha256": "c36246405d28e4242eb9507e5fdf31e1f2b5717502edad7e15f310ddca3caf89"
+  },
+  "Stash/classical/cmb-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-cmb-rules.yaml",
+   "replacement": "Stash/short/classical/cmb.yaml",
+   "sha256": "7d18809b1de6cc3f1bf11b48dae93cf2300aee30f71874c0128070538c1b490b"
+  },
+  "Stash/classical/dazn-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-dazn-rules.yaml",
+   "replacement": "Stash/short/classical/dazn.yaml",
+   "sha256": "fea7cc08a5021b97751036f005b137293098134b56d4ff49650102139f78c5b9"
+  },
+  "Stash/classical/discord-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-discord-rules.yaml",
+   "replacement": "Stash/short/classical/discord.yaml",
+   "sha256": "7e0c13cc91fff466da730412b3709fce213418f8cec5f8ac9c260b8ec5c2ec32"
+  },
+  "Stash/classical/discoveryplus-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-discoveryplus-rules.yaml",
+   "replacement": "Stash/short/classical/discoveryplus.yaml",
+   "sha256": "d17fac689bf8c3a474496bcde6e3abe60c3739619510f8dadfde1b0feb2796d1"
+  },
+  "Stash/classical/disney-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-disney-rules.yaml",
+   "replacement": "Stash/short/classical/disney.yaml",
+   "sha256": "ef07a6c8a0ad9f7677321e91e8df12344e6aa7b5a5bce6beaf74e4479add22d0"
+  },
+  "Stash/classical/docker-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-docker-rules.yaml",
+   "replacement": "Stash/short/classical/docker.yaml",
+   "sha256": "8d769d2577cf88fa377ce9d53038df2232f8574f07dcd681aa608ff6b87ebc55"
+  },
+  "Stash/classical/download-domains.yaml": {
+   "canonical": "Stash/classical/compat-sukka-download-domainset.yaml",
+   "replacement": "Stash/short/classical/download.yaml",
+   "sha256": "ac39135f883f614491c91b86752f5ada910388c84a8855b7a50a286196464aff"
+  },
+  "Stash/classical/dropbox-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-dropbox-rules.yaml",
+   "replacement": "Stash/short/classical/dropbox.yaml",
+   "sha256": "b23fae9e98ac48ee64bb7bec9824bd7f952e5344c3e67a83328cdc18794e8b57"
+  },
+  "Stash/classical/espn-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-espn-rules.yaml",
+   "replacement": "Stash/short/classical/espn.yaml",
+   "sha256": "c8bebce82a2463b9c7b15e464bc62cb128691fc1f2d96be9fabbc702a82c86ed"
+  },
+  "Stash/classical/facebook-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-facebook-rules.yaml",
+   "replacement": "Stash/short/classical/facebook.yaml",
+   "sha256": "39e4db669404df10ce06c1239c1f098454e046eeb4c5790fd95eb3d238719607"
+  },
+  "Stash/classical/github-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-github-rules.yaml",
+   "replacement": "Stash/short/classical/github.yaml",
+   "sha256": "afcb858aa4ad37a524d91ec792785f61e2d3af6044e8a8c56e0500ed5a32a887"
+  },
+  "Stash/classical/gitlab-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-gitlab-rules.yaml",
+   "replacement": "Stash/short/classical/gitlab.yaml",
+   "sha256": "acf6620e386868fb40306da5180f96a929feb36b23495531724671db01d2cce2"
+  },
+  "Stash/classical/hbo-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-hbo-rules.yaml",
+   "replacement": "Stash/short/classical/hbo.yaml",
+   "sha256": "f88fd69a5e181b6efdb1e853694c8578ba0f1c68b2ac2cbfaa09c327fd64e119"
+  },
+  "Stash/classical/hulu-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-hulu-rules.yaml",
+   "replacement": "Stash/short/classical/hulu.yaml",
+   "sha256": "2e038e9a5e9a3dc52f1abdae6c4f0d1a3ee0da8133aa31dbbf6c7ee8c0343a6e"
+  },
+  "Stash/classical/instagram-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-instagram-rules.yaml",
+   "replacement": "Stash/short/classical/instagram.yaml",
+   "sha256": "0ac8f284467e17b5ce4525649f550f791d413d1d7a7f1f9faa296c8a6cc9a950"
+  },
+  "Stash/classical/jetbrains-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-jetbrains-rules.yaml",
+   "replacement": "Stash/short/classical/jetbrains.yaml",
+   "sha256": "5068b6e2ca9ab96defa0492f1c2336340c63719c1305c714696f80fa00d7abd5"
+  },
+  "Stash/classical/line-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-line-rules.yaml",
+   "replacement": "Stash/short/classical/line.yaml",
+   "sha256": "df441a7f518a35fec16aa5cd94a321d1f2b78957bd442ee076685fa1516a9ae1"
+  },
+  "Stash/classical/linkedin-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-linkedin-rules.yaml",
+   "replacement": "Stash/short/classical/linkedin.yaml",
+   "sha256": "9b1f6b13358b4e51e3d31918e8dc76dc9d8d54637349004f21d0971b355e2489"
+  },
+  "Stash/classical/mastercard-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-mastercard-rules.yaml",
+   "replacement": "Stash/short/classical/mastercard.yaml",
+   "sha256": "74bf5ab32adb98c7343ceecf5b59548b088c5d03becadbd9153c1062a74ede27"
+  },
+  "Stash/classical/mega-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-mega-rules.yaml",
+   "replacement": "Stash/short/classical/mega.yaml",
+   "sha256": "9b99653e78026dc8a7c4be9d22642b6461383a37bc54d85042be70d036deb90c"
+  },
+  "Stash/classical/netflix-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-netflix-rules.yaml",
+   "replacement": "Stash/short/classical/netflix.yaml",
+   "sha256": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294"
+  },
+  "Stash/classical/notion-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-notion-rules.yaml",
+   "replacement": "Stash/short/classical/notion.yaml",
+   "sha256": "248559641ff9ead34ce6f9cac2dd29a3469819591cc4fa8db563e7d3d0aca5ba"
+  },
+  "Stash/classical/onedrive-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-onedrive-rules.yaml",
+   "replacement": "Stash/short/classical/onedrive.yaml",
+   "sha256": "562df2b4a29b73621649989278b94bba30311e000a4d9dd40286fcf39244a3dd"
+  },
+  "Stash/classical/paypal-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-paypal-rules.yaml",
+   "replacement": "Stash/short/classical/paypal.yaml",
+   "sha256": "a6bb9b23dd5476bd0928058bf9cdef00dd243383ef0b545e0169c194af9e4d42"
+  },
+  "Stash/classical/pikpak-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-pikpak-rules.yaml",
+   "replacement": "Stash/short/classical/pikpak.yaml",
+   "sha256": "828db259a2f81266e764834ad2713618d975b6ab8d18615904be249fda16ea96"
+  },
+  "Stash/classical/pinterest-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-pinterest-rules.yaml",
+   "replacement": "Stash/short/classical/pinterest.yaml",
+   "sha256": "c562cf362893a278c4de0a7897ba75891a41c104171ec31cf21edcde3bebadb1"
+  },
+  "Stash/classical/primevideo-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-primevideo-rules.yaml",
+   "replacement": "Stash/short/classical/primevideo.yaml",
+   "sha256": "75eef5dff37e29201a58a96e9262cd26177863de27a529c2cd4848fc45e075ea"
+  },
+  "Stash/classical/protonmail-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-protonmail-rules.yaml",
+   "replacement": "Stash/short/classical/protonmail.yaml",
+   "sha256": "e82f5ea27574c4705ee07a59c900156b28d597e7a033ae5c1d81bf2a4cb5ec6c"
+  },
+  "Stash/classical/reddit-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-reddit-rules.yaml",
+   "replacement": "Stash/short/classical/reddit.yaml",
+   "sha256": "8e586c5b0c27e82fd9e6d91e93080049d684a3c115825a7aa6aeded0c880797e"
+  },
+  "Stash/classical/slack-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-slack-rules.yaml",
+   "replacement": "Stash/short/classical/slack.yaml",
+   "sha256": "222a0e078b0bfcec73a1890f07f894afdac08b31ddfbce725d548d62f17d3de5"
+  },
+  "Stash/classical/speedtest-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-speedtest-rules.yaml",
+   "replacement": "Stash/short/classical/speedtest.yaml",
+   "sha256": "54f70f65f949406f6e5a35bfa80965c3cd7a804c15308813becf9db266da5d02"
+  },
+  "Stash/classical/spotify-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-spotify-rules.yaml",
+   "replacement": "Stash/short/classical/spotify.yaml",
+   "sha256": "4ee448084f5248283444408dbb3c4aded60427140f6b93f23fd4d08675d913ae"
+  },
+  "Stash/classical/steam-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-steam-rules.yaml",
+   "replacement": "Stash/short/classical/steam.yaml",
+   "sha256": "6e035c4150002ef97ed4573409a15a52d678d8c3d1d1309129a53dbdf46eb121"
+  },
+  "Stash/classical/stripe-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-stripe-rules.yaml",
+   "replacement": "Stash/short/classical/stripe.yaml",
+   "sha256": "05e7bc05cc43d0849ad4730bf0bed33fe50f02f87dd150a310c865268c07baf8"
+  },
+  "Stash/classical/teamviewer-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-teamviewer-rules.yaml",
+   "replacement": "Stash/short/classical/teamviewer.yaml",
+   "sha256": "c8380fc0faf50028a88fbfa732a93bada5bb1ef3f195914fe7fbe2c5fb4d3e07"
+  },
+  "Stash/classical/telegram-domains.yaml": {
+   "canonical": "Stash/classical/compat-sukka-telegram-rules.yaml",
+   "replacement": "Stash/short/classical/telegram.yaml",
+   "sha256": "827c56ecf1794fd2d653a42e9c1d3a12b93aea554c220ea44cdd8870d28b5c48"
+  },
+  "Stash/classical/tiktok-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-tiktok-rules.yaml",
+   "replacement": "Stash/short/classical/tiktok.yaml",
+   "sha256": "581f13d3da533a7942815c4448dfb73c8cd97d186aed678e4a84e6bc73c097a5"
+  },
+  "Stash/classical/twitch-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-twitch-rules.yaml",
+   "replacement": "Stash/short/classical/twitch.yaml",
+   "sha256": "78ec3c36b57407eecd76e5264c545e66bc217534e4b8490beaa9325fb55eb1df"
+  },
+  "Stash/classical/twitter-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-twitter-rules.yaml",
+   "replacement": "Stash/short/classical/twitter.yaml",
+   "sha256": "a7d7a643ba7234a21d29e3f80d1a335e44645602c53b82c6d58d7f907b2fd0b3"
+  },
+  "Stash/classical/unionpay-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-unionpay-rules.yaml",
+   "replacement": "Stash/short/classical/unionpay.yaml",
+   "sha256": "a2590b855c170c94577326a9396833d52cb7a4bfaea8ba8ea4fe2899eb94a062"
+  },
+  "Stash/classical/vercel-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-vercel-rules.yaml",
+   "replacement": "Stash/short/classical/vercel.yaml",
+   "sha256": "083be4c6cf904bbb195d9ecd321507a71e676afc6250278fe67b8e950a22c1f2"
+  },
+  "Stash/classical/visa-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-visa-rules.yaml",
+   "replacement": "Stash/short/classical/visa.yaml",
+   "sha256": "639211d12ab34975288dd3896018d73c2f361c99a79b822e40ba0099757a19dc"
+  },
+  "Stash/classical/webex-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-webex-rules.yaml",
+   "replacement": "Stash/short/classical/webex.yaml",
+   "sha256": "f9f94aa76f9bdcb2b6751698b451b50ddb5bb7a21f2ee1f6ba2954fcf72defd7"
+  },
+  "Stash/classical/whatsapp-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-whatsapp-rules.yaml",
+   "replacement": "Stash/short/classical/whatsapp.yaml",
+   "sha256": "70f60221b70c3496431000088751308f5ebbab98c7ab776bd7a0e24636acef02"
+  },
+  "Stash/classical/youtube-domains.yaml": {
+   "canonical": "Stash/classical/compat-geox-youtube-rules.yaml",
+   "replacement": "Stash/short/classical/youtube.yaml",
+   "sha256": "648b8e4d305443f476f7dd3cd729039d6590da9f73c8b11fade57ddea5c747e3"
+  },
+  "Surge/combined/abema-domains.list": {
+   "canonical": "Surge/combined/compat-geox-abema-rules.list",
+   "replacement": "Surge/short/combined/abema.list",
+   "sha256": "448ab3d3c23c423329f549bcc3f09be3a94b28cb970d8f542f9c41c70575dd7d"
+  },
+  "Surge/combined/adobe-domains.list": {
+   "canonical": "Surge/combined/compat-geox-adobe-rules.list",
+   "replacement": "Surge/short/combined/adobe.list",
+   "sha256": "89539cc643f1c94b67b0df36ab9f12391a635124bb224a208438901841baaefb"
+  },
+  "Surge/combined/alipay-domains.list": {
+   "canonical": "Surge/combined/compat-synlence-alipay-rules.list",
+   "replacement": "Surge/short/combined/alipay.list",
+   "sha256": "5bafb9713b706f8e86fe8bed64520c5b2239f4973e632d174d9bf4ff59df6cba"
+  },
+  "Surge/combined/apple-cdn-domains.list": {
+   "canonical": "Surge/combined/compat-sukka-apple-cdn-domainset.list",
+   "replacement": "Surge/short/combined/apple-cdn.list",
+   "sha256": "f21715ba8c7f7fb66cd38b5ef64e7daa3cbb26f03cb123d58212fd1ba6f231b7"
+  },
+  "Surge/combined/apple-intelligence-domains.list": {
+   "canonical": "Surge/combined/compat-sukka-apple-intelligence-rules.list",
+   "replacement": "Surge/short/combined/apple-intelligence.list",
+   "sha256": "f154b0909bb142758839d02ef916c263200ff76dd88bc5d45751d6585d934eb9"
+  },
+  "Surge/combined/atlassian-domains.list": {
+   "canonical": "Surge/combined/compat-geox-atlassian-rules.list",
+   "replacement": "Surge/short/combined/atlassian.list",
+   "sha256": "f7610759304bfefa1f7cef9cc8e01af281a25bd3aa05c8ba1cb27e0bc8a64190"
+  },
+  "Surge/combined/baidu-domains.list": {
+   "canonical": "Surge/combined/compat-geox-baidu-rules.list",
+   "replacement": "Surge/short/combined/baidu.list",
+   "sha256": "000fd9866e7b1205810e661cf0e62543b77ce3072c3aa3cee843ec7e83170fe8"
+  },
+  "Surge/combined/boc-domains.list": {
+   "canonical": "Surge/combined/compat-geox-boc-rules.list",
+   "replacement": "Surge/short/combined/boc.list",
+   "sha256": "a5169da66e6f9aa8bd7e3630953a032c492d4de826ba6f942785179653946a10"
+  },
+  "Surge/combined/cbs-domains.list": {
+   "canonical": "Surge/combined/compat-geox-cbs-rules.list",
+   "replacement": "Surge/short/combined/cbs.list",
+   "sha256": "442006eeda0840b23c367bcd2bf36820a5be344f6ef49604c5bc45375b123925"
+  },
+  "Surge/combined/cdn-domains.list": {
+   "canonical": "Surge/combined/compat-sukka-cdn-domainset.list",
+   "replacement": "Surge/short/combined/cdn.list",
+   "sha256": "65fb867b7ed6c4b7dd979cf966a7245c3c3629ba4679263798efb4003df0ddce"
+  },
+  "Surge/combined/cmb-domains.list": {
+   "canonical": "Surge/combined/compat-geox-cmb-rules.list",
+   "replacement": "Surge/short/combined/cmb.list",
+   "sha256": "ff966e134960ef75f7241c6350696810f54a8430bd8e70862d30a3c6aa2f46ea"
+  },
+  "Surge/combined/dazn-domains.list": {
+   "canonical": "Surge/combined/compat-geox-dazn-rules.list",
+   "replacement": "Surge/short/combined/dazn.list",
+   "sha256": "7878c444b1c0bfd367e27cb9c6b6b3c43e0cbf672603d9721b3b31c1f0eb8e00"
+  },
+  "Surge/combined/discord-domains.list": {
+   "canonical": "Surge/combined/compat-geox-discord-rules.list",
+   "replacement": "Surge/short/combined/discord.list",
+   "sha256": "303f294387b8589171b756e247f0b4cd242b8c6d678704ecd01234cc431d67c0"
+  },
+  "Surge/combined/discoveryplus-domains.list": {
+   "canonical": "Surge/combined/compat-geox-discoveryplus-rules.list",
+   "replacement": "Surge/short/combined/discoveryplus.list",
+   "sha256": "68fe1bbfad6e895a75a32cbdc4bef56ea0ebb12bf8a4268be8f04611f3236bab"
+  },
+  "Surge/combined/disney-domains.list": {
+   "canonical": "Surge/combined/compat-geox-disney-rules.list",
+   "replacement": "Surge/short/combined/disney.list",
+   "sha256": "2df34797d2b12cdfb4148045f20dba27a55876cb828ec27637949028d8c496fb"
+  },
+  "Surge/combined/docker-domains.list": {
+   "canonical": "Surge/combined/compat-geox-docker-rules.list",
+   "replacement": "Surge/short/combined/docker.list",
+   "sha256": "2f93cc8850f67c32bc6be3e3f9716b933da43db7362c3a9d258e830927c05168"
+  },
+  "Surge/combined/download-domains.list": {
+   "canonical": "Surge/combined/compat-sukka-download-domainset.list",
+   "replacement": "Surge/short/combined/download.list",
+   "sha256": "258375bcf289f0b43cdbdd8b29925b1fb7f21569024147107a2dd9563888f979"
+  },
+  "Surge/combined/dropbox-domains.list": {
+   "canonical": "Surge/combined/compat-geox-dropbox-rules.list",
+   "replacement": "Surge/short/combined/dropbox.list",
+   "sha256": "7bfeb26b00bb3a3eaed30add9bb3049f58767d62e8b3347729db6ba1e8aafa34"
+  },
+  "Surge/combined/espn-domains.list": {
+   "canonical": "Surge/combined/compat-geox-espn-rules.list",
+   "replacement": "Surge/short/combined/espn.list",
+   "sha256": "3d53a1f7341fccd237dd45ff80061c5a954c48493825d60d51323223b7f503e4"
+  },
+  "Surge/combined/facebook-domains.list": {
+   "canonical": "Surge/combined/compat-geox-facebook-rules.list",
+   "replacement": "Surge/short/combined/facebook.list",
+   "sha256": "5fa2e2c5ba24ffa27a0d1c4a70cb231acb5530e0f138656beb81424167163340"
+  },
+  "Surge/combined/github-domains.list": {
+   "canonical": "Surge/combined/compat-geox-github-rules.list",
+   "replacement": "Surge/short/combined/github.list",
+   "sha256": "7ad33ca31e5787ce90203fb3351eb427f54ee2c737c7003fd6b3739e6ba83c90"
+  },
+  "Surge/combined/gitlab-domains.list": {
+   "canonical": "Surge/combined/compat-geox-gitlab-rules.list",
+   "replacement": "Surge/short/combined/gitlab.list",
+   "sha256": "979c0a1c9f1e151df8a5364da732939a6a475fa4af3d04baf945381e7e0d008e"
+  },
+  "Surge/combined/hbo-domains.list": {
+   "canonical": "Surge/combined/compat-geox-hbo-rules.list",
+   "replacement": "Surge/short/combined/hbo.list",
+   "sha256": "0a0b2e649cf22135d8545e9fb28b8628760d0d5b739e04f958225698cbc9e323"
+  },
+  "Surge/combined/hulu-domains.list": {
+   "canonical": "Surge/combined/compat-geox-hulu-rules.list",
+   "replacement": "Surge/short/combined/hulu.list",
+   "sha256": "07c316deb8abb21c62f006d7bb8461e09ed8d48a88e0340c2d09253e06052390"
+  },
+  "Surge/combined/instagram-domains.list": {
+   "canonical": "Surge/combined/compat-geox-instagram-rules.list",
+   "replacement": "Surge/short/combined/instagram.list",
+   "sha256": "ffe88edb443f2be5b3a9195dcd432994c01b5a8f1cf370a865e453f0134a8ed7"
+  },
+  "Surge/combined/jetbrains-domains.list": {
+   "canonical": "Surge/combined/compat-geox-jetbrains-rules.list",
+   "replacement": "Surge/short/combined/jetbrains.list",
+   "sha256": "993c8ce7a139507ef0f82b0b298a8693de3c38d37ea9a24c572a884666f9054a"
+  },
+  "Surge/combined/line-domains.list": {
+   "canonical": "Surge/combined/compat-geox-line-rules.list",
+   "replacement": "Surge/short/combined/line.list",
+   "sha256": "8a09d3807e9ccadefec03c8f77840017922dfc0093270862e9ce8e5726ac2fb2"
+  },
+  "Surge/combined/linkedin-domains.list": {
+   "canonical": "Surge/combined/compat-geox-linkedin-rules.list",
+   "replacement": "Surge/short/combined/linkedin.list",
+   "sha256": "1a78f337e1459d8f8081b801baefa2efec0523b776a63d6260ecf1a1099552f7"
+  },
+  "Surge/combined/mastercard-domains.list": {
+   "canonical": "Surge/combined/compat-geox-mastercard-rules.list",
+   "replacement": "Surge/short/combined/mastercard.list",
+   "sha256": "7efce68e595fa09db7f486516961e02a399f690d561eb8c4e338dfe516797974"
+  },
+  "Surge/combined/mega-domains.list": {
+   "canonical": "Surge/combined/compat-geox-mega-rules.list",
+   "replacement": "Surge/short/combined/mega.list",
+   "sha256": "de87ea6d231b5fc304bb3cc2fe9f4afae32f4e5f2981e901bab49adf68abb960"
+  },
+  "Surge/combined/netflix-domains.list": {
+   "canonical": "Surge/combined/compat-geox-netflix-rules.list",
+   "replacement": "Surge/short/combined/netflix.list",
+   "sha256": "3de90a5741f543406544a82c3aa4b3f2b0f59f3dcdd20b997d15f6b408d6d8fd"
+  },
+  "Surge/combined/notion-domains.list": {
+   "canonical": "Surge/combined/compat-geox-notion-rules.list",
+   "replacement": "Surge/short/combined/notion.list",
+   "sha256": "c0a7ef5ec0e6b6471d59eeb720e712731b0e3a56dbd6d3ea700c449bf66a408f"
+  },
+  "Surge/combined/onedrive-domains.list": {
+   "canonical": "Surge/combined/compat-geox-onedrive-rules.list",
+   "replacement": "Surge/short/combined/onedrive.list",
+   "sha256": "536e4e0ef46aa0edd31ef6d56cc6dc95c4b6a23df45bcde196757310a1de8097"
+  },
+  "Surge/combined/paypal-domains.list": {
+   "canonical": "Surge/combined/compat-geox-paypal-rules.list",
+   "replacement": "Surge/short/combined/paypal.list",
+   "sha256": "b4b4b5e0c0bc9c3e27cdfc01d7d3252821eaa22779af4b0504e42ceee5cb9bfb"
+  },
+  "Surge/combined/pikpak-domains.list": {
+   "canonical": "Surge/combined/compat-geox-pikpak-rules.list",
+   "replacement": "Surge/short/combined/pikpak.list",
+   "sha256": "6c3f30dddc4b2527cfaffb1acd317fef9fe29e4f3a70c96e2432095499081422"
+  },
+  "Surge/combined/pinterest-domains.list": {
+   "canonical": "Surge/combined/compat-geox-pinterest-rules.list",
+   "replacement": "Surge/short/combined/pinterest.list",
+   "sha256": "ddb01e564e22802d0114b87025d6ad46723c9d1101e1ac33d55cf16a89dd1fc9"
+  },
+  "Surge/combined/primevideo-domains.list": {
+   "canonical": "Surge/combined/compat-geox-primevideo-rules.list",
+   "replacement": "Surge/short/combined/primevideo.list",
+   "sha256": "293abbf3541dcf8fdb8fa478be829eb4810d5d3e222d11bc9495ce54d290e287"
+  },
+  "Surge/combined/protonmail-domains.list": {
+   "canonical": "Surge/combined/compat-geox-protonmail-rules.list",
+   "replacement": "Surge/short/combined/protonmail.list",
+   "sha256": "6377078f33b43c7b6ac57ed631bec4db00d073a0c9bd4f6a0eb9fbddb24b68f3"
+  },
+  "Surge/combined/reddit-domains.list": {
+   "canonical": "Surge/combined/compat-geox-reddit-rules.list",
+   "replacement": "Surge/short/combined/reddit.list",
+   "sha256": "96427e567c99a3e3149e42de9819a098a01d3b18d9bb1c3f60c9425bed78a27e"
+  },
+  "Surge/combined/slack-domains.list": {
+   "canonical": "Surge/combined/compat-geox-slack-rules.list",
+   "replacement": "Surge/short/combined/slack.list",
+   "sha256": "05632eb394c666dab81931b8794a6eb00acb76459df085ed0ffffc6b2625a4c0"
+  },
+  "Surge/combined/speedtest-domains.list": {
+   "canonical": "Surge/combined/compat-geox-speedtest-rules.list",
+   "replacement": "Surge/short/combined/speedtest.list",
+   "sha256": "87943d419852803d7bb3007e4a59bdc90874ca3d5654aa599487ead3f201541b"
+  },
+  "Surge/combined/spotify-domains.list": {
+   "canonical": "Surge/combined/compat-geox-spotify-rules.list",
+   "replacement": "Surge/short/combined/spotify.list",
+   "sha256": "585b01b320b785774f911f88ce79151d2917e931ce2a1f1eb593787666f49c89"
+  },
+  "Surge/combined/steam-domains.list": {
+   "canonical": "Surge/combined/compat-geox-steam-rules.list",
+   "replacement": "Surge/short/combined/steam.list",
+   "sha256": "0972fc979ed578a46bee732218c63451cc3ab28a3c17cdaf96b4393e93f775b2"
+  },
+  "Surge/combined/stripe-domains.list": {
+   "canonical": "Surge/combined/compat-geox-stripe-rules.list",
+   "replacement": "Surge/short/combined/stripe.list",
+   "sha256": "34023d834833c4678dda2e24dda3f32fc64f50ae71dff62f2d46183cc2443515"
+  },
+  "Surge/combined/teamviewer-domains.list": {
+   "canonical": "Surge/combined/compat-geox-teamviewer-rules.list",
+   "replacement": "Surge/short/combined/teamviewer.list",
+   "sha256": "fdc451aaae5de9d0a22201893ff77820e0a34f36a13921dca3f98b105cc56ad9"
+  },
+  "Surge/combined/telegram-domains.list": {
+   "canonical": "Surge/combined/compat-sukka-telegram-rules.list",
+   "replacement": "Surge/short/combined/telegram.list",
+   "sha256": "eed101296c0c10c7d7644e9cbb9966eccd3559174d736c1cfcb2f8f719eddea7"
+  },
+  "Surge/combined/tiktok-domains.list": {
+   "canonical": "Surge/combined/compat-geox-tiktok-rules.list",
+   "replacement": "Surge/short/combined/tiktok.list",
+   "sha256": "1177036b96a18473dec8cbe2b1442165ddf22fefc46cb7087830c2c2ba2dc097"
+  },
+  "Surge/combined/twitch-domains.list": {
+   "canonical": "Surge/combined/compat-geox-twitch-rules.list",
+   "replacement": "Surge/short/combined/twitch.list",
+   "sha256": "b8a96541dafdf2e2e4e8f522d139d537e3469895383e655d9d4b4fe4b89db1d3"
+  },
+  "Surge/combined/twitter-domains.list": {
+   "canonical": "Surge/combined/compat-geox-twitter-rules.list",
+   "replacement": "Surge/short/combined/twitter.list",
+   "sha256": "3a8a69c29e77f91252470b03857d9c6e8e8fd038b8985e07330e8705a15866ef"
+  },
+  "Surge/combined/unionpay-domains.list": {
+   "canonical": "Surge/combined/compat-geox-unionpay-rules.list",
+   "replacement": "Surge/short/combined/unionpay.list",
+   "sha256": "ad4ca448680af85a1377392607a84dcc729f1f8a34c086fdbbeaced3cd3386d0"
+  },
+  "Surge/combined/vercel-domains.list": {
+   "canonical": "Surge/combined/compat-geox-vercel-rules.list",
+   "replacement": "Surge/short/combined/vercel.list",
+   "sha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d"
+  },
+  "Surge/combined/visa-domains.list": {
+   "canonical": "Surge/combined/compat-geox-visa-rules.list",
+   "replacement": "Surge/short/combined/visa.list",
+   "sha256": "b3b32655dafaa799004bd14e75ddc40413341e6f15959a4a108ec76c9da7c7a5"
+  },
+  "Surge/combined/webex-domains.list": {
+   "canonical": "Surge/combined/compat-geox-webex-rules.list",
+   "replacement": "Surge/short/combined/webex.list",
+   "sha256": "aeb4f1876f393afd3525454b5185c6567b6e3aed4ae42ad09b2a6dbfa47858c6"
+  },
+  "Surge/combined/whatsapp-domains.list": {
+   "canonical": "Surge/combined/compat-geox-whatsapp-rules.list",
+   "replacement": "Surge/short/combined/whatsapp.list",
+   "sha256": "e9e2e72eb241fa25a142eea216e67858f48434c01a6ed1ef5213af59acf4cc27"
+  },
+  "Surge/combined/youtube-domains.list": {
+   "canonical": "Surge/combined/compat-geox-youtube-rules.list",
+   "replacement": "Surge/short/combined/youtube.list",
+   "sha256": "8f127ef27e3dbda21c96ad08da8265d2bbaff33b253d4c85f96a3e3a45b2c5b2"
+  },
+  "Surge/domain/apple-cdn-domains.list": {
+   "canonical": "Surge/domain/compat-sukka-apple-cdn-domainset.list",
+   "replacement": "Surge/short/domain/apple-cdn.list",
+   "sha256": "3fcd3f734f8b5a2a28f03dfdd3d3f02391a9ca0fdd02631494d45d798c42cce5"
+  },
+  "Surge/domain/cdn-domains.list": {
+   "canonical": "Surge/domain/compat-sukka-cdn-domainset.list",
+   "replacement": "Surge/short/domain/cdn.list",
+   "sha256": "3eecf3e62a29461a9e764c14a99f116515b8c31680f417a96a4db91273b98350"
+  },
+  "Surge/domain/download-domains.list": {
+   "canonical": "Surge/domain/compat-sukka-download-domainset.list",
+   "replacement": "Surge/short/domain/download.list",
+   "sha256": "227a08c667cec2ec1d7d8254bda53ad9bfc47432103d2bb198b04446f3f8dabc"
+  },
+  "mihomo/classical/abema-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-abema-rules.yaml",
+   "replacement": "mihomo/short/classical/abema.yaml",
+   "sha256": "6bb63cdca277d127e2e1145ad0ce82cb10a63046b6fbafc4441bde2676cfbbbd"
+  },
+  "mihomo/classical/adobe-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-adobe-rules.yaml",
+   "replacement": "mihomo/short/classical/adobe.yaml",
+   "sha256": "bafa59f882ef10923fc8a5ad83bd9ec888c902539aaa029427d7ced45964aca8"
+  },
+  "mihomo/classical/alipay-domains.yaml": {
+   "canonical": "mihomo/classical/compat-synlence-alipay-rules.yaml",
+   "replacement": "mihomo/short/classical/alipay.yaml",
+   "sha256": "d6ee8d390c87711ba75ee81d6aae7cfe472e35b712e9453d91113a0e62511365"
+  },
+  "mihomo/classical/apple-cdn-domains.yaml": {
+   "canonical": "mihomo/classical/compat-sukka-apple-cdn-domainset.yaml",
+   "replacement": "mihomo/short/classical/apple-cdn.yaml",
+   "sha256": "988edb6873ba94e347a4b04aedd68f13440ad22008442a6bc945236e89ad8f43"
+  },
+  "mihomo/classical/apple-intelligence-domains.yaml": {
+   "canonical": "mihomo/classical/compat-sukka-apple-intelligence-rules.yaml",
+   "replacement": "mihomo/short/classical/apple-intelligence.yaml",
+   "sha256": "029658b1a716baf77a6a8a46976918e581af1387294303ecd995ab785416404b"
+  },
+  "mihomo/classical/atlassian-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-atlassian-rules.yaml",
+   "replacement": "mihomo/short/classical/atlassian.yaml",
+   "sha256": "68ae45cb0f0b8aaf8963d832f6ed83c4496b3c3559fc40fb25ea62ef5bdad251"
+  },
+  "mihomo/classical/baidu-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-baidu-rules.yaml",
+   "replacement": "mihomo/short/classical/baidu.yaml",
+   "sha256": "e17cab10117160e4d3d71579cfec3bd17d25b887563084c5793f6cf080d2029a"
+  },
+  "mihomo/classical/boc-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-boc-rules.yaml",
+   "replacement": "mihomo/short/classical/boc.yaml",
+   "sha256": "c365e46078c3d2ca830431123870551c3bdda0882eb286b5a2be76b165177792"
+  },
+  "mihomo/classical/cbs-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-cbs-rules.yaml",
+   "replacement": "mihomo/short/classical/cbs.yaml",
+   "sha256": "26c447f54c1a7957215560cef2446f561bf6627d7c15b379a937951e097ac585"
+  },
+  "mihomo/classical/cdn-domains.yaml": {
+   "canonical": "mihomo/classical/compat-sukka-cdn-domainset.yaml",
+   "replacement": "mihomo/short/classical/cdn.yaml",
+   "sha256": "c36246405d28e4242eb9507e5fdf31e1f2b5717502edad7e15f310ddca3caf89"
+  },
+  "mihomo/classical/cmb-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-cmb-rules.yaml",
+   "replacement": "mihomo/short/classical/cmb.yaml",
+   "sha256": "7d18809b1de6cc3f1bf11b48dae93cf2300aee30f71874c0128070538c1b490b"
+  },
+  "mihomo/classical/dazn-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-dazn-rules.yaml",
+   "replacement": "mihomo/short/classical/dazn.yaml",
+   "sha256": "fea7cc08a5021b97751036f005b137293098134b56d4ff49650102139f78c5b9"
+  },
+  "mihomo/classical/discord-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-discord-rules.yaml",
+   "replacement": "mihomo/short/classical/discord.yaml",
+   "sha256": "7e0c13cc91fff466da730412b3709fce213418f8cec5f8ac9c260b8ec5c2ec32"
+  },
+  "mihomo/classical/discoveryplus-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-discoveryplus-rules.yaml",
+   "replacement": "mihomo/short/classical/discoveryplus.yaml",
+   "sha256": "d17fac689bf8c3a474496bcde6e3abe60c3739619510f8dadfde1b0feb2796d1"
+  },
+  "mihomo/classical/disney-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-disney-rules.yaml",
+   "replacement": "mihomo/short/classical/disney.yaml",
+   "sha256": "ef07a6c8a0ad9f7677321e91e8df12344e6aa7b5a5bce6beaf74e4479add22d0"
+  },
+  "mihomo/classical/docker-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-docker-rules.yaml",
+   "replacement": "mihomo/short/classical/docker.yaml",
+   "sha256": "8d769d2577cf88fa377ce9d53038df2232f8574f07dcd681aa608ff6b87ebc55"
+  },
+  "mihomo/classical/download-domains.yaml": {
+   "canonical": "mihomo/classical/compat-sukka-download-domainset.yaml",
+   "replacement": "mihomo/short/classical/download.yaml",
+   "sha256": "ac39135f883f614491c91b86752f5ada910388c84a8855b7a50a286196464aff"
+  },
+  "mihomo/classical/dropbox-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-dropbox-rules.yaml",
+   "replacement": "mihomo/short/classical/dropbox.yaml",
+   "sha256": "b23fae9e98ac48ee64bb7bec9824bd7f952e5344c3e67a83328cdc18794e8b57"
+  },
+  "mihomo/classical/espn-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-espn-rules.yaml",
+   "replacement": "mihomo/short/classical/espn.yaml",
+   "sha256": "c8bebce82a2463b9c7b15e464bc62cb128691fc1f2d96be9fabbc702a82c86ed"
+  },
+  "mihomo/classical/facebook-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-facebook-rules.yaml",
+   "replacement": "mihomo/short/classical/facebook.yaml",
+   "sha256": "39e4db669404df10ce06c1239c1f098454e046eeb4c5790fd95eb3d238719607"
+  },
+  "mihomo/classical/github-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-github-rules.yaml",
+   "replacement": "mihomo/short/classical/github.yaml",
+   "sha256": "afcb858aa4ad37a524d91ec792785f61e2d3af6044e8a8c56e0500ed5a32a887"
+  },
+  "mihomo/classical/gitlab-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-gitlab-rules.yaml",
+   "replacement": "mihomo/short/classical/gitlab.yaml",
+   "sha256": "acf6620e386868fb40306da5180f96a929feb36b23495531724671db01d2cce2"
+  },
+  "mihomo/classical/hbo-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-hbo-rules.yaml",
+   "replacement": "mihomo/short/classical/hbo.yaml",
+   "sha256": "f88fd69a5e181b6efdb1e853694c8578ba0f1c68b2ac2cbfaa09c327fd64e119"
+  },
+  "mihomo/classical/hulu-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-hulu-rules.yaml",
+   "replacement": "mihomo/short/classical/hulu.yaml",
+   "sha256": "2e038e9a5e9a3dc52f1abdae6c4f0d1a3ee0da8133aa31dbbf6c7ee8c0343a6e"
+  },
+  "mihomo/classical/instagram-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-instagram-rules.yaml",
+   "replacement": "mihomo/short/classical/instagram.yaml",
+   "sha256": "0ac8f284467e17b5ce4525649f550f791d413d1d7a7f1f9faa296c8a6cc9a950"
+  },
+  "mihomo/classical/jetbrains-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-jetbrains-rules.yaml",
+   "replacement": "mihomo/short/classical/jetbrains.yaml",
+   "sha256": "5068b6e2ca9ab96defa0492f1c2336340c63719c1305c714696f80fa00d7abd5"
+  },
+  "mihomo/classical/line-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-line-rules.yaml",
+   "replacement": "mihomo/short/classical/line.yaml",
+   "sha256": "df441a7f518a35fec16aa5cd94a321d1f2b78957bd442ee076685fa1516a9ae1"
+  },
+  "mihomo/classical/linkedin-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-linkedin-rules.yaml",
+   "replacement": "mihomo/short/classical/linkedin.yaml",
+   "sha256": "9b1f6b13358b4e51e3d31918e8dc76dc9d8d54637349004f21d0971b355e2489"
+  },
+  "mihomo/classical/mastercard-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-mastercard-rules.yaml",
+   "replacement": "mihomo/short/classical/mastercard.yaml",
+   "sha256": "74bf5ab32adb98c7343ceecf5b59548b088c5d03becadbd9153c1062a74ede27"
+  },
+  "mihomo/classical/mega-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-mega-rules.yaml",
+   "replacement": "mihomo/short/classical/mega.yaml",
+   "sha256": "9b99653e78026dc8a7c4be9d22642b6461383a37bc54d85042be70d036deb90c"
+  },
+  "mihomo/classical/netflix-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-netflix-rules.yaml",
+   "replacement": "mihomo/short/classical/netflix.yaml",
+   "sha256": "1afc79701c3f817928021a8d88770659d58814a6af40c9c3867f39e44c73a294"
+  },
+  "mihomo/classical/notion-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-notion-rules.yaml",
+   "replacement": "mihomo/short/classical/notion.yaml",
+   "sha256": "248559641ff9ead34ce6f9cac2dd29a3469819591cc4fa8db563e7d3d0aca5ba"
+  },
+  "mihomo/classical/onedrive-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-onedrive-rules.yaml",
+   "replacement": "mihomo/short/classical/onedrive.yaml",
+   "sha256": "562df2b4a29b73621649989278b94bba30311e000a4d9dd40286fcf39244a3dd"
+  },
+  "mihomo/classical/paypal-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-paypal-rules.yaml",
+   "replacement": "mihomo/short/classical/paypal.yaml",
+   "sha256": "a6bb9b23dd5476bd0928058bf9cdef00dd243383ef0b545e0169c194af9e4d42"
+  },
+  "mihomo/classical/pikpak-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-pikpak-rules.yaml",
+   "replacement": "mihomo/short/classical/pikpak.yaml",
+   "sha256": "828db259a2f81266e764834ad2713618d975b6ab8d18615904be249fda16ea96"
+  },
+  "mihomo/classical/pinterest-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-pinterest-rules.yaml",
+   "replacement": "mihomo/short/classical/pinterest.yaml",
+   "sha256": "c562cf362893a278c4de0a7897ba75891a41c104171ec31cf21edcde3bebadb1"
+  },
+  "mihomo/classical/primevideo-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-primevideo-rules.yaml",
+   "replacement": "mihomo/short/classical/primevideo.yaml",
+   "sha256": "75eef5dff37e29201a58a96e9262cd26177863de27a529c2cd4848fc45e075ea"
+  },
+  "mihomo/classical/protonmail-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-protonmail-rules.yaml",
+   "replacement": "mihomo/short/classical/protonmail.yaml",
+   "sha256": "e82f5ea27574c4705ee07a59c900156b28d597e7a033ae5c1d81bf2a4cb5ec6c"
+  },
+  "mihomo/classical/reddit-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-reddit-rules.yaml",
+   "replacement": "mihomo/short/classical/reddit.yaml",
+   "sha256": "8e586c5b0c27e82fd9e6d91e93080049d684a3c115825a7aa6aeded0c880797e"
+  },
+  "mihomo/classical/slack-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-slack-rules.yaml",
+   "replacement": "mihomo/short/classical/slack.yaml",
+   "sha256": "222a0e078b0bfcec73a1890f07f894afdac08b31ddfbce725d548d62f17d3de5"
+  },
+  "mihomo/classical/speedtest-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-speedtest-rules.yaml",
+   "replacement": "mihomo/short/classical/speedtest.yaml",
+   "sha256": "54f70f65f949406f6e5a35bfa80965c3cd7a804c15308813becf9db266da5d02"
+  },
+  "mihomo/classical/spotify-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-spotify-rules.yaml",
+   "replacement": "mihomo/short/classical/spotify.yaml",
+   "sha256": "4ee448084f5248283444408dbb3c4aded60427140f6b93f23fd4d08675d913ae"
+  },
+  "mihomo/classical/steam-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-steam-rules.yaml",
+   "replacement": "mihomo/short/classical/steam.yaml",
+   "sha256": "6e035c4150002ef97ed4573409a15a52d678d8c3d1d1309129a53dbdf46eb121"
+  },
+  "mihomo/classical/stripe-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-stripe-rules.yaml",
+   "replacement": "mihomo/short/classical/stripe.yaml",
+   "sha256": "05e7bc05cc43d0849ad4730bf0bed33fe50f02f87dd150a310c865268c07baf8"
+  },
+  "mihomo/classical/teamviewer-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-teamviewer-rules.yaml",
+   "replacement": "mihomo/short/classical/teamviewer.yaml",
+   "sha256": "c8380fc0faf50028a88fbfa732a93bada5bb1ef3f195914fe7fbe2c5fb4d3e07"
+  },
+  "mihomo/classical/telegram-domains.yaml": {
+   "canonical": "mihomo/classical/compat-sukka-telegram-rules.yaml",
+   "replacement": "mihomo/short/classical/telegram.yaml",
+   "sha256": "827c56ecf1794fd2d653a42e9c1d3a12b93aea554c220ea44cdd8870d28b5c48"
+  },
+  "mihomo/classical/tiktok-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-tiktok-rules.yaml",
+   "replacement": "mihomo/short/classical/tiktok.yaml",
+   "sha256": "581f13d3da533a7942815c4448dfb73c8cd97d186aed678e4a84e6bc73c097a5"
+  },
+  "mihomo/classical/twitch-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-twitch-rules.yaml",
+   "replacement": "mihomo/short/classical/twitch.yaml",
+   "sha256": "78ec3c36b57407eecd76e5264c545e66bc217534e4b8490beaa9325fb55eb1df"
+  },
+  "mihomo/classical/twitter-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-twitter-rules.yaml",
+   "replacement": "mihomo/short/classical/twitter.yaml",
+   "sha256": "a7d7a643ba7234a21d29e3f80d1a335e44645602c53b82c6d58d7f907b2fd0b3"
+  },
+  "mihomo/classical/unionpay-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-unionpay-rules.yaml",
+   "replacement": "mihomo/short/classical/unionpay.yaml",
+   "sha256": "a2590b855c170c94577326a9396833d52cb7a4bfaea8ba8ea4fe2899eb94a062"
+  },
+  "mihomo/classical/vercel-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-vercel-rules.yaml",
+   "replacement": "mihomo/short/classical/vercel.yaml",
+   "sha256": "083be4c6cf904bbb195d9ecd321507a71e676afc6250278fe67b8e950a22c1f2"
+  },
+  "mihomo/classical/visa-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-visa-rules.yaml",
+   "replacement": "mihomo/short/classical/visa.yaml",
+   "sha256": "639211d12ab34975288dd3896018d73c2f361c99a79b822e40ba0099757a19dc"
+  },
+  "mihomo/classical/webex-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-webex-rules.yaml",
+   "replacement": "mihomo/short/classical/webex.yaml",
+   "sha256": "f9f94aa76f9bdcb2b6751698b451b50ddb5bb7a21f2ee1f6ba2954fcf72defd7"
+  },
+  "mihomo/classical/whatsapp-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-whatsapp-rules.yaml",
+   "replacement": "mihomo/short/classical/whatsapp.yaml",
+   "sha256": "70f60221b70c3496431000088751308f5ebbab98c7ab776bd7a0e24636acef02"
+  },
+  "mihomo/classical/youtube-domains.yaml": {
+   "canonical": "mihomo/classical/compat-geox-youtube-rules.yaml",
+   "replacement": "mihomo/short/classical/youtube.yaml",
+   "sha256": "648b8e4d305443f476f7dd3cd729039d6590da9f73c8b11fade57ddea5c747e3"
+  }
+ },
+ "priorFixed": "badab0967cfaba9af3bdce151edf5823a10bfa29",
+ "priorManifestSha256": "7fabfea92e4f2713708ab43a14bd0abfa5e7929e22d8bf27daf0a41a083d548a",
+ "schema": 1,
+ "scope": "legacy-domains-aliases-only"
+}

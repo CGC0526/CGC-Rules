@@ -8,6 +8,9 @@ DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,telegram.dog
 DOMAIN-SUFFIX,telegram.space
 DOMAIN-SUFFIX,telesco.pe
+DOMAIN-SUFFIX,comments.app
+DOMAIN-SUFFIX,graph.org
+DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,wa.me
@@ -22,6 +25,8 @@ DOMAIN-SUFFIX,discord.new
 DOMAIN-SUFFIX,discord.store
 DOMAIN-SUFFIX,discordactivities.com
 DOMAIN-SUFFIX,dis.gd
+DOMAIN-SUFFIX,discordcdn.com
+DOMAIN-SUFFIX,discordstatus.com
 DOMAIN-SUFFIX,wechat.com
 DOMAIN-SUFFIX,weixin.com
 DOMAIN-SUFFIX,servicewechat.com
@@ -50,6 +55,7 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,reddit.map.fastly.net
 DOMAIN-SUFFIX,reddit.app.link
+DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,signal.me
 DOMAIN-SUFFIX,signal.art
 DOMAIN-SUFFIX,signal.org
@@ -80,6 +86,9 @@ DOMAIN-SUFFIX,line.naver.jp
 DOMAIN-SUFFIX,line.me
 DOMAIN-SUFFIX,linetv.tw
 DOMAIN-SUFFIX,line.biz
+DOMAIN-SUFFIX,lin.ee
+DOMAIN-SUFFIX,line-apps.com
+DOMAIN-SUFFIX,line-scdn.net
 DOMAIN-SUFFIX,kakao.com
 DOMAIN-SUFFIX,kakaopay.com
 DOMAIN-SUFFIX,kakaocorp.com
@@ -102,6 +111,7 @@ DOMAIN-SUFFIX,pinterest.de
 DOMAIN-SUFFIX,pinterest.fr
 DOMAIN-SUFFIX,pinterest.uk
 DOMAIN-SUFFIX,pinterest.co.uk
+DOMAIN-SUFFIX,pinimg.com
 DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,quoracdn.net
 DOMAIN-SUFFIX,vk.com

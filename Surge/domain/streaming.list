@@ -18,6 +18,7 @@
 .netflixdnstest7.com
 .netflixdnstest8.com
 .netflixdnstest9.com
+.netflixdnstest10.com
 .disneyplus.com
 .disney-plus.net
 .dssott.com
@@ -127,6 +128,8 @@ static-hamivideo2.cdn.hinet.net
 .bbc.co.uk
 .bbc.net.uk
 .bbc.in
+.bbci.co.uk
+.bbcmedia.co.uk
 .cbs.com
 .amc.com
 .pbs.org

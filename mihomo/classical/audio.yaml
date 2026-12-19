@@ -7,6 +7,8 @@ payload:
   - "DOMAIN-SUFFIX,spotifycodes.com"
   - "DOMAIN-SUFFIX,spoti.fi"
   - "DOMAIN-SUFFIX,spotify.link"
+  - "DOMAIN-SUFFIX,byspotify.com"
+  - "DOMAIN-SUFFIX,spotify-everywhere.com"
   - "DOMAIN-SUFFIX,deezer.com"
   - "DOMAIN-SUFFIX,tidal.com"
   - "DOMAIN-SUFFIX,soundcloud.com"
