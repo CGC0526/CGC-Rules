@@ -74,7 +74,11 @@
     "cdn-cn-selected",
     "cdn-global-selected",
     "mainland-reviewed-expanded",
-    "global-reviewed-expanded"
+    "global-reviewed-expanded",
+    "ads-vendor-reviewed",
+    "tracking-vendor-reviewed",
+    "game-download-cn-expanded",
+    "download-vendor-selected"
   ],
   "categoryOverrides": {
     "auth": {
@@ -246,6 +250,70 @@
     "tracking-endpoints-reviewed": [
       "optional-special",
       "policy-sensitive"
+    ],
+    "ads-tencent-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-baidu-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-alibaba-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-google-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-netease-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-xiaomi-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-bytedance-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-kuaishou-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-sina-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-spotify-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-amazon-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "ads-mozilla-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "tracking-mozilla-endpoints": [
+      "optional-special",
+      "policy-sensitive"
+    ],
+    "game-download-delivery-cn": [
+      "policy-sensitive",
+      "shared-infrastructure"
+    ],
+    "game-download-global-selected": [
+      "policy-sensitive",
+      "shared-infrastructure"
+    ],
+    "google-download-cn-selected": [
+      "policy-sensitive",
+      "shared-infrastructure"
     ]
   },
   "reviewCategories": {
@@ -273,6 +341,18 @@
     "global-reviewed-expanded": [
       "policy-sensitive",
       "upstream-region-classification"
+    ],
+    "ads-vendor-reviewed": [
+      "optional-special"
+    ],
+    "tracking-vendor-reviewed": [
+      "optional-special"
+    ],
+    "game-download-cn-expanded": [
+      "policy-sensitive"
+    ],
+    "download-vendor-selected": [
+      "policy-sensitive"
     ]
   }
 }

@@ -703,5 +703,105 @@
   "tracking-endpoints-reviewed": {
     "role": "独立可选过滤端点",
     "related": []
+  },
+  "ads-tencent-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": []
+  },
+  "ads-baidu-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "baidu"
+    ]
+  },
+  "ads-alibaba-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "taobao"
+    ]
+  },
+  "ads-google-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "google",
+      "ads-extra"
+    ]
+  },
+  "ads-netease-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "netease-music"
+    ]
+  },
+  "ads-xiaomi-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "xiaomi"
+    ]
+  },
+  "ads-bytedance-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "toutiao"
+    ]
+  },
+  "ads-kuaishou-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": []
+  },
+  "ads-sina-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "sina",
+      "weibo"
+    ]
+  },
+  "ads-spotify-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "spotify"
+    ]
+  },
+  "ads-amazon-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": []
+  },
+  "ads-mozilla-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "mozilla"
+    ]
+  },
+  "tracking-mozilla-endpoints": {
+    "role": "精确可选拦截端点",
+    "related": [
+      "mozilla"
+    ]
+  },
+  "game-download-delivery-cn": {
+    "role": "精确下载端点",
+    "related": [
+      "microsoft"
+    ]
+  },
+  "game-download-global-selected": {
+    "role": "精确下载端点",
+    "related": [
+      "steam",
+      "xbox",
+      "akamai",
+      "epicgames",
+      "bethesda",
+      "blizzard",
+      "gog",
+      "riot",
+      "ea"
+    ]
+  },
+  "google-download-cn-selected": {
+    "role": "精确下载端点",
+    "related": [
+      "google"
+    ]
   }
 }

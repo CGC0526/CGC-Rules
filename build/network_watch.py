@@ -32,7 +32,7 @@ def probe(id_,r,fetch=get):
         if r['selection']!='all' and set(r['selection'])-b:notes.append('selected prefix withdrawn; review')
         return id_, '; '.join(notes) or 'unchanged'
     except Exception as e:return id_, 'unavailable or invalid; retain last approved snapshot: '+type(e).__name__
-def main():
+def main(strict=False):
     records=json.loads(Path('sources/network-lock.json').read_text())
     with ThreadPoolExecutor(4) as pool:rows=list(pool.map(lambda it:probe(*it),records.items()))
     for k,msg in rows:
@@ -43,4 +43,7 @@ def main():
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
             print('## Network inputs (read-only, no promotion)',file=f)
             for k,msg in rows:print(f'- {k}: {msg}',file=f)
-if __name__=='__main__':main()
+    return 1 if strict and any(msg!='unchanged' for _,msg in rows) else 0
+if __name__=='__main__':
+    import argparse
+    ap=argparse.ArgumentParser();ap.add_argument('--strict',action='store_true');args=ap.parse_args();raise SystemExit(main(args.strict))

@@ -20,6 +20,16 @@ class Network(unittest.TestCase):
             def unchanged(url):return Path(r['licensePath'] if url==r.get('licenseUrl') else r['path']).read_bytes()
             self.assertEqual(probe(k,r,unchanged),(k,'unchanged'))
             self.assertIn('retain last approved',probe(k,r,lambda _:b'10.0.0.0/8\n')[1])
+    def test_publish_gate(self):
+        from unittest.mock import patch
+        import contextlib,io
+        from build.network_watch import main
+        with contextlib.redirect_stdout(io.StringIO()):
+            with patch('build.network_watch.probe',side_effect=lambda k,r:(k,'unchanged')):
+                self.assertEqual(main(True),0)
+            with patch('build.network_watch.probe',side_effect=lambda k,r:(k,'source changed; review')):
+                self.assertEqual(main(False),0)
+                self.assertEqual(main(True),1)
     def test_invalid(self):
         for raw in (b'',b'10.0.0.0/8\n',b'127.0.0.1/32\n',b'8.8.8.1/24\n',b'8.8.8.8/32\n8.8.8.8/32\n'):
             with self.assertRaises(ValueError):extract(raw,'lines')

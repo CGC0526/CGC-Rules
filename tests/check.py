@@ -77,7 +77,7 @@ class Test(unittest.TestCase):
                     self.assertFalse(hit(sets[name],v+'.invalid'))
                     self.assertFalse(hit(sets[name],'bad'+v))
                     self.assertEqual(hit(sets[name],'z.'+v),t=='DOMAIN-SUFFIX')
-            for k in ['basic','enhanced','httpdns','ad-extended','privacy','pcdn','ads-reviewed-plus','tracking-reviewed-plus']:
+            for k in ['basic','enhanced','httpdns','ad-extended','privacy','pcdn','ads-reviewed-plus','tracking-reviewed-plus','ads-vendor-reviewed','tracking-vendor-reviewed']:
                 for v in P('overrides/protect.txt').read_text().splitlines():self.assertFalse(hit(sets[k],v),(k,v))
     def test_invalid(self):
         for x in ['..','a..com','a.com.','a_b.cn','a-.cn','-abc.org','中文.cn','user@site.io','A.io','*','1.2.3.4','a'*64+'.cn','xn--.cn']:
