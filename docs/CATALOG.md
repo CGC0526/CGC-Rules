@@ -1,4 +1,4 @@
-# 服务目录 · 3.2.0
+# 服务目录 · 3.2.1
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -378,6 +378,8 @@
 | compat-geox-webex-rules | webex · NSZA156 兼容原版 / compat-geox-webex-rules | 16 | @compat-geox-webex-rules |
 | compat-geox-whatsapp-rules | whatsapp · NSZA156 兼容原版 / compat-geox-whatsapp-rules | 11 | @compat-geox-whatsapp-rules |
 | compat-geox-youtube-rules | youtube · NSZA156 兼容原版 / compat-geox-youtube-rules | 179 | @compat-geox-youtube-rules |
+| compat-loon-advertising-lite | AdvertisingLite · blackmatrix7 兼容原版 / compat-loon-advertising-lite | 376 | @compat-loon-advertising-lite |
+| compat-loon-ai-non-cn | category-ai-!cn · NSZA156 兼容原版 / compat-loon-ai-non-cn | 241 | @compat-loon-ai-non-cn |
 | compat-moli-game-rules | Game · Moli-X 兼容原版 / compat-moli-game-rules | 612 | @compat-moli-game-rules |
 | compat-popular-emby-rules | emby · cn-wanmei 兼容原版 / compat-popular-emby-rules | 51 | @compat-popular-emby-rules |
 | compat-sukka-ai-ip | ai · SukkaLab 兼容原版 / compat-sukka-ai-ip | 854 | @compat-sukka-ai-ip |
