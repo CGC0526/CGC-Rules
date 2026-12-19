@@ -862,5 +862,76 @@
   "@dicomstandard": [
     "https://dicom.nema.org/Medical/dicom/2026c/output/html/part01.html",
     "https://dicom.nema.org/medical/DICOM/Supps/Slides/status.html"
+  ],
+  "@grubhub": [
+    "https://developer.grubhub.com/api/endpoints",
+    "https://get.grubhub.com/products/grubhub-direct/"
+  ],
+  "@fedex": [
+    "https://developer.fedex.com/api/en-cd/catalog/track/docs.html",
+    "https://developer.fedex.com/api/en-us/support.html"
+  ],
+  "@delta": [
+    "https://www.delta.com/us/en/check-in-security/check-in-time-requirements/delta-shuttle-check-in",
+    "https://www.delta.com/us/en/delta-digital/mobile"
+  ],
+  "@kayak": [
+    "https://affiliates.kayak.com/apis",
+    "https://developers.kayak.com/"
+  ],
+  "@chinaeastern": [
+    "https://app.ceair.com/",
+    "https://globalgt.ceair.com/global/static/Announcement/AnnouncementMessage/notices/202507/t20250728_28652.html"
+  ],
+  "@chinasouthern": [
+    "https://www.csair.com/cn/tourguide/faq/mobile-service/mobile_platform.shtml",
+    "https://mobile.csair.com/touch/com.csair.mbp.index/index.html"
+  ],
+  "@bankcomm": [
+    "https://www.bankcomm.com/BankCommSite/html/44560/mobile/include/sryh/Apple.html",
+    "https://m.bankcomm.com/"
+  ],
+  "@psbc": [
+    "https://www.psbc.com/cn/grfw/grdzyh/sjyh/sjyhxz/",
+    "https://www.psbc.com/cn/common/lxwm/"
+  ],
+  "@hxb": [
+    "https://wap.hxb.com.cn/wap/khdxz/ydkhindex.shtml",
+    "https://sbank.hxb.com.cn/easybanking/PLoginRegister/PLoginRegisterAction.do?actionType=entry"
+  ],
+  "@cgb": [
+    "https://www.cgbchina.com.cn/Channel/22494364",
+    "https://www.cgbchina.com.cn/Info/11645540"
+  ],
+  "@shbank": [
+    "https://static.cninfo.com.cn/finalpage/2025-08-29/1224614104.PDF",
+    "https://static.cninfo.com.cn/finalpage/2017-04-24/1203361962.PDF"
+  ],
+  "@cricketwireless": [
+    "https://www.cricketwireless.com/support/apps-and-services/mycricket-app",
+    "https://www.cricketwireless.com/manageaccount"
+  ],
+  "@optus": [
+    "https://optus.com.au/customer-extras/mobile-apps/my-optus-app",
+    "https://optus.com.au/support/account-settings"
+  ],
+  "@starhub": [
+    "https://www.starhub.com/personal/apps/starhub-app",
+    "https://www.starhub.com/personal/my-account/e-bill.html"
+  ],
+  "@roborock": [
+    "https://support.roborock.com/hc/en-us/articles/10752008947609-Download-links-and-QR-code-of-Roborock-App"
+  ],
+  "@epocrates": [
+    "https://www.epocrates.com/login",
+    "https://discover.epocrates.com/"
+  ],
+  "@webmd": [
+    "https://customercare.webmd.com/hc/en-us/articles/55721913007892-Tell-me-about-the-core-WebMD-App",
+    "https://www.webmd.com/drugs/2/index"
+  ],
+  "@ivpn": [
+    "https://www.ivpn.net/privacy-guides/self-audit-series-part2/",
+    "https://www.ivpn.net/"
   ]
 }

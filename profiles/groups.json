@@ -565,7 +565,12 @@
     "cashapp",
     "zelle",
     "westernunion",
-    "moneygram"
+    "moneygram",
+    "bankcomm",
+    "psbc",
+    "hxb",
+    "cgb",
+    "shbank"
   ],
   "education": [
     "pubmed",
@@ -861,7 +866,8 @@
     "pchome",
     "wish",
     "doordash",
-    "instacart"
+    "instacart",
+    "grubhub"
   ],
   "travel": [
     "didi",
@@ -917,7 +923,11 @@
     "springairlines",
     "shenzhenair",
     "xiamenair",
-    "umetrip"
+    "umetrip",
+    "delta",
+    "kayak",
+    "chinaeastern",
+    "chinasouthern"
   ],
   "logistics": [
     "cainiao",
@@ -937,7 +947,8 @@
     "usps",
     "ups",
     "dhl",
-    "railway95306"
+    "railway95306",
+    "fedex"
   ],
   "gaming-games": [
     "steam",
@@ -1177,7 +1188,8 @@
     "dreame",
     "ecovacs",
     "reolink",
-    "smartthings"
+    "smartthings",
+    "roborock"
   ],
   "network": [
     "speedtest",
@@ -1206,7 +1218,8 @@
     "surfshark",
     "windscribe",
     "zerotier",
-    "netbird"
+    "netbird",
+    "ivpn"
   ],
   "telecom": [
     "chinamobile",
@@ -1244,7 +1257,10 @@
     "rogers",
     "bell",
     "telus",
-    "orange"
+    "orange",
+    "cricketwireless",
+    "optus",
+    "starhub"
   ],
   "security-tools": [
     "digicert",
@@ -1354,7 +1370,9 @@
     "mdcalc",
     "drugbank",
     "healthline",
-    "medscape"
+    "medscape",
+    "epocrates",
+    "webmd"
   ],
   "research": [
     "nature",
@@ -1424,7 +1442,12 @@
     "spdb",
     "cib",
     "cmbc",
-    "bankofbeijing"
+    "bankofbeijing",
+    "bankcomm",
+    "psbc",
+    "hxb",
+    "cgb",
+    "shbank"
   ],
   "banks-us": [
     "chase",
@@ -1451,7 +1474,10 @@
     "singaporeair",
     "springairlines",
     "shenzhenair",
-    "xiamenair"
+    "xiamenair",
+    "delta",
+    "chinaeastern",
+    "chinasouthern"
   ],
   "medical-imaging": [
     "rsna",
@@ -1472,7 +1498,8 @@
     "mullvad",
     "expressvpn",
     "surfshark",
-    "windscribe"
+    "windscribe",
+    "ivpn"
   ],
   "network-overlay": [
     "tailscale",
