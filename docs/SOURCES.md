@@ -27,14 +27,14 @@
 
 ## 实际数据路径
 
-- [v2fly](https://github.com/v2fly/domain-list-community) 的 711 个 data 文件 → 人工选择器 → 服务 → 组合 → 五种客户端。原文保留 [MIT](../sources/LICENSE.v2fly)。include、属性与注释不自动扩入集合。@ads 仅作线索。来源锁记录每个原文件的 SHA-256。
+- [v2fly](https://github.com/v2fly/domain-list-community) 的 968 个 data 文件（3.0.0） → 人工选择器 → 服务 → 组合 → 五种客户端。原文保留 [MIT](../sources/LICENSE.v2fly)。include、属性与注释不自动扩入集合。@ads 仅作线索。来源锁记录每个原文件的 SHA-256。
 - [Telegram](https://core.telegram.org/resources/cidr.txt) → 14 个公开网段事实 → telegram 与 social。未宣称官方发布页采用 MIT。只按公开的网络地址事实使用，不转载站点文案。
 - [人工证据](../overrides/evidence.json) → 精确选择或已审核后缀。服务主机、官方说明、公开 RFC 证据强度不同，入口存在不能保证每个子域专属。原始链接保留以便复核。人工表、保护用例与源下载隔离。
 - [逐条来源](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/provenance.json) 和 [锁文件](../sources/lock.json)。源码 MIT 只覆盖自有代码。库内原始上游文件不等于已发布选择。
 
 ## 隔离与例外
 
-PCDN 仅提供 pcdn.biliapi.net 这一可选调度主机。证据见 [社区讨论](https://github.com/privacy-protection-tools/anti-AD/issues/1121) 和 [公开归属线索](https://github.com/answerzx/bilibili-pcdn-rules/blob/main/bilibili-pcdn.list)。两项可能同源。mcdn.bilivideo.cn 下有[弹幕误拦风险](https://github.com/privacy-protection-tools/anti-AD/issues/941)，不把该父域放入 PCDN。恶意域名需要新鲜时间戳、可再分发的威胁来源、过期复核和错误撤销机制。未核规则不生成空文件。共享云根、短期 IOC、泛关键词、未核实的 Emby 私服与整站白名单排除。Google 共享接口独立，认证与支付优先，209 项父子关系见 profiles/overlaps.json。存在重叠的聚合和单项不得重复加载。
+PCDN 仅提供 pcdn.biliapi.net 这一可选调度主机。证据见 [社区讨论](https://github.com/privacy-protection-tools/anti-AD/issues/1121) 和 [公开归属线索](https://github.com/answerzx/bilibili-pcdn-rules/blob/main/bilibili-pcdn.list)。两项可能同源。mcdn.bilivideo.cn 下有[弹幕误拦风险](https://github.com/privacy-protection-tools/anti-AD/issues/941)，不把该父域放入 PCDN。恶意域名需要新鲜时间戳、可再分发的威胁来源、过期复核和错误撤销机制。未核规则不生成空文件。共享云根、短期 IOC、泛关键词、未核实的 Emby 私服与整站白名单排除。Google 共享接口独立，认证与支付优先，214 项父子关系见 profiles/overlaps.json。存在重叠的聚合和单项不得重复加载。
 
 ## 2.0 选择依据
 

@@ -10,11 +10,13 @@ def stage(repo,sha,lock):
     target.mkdir(parents=True)
     for k in ('build','profiles','tests','rules','overrides','sources'):
         shutil.copytree(k,target/k,ignore=shutil.ignore_patterns('__pycache__'))
-    shutil.copy('VERSION',target)
+    for name in ('VERSION','LICENSE'):
+        shutil.copy(name,target)
     def fetch(p):
         url=lock['telegram'] if p.endswith('.txt') else f'https://raw.githubusercontent.com/{repo}/{sha}/'+('LICENSE' if 'LICENSE' in p else p.removeprefix('sources/'))
         return p,get(url)
     changes=[]
+    changed_inputs=[]
     with ThreadPoolExecutor(4) as pool:
         for p,raw in pool.map(fetch,lock['hashes']):
             h=hashlib.sha256(raw).hexdigest()
@@ -23,22 +25,24 @@ def stage(repo,sha,lock):
             old=P(p).read_text().splitlines()
             new=raw.decode().splitlines()
             diff=list(difflib.unified_diff(old,new,fromfile=p,tofile=p,lineterm=''))
-            changes+=diff
+            changes+=diff or [f'{p}: byte-only change {lock["hashes"][p]} -> {h}']
+            changed_inputs.append(p)
             if len(set(old)-set(new))>len(old)*.1 or len(set(new)-set(old))>len(old)*.2:
                 (target/'review.diff').write_text('\n'.join(changes))
                 raise ValueError('large delta, review manually: '+p)
             (target/p).write_bytes(raw)
             lock['hashes'][p]=h
-    if not changes:
+    if not changed_inputs:
         shutil.rmtree(target)
         print('No input changes')
-        return
+        return False
     (target/'review.diff').write_text('\n'.join(changes))
     lock.update(commit=sha,retrieved=datetime.datetime.now(datetime.timezone.utc).isoformat())
     (target/'sources/lock.json').write_text(json.dumps(lock,indent=2)+'\n')
     for cmd in [['build/compile.py',sha],['tests/check.py']]:
         subprocess.run([sys.executable,*cmd],cwd=target,check=True)
     print('Isolated candidate only. Inspect raw diff, network scope, and provenance before PR.',target)
+    return True
 if __name__=='__main__':
     import monitor
     stage(monitor.repo,monitor.sha,monitor.lock)

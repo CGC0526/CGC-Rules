@@ -24,6 +24,7 @@ jobs:
           python-version: '3.12.10'
       - run: python build/compile.py && python tests/check.py && python tests/audit.py && python tests/independent.py
       - run: python tests/approval.py
+      - run: python tests/refresh.py
       - run: node tests/site.cjs
       - if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
         run: |

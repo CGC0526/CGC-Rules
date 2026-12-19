@@ -25,3 +25,7 @@ python build/refresh.py
 使用 tests/independent.py 将后缀索引和成对穷举结果核对。tests/continuity.py --prior 传入旧版清单文件，验证所有旧入口与类型并执行临时仓库恢复。build/report.py 接收旧 provenance.json，在 .audit 下输出逐项差异。tests/core.sh 使用锁定 SHA-256 的 mihomo 正式发行版，以临时目录和 Unix 套接字逐批核对运行时条数。没有 iOS 测试设备时不能关闭真机项目。
 
 站点按清单自动跟随 stable，Fixed 保持完整提交。分类中文标签可从 profiles/labels.json 修改。长期发布后另执行 build/depth.py，刷新单规则表。完整产物和网站源代码分开治理。每轮只跟进同一个在审 PR，未经审核的上游变更不得直达发布分支。
+
+## 3.0 巡检补充
+
+每日 Verify 保留公开来源提交、异常输入计数和候选结果摘要。原始差异只在隔离审查目录，不对外同步。离线回归 tests/refresh.py 模拟公开来源变化，确认候选具有许可证并独立构建，不修改已批准输入。摘要不代表批准，需按发布制度审查。
