@@ -26,6 +26,7 @@ python build/bulk_watch.py --strict
 python build/native_watch.py --strict
 python build/compat_watch.py --strict
 python build/geox_watch.py --strict
+python tests/region_source.py --online
 fi
 export GIT_AUTHOR_NAME=CGC-Rules GIT_AUTHOR_EMAIL=CGC0526@users.noreply.github.com
 export GIT_COMMITTER_NAME=$GIT_AUTHOR_NAME GIT_COMMITTER_EMAIL=$GIT_AUTHOR_EMAIL

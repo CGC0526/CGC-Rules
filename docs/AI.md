@@ -2,6 +2,8 @@
 
 本项目只提供中立的外部规则集。不创建、读取或修改用户私人配置，不提供节点、机场订阅、DNS、凭据或策略。AI 生成链接清单时不要推断用户的策略选择。
 
+独立地区兜底 `mainland-fallback` / `overseas-fallback` 的 `scope=regional-fallback`；`matchesPath` 为原生 DOMAIN / DOMAIN-SUFFIX 行，`rowProvenancePath` 提供来源分类。默认关闭，不参与普通服务反查或自动合并，只可以排在明确业务规则之后。具体策略由使用者指定。
+
 ## 入口
 
 正式发布含 AI 目录后，使用 `https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/ai/catalog.json`。若已发布的 manifest 没有此文件，使用现有 `manifest.json`、`provenance.json` 与正式 CSV；不能把开发分支当订阅。目录由与订阅同一构建生成，摘要存在正式 manifest，不接受独立版本或手工覆盖。
