@@ -2,7 +2,7 @@
 
 > **主要为自用**：本规则库主要用于维护者自己的网络分流配置，也按下方许可公开分享。
 
-为 **Surge、Loon、Stash、Shadowrocket 与 mihomo** 整理的独立服务与聚合规则集。
+为 **Surge、Loon、Stash、Shadowrocket 与 Mihomo** 整理的独立服务与聚合规则集。
 
 <!-- overview:start -->
 ## 规则库
