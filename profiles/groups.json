@@ -1381,7 +1381,14 @@
     "elicit",
     "researchgate",
     "openalex",
-    "dryad"
+    "dryad",
+    "semanticscholar",
+    "figshare",
+    "zenodo",
+    "osf",
+    "biorxiv",
+    "medrxiv",
+    "dicomstandard"
   ],
   "ad-extended": [
     "ads",
@@ -1456,7 +1463,8 @@
     "orthanc",
     "ohif",
     "mimsoftware",
-    "3dslicer"
+    "3dslicer",
+    "dicomstandard"
   ],
   "vpn-services": [
     "nordvpn",

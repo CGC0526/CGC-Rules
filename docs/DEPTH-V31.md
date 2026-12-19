@@ -10,3 +10,7 @@
 - OHIF：官方网站、文档和公共 Viewer 均在 ohif.org 下；部署文档确认私有或共享的 DICOM 归档及数据接口由使用者另行管理。本项目不添加私服或共享服务根域。证据 https://docs.ohif.org/deployment/ 、 https://ohif.org/ 。
 
 14 个精确单项中，11 个广告/跟踪/PCDN 类专项不作盲目扩展，剩余 TestFlight、Google News、YouTube Music 保留明确产品边界，待对专属功能接口补证。其余单规则按组别分批核实。
+
+## 新增科研服务（7 项）
+
+Semantic Scholar、Figshare、Zenodo、OSF：官方 API 及平台资料证明根域涵盖网页、API、数据与开发帮助，未扩大至共享云。bioRxiv、medRxiv：分别为公开预印本平台，仅纳入 research（不代表临床证据级别）；官方关于与投稿文档证明各自范围。DICOM 标准：官方标准站及 NEMA 的专用 dicom.nema.org 精确主机，拒绝 NEMA 通用域和邻近主机，同步 research 与 medical-imaging。来源及正反例已登记。

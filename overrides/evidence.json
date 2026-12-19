@@ -835,5 +835,32 @@
   "@umetrip": [
     "https://www.umetrip.com/webStatic/about/profile.html",
     "https://ume1.umetrip.com/umetrip/outDownload/app.html"
+  ],
+  "@semanticscholar": [
+    "https://api.semanticscholar.org/api-docs/",
+    "https://webflow.semanticscholar.org/faq/open-data"
+  ],
+  "@figshare": [
+    "https://docs.figshare.com/v2/",
+    "https://info.figshare.com/about/"
+  ],
+  "@zenodo": [
+    "https://developers.zenodo.org/",
+    "https://about.zenodo.org/"
+  ],
+  "@osf": [
+    "https://developer.osf.io/",
+    "https://help.osf.io/article/377-add-ons-api-home-page"
+  ],
+  "@biorxiv": [
+    "https://www.biorxiv.org/about-biorxiv"
+  ],
+  "@medrxiv": [
+    "https://www.medrxiv.org/content/about-medrxiv",
+    "https://www.medrxiv.org/submit-a-manuscript"
+  ],
+  "@dicomstandard": [
+    "https://dicom.nema.org/Medical/dicom/2026c/output/html/part01.html",
+    "https://dicom.nema.org/medical/DICOM/Supps/Slides/status.html"
   ]
 }
