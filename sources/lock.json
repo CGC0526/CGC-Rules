@@ -1,7 +1,7 @@
 {
-  "retrieved": "2026-12-20T04:40Z",
+  "retrieved": "2026-12-20T12:31Z",
   "project": "v2fly/domain-list-community",
-  "commit": "99cde8bde28579f70aeeadbaa338e7e85a2f3b40",
+  "commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
   "telegram": "https://core.telegram.org/resources/cidr.txt",
   "hashes": {
     "sources/data/alibaba": "aa9b99855ef5a7fc92d51d4429575656a2f84362a0fa8a2ad771f533539bccc9",
@@ -501,7 +501,7 @@
     "sources/data/ubisoft": "71ca1d1c8644bc4d197798ef5cdbe08caf86503951141b3ef26e3ce34969b15a",
     "sources/data/rockstar": "a0d7d0e0289824b6538db5e1c46a112d328a8e329a3af31d7e7adf362cc8c3e6",
     "sources/data/gog": "f82b838001f03821a25706250097308520bfab3dd00132331d5c1e5129e05328",
-    "sources/data/riot": "dfb24a51ffd53f300e3c0d1449d4127e0afac0beb7a5b480353470e5cb4720d3",
+    "sources/data/riot": "0ee6153e75ad2fb90a4f58bec4c9a82ccd80110ed4a86cd242fcc437fb9022da",
     "sources/data/garena": "503b150342d91db0160e6d15934a89b2f9abe93fb076cbf8964f9ff4f41ff197",
     "sources/data/blizzard": "58a1fc4c8b00b5d0711cc0b718a3fd2dcde75dd5e5ddafb53f1a4499a33b5c95",
     "sources/data/activision": "da36d7cb5daacba73e0f9abdd05311b58d35ad568468a96d6401449a47ee3497",
