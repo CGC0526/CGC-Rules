@@ -87,7 +87,11 @@ def make_index(version, info, catalog, files, evidence, lock, taxonomy):
             entry['coverageBoundary'] = dict(shape='aggregate', business='unverified', device='unverified', depthReviewSuggested=any(len(catalog[x])==1 and not special(x) for x in members))
         if members is None:
             for typ,value in rows:
-                domains[typ][value]=k
+                old=domains[typ].get(value)
+                if old is None:
+                    domains[typ][value]=k
+                else:
+                    domains[typ][value]=sorted([*([old] if isinstance(old,str) else old),k])
         bucket = k[0] if k[0].isalnum() else 'other'
         details[bucket][k] = entry
         for name in [k,*d['aliases']]:
@@ -101,7 +105,7 @@ def make_index(version, info, catalog, files, evidence, lock, taxonomy):
                     fixed='Resolve stable to its verified product commit; validate the manifest and index digest. Never use manifest.source as Fixed.',
                     urlTemplate='{rawBase}{ref}/{path}', manifest='manifest.json',
                     provenance='provenance.json', domains='ai/domains.json'),
-                selection=dict(exactIdFirst=True, ambiguousAlias='return all; ask or disambiguate by service',
+                selection=dict(exactIdFirst=False, ambiguousAlias='return all; ask or disambiguate by service',
                     defaultFormat='Choose one recommended format per service/client; alternatives are not additional rules.',
                     ordering='Individual priority asc; aggregates only for identical intended policy; do not automatically add related services.',
                     risk='requiresReview is true for special, shared, financial and policy-sensitive scopes; inspect reviewReasons and do not add these automatically. An aggregate inherits member risks.',

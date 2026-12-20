@@ -8,7 +8,7 @@ python build/coverage_map.py overseas-regional translate global-plus overseas-fa
 python tests/check.py CoverageTests
 ~~~
 
-每个文件先与本地清单摘要核对。inputHash 绑定目标、输入名、内容摘要与顺序，不能替代发布来源验证。严格模式退出码 1 表示至少有一项局部或无覆盖，2 表示输入错误，0 仅表示域名目标均被包含。反向再跑才能检查单表是否扩大范围。
+每个文件先与本地清单摘要核对。inputHash 绑定目标、输入名、内容摘要与顺序，不能替代发布来源验证。严格模式退出码 1 表示至少有一项局部或无覆盖，2 表示输入错误，0 仅表示域名目标均被包含。此命令只跑一个方向。双向及网段核验使用下方 scope_report.py。
 
 明细每行依次为目标、状态、最早完整覆盖证据、局部证据。证据依次为从零开始的订阅位置、名称、规则类型与值。covered 表示整条目标被包含，partial 表示仅有交集，absent 表示无交集。earlierPartial 统计更早被部分接管的后缀条数。每类仅给出一条证据。excluded 单列未比较的类型。不同策略、IP、DNS、其他客户端和设备实测需另行复核。
 
@@ -39,3 +39,20 @@ sourceReview 仅对锁定原文件中的显式域名选择器作差集，保留�
 Apple 更新的 8 个精确主机对照锁定的 sources/data/apple-update 和 [Apple 官方主机表](https://support.apple.com/en-us/101555) 核定。更新目录、下载及附加组件的精确主机会先匹配 apple-update，子域仍由原有 Apple 规则处理。两个下载组合会随之改变。未指定用户策略。详见 tests/routes.json。
 
 生成格式继续兼容清单 schema 3，仓库版本与清单格式版本独立。发布须完成原审批和双地址回读。此文档仅描述开发分支，不能作为正式发布记录。
+
+## 独立订阅验收
+
+先按声明的用途验收每个独立集，随后再测组合。查询 ai/catalog.json 的 aliases 得到全部 ID，再读取各自 selection。只有明确指定永久 ID 才使用单值查询。比较用途、原生来源语法、平台及格式后选择一个完整推荐格式。AI 目录的 detail 指向实际文件路径映射。反查 ai/domains.json 时唯一归属为 ID，多重归属为 ID 数组。
+
+~~~bash
+python build/selection.py 'AI · SukkaLab 兼容原版'
+python build/selection.py apple-cn-cdn --id --client Surge --order apple-cn-cdn overseas-regional
+python tests/check.py IndependentContract
+python build/scope_report.py youtube /path/to/local-sample.json --client Loon
+~~~
+
+stage 10 的专项先于 stage 20 的地区兜底，最后才是客户端最终规则。priority 按升序，before 为建议后置的 ID。原生拒绝预匹配、DNS、参数与逻辑条件需单独验证。standalone 描述独立交付的设计范围，不证明所有业务已实测。regional-supplement 是可选派生工具，依赖前置专项，同地区独立版与其互斥。新增交集须复核来源、方向、受影响业务与优先顺序，先记录原因并人工审核，不能削减正式单项规避报错。
+
+样本为本地 JSON 二元数组列表，例如 [["DOMAIN","www.youtube.com"],["DOMAIN","account.apple.com"]]。不提交参考原文或私人记录。报告分别列出 standalone 单集、repository 该客户端仓库全部可比合并表与 device 真机证据。均按唯一选择器统计，双向区分完整、局部与无交集，IPv4、IPv6 分开按地址区间并集核对。排除项单列，不比较关键词、ASN、正则、附加参数等不可等价表达项。反向多出匹配不自动判错。真机未测填 unverified 和 null，实际导入需另记客户端版本、设备、策略顺序和脱敏命中证据。
+
+历史对照仅作说明。v3.2.4 的 YouTube 单项覆盖 22/182，全库 182/182，真机未知。计数来自七包 684 组旧版对照，不能作为 4.0 结论或扩充依据。正式发布后由 DOT 重新比对 OpenAI、Apple 账户与推送、大陆兜底和其他覆盖缺口。

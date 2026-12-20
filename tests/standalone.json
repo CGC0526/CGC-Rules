@@ -1,0 +1,12 @@
+{
+  "youtube": [["www.youtube.com","i.ytimg.com","rr1.googlevideo.com"], ["notyoutube.com","youtube.com.invalid","accounts.google.com"]],
+  "translate": [["translate.google.com","translate.googleapis.com"], ["sub.translate.google.com","translate.google.com.invalid","accounts.google.com"]],
+  "apple-cn-cdn": [["a1.mzstatic.com","is1-ssl.mzstatic.com"], ["sub.a1.mzstatic.com","a1.mzstatic.com.invalid","account.apple.com"]],
+  "apns": [["api.push.apple.com"],["notpush.apple.com","apple.com"]],
+  "auth": [["account.apple.com","accounts.google.com"],["www.google.com","sub.account.apple.com"]],
+  "openai": [["chatgpt.com","api.openai.com","cdn.oaistatic.com"],["openai.com.invalid","example.org"]],
+  "emby": [["www.emby.media","mb3admin.com"],["emby.example.org","bademby.media"]],
+  "telegram": [["t.me","149.154.175.255","2001:b28:f23d::1"],["149.154.176.0","2001:db8::1","nott.me"]],
+  "mainland-regional": [["www.baidu.com","www.jd.com","www.alipay.com"],["www.youtube.com","www.netflix.com","www.baidu.com.invalid"]],
+  "overseas-regional": [["www.youtube.com","www.netflix.com","github.com"],["www.baidu.com","www.jd.com","github.com.invalid"]]
+}

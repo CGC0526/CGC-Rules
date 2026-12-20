@@ -227,7 +227,7 @@ function card(p,d){
  else if(parents.length)detail.append(node('div','分类 · '+parents.map(pretty).join('、')));
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
  if(v.members)detail.append(node('div','为成员使用同一策略时选用。请勿与成员重复导入。'));
- if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':v.bulk.scope==='regional-fallback'?(v.bulk.variant==='standalone'?'独立地区 · 同地区版本择一 · ':'地区补集 · 排在专项规则之后 · '):'精确域名 · ')+ '不自动合并；需单独测试。'))}
+ if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':v.bulk.scope==='regional-fallback'?(v.bulk.variant==='standalone'?'地区独立版 · 同地区版本择一 · ':'可选派生补充版 · 依赖前置专项 · 不可替代独立版 · '):'精确域名 · ')+ '不自动合并；需单独测试。'))}
  if(!v.members&&!v.bulk)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
@@ -302,6 +302,10 @@ function compareRegion(target,ids){
 let scopeKey='';
 function batch(){
  const ids=[...picked],list=$('queue'),seen=new Set(),warn=new Set(),hits=[];
+ const invalidPair=ids.some(k=>m.services[k].bulk?.exclusiveWith?.some(x=>picked.has(x)));
+ const firstRegion=ids.findIndex(k=>m.services[k].bulk?.scope==='regional-fallback');
+ const invalidOrder=firstRegion>=0&&ids.slice(firstRegion+1).some(k=>m.services[k].bulk?.scope!=='regional-fallback');
+ if(invalidOrder)warn.add('请将明确的专项规则移到地区规则之前，再复制组合');
  const key=JSON.stringify([client,ids,bulkSets.size]);
  if(key!==scopeKey){$('scopeResult').textContent='';scopeKey=key}
  for(const [btn,target] of [['compareCN','mainland-regional'],['compareGlobal','overseas-regional']]){
@@ -335,7 +339,7 @@ function batch(){
  $('warn').textContent=[...warn].slice(0,6).join(' · ')+(warn.size>6?' … 共 '+warn.size+' 项':'');
  $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'专项数据尚未验证或需客户端 ASN/DNS，无法确定未命中':'所选组合未命中'):(ids.slice(0,ids.indexOf(hits[0])).some(k=>m.services[k].bulk&&!bulkSets.has(k))?'前置规则未完整验证 · 已知命中 ':'首次命中 ')+pretty(hits[0])+(hits.length>1?' · 后续匹配 '+hits.slice(1).map(pretty).join('、'):'');
  for(const [b,branch] of [['bs','stable'],['bf',ref]]){
-  $(b).disabled=!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
+  $(b).disabled=invalidPair||invalidOrder||!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
   $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+(m.shortPaths?.[map.get(k)]||map.get(k))).join('\n'));
  }
 }

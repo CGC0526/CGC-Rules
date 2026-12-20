@@ -85,7 +85,12 @@ def load():
             source=('telegram.txt' if k=='telegram' and t in (I,V) else src)
             records.append(dict(owner=k,type=t,value=v,options=[],source=source,version=network_lock[k]['version'] if k in network_used else lock['commit'] if not source.startswith('@') and source!='telegram.txt' else lock['retrieved'],status='reviewed'))
     need(network_used==set(network_lock),'unused network lock')
+    order_index={owner:i for i,owner in enumerate(read('profiles/order.json'))}
     collisions=[]
+    def shared(a,b,value):
+        need(a!=b,('duplicate within one set',a,value))
+        first,last=sorted([a,b],key=order_index.__getitem__)
+        collisions.append([first,value,last,value])
     flat=[(k,a) for k,rows in services.items() for a in rows]
     # Suffix lookups only need the ancestors at label boundaries.
     domain_index={}
@@ -94,16 +99,18 @@ def load():
         if typ in (I,V):
             networks.append((k,(typ,value)))
             continue
-        need((typ,value) not in domain_index,('duplicate',k,typ,value))
-        domain_index[typ,value]=k
-    for (typ,value),k in domain_index.items():
+        owners=domain_index.setdefault((typ,value),[])
+        for prior in owners:
+            shared(prior,k,value)
+        owners.append(k)
+    for (typ,value),owners in domain_index.items():
         labels=value.split('.')
         for offset in range(0 if typ==D else 1,len(labels)):
             parent='.'.join(labels[offset:])
-            j=domain_index.get((S,parent))
-            if j is not None:
-                need(k!=j,('redundant child',k,value,parent))
-                collisions.append([k,value,j,parent])
+            for j in domain_index.get((S,parent),[]):
+                for k in owners:
+                    need(k!=j,('redundant child',k,value,parent))
+                    collisions.append([k,value,j,parent])
     # CIDR ranges are either nested or disjoint. Sort outer networks before
     # inner at equal starts; active stack contains precisely enclosing ranges.
     parsed=[(t,int(n.network_address),-int(n.broadcast_address),k,v) for k,(t,v) in networks for n in [ipaddress.ip_network(v)]]
@@ -113,7 +120,10 @@ def load():
         while active and (active[-1][0]!=typ or active[-1][1]<start):active.pop()
         for _,parent_end,j,w in active:
             need(end<=parent_end,('CIDR overlap',v,w))
-            need(k!=j and v!=w,('same owner or duplicate CIDR',k,j,v,w))
+            if v==w:
+                shared(k,j,v)
+                continue
+            need(k!=j,('same owner or duplicate CIDR',k,j,v,w))
             collisions.append([k,v,j,w])
         active.append((typ,end,k,v))
     return services,info,records,sorted(collisions)
@@ -137,6 +147,7 @@ def formats(rows):
             yield c,fmt,part,('payload:\n' if yaml else '')+'\n'.join(lines)+'\n'
 def reduce_group(rows):
     """Keep original order and remove only strictly covered matches."""
+    rows=list(dict.fromkeys(rows))
     suffix={v for t,v in rows if t==S}
     nets={ipaddress.ip_network(v) for t,v in rows if t in (I,V)}
     for t,v in rows:
@@ -264,6 +275,8 @@ def compile_all(sha,incremental=False):
     if retirement:
         retire.verify_targets(retirement,files,short_paths)
         write(retire.REGISTRY,P(retire.REGISTRY).read_text())
+    from build.selection import enrich
+    enrich(index)
     for path,data in index.items():
         write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:

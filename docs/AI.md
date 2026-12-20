@@ -4,12 +4,16 @@
 
 地区集 `scope=regional-fallback`：`mainland-regional` / `overseas-regional` 为可独立订阅的域名型地区覆盖；`mainland-fallback` / `overseas-fallback` 是配合专项使用的补集。同一地区选一种（`bulk.exclusiveWith`），不能重复加入。 `matchesPath` 为 DOMAIN / DOMAIN-SUFFIX 行，`rowProvenancePath` 提供来源。默认关闭，不参与普通服务反查或自动合并；明确业务规则先于地区规则，策略由使用者选。
 
+## 选型契约
+
+每个 ids 项及详情中的 selection 都提供 purpose、variant、supported、recommended、exclusiveWith、stage、priority、before、syntax 和 ruleTypes。按客户端和语法展示各候选的区别。standalone 为正式独立使用范围，不是业务实测结论。optionalDerivative 为真的补充版仅用于已经加载相应专项的组合，禁止作为默认替换。先明确专项，再选地区兜底，同地区互斥。反查值为单 ID 或多归属 ID 数组。历史目录缺少这些字段时回读详情并明确缺项，不推测。
+
 ## 入口
 
 正式发布含 AI 目录后，使用 `https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/ai/catalog.json`。若已发布的 manifest 没有此文件，使用现有 `manifest.json`、`provenance.json` 与正式 CSV；不能把开发分支当订阅。目录由与订阅同一构建生成，摘要存在正式 manifest，不接受独立版本或手工覆盖。
 
 1. 从 GitHub stable 分支取得完整**产物提交**，读取该提交的 manifest，验证其与 Stable 当前清单摘要一致。使用 manifest 中的 SHA-256 核对 AI 目录及详情文件。Fixed 是产物提交而非 manifest.source（源码提交）。也可从已核实的 Release 或检索网站 release.json 得到产物提交。
-2. 先读 `ai/catalog.json`：包含永久 ID、别名、归类、规则数、专项提醒、详情路径。ID 精确匹配优先，别名索引使用 NFKC + casefold + trim；多义别名保留所有 ID，根据用途进一步核对，不任意选第一项。
+2. 先读 `ai/catalog.json`：包含永久 ID、别名、归类、规则数、专项提醒、详情路径。只有调用方明确指定永久 ID 时才直接定位，普通名称即使与一个 ID 相同也要查全部候选，别名索引使用 NFKC + casefold + trim；多义别名保留所有 ID，根据用途进一步核对，不任意选第一项。
 3. 按详情路径读取单个字母分片，核对角色、来源（sourceReferences 是可直接核对的第一方地址或锁定上游文件）、范围、业务与设备状态、组成员、关系、优先级（overlapDetails 提供完整交叉匹配）、精确/后缀及 IP 匹配、可用格式。只需域名反查时读 `ai/domains.json`，精确主机匹配与后缀标签边界匹配分开，返回所有匹配所有者；优先级见详情。IP 只按网段覆盖比较。
 4. 选目标客户端的 `recommended` 格式或一个明确的替代格式，实际路径从 `formats` 取得，不猜文件名。Surge 纯域名为 domain（DOMAIN-SET），带 IP 时为 combined（RULE-SET）；Loon、Shadowrocket 为 combined；Stash、mihomo 为 classical。YAML domain/ipcidr 分拆只在显式要求且类型存在时采用。
 5. `rawBase + ref + '/' + path` 形成 URL。跟随正式版本使用 stable；同一批精确复现使用第1步产物 SHA。先核验路径及返回类型/字节摘要。旧 Fixed 永远不改。不要输出源码分支地址。

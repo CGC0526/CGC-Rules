@@ -201,7 +201,10 @@ class V3(unittest.TestCase):
         source_rows={}
         for r in read(root/'provenance.json'):
             source_rows.setdefault(r['owner'],[]).append([r['type'],r['value']])
-            domains[r['type']][r['value']]=r['owner']
+            domains[r['type']].setdefault(r['value'],[]).append(r['owner'])
+        for table in domains.values():
+            for value, owners in table.items():
+                table[value]=owners[0] if len(owners)==1 else sorted(owners)
         self.assertEqual(read(root/'ai/domains.json')['matches'],domains)
         detail_cache={}
         evidence=read(root/"overrides/evidence.json")
@@ -232,6 +235,8 @@ class V3(unittest.TestCase):
             for p,f in m['files'].items():
                 if f.get('id')==k:expected.setdefault(f['client'],{})[f['format']]=p
             self.assertEqual(d['formats'],expected)
+            self.assertEqual(d['selection'],v['selection'])
+            self.assertEqual(d['selection']['supported'],{c:sorted(f) for c,f in expected.items()})
             self.assertEqual(d['shortFormats'],{c:{f:m['shortPaths'].get(p,p) for f,p in fm.items()} for c,fm in expected.items()})
             for client,fmt in d['recommended'].items():
                 self.assertIn(fmt,expected[client])
@@ -397,5 +402,106 @@ class CoverageTests(unittest.TestCase):
                     actual = digest(json.dumps(delta).encode())
                     self.assertEqual(actual, baseline[target],
                                      f"Review {target} migration before updating baseline: {delta[:3]}")
+
+class IndependentContract(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.catalog=read(root/'ai/catalog.json')
+        cls.manifest=read(root/'manifest.json')
+
+    def test_selection(self):
+        from build.selection import lookup, validate_order
+        from build.coverage_map import CLIENTS
+        ids=self.catalog['ids']
+        for key,item in ids.items():
+            s=item['selection']
+            self.assertTrue(s['purpose'] and s['supported'])
+            self.assertEqual(s['standalone'],not s['optionalDerivative'])
+            self.assertEqual(s['optionalDerivative'],key in ('mainland-fallback','overseas-fallback'))
+            for client,f in s['recommended'].items():
+                self.assertIn(f,s['supported'][client])
+        for alias,expected in self.catalog['aliases'].items():
+            if len(expected)>1:
+                r=lookup(self.catalog,alias)
+                self.assertTrue(r['ambiguous'])
+                self.assertEqual([v['id'] for v in r['candidates']],expected)
+        self.assertTrue(lookup(self.catalog,'AI · SukkaLab 兼容原版')['ambiguous'])
+        for client in CLIENTS:
+            for side in ('mainland','overseas'):
+                sequence=[side+'-regional',side+'-fallback']
+                for pair in (sequence,sequence[::-1]):
+                    self.assertRaises(ValueError,validate_order,self.catalog,pair,client)
+            for region in ('overseas-regional','overseas-fallback'):
+                validate_order(self.catalog,['apple-cn-cdn',region],client)
+                self.assertRaisesRegex(ValueError,'precede',validate_order,self.catalog,[region,'apple-cn-cdn'],client)
+
+    def isolated(self,key,client):
+        ref=self.catalog['ids'][key]
+        detail=read(root/ref['detail'])['ids'][key]
+        spec=ref['selection']
+        self.assertTrue(spec['standalone'])
+        fmt=spec['recommended'][client]
+        path=detail['formats'][client][fmt]
+        return decode(path,(root/path).read_bytes())
+
+    def test_single_subscription(self):
+        for key,(positive,negative) in read('tests/standalone.json').items():
+            for client in self.catalog['ids'][key]['selection']['supported']:
+                rows=self.isolated(key,client)
+                for h in positive+negative:
+                    self.assertEqual(hit(rows,h),h in positive,(client,key,h))
+        for client in self.catalog['ids']['apple-cn-cdn']['selection']['supported']:
+            h='a1.mzstatic.com'
+            keys=['apple-cn-cdn','overseas-regional']
+            matching=[k for k in keys if hit(self.isolated(k,client),h)]
+            self.assertEqual(matching,keys)
+            self.assertEqual(matching[0],'apple-cn-cdn')
+
+    def test_supplement_review(self):
+        from build.region_fallback import review_overlap
+        for side in ('mainland','overseas'):
+            for a,b in [('DOMAIN','DOMAIN-SUFFIX'),('DOMAIN-SUFFIX','DOMAIN')]:
+                narrow=('DOMAIN','a1.mzstatic.com')
+                broad=('DOMAIN-SUFFIX','mzstatic.com')
+                with self.assertRaisesRegex(ValueError,'manual review'):
+                    review_overlap(side+'-fallback',[narrow if a=='DOMAIN' else broad],
+                                   {narrow if b=='DOMAIN' else broad})
+
+    def test_scope_separation(self):
+        from build.scope_report import Scope,both,assess
+        a=Scope([('DOMAIN-SUFFIX','example.org'),('IP-CIDR','192.0.2.0/24'),('IP-CIDR6','2001:db8::/32')])
+        b=Scope([('DOMAIN','login.example.org'),('IP-CIDR','192.0.2.0/25'),
+                 ('IP-CIDR','192.0.2.128/25'),('IP-CIDR6','2001:db8::/48')])
+        comparison=both(a,b)
+        forward=comparison['referenceInCandidate']
+        self.assertEqual(forward['domain']['partial'],1)
+        self.assertEqual(forward['ipv4']['covered'],1)
+        self.assertEqual(forward['ipv6']['partial'],1)
+        self.assertEqual(comparison['candidateInReference']['domain']['covered'],1)
+        r=assess(root,'youtube','Loon',[('DOMAIN','www.youtube.com'),('DOMAIN','account.apple.com')])
+        self.assertEqual(r['standalone']['referenceInCandidate']['domain']['covered'],1)
+        self.assertEqual(r['repository']['referenceInCandidate']['domain']['covered'],2)
+        self.assertIsNone(r['device']['hits'])
+
+    def test_shared_selectors(self):
+        from build.compile import reduce_group
+        from unittest.mock import patch
+        original=P.read_text
+        def fixture(path,*a,**kw):
+            s=original(path,*a,**kw)
+            if str(path)=='rules/services.tsv':
+                s+='probe Duplicate @apple push.apple.com =account.apple.com\n'
+            if str(path)=='profiles/order.json':
+                s=json.dumps(json.loads(s)+['probe'])
+            return s
+        with patch.object(P,'read_text',fixture):
+            services,_,_,overlaps=load()
+        for k in ('apns','auth'):
+            common=set(services['probe']) & set(services[k])
+            self.assertEqual(len(common),1)
+            _,name=next(iter(common))
+            self.assertIn([k,name,'probe',name],overlaps)
+        union=services['probe']+services['apns']+services['auth']
+        self.assertEqual(len(list(reduce_group(union))),len(set(union)))
 
 if __name__=='__main__':unittest.main(verbosity=2)

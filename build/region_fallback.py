@@ -29,6 +29,12 @@ def intersects(a,b):
     suf={v for t,v in b if t=='DOMAIN-SUFFIX'}
     ancestors={p for v in full for p in tails(v)[1:]}
     return {(t,v) for t,v in a if v in full or any(p in suf for p in tails(v)[1:]) or t=='DOMAIN-SUFFIX' and v in ancestors}
+def review_overlap(key,rows,protected):
+    overlap=intersects(rows,protected)
+    if overlap:
+        raise ValueError(f'{key}: specialist intersection requires manual review; preserve standalone coverage, record rationale before editing the derivative: {sorted(overlap)[:6]}')
+
+
 def load(core, existing=()):
     from build.compile import host,digest,need
     r=json.loads(LOCK.read_text())
@@ -53,8 +59,7 @@ def load(core, existing=()):
             rows.append(('DOMAIN' if t=='full' else 'DOMAIN-SUFFIX',v))
         need(len(rows)==len(set(rows))==rec['rows'] and rows,'region list inventory')
         if k.endswith('-fallback'):
-            overlap=intersects(rows,protected)
-            need(not overlap,('regional remainder overlaps protected',k,sorted(overlap)[:6]))
+            review_overlap(k,rows,protected)
         else:
             need(not intersects(rows,{('DOMAIN-SUFFIX',v) for v in SHARED}),('independent regional contains shared namespace',k))
         suffix={v for t,v in rows if t=='DOMAIN-SUFFIX'}
