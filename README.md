@@ -1,8 +1,21 @@
 # CGC Rules
 
-> **主要为自用**：本规则库主要用于维护者自己的网络分流配置，也按下方许可公开分享。
+面向 **Surge、Loon、Stash、Shadowrocket 与 Mihomo** 的网络分流规则库。主要为自用，按下方许可公开分享。
 
-为 **Surge、Loon、Stash、Shadowrocket 与 Mihomo** 整理的独立服务与聚合规则集。
+**[打开 CGC 规则库](https://cgc-rules.pristinegenet1.chatgpt.site)**　·　[订阅与使用指南](docs/USAGE.md)　·　[完整目录](docs/CATALOG.md)
+
+**正式版本**：[v4.1.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0)
+
+## 快速开始
+
+1. 在规则库搜索应用、别名或域名，再选客户端和规则格式。
+2. 日常使用复制 **Stable**；要锁定版本或准备回退，复制 **Fixed**。
+3. 先在配置副本里验证。专项规则放在地区兜底之前，聚合包和成员不必重复导入。
+
+组合订阅可以预览匹配顺序；自动化工具可查阅 [AI 调用指南](docs/AI.md)，按永久服务 ID 选取链接。仓库只提供外部规则集，不生成或发布私人配置。
+
+<details>
+<summary>覆盖规模与完整目录</summary>
 
 <!-- overview:start -->
 ## 规则库
@@ -16,14 +29,28 @@
 | 简名订阅入口 | 453 | [命名与旧链接](docs/NAMES.md) |
 <!-- overview:end -->
 
-**正式版本**：[v4.1.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0)
+</details>
+
+<details>
+<summary>版本清单与历史 Fixed 链接</summary>
 
 **Stable**：跟随正式发布。 **Fixed**：固定到指定版本，适合复现与回退。
 
-[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [4.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/106412606f774c16930a9fe70d18b0f97221a8ab/manifest.json) · [4.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/263397c128919b31b0d63ec27f3d2bb33d96d79d/manifest.json) · [3.2.4 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c/manifest.json) · [3.2.3 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/badab0967cfaba9af3bdce151edf5823a10bfa29/manifest.json) · [3.2.2 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/72e55ef09e6bb17e9d6f878422c6781237099dd0/manifest.json) · [3.2.1 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/bc916db15fbd678004f6a8e661c1b3df24c70ca0/manifest.json) · [3.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/2f53301c9d28d75e41d944be9126580424adcaf3/manifest.json) · [3.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/02af85297473b76d6b8689a28626abb02fec728b/manifest.json) · [3.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/122060b62031ee6ba3d40b7be221f54ece21aaea/manifest.json)
+- [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json)
+- [4.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/106412606f774c16930a9fe70d18b0f97221a8ab/manifest.json)
+- [4.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/263397c128919b31b0d63ec27f3d2bb33d96d79d/manifest.json)
+- [3.2.4 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c/manifest.json)
+- [3.2.3 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/badab0967cfaba9af3bdce151edf5823a10bfa29/manifest.json)
+- [3.2.2 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/72e55ef09e6bb17e9d6f878422c6781237099dd0/manifest.json)
+- [3.2.1 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/bc916db15fbd678004f6a8e661c1b3df24c70ca0/manifest.json)
+- [3.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/2f53301c9d28d75e41d944be9126580424adcaf3/manifest.json)
+- [3.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/02af85297473b76d6b8689a28626abb02fec728b/manifest.json)
+- [3.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/122060b62031ee6ba3d40b7be221f54ece21aaea/manifest.json)
+
+</details>
 
 <details>
-<summary>使用与维护说明</summary>
+<summary>各客户端订阅、迁移与维护</summary>
 
 | 客户端 | 订阅目录 |
 | --- | --- |
@@ -41,12 +68,6 @@
 - [架构记录](docs/V3.md) · [验收](docs/AUDIT.md) · [发布复审](docs/OPTIMIZATION-V31.md) · [覆盖深度](docs/DEPTH.md) · [兼容性](docs/COMPATIBILITY.md)
 
 </details>
-
-## 规则工作台
-
-在[在线检索页](https://cgc-rules.pristinegenet1.chatgpt.site)按应用、别名或域名搜索，选择客户端与格式、复制订阅地址，也可组合多个规则集并预览匹配顺序。AI 可按永久服务 ID 和结构化目录选择链接。
-
-仅提供独立外部规则集，不生成或发布私人配置。
 
 ## 许可
 
