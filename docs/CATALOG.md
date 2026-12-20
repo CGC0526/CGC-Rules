@@ -1,4 +1,4 @@
-# 服务目录 · 4.0.0
+# 服务目录 · 4.1.0
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -47,7 +47,7 @@
 | ads-extra | Ads Extra | 3 | 独立规则 |
 | ads-google | Ads Google | 1 | 独立规则 |
 | ads-google-endpoints | Ads Google Endpoints | 8 | 独立规则 |
-| ads-hagezi-light | 轻量广告拦截 | 92088 | 独立规则 |
+| ads-hagezi-light | 轻量广告拦截 | 92861 | 独立规则 |
 | ads-jd | Ads Jd | 2 | 独立规则 |
 | ads-kuaishou-endpoints | Ads Kuaishou Endpoints | 3 | 独立规则 |
 | ads-kugou | Ads Kugou | 1 | 独立规则 |
@@ -114,7 +114,7 @@
 | apkmirror | APKMirror | 1 | 独立规则 |
 | apkpure | APKPure | 4 | 独立规则 |
 | apnic | Apnic | 1 | 独立规则 |
-| apns | APNs | 1 | 独立规则 |
+| apns | APNs | 3 | 独立规则 |
 | app-store | AppStore | 5 | 独立规则 |
 | apple | Apple | 12 | 独立规则 |
 | apple-account | Apple Account | 2 | 独立规则 |
@@ -123,7 +123,7 @@
 | apple-cn-endpoints | Apple CN Endpoints | 17 | 独立规则 |
 | apple-cn-selected | 苹果大陆端点 | 55 | 聚合 · 2 项 |
 | apple-dev | Apple Dev | 6 | 独立规则 |
-| apple-family | 苹果生态 | 36 | 聚合 · 21 项 |
+| apple-family | 苹果生态 | 38 | 聚合 · 21 项 |
 | apple-intelligence | AppleIntelligence | 5 | 独立规则 |
 | apple-maps | AppleMaps | 2 | 独立规则 |
 | apple-music | Apple Music | 3 | 独立规则 |
@@ -131,7 +131,7 @@
 | apple-pay | ApplePay | 3 | 独立规则 |
 | apple-pki | Apple Pki | 8 | 独立规则 |
 | apple-podcasts | Apple Podcasts | 2 | 独立规则 |
-| apple-suite | 苹果组合 | 16 | 聚合 · 4 项 |
+| apple-suite | 苹果组合 | 18 | 聚合 · 4 项 |
 | apple-tvplus | Apple TV+ | 8 | 独立规则 |
 | apple-update | Apple Update | 15 | 独立规则 |
 | applysquare | Applysquare | 2 | 独立规则 |
@@ -329,7 +329,7 @@
 | cmbc | Cmbc | 1 | 独立规则 |
 | cme | Cme | 1 | 独立规则 |
 | cmu | Cmu | 1 | 独立规则 |
-| cn-bgp-ip | CN Bgp IP | 5438 | 独立规则 |
+| cn-bgp-ip | CN Bgp IP | 5412 | 独立规则 |
 | cn-social | 中文社区 | 84 | 聚合 · 32 项 |
 | cn-video | 国内影音 | 66 | 聚合 · 22 项 |
 | cnbc | Cnbc | 1 | 独立规则 |
@@ -942,8 +942,7 @@
 | mailweb | Mailweb | 5 | 独立规则 |
 | mainichi | Mainichi | 1 | 独立规则 |
 | mainland | 国内 | 23 | 聚合 · 6 项 |
-| mainland-fallback | Mainland Fallback | 4602 | 独立规则 |
-| mainland-regional | Mainland Regional | 7989 | 独立规则 |
+| mainland-regional | 大陆兜底规则 | 109797 | 独立规则 |
 | mainland-reviewed-expanded | 大陆业务 | 349 | 聚合 · 151 项 |
 | manchester | Manchester | 1 | 独立规则 |
 | manus | Manus | 2 | 独立规则 |
@@ -1149,8 +1148,7 @@
 | oup | Oup | 1 | 独立规则 |
 | outlook | Outlook | 4 | 独立规则 |
 | overleaf | Overleaf | 1 | 独立规则 |
-| overseas-fallback | Overseas Fallback | 9755 | 独立规则 |
-| overseas-regional | Overseas Regional | 23275 | 独立规则 |
+| overseas-regional | 海外兜底规则 | 23360 | 独立规则 |
 | oxford | Oxford | 1 | 独立规则 |
 | ozon | Ozon | 7 | 独立规则 |
 | pagecdn | Pagecdn | 2 | 独立规则 |

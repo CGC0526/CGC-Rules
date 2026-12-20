@@ -1,19 +1,19 @@
-# DOT · 当前正式交接基线 v4.0.0
+# DOT · 当前正式交接基线 v4.1.0
 
-以 [最新正式 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.0.0) 与 [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) 为准。交接时复核二者和签名，不把 main 的文档提交当成新发布。v4.0.0 源码为 `1e962bc9c544f1c191b88c96f070db20c5d0f7a6`，正式产物为 `263397c128919b31b0d63ec27f3d2bb33d96d79d`，统一目录含 14,795 个五端订阅文件。
+以 [最新正式 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0) 与 [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) 为准。交接时复核二者和签名，不把 main 的文档提交当成新发布。v4.1.0 源码为 `bca6450d20983deceb71356a679f0399067432e6`，正式产物为 `106412606f774c16930a9fe70d18b0f97221a8ab`，统一目录含 14,777 个五端订阅文件。
 
-## 4.0 接管任务
+## 4.1 接管任务
 
-先按 [4.0 交接记录](docs/V4.md) 只读复核下列项目。获得用户接管指令后作为唯一维护者继续日检和周审，沿用发布审批。
+先按 [4.1 运维说明](docs/V41.md) 只读复核下列项目。获得用户接管指令后作为唯一维护者继续日检和周审，沿用发布审批。
 
-- 已覆盖并通过离线测试。机器目录与同名选型见 build/selection.py、tests/site.cjs。保留专用策略在地区兜底之前，地区补充版仅作可选派生工具。新增交叉须人工复核。
+- 已覆盖并通过离线测试。机器目录与同名选型见 build/selection.py、tests/site.cjs。保留专用策略在地区兜底之前，地区补充版已退役，按[替换表](profiles/retired-regional-paths.json)迁移 22 条路径。新增交叉须人工复核。
 - 已补并通过静态验收。按 tests/standalone.json 单独加载正式集，跨集重叠仅提示顺序，禁止据此删减。域名和网段分开检查。双向包含与局部交叉复核见 tests/independent.py 和 build/coverage_map.py。
-- 留待 DOT。以 4.0 Fixed 重测 YouTube、OpenAI、Apple 账户与推送、大陆兜底。分别记录单集覆盖、全库存在及真机命中。173 个官网入口不推断完整业务。禁止整包照搬。保留人工例外，重大策略变化、服务退出或旧链接删除先请用户确认。
-- 发布复核已通过。大批量回读曾遇 HTTP 429，后续评估限速和退避，维持全量哈希验收。
+- 留待 DOT。以 4.1 Fixed 重测 YouTube、OpenAI、Apple 账户与推送、大陆兜底。分别记录单集覆盖、全库存在及真机命中。173 个官网入口不推断完整业务。禁止整包照搬。保留人工例外，重大策略变化、服务退出或旧链接删除先请用户确认。
+- 发布复核已通过。大批量回读曾遇 HTTP 429，已加入限速及退避，复查首次计划调度日志，维持全量哈希验收。
 
 接手先读 [正式验收与历史索引](docs/AUDIT.md)、[验收标准](docs/ACCEPTANCE.md)、[发布与回退](RELEASE.md)、[发布详解](docs/PROMOTION.md)、[维护](MAINTENANCE.md) 和 [设计](DESIGN-STANDARD.md)。一次只允许一名写入者。保留已有日检和周复核，不另设并行写任务。日常更新可形成候选，不替所有者批准发布。不将任何私人配置或图标变更写入本仓库。
 
-- **发布：**主分支 Verify 先核来源、许可、五端格式和链接连续性，再锁定产物。所有者凭同一次 Verify 摘要的三个值批准。正式发布还原同一份已验产物；验签、Fixed 与附件核对完成后才切 Stable。
+- **发布：**主分支 Verify 先核来源、许可、五端格式和链接连续性，再锁定产物。所有者凭同一次 Verify 摘要的三个值批准，涉及退役还需同一次运行的 retirement_approval。正式发布还原同一份已验产物；验签、Fixed 与附件核对完成后才切 Stable。
 - **恢复：**先比对 Stable 和发布各引用，再按发布文档续跑同一份已批准产物或回退。不遇红灯就重建；不改写旧 Fixed。
 - **规则与链接：**优先补重点服务覆盖，保留人工例外。大陆与海外各保留一套可独立使用的兜底规则。允许精确退役已批准的旧 Stable 路径；原 278 条旧别名，[迁移对照](profiles/retired-short-paths.json)保留可查；不要据此删除其他入口。
 - **验收边界：**五端静态检查和 Linux 上的 Mihomo 内核检查不等于 iPhone 结果。iPhone 实际导入、DNS 和业务命中仍需按客户端及版本分别记录。

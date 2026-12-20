@@ -1,5 +1,14 @@
 # 正式验收与历史索引
 
+## v4.1.0 · 2026-12-20
+
+[正式版](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0) · [合并前验证](https://github.com/CGC0526/CGC-Rules/actions/runs/50625550178) · [候选冻结](https://github.com/CGC0526/CGC-Rules/actions/runs/50625925545) · [发布回读](https://github.com/CGC0526/CGC-Rules/actions/runs/50626782781)
+
+- 发布源码 `bca6450d20983deceb71356a679f0399067432e6`，Stable、Fixed 与标签指向 `106412606f774c16930a9fe70d18b0f97221a8ab`。清单 SHA-256 为 `1fa0a2e2c55456d13d30c991f1658f01a46ec43da7f451ba83c97ed7fe357cea`。
+- 1,515 个单项、83 个组合、14,777 份五端文件。七组来源核验通过，Linux Mihomo 3,360 份 provider 运行态计数与清单一致。独立重建文件摘要一致，清单时间不同。
+- 三种地址各验证 15,389 份文件（含清单），各验证 300 条退役路径返回 404。本次新增 22 条退出，旧 Fixed 对应文件已复核。新地区独立版范围更大，专项优先。
+- 站点第 14 版已部署。iOS 真机导入、DNS、业务命中和首次定时运行待单独验证。按 [4.1 运维说明](V41.md) 继续维护。
+
 ## v4.0.0 · 2026-12-20
 
 [正式版](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.0.0) · [Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/50574667762) · [发布与复验](https://github.com/CGC0526/CGC-Rules/actions/runs/50576617101)
