@@ -6,6 +6,8 @@
 
 **正式版本**：[v4.1.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0)
 
+<a name="规则工作台"></a>
+
 ## 快速开始
 
 1. 在规则库搜索应用、别名或域名，再选客户端和规则格式。
