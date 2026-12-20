@@ -2,11 +2,11 @@
 
 本项目只提供中立的外部规则集。不创建、读取或修改用户私人配置，不提供节点、机场订阅、DNS、凭据或策略。AI 生成链接清单时不要推断用户的策略选择。
 
-地区集 `scope=regional-fallback`：`mainland-regional` / `overseas-regional` 为可独立订阅的域名型地区覆盖；`mainland-fallback` / `overseas-fallback` 是配合专项使用的补集。同一地区选一种（`bulk.exclusiveWith`），不能重复加入。 `matchesPath` 为 DOMAIN / DOMAIN-SUFFIX 行，`rowProvenancePath` 提供来源。默认关闭，不参与普通服务反查或自动合并；明确业务规则先于地区规则，策略由使用者选。
+地区兜底 `scope=regional-fallback`：大陆兜底规则 `mainland-regional`、海外兜底规则 `overseas-regional` 分别可单独订阅，不依赖任何专项规则。`matchesPath` 为 DOMAIN / DOMAIN-SUFFIX 行，`rowProvenancePath` 与适用的补充来源元数据提供出处。默认关闭，不参与普通服务反查或自动合并；与明确业务规则同时使用时，将业务规则放在前面。策略由使用者选。
 
 ## 选型契约
 
-每个 ids 项及详情中的 selection 都提供 purpose、variant、supported、recommended、exclusiveWith、stage、priority、before、syntax 和 ruleTypes。按客户端和语法展示各候选的区别。standalone 为正式独立使用范围，不是业务实测结论。optionalDerivative 为真的补充版仅用于已经加载相应专项的组合，禁止作为默认替换。先明确专项，再选地区兜底，同地区互斥。反查值为单 ID 或多归属 ID 数组。历史目录缺少这些字段时回读详情并明确缺项，不推测。
+每个 ids 项及详情中的 selection 都提供 purpose、variant、supported、recommended、exclusiveWith、stage、priority、before、syntax 和 ruleTypes。按客户端和语法展示各候选的区别。standalone 为正式独立使用范围，不是业务实测结论。现行正式集合不提供依赖其他订阅的补充版。先明确专项，再选地区兜底。反查值为单 ID 或多归属 ID 数组。历史目录缺少这些字段时回读详情并明确缺项，不推测。
 
 ## 入口
 

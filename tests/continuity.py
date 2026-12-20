@@ -1,7 +1,7 @@
 """Offline link, coverage and rollback gates. No writes to remote refs."""
 import json,subprocess,tempfile,csv,hashlib,sys,os
 sys.path.insert(0,'.')
-from build.retire import verify_transition
+from build.retire import verify_transition,REGIONAL_IDS
 from pathlib import Path as P
 def require(ok,reason):
     if not ok:raise ValueError(reason)
@@ -10,7 +10,9 @@ def can_restore(old,live):
     return set(live['files'])<=set(old['files'])
 def check_prior(prior,now,prior_digest=None):
     removed=verify_transition(prior,now,prior_digest)
-    require(prior['services'].keys()<=now['services'].keys(),'lost service ID')
+    retired_ids={now['retiredPaths'][p]['oldId'] for p in removed
+                 if now['retiredPaths'][p].get('kind')=='regional-supplement'}
+    require(prior['services'].keys()-now['services'].keys()==retired_ids and retired_ids<=REGIONAL_IDS.keys(),'lost service ID')
     for k,part in prior['files'].items():
         if k not in removed:require(all(part.get(a)==now['files'][k].get(a) for a in ('id','format','client','aliasOf')),k)
     return removed
@@ -61,6 +63,6 @@ if __name__=='__main__':
         prior_path=P(sys.argv[sys.argv.index('--prior')+1])
         prior=data(prior_path)
         retired=check_prior(prior,m,hashlib.sha256(prior_path.read_bytes()).hexdigest())
-        print('retained',len(prior['files'])-len(retired),'prior paths and',len(prior['services']),'IDs; retired only declared aliases:',len(retired))
+        print('retained',len(prior['files'])-len(retired),'prior paths and',len(prior['services']),'IDs; retired only declared paths:',len(retired))
         if not can_restore(prior,m):print('guard blocks rollback to smaller prior manifest')
     drill(root)

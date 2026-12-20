@@ -1,5 +1,5 @@
 translate 翻译|GoogleTranslate @translate =translate.googleapis.com =translate.google.com
-apns 苹果推送|ApplePush @apple push.apple.com
+apns 苹果推送|ApplePush @apns-cname push.apple.com =1.courier2-push-apple.com.akadns.net =2.courier2-push-apple.com.akadns.net
 auth 身份认证|Login @login =accounts.google.com =login.microsoftonline.com =login.live.com =account.apple.com =appleid.apple.com
 wechatpay 微信支付|WeixinPay tencent wechatpay.cn
 alipay 支付宝 alibaba alipay.com alipay.cn alipay.com.cn alipayobjects.com alipayplus.com

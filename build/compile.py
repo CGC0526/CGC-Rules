@@ -271,10 +271,15 @@ def compile_all(sha,incremental=False):
     from build import names
     from build import retire
     retirement=retire.load()
+    regional_retirement=retire.load_regional()
     short_paths=names.build(info,files,index,out,write,retirement.get('paths'))
     if retirement:
         retire.verify_targets(retirement,files,short_paths)
         write(retire.REGISTRY,P(retire.REGISTRY).read_text())
+    if regional_retirement:
+        retire.verify_targets(regional_retirement,files,short_paths)
+        need(not info.keys() & retire.REGIONAL_IDS.keys(),'retired regional ID remains live')
+        retire.verify_regional_coverage(regional_retirement,files,out)
     from build.selection import enrich
     enrich(index)
     for path,data in index.items():
@@ -287,6 +292,9 @@ def compile_all(sha,incremental=False):
     if retirement:
         manifest['retiredPaths']=retirement['paths']
         manifest['retirementBaseline']=retirement['priorManifestSha256']
+    if regional_retirement:
+        manifest.setdefault('retiredPaths',{}).update(regional_retirement['paths'])
+        manifest['regionalRetirementBaseline']=regional_retirement['priorManifestSha256']
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=1)+'\n')
     print(len(services),'services',len(records),'rules',len(groups),'groups',len(files),'files',len(overlaps),'reviewed overlaps')
 if __name__=='__main__':

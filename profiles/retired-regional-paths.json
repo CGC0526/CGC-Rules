@@ -1,0 +1,184 @@
+{
+  "paths": {
+    "Loon/combined/mainland-fallback.list": {
+      "canonical": "Loon/combined/mainland-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "Loon/combined/mainland-regional.list",
+      "replacementId": "mainland-regional",
+      "sha256": "7523f401c03b4896bcc550065a59d4a63c6d70f23a99069ff8a9acc1da0d4eee"
+    },
+    "Loon/combined/overseas-fallback.list": {
+      "canonical": "Loon/combined/overseas-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "Loon/combined/overseas-regional.list",
+      "replacementId": "overseas-regional",
+      "sha256": "73c53d6dd0048d8559b51ceb4d042f1f8e093c4aad9db8047057de84551951a1"
+    },
+    "Shadowrocket/combined/mainland-fallback.list": {
+      "canonical": "Shadowrocket/combined/mainland-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "Shadowrocket/combined/mainland-regional.list",
+      "replacementId": "mainland-regional",
+      "sha256": "7523f401c03b4896bcc550065a59d4a63c6d70f23a99069ff8a9acc1da0d4eee"
+    },
+    "Shadowrocket/combined/overseas-fallback.list": {
+      "canonical": "Shadowrocket/combined/overseas-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "Shadowrocket/combined/overseas-regional.list",
+      "replacementId": "overseas-regional",
+      "sha256": "73c53d6dd0048d8559b51ceb4d042f1f8e093c4aad9db8047057de84551951a1"
+    },
+    "Stash/classical/mainland-fallback.yaml": {
+      "canonical": "Stash/classical/mainland-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "Stash/classical/mainland-regional.yaml",
+      "replacementId": "mainland-regional",
+      "sha256": "2d2de80b83e6e9e5d543ad3d8cc081738528993c5d30d5394721e4405e4fc2d4"
+    },
+    "Stash/classical/overseas-fallback.yaml": {
+      "canonical": "Stash/classical/overseas-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "Stash/classical/overseas-regional.yaml",
+      "replacementId": "overseas-regional",
+      "sha256": "17b774830dd3a3a97ae00cf0f335df65bbb7a26437e0b37c3daa953c47b89006"
+    },
+    "Stash/domain/mainland-fallback.yaml": {
+      "canonical": "Stash/domain/mainland-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "Stash/domain/mainland-regional.yaml",
+      "replacementId": "mainland-regional",
+      "sha256": "6653a3a67da4715a6ad04ac7f9b3682a6fb65df7d5c2514e695a5628f6094192"
+    },
+    "Stash/domain/overseas-fallback.yaml": {
+      "canonical": "Stash/domain/overseas-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "Stash/domain/overseas-regional.yaml",
+      "replacementId": "overseas-regional",
+      "sha256": "8fdb500fb4578d39f4f5813bb11e8ce277ecc2eb161957369042867a3fffc0f0"
+    },
+    "Surge/combined/mainland-fallback.list": {
+      "canonical": "Surge/combined/mainland-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "Surge/combined/mainland-regional.list",
+      "replacementId": "mainland-regional",
+      "sha256": "7523f401c03b4896bcc550065a59d4a63c6d70f23a99069ff8a9acc1da0d4eee"
+    },
+    "Surge/combined/overseas-fallback.list": {
+      "canonical": "Surge/combined/overseas-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "Surge/combined/overseas-regional.list",
+      "replacementId": "overseas-regional",
+      "sha256": "73c53d6dd0048d8559b51ceb4d042f1f8e093c4aad9db8047057de84551951a1"
+    },
+    "Surge/domain/mainland-fallback.list": {
+      "canonical": "Surge/domain/mainland-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "Surge/domain/mainland-regional.list",
+      "replacementId": "mainland-regional",
+      "sha256": "71b96080d1d03f59848898b29277a2615004575b3bc95cb558a4945ef748d72e"
+    },
+    "Surge/domain/overseas-fallback.list": {
+      "canonical": "Surge/domain/overseas-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "Surge/domain/overseas-regional.list",
+      "replacementId": "overseas-regional",
+      "sha256": "e18e85e495fedfb0a31eb5ece73fc861acdd936c016eade5add5b31df47935e4"
+    },
+    "Surge/non-ip/mainland-fallback.list": {
+      "canonical": "Surge/non-ip/mainland-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "Surge/non-ip/mainland-regional.list",
+      "replacementId": "mainland-regional",
+      "sha256": "7523f401c03b4896bcc550065a59d4a63c6d70f23a99069ff8a9acc1da0d4eee"
+    },
+    "Surge/non-ip/overseas-fallback.list": {
+      "canonical": "Surge/non-ip/overseas-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "Surge/non-ip/overseas-regional.list",
+      "replacementId": "overseas-regional",
+      "sha256": "73c53d6dd0048d8559b51ceb4d042f1f8e093c4aad9db8047057de84551951a1"
+    },
+    "mihomo/classical/mainland-fallback.yaml": {
+      "canonical": "mihomo/classical/mainland-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "mihomo/classical/mainland-regional.yaml",
+      "replacementId": "mainland-regional",
+      "sha256": "2d2de80b83e6e9e5d543ad3d8cc081738528993c5d30d5394721e4405e4fc2d4"
+    },
+    "mihomo/classical/overseas-fallback.yaml": {
+      "canonical": "mihomo/classical/overseas-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "mihomo/classical/overseas-regional.yaml",
+      "replacementId": "overseas-regional",
+      "sha256": "17b774830dd3a3a97ae00cf0f335df65bbb7a26437e0b37c3daa953c47b89006"
+    },
+    "mihomo/domain/mainland-fallback.yaml": {
+      "canonical": "mihomo/domain/mainland-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "mihomo/domain/mainland-regional.yaml",
+      "replacementId": "mainland-regional",
+      "sha256": "6653a3a67da4715a6ad04ac7f9b3682a6fb65df7d5c2514e695a5628f6094192"
+    },
+    "mihomo/domain/overseas-fallback.yaml": {
+      "canonical": "mihomo/domain/overseas-regional.yaml",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "mihomo/domain/overseas-regional.yaml",
+      "replacementId": "overseas-regional",
+      "sha256": "8fdb500fb4578d39f4f5813bb11e8ce277ecc2eb161957369042867a3fffc0f0"
+    },
+    "sources/region-fallback/mainland-fallback.list": {
+      "canonical": "sources/region-fallback/mainland-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "sources/region-fallback/mainland-regional.list",
+      "replacementId": "mainland-regional",
+      "sha256": "7523f401c03b4896bcc550065a59d4a63c6d70f23a99069ff8a9acc1da0d4eee"
+    },
+    "sources/region-fallback/mainland-fallback.tsv": {
+      "canonical": "sources/region-fallback/mainland-regional.tsv",
+      "kind": "regional-supplement",
+      "oldId": "mainland-fallback",
+      "replacement": "sources/region-fallback/mainland-regional.tsv",
+      "replacementId": "mainland-regional",
+      "sha256": "a4725e083b9a9b1139bca93420cd99b3f2e74d58c1d9049e948b77debab2790e"
+    },
+    "sources/region-fallback/overseas-fallback.list": {
+      "canonical": "sources/region-fallback/overseas-regional.list",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "sources/region-fallback/overseas-regional.list",
+      "replacementId": "overseas-regional",
+      "sha256": "73c53d6dd0048d8559b51ceb4d042f1f8e093c4aad9db8047057de84551951a1"
+    },
+    "sources/region-fallback/overseas-fallback.tsv": {
+      "canonical": "sources/region-fallback/overseas-regional.tsv",
+      "kind": "regional-supplement",
+      "oldId": "overseas-fallback",
+      "replacement": "sources/region-fallback/overseas-regional.tsv",
+      "replacementId": "overseas-regional",
+      "sha256": "631185d75fb3820585ac0a066208b8e27ab761e5c9045bb3cf980fe28716bb5d"
+    }
+  },
+  "priorFixed": "263397c128919b31b0d63ec27f3d2bb33d96d79d",
+  "priorManifestSha256": "a3d6ab27cdc882068fff2c94e83d7a4dda184a2bcc69bfdd85a8ae85abd6dd32",
+  "schema": 1,
+  "scope": "regional-supplements-only"
+}

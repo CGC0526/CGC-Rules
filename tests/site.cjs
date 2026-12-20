@@ -6,8 +6,7 @@ const fields={};
 function el(){return {children:[],value:'',append(...x){this.children.push(...x)},replaceChildren(...x){this.children=x},setAttribute(){}}}
 for(const [,id] of html.matchAll(/id="([^"]+)"/g))fields[id]=el();
 const regions={};
-for(const side of ['mainland','overseas'])for(const variant of ['regional','fallback']){
- const key=side+'-'+variant;
+for(const key of ['mainland-regional','overseas-regional']){
  regions[key]=fs.readFileSync('dist/sources/region-fallback/'+key+'.list','utf8').trim().split(/\r?\n/);
 }
 const ctx={regions,document:{getElementById:id=>fields[id],createElement:el},assert,
@@ -36,16 +35,8 @@ picked.clear();picked.add('ads-hagezi-light');$('probe').value='telemetry.001-st
 bulkSets.set('ads-hagezi-light',new Set(['telemetry.001-studio.com']));batch();assert.ok($('trace').textContent.includes('首次命中 '+pretty('ads-hagezi-light')));
 $('probe').value='sub.telemetry.001-studio.com';batch();assert.match($('trace').textContent,/未命中/);
 picked.clear();picked.add('sukka-reject-ip');$('probe').value='192.0.2.1';batch();assert.match($('warn').textContent,/ASN/);assert.match($('trace').textContent,/无法确定/);
-for(const side of ['mainland','overseas']){
- const full=regionalIndex(regions[side+'-regional']);
- const part=regionalIndex(regions[side+'-fallback']);
- const back=domainDelta(part,full);
- assert.equal(back.covered,regions[side+'-fallback'].length);
- assert.equal(back.partial+back.absent,0);
- const front=domainDelta(full,part);
- assert.equal(front.covered+front.partial+front.absent,regions[side+'-regional'].length);
- assert.ok(front.absent+front.partial>0);
-}
+for (const k of ['mainland-fallback','overseas-fallback']) assert.ok(!m.services[k]);
+for (const k of ['mainland-regional','overseas-regional']) assert.ok(regionalIndex(regions[k]).total>0 || regions[k].length>0);
 const region='mainland-regional';
 const index=regionalIndex(['DOMAIN,login.example.org','DOMAIN-SUFFIX,media.example.org']);
 assert.ok(index.has('login.example.org')&&!index.has('sub.login.example.org'));
@@ -59,9 +50,6 @@ assert.match($('trace').textContent,/前置规则未完整验证/);
 bulkSets.set(region,index);$('probe').value='img.media.example.org';batch();
 assert.ok($('trace').textContent.includes('首次命中 '+pretty(region)));
 $('compareCN').onclick();assert.match($('scopeResult').textContent,/完整覆盖 2/);
-picked.add('mainland-fallback');batch();assert.equal($('scopeResult').textContent,'');
-$('compareCN').onclick();assert.match($('scopeResult').textContent,/无法完整比较/);assert.match($('warn').textContent,/只选一种/);
-assert.ok($('bs').disabled&&$('bf').disabled);
 picked.clear();picked.add('overseas-regional');picked.add('apple-cn-cdn');batch();
 assert.match($('warn').textContent,/移到地区规则之前/);
 assert.ok($('bf').disabled);
@@ -83,7 +71,8 @@ for(const c of ['Surge','Loon','Stash','Shadowrocket','mihomo']){
 bcard.children[2].children[0].onclick();assert.equal(copied,root+'stable/'+m.shortPaths[cp]);
 if(m.retiredPaths){
  const [old,mapping]=Object.entries(m.retiredPaths)[0];
- assert.equal(Object.keys(m.retiredPaths).length,278);
+ assert.equal(Object.values(m.retiredPaths).filter(r=>r.kind!=='regional-supplement').length,278);
+ assert.equal(Object.values(m.retiredPaths).filter(r=>r.kind==='regional-supplement').length,22);
  assert.equal(retiredLookup(root+'stable/'+old).target,root+'stable/'+mapping.replacement);
  assert.equal(retiredLookup(old).target,root+'stable/'+mapping.replacement);
  assert.equal(retiredLookup(root+ref+'/'+old),null);

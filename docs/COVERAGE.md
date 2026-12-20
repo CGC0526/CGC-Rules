@@ -4,7 +4,7 @@
 
 ~~~bash
 python build/coverage_map.py --client Surge mainland-plus mainland-regional --detail > migration.json
-python build/coverage_map.py overseas-regional translate global-plus overseas-fallback --require-domain-cover
+python build/coverage_map.py global-plus translate overseas-regional --require-domain-cover
 python tests/check.py CoverageTests
 ~~~
 
@@ -14,9 +14,7 @@ python tests/check.py CoverageTests
 
 ## 维护
 
-CI 用 tests/check.py 锁定 v3.2.4 的四组有向差异。国内和海外精选换独立版各有 4 和 118 条无交集。独立版与全部单项、兼容表加对应补集相比，各有 1708 和 9069 条无交集，29 和 384 条局部覆盖。全选仅用于诊断。
-
-出现差异时在新旧两个工作树运行 test_regional_delta 中同样的 report 调用，对比 rows 中目标与状态，说明每项变化的归属和影响。审核通过再更新对应 baseline。不得自动接受新摘要。已覆盖项删除、策略变化和新增宽匹配还需依赖独立的连续性与范围审查。
+CI 在两份现行地区兜底规则上验证精选集的覆盖下限，也核验此前正式规则及退役补充版的匹配范围不丢失。需要查实际差额时，对同一参考及新旧生成产物跑同方向的静态比对，分别记录完整、局部和未匹配。只有组合里能命中，不代表该规则集可以单独使用；静态覆盖不等于客户端真机命中。
 
 ## 五端检查和首批复核
 
@@ -61,5 +59,3 @@ stage 10 的专项先于 stage 20 的地区兜底，最后才是客户端最终�
 
 - HaGeZi Light 2026.1219.2303.16 的精确主机新增和移除各 37 个，总计 92088 个。GPL 许可摘要相同，README 差异限于数字，保护清单无交集。nr.mi.com 与小米通用域名相交，ttdl-ads.b-cdn.net 与海外独立版相交。过滤包保持可选，检查拒绝预匹配和误拦截，不自动加入基础版。
 - GeoSite 202612192203 的 55 组对照仅两组改变。Vercel 增加 5 个后缀，境外 AI 增加 8 个后缀，均与锁定的生产方转换结果一致。v0.app 同时出现在两组，按实际用途选定优先级，不能以跨集重叠为由删除。
-- 海外补充版与 Vercel 共享 v0.com 和 turborepo.dev。保留原补充版范围，先加载 Vercel 专项，再加载地区兜底。overrides/regional-overlaps.json 按归属、匹配类型、值和派生项逐条登记。登记失效、不同归属或范围改变须重新复核。其他地区表与正式单项未删减。
-- 海外独立版与补充版加全部核心和 Loon 兼容项的静态差异仅两条。vercel-insights.com 从无交集变为完整覆盖，vercel-storage.com 从局部变为完整覆盖。更新后无交集 9066，局部 385。国内差异不变。此项不代替独立订阅测试。

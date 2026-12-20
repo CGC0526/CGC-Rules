@@ -103,7 +103,7 @@ def refs():
 
 
 def product_change(prior, now):
-    # Exact continuity, including any explicitly approved alias retirements, is enforced
+    # Exact continuity, including any explicitly approved path retirements, is enforced
     # separately by tests/continuity.py, never by a blanket deletion exception here.
     require(VERSION.fullmatch(prior['version']) and VERSION.fullmatch(now['version']), 'invalid version')
     version = lambda m: tuple(int(x) for x in m['version'].split('.'))
@@ -185,9 +185,9 @@ def prepare():
             print(f'- {key}: `{val}`', file=f)
         print(f"- Risk: {diff['risk']} ({', '.join(diff['review']) or 'none'}); "
               f"rule rows +{len(diff['added'])}/-{len(diff['removed'])}; "
-              f"new retired aliases: {len(retired)}", file=f)
+              f"new retired paths: {len(retired)}", file=f)
         if retired:
-            print('<details><summary>New retired aliases and preferred replacements</summary>', file=f)
+            print('<details><summary>New retired paths and preferred replacements</summary>', file=f)
             print(file=f)
             for path in sorted(retired):
                 print(f"- `{path}` → `{now['retiredPaths'][path]}`", file=f)
