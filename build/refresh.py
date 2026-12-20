@@ -37,9 +37,16 @@ def stage(repo,sha,lock):
         print('No input changes')
         return False
     (target/'review.diff').write_text('\n'.join(changes))
+    evidence_path=target/'sources/region-classification.json'
+    evidence=json.loads(evidence_path.read_bytes())
+    if evidence['commit']!=lock['commit']:
+        raise ValueError('region classification baseline is stale')
+    # Keep reviewed membership unchanged and validate every include edge below.
+    evidence['commit']=sha
+    evidence_path.write_text(json.dumps(evidence,indent=2,ensure_ascii=False)+'\n')
     lock.update(commit=sha,retrieved=datetime.datetime.now(datetime.timezone.utc).isoformat())
     (target/'sources/lock.json').write_text(json.dumps(lock,indent=2)+'\n')
-    for cmd in [['build/compile.py',sha],['tests/check.py']]:
+    for cmd in [['build/compile.py',sha],['tests/region_membership.py'],['tests/check.py']]:
         subprocess.run([sys.executable,*cmd],cwd=target,check=True)
     print('Isolated candidate only. Inspect raw diff, network scope, and provenance before PR.',target)
     return True

@@ -54,6 +54,10 @@ class RefreshTest(unittest.TestCase):
             return changed if path == input_path else changed_bytes if path == bytes_path else Path(path).read_bytes()
         with patch.object(refresh, 'get', side_effect=get):
             self.assertTrue(refresh.stage(repo, sha, lock))
+        evidence = json.loads(Path('sources/region-classification.json').read_bytes())
+        self.assertEqual(evidence['commit'], original['commit'])
+        self.assertEqual(json.loads((root/'sources/region-classification.json').read_bytes()),
+                         dict(evidence, commit=sha))
         self.assertEqual((root/'LICENSE').read_bytes(), Path('LICENSE').read_bytes())
         self.assertEqual((root/input_path).read_bytes(), changed)
         self.assertEqual(Path(input_path).read_bytes(), before)
