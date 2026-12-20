@@ -13,7 +13,7 @@
 2. 后续按 [冻结候选与正式发布](docs/PROMOTION.md) 操作：Verify 先完成只读验证并冻结产物。所有者确认同一候选的来源、运行及回执，再将已验过的同一产物发布；禁止发布阶段重建。
 3. 重新 clone 已发布分支到独立目录，在源项目执行 `python build/verify.py stable /path/to/clone` 与 `python build/verify.py SHA /path/to/clone`。SHA 应等于信任的产物提交。对镜像可传第三个参数为基础 URL，按同一相对路径校验。未配置默认镜像。
 4. 生成目录前以已验收 manifest 为准，运行 `python build/index.py 产物完整SHA`。更新 docs 与网站缓存。站点读取 stable 清单和固定提交，在网络异常时回退到带校验值的本地快照。首版网站使用 web/index.html 与固定版 manifest.json 重命名的 fallback.json。
-5. 回滚先核对历史提交与清单、对比现有路径。不得丢失后来新增的正式链接。若路径集合一致，在干净的发布克隆内执行下列命令，变量 GOOD 为已验收产物 SHA。用新提交恢复旧树，不改写历史。切换前先核对 candidate 和旧清单，切换后再次执行 verify。若路径不同，须另建保留全部入口的回退版本。
+5. 回滚先核对历史提交、清单、现行入口与[退役记录](docs/RETIREMENT.md)。不能丢失现行正式链接，也不能悄然恢复已退役入口。先用 `python tests/continuity.py --rollback proposed.json live.json` 对已核验的两个清单运行只读门禁。仅通过后在干净的发布克隆内执行下列命令，变量 GOOD 为已验收产物 SHA。用新提交恢复旧树，不改写历史。切换前先核对 candidate 和旧清单，切换后再次执行 verify。若不兼容，须另建保留现行入口及退役记录的恢复候选，并完成同等验收。
 
 ```sh
 git fetch origin stable

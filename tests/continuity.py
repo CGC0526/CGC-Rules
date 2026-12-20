@@ -1,21 +1,24 @@
 """Offline link, coverage and rollback gates. No writes to remote refs."""
 import json,subprocess,tempfile,csv,hashlib,sys,os
 sys.path.insert(0,'.')
-from build.retire import verify_transition,REGIONAL_IDS
+from build.retire import unique_json,validate_release_transition
 from pathlib import Path as P
 def require(ok,reason):
     if not ok:raise ValueError(reason)
-def data(path):return json.loads(P(path).read_bytes())
+def data(path):return unique_json(P(path).read_bytes())
 def can_restore(old,live):
-    return set(live['files'])<=set(old['files'])
-def check_prior(prior,now,prior_digest=None):
-    removed=verify_transition(prior,now,prior_digest)
-    retired_ids={now['retiredPaths'][p]['oldId'] for p in removed
-                 if now['retiredPaths'][p].get('kind')=='regional-supplement'}
-    require(prior['services'].keys()-now['services'].keys()==retired_ids and retired_ids<=REGIONAL_IDS.keys(),'lost service ID')
-    for k,part in prior['files'].items():
-        if k not in removed:require(all(part.get(a)==now['files'][k].get(a) for a in ('id','format','client','aliasOf')),k)
-    return removed
+    retired=live.get('retiredPaths',{})
+    candidate_records=old.get('retiredPaths',{})
+    retired_ids={d['oldId'] for d in retired.values() if d.get('kind')=='regional-supplement'}
+    return (live['files'].keys()<=old['files'].keys()
+            and live['services'].keys()<=old['services'].keys()
+            and not old['files'].keys() & retired.keys()
+            and not old['services'].keys() & retired_ids
+            and candidate_records==retired
+            and all(all(o.get(k)==old['files'][p].get(k) for k in ('id','format','client','aliasOf'))
+                    for p,o in live['files'].items()))
+def check_prior(prior,now,prior_digest=None,*,out=None):
+    return validate_release_transition(prior,now,prior_digest,out=out)[0]
 def catalog(m):
     items=list(csv.DictReader(open('docs/catalog.csv',encoding='utf-8-sig')))
     root='https://raw.githubusercontent.com/CGC0526/CGC-Rules/'
@@ -57,12 +60,19 @@ def drill(root):
         require(git('rev-parse','stable^')==bad,'history lost')
         print('isolated recovery passed',good)
 if __name__=='__main__':
+    if sys.argv[1:2]==['--rollback']:
+        if len(sys.argv)!=4:
+            raise SystemExit('usage: tests/continuity.py --rollback proposed.json live.json')
+        require(can_restore(data(sys.argv[2]),data(sys.argv[3])),
+                'unsafe rollback: live path/ID continuity or exact retirement history differs')
+        print('rollback preserves live IDs, paths, and the exact retirement history')
+        raise SystemExit(0)
     root=P('dist');m=data(root/'manifest.json')
     if '--catalog' in sys.argv:catalog(m)
     if '--prior' in sys.argv:
         prior_path=P(sys.argv[sys.argv.index('--prior')+1])
         prior=data(prior_path)
-        retired=check_prior(prior,m,hashlib.sha256(prior_path.read_bytes()).hexdigest())
+        retired=check_prior(prior,m,hashlib.sha256(prior_path.read_bytes()).hexdigest(),out=root)
         print('retained',len(prior['files'])-len(retired),'prior paths and',len(prior['services']),'IDs; retired only declared paths:',len(retired))
-        if not can_restore(prior,m):print('guard blocks rollback to smaller prior manifest')
+        if not can_restore(prior,m):print('guard blocks unsafe rollback (path/ID continuity or retirement history); use a reviewed forward restoration')
     drill(root)

@@ -26,6 +26,14 @@ SHAPE=re.compile(r'^(Surge|Loon|Stash|Shadowrocket|mihomo)/(combined|non-ip|doma
 HEX=re.compile(r'[a-f0-9]{64}\Z')
 def require(test,why):
     if not test:raise ValueError(why)
+def unique_json(raw):
+    def reject_duplicate(pairs):
+        result={}
+        for k,v in pairs:
+            require(k not in result,('duplicate JSON member',k))
+            result[k]=v
+        return result
+    return json.loads(raw,object_pairs_hook=reject_duplicate)
 def shape(path,r):
     m=SHAPE.fullmatch(path)
     require(m and set(r)=={'replacement','canonical','sha256'} and HEX.fullmatch(r['sha256']),(path,'invalid retirement shape'))
@@ -36,7 +44,7 @@ def shape(path,r):
 def load():
     path=P(REGISTRY)
     if not path.exists():return {}
-    r=json.loads(path.read_text())
+    r=unique_json(path.read_bytes())
     require(set(r)=={'schema','scope','priorManifestSha256','priorFixed','paths'} and r['schema']==1 and r['scope']=='legacy-domains-aliases-only' and HEX.fullmatch(r['priorManifestSha256']) and re.fullmatch(r'[a-f0-9]{40}',r['priorFixed']) and isinstance(r['paths'],dict),'invalid retirement registry')
     require(r['paths'],'empty retirement registry')
     for p,row in r['paths'].items():shape(p,row)
@@ -44,7 +52,7 @@ def load():
 def load_regional():
     path=P(REGIONAL_REGISTRY)
     if not path.exists():return {}
-    r=json.loads(path.read_text())
+    r=unique_json(path.read_bytes())
     require(set(r)=={'schema','scope','priorManifestSha256','priorFixed','paths'} and r['schema']==1
             and r['scope']=='regional-supplements-only' and r['priorFixed']==REGIONAL_FIXED
             and r['priorManifestSha256']==REGIONAL_PRIOR and isinstance(r['paths'],dict)
@@ -101,8 +109,14 @@ def verify_regional_coverage(reg,files,out):
             require((t,v) in proposed or any('.'.join(parts[i:]) in suf for i in range(len(parts))),
                     (p,(t,v),'replacement loses a baseline match'))
 def verify_targets(reg,files,pref):
+    paths=reg.get('paths',{})
+    targets=set()
     regional=set()
-    for old,r in reg.get('paths',{}).items():
+    for old,r in paths.items():
+        dest=r.get('replacement')
+        require(isinstance(dest,str) and dest not in paths and dest not in targets,
+                (old,'missing, chained, cyclic or repeated retirement replacement'))
+        targets.add(dest)
         if r.get('kind')=='regional-supplement':
             k,new,dest,client,fmt=regional_shape(old,r)
             target=files.get(dest,{})
@@ -152,3 +166,26 @@ def verify_transition(old,new,old_manifest_digest=None):
         r=now[p];o=old['files'][p];n=old['files'].get(r['replacement'],{})
         require(not o.get('client') and o.get('aliasOf')==n.get('aliasOf')==r['canonical'] and old['shortPaths'].get(r['canonical'])==r['replacement'] and o['sha256']==n.get('sha256')==r['sha256'] and new['files'][r['replacement']]['sha256']==r['sha256'] and old['files'][p]['bytes']==new['files'][r['replacement']]['bytes'],(p,'prior alias and new target differ'))
     return removed
+
+def validate_release_transition(old,new,prior_digest,*,out=None):
+    """Shared report/continuity policy: derive ID retirement from proven path records."""
+    removed=verify_transition(old,new,prior_digest)
+    paths=new.get('retiredPaths',{})
+    declared={p:r for p,r in paths.items() if r.get('kind')=='regional-supplement'}
+    retirements={}
+    for p in sorted(removed):
+        r=declared.get(p)
+        if r:
+            entry=retirements.setdefault(r['oldId'],dict(replacement=r['replacementId'],paths=[]))
+            require(entry['replacement']==r['replacementId'],(p,'inconsistent service replacement'))
+            entry['paths'].append(p)
+    require(old['services'].keys()-new['services'].keys()==retirements.keys(),
+            'lost or misdeclared published ID')
+    for p in old['files'].keys()-removed:
+        require(all(old['files'][p].get(a)==new['files'][p].get(a) for a in ('id','format','client','aliasOf')),
+                (p,'published path identity changed'))
+    if declared and out is not None:
+        registry=load_regional()
+        require(registry and registry['paths']==declared,'regional transition differs from exact source declaration')
+        verify_regional_coverage(registry,new['files'],out)
+    return removed,retirements

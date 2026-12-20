@@ -46,14 +46,27 @@ jobs:
         run: python tests/refresh.py && python tests/retire.py
       - if: steps.scope.outputs.mode != 'light'
         run: node tests/site.cjs && python tests/site_prepare.py
-      - if: steps.scope.outputs.mode != 'light' && (github.event_name == 'push' || github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch')
+      - name: Verify published continuity, historical Fixed, and Mihomo runtime
+        id: runtime_gate
+        if: steps.scope.outputs.mode != 'light' && (github.event_name == 'push' || github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch')
+        env:
+          CGC_MIHOMO_DIAGNOSTICS_DIR: ${{ runner.temp }}/cgc-mihomo-diagnostics
         run: |
           git fetch -q --depth=1 https://github.com/CGC0526/CGC-Rules.git stable
           git show FETCH_HEAD:manifest.json > "$RUNNER_TEMP/prior.json"
           git show FETCH_HEAD:provenance.json > "$RUNNER_TEMP/prior-rules.json"
           python tests/continuity.py --prior "$RUNNER_TEMP/prior.json"
-          python build/report.py "$RUNNER_TEMP/prior-rules.json"
+          python build/report.py "$RUNNER_TEMP/prior-rules.json" --prior-manifest "$RUNNER_TEMP/prior.json"
+          python tests/fixed_retirement.py --fetch-fixed
           bash tests/core.sh
+      - name: Upload bounded Mihomo diagnostics on failure
+        if: failure() && steps.runtime_gate.outcome == 'failure'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: mihomo-diagnostics-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/cgc-mihomo-diagnostics
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Preflight strict release inputs (read-only)
         if: steps.scope.outputs.mode != 'light' && (github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository))
         env:

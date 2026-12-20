@@ -149,7 +149,7 @@ def prepare():
         print('Stable already has this version; no candidate.')
         return
     run(sys.executable, 'tests/continuity.py', '--prior', str(baseline))
-    run(sys.executable, 'build/report.py', str(provenance))
+    run(sys.executable, 'build/report.py', str(provenance), '--prior-manifest', str(baseline))
     tree, obj = product_objects(source, prior, now['version'])
     PACKAGE.mkdir()
     try:
@@ -185,7 +185,7 @@ def prepare():
             print(f'- {key}: `{val}`', file=f)
         print(f"- Risk: {diff['risk']} ({', '.join(diff['review']) or 'none'}); "
               f"rule rows +{len(diff['added'])}/-{len(diff['removed'])}; "
-              f"new retired paths: {len(retired)}", file=f)
+              f"new retired paths: {len(retired)}; published ID retirements: {len(diff.get('declaredRetirements', {}))}", file=f)
         if retired:
             print('<details><summary>New retired paths and preferred replacements</summary>', file=f)
             print(file=f)
@@ -271,7 +271,7 @@ def restore():
     baseline, provenance = read_baseline(r['prior_stable'])
     require(product_change(json.loads(baseline.read_bytes()), now), 'candidate version did not advance')
     run(sys.executable, 'tests/continuity.py', '--prior', str(baseline))
-    run(sys.executable, 'build/report.py', str(provenance), '--gate')
+    run(sys.executable, 'build/report.py', str(provenance), '--prior-manifest', str(baseline), '--gate')
     require(product_objects(source, r['prior_stable'], r['version']) == (r['tree'], r['product']),
             'artifact Git tree or product mismatch')
     p = AUDIT / 'catalog.csv'
