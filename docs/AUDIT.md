@@ -1,6 +1,14 @@
 # 正式验收与历史索引
 
-## 本页最新验收：v3.2.4
+## v4.0.0 · 2026-12-20
+
+[正式版](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.0.0) · [Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/50574667762) · [发布与复验](https://github.com/CGC0526/CGC-Rules/actions/runs/50576617101)
+
+- 源码 `1e962bc9c544f1c191b88c96f070db20c5d0f7a6`，Stable 与 Fixed `263397c128919b31b0d63ec27f3d2bb33d96d79d`。
+- 提交、标签和 Stable 各回读 15,409 份，含清单自身。清单 SHA-256 为 `a3d6ab27cdc882068fff2c94e83d7a4dda184a2bcc69bfdd85a8ae85abd6dd32`。首次 Stable 遇 HTTP 429，同一审批复验成功。
+- 1,515 个单项、83 个组合、14,795 份五端文件。检索站第 13 版的发布指针、备用清单和机器目录与正式包逐字节一致。五端离线测试通过。iOS 实际导入、业务命中与设备性能待测。
+
+## v3.2.4
 
 - [正式发布](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.2.4) · [候选 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/50491529271) · [正式发布与签名](https://github.com/CGC0526/CGC-Rules/actions/runs/50492981017) · [正式目录](CATALOG.md) · [发布后在线目录](https://cgc-rules.pristinegenet1.chatgpt.site)。
 - 源码：`659c5d1cda0dc8388b1cbb32bd2ea32ae71f0c6c`；产物：`ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c`；正式清单 SHA-256：`2da2caa1e21a15130ca26444d6ee5c896f5d28f21312a371d2e677ac961bea8d`。候选、已验证分支、Stable、Fixed 标签指向同一产物。部署后独立验证清单签名和 CSV 摘要；CSV 共 13,202 个订阅路径。

@@ -9,18 +9,18 @@
 
 | 规则库 | 数量 | 订阅与使用 |
 | --- | ---: | --- |
-| [独立服务](docs/CATALOG.md) | 1,342 | [在线检索](https://cgc-rules.pristinegenet1.chatgpt.site) · [AI 调用指南](docs/AI.md) |
-| [聚合规则](docs/USAGE.md) | 79 | [Apple 生态](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/apple-family.list) · [AI 工具](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/ai-tools.list) · [医学影像](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/medical-imaging.list) |
-| 五端订阅文件 | 13,202 | [全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv) · [AI 机器目录](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/ai/catalog.json) |
+| [独立服务](docs/CATALOG.md) | 1,515 | [在线检索](https://cgc-rules.pristinegenet1.chatgpt.site) · [AI 调用指南](docs/AI.md) |
+| [聚合规则](docs/USAGE.md) | 83 | [Apple 生态](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/apple-family.list) · [AI 工具](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/ai-tools.list) · [医学影像](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/medical-imaging.list) |
+| 五端订阅文件 | 14,795 | [全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv) · [AI 机器目录](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/ai/catalog.json) |
 | 独立大名单 / 兼容版本 | 2 / 82 | [HaGeZi Light](docs/HAGEZI-LIGHT.md) · [Sukka IP](docs/SUKKA-IP.md) · [兼容版本](docs/COMPAT-INGEST.md) |
 | 简名订阅入口 | 453 | [命名与旧链接](docs/NAMES.md) |
 <!-- overview:end -->
 
-**正式版本**：[v3.2.4](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.2.4)
+**正式版本**：[v4.0.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.0.0)
 
 **Stable**：跟随正式发布。 **Fixed**：固定到指定版本，适合复现与回退。
 
-[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [3.2.4 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c/manifest.json) · [3.2.3 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/badab0967cfaba9af3bdce151edf5823a10bfa29/manifest.json) · [3.2.2 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/72e55ef09e6bb17e9d6f878422c6781237099dd0/manifest.json) · [3.2.1 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/bc916db15fbd678004f6a8e661c1b3df24c70ca0/manifest.json) · [3.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/2f53301c9d28d75e41d944be9126580424adcaf3/manifest.json) · [3.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/02af85297473b76d6b8689a28626abb02fec728b/manifest.json) · [3.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/122060b62031ee6ba3d40b7be221f54ece21aaea/manifest.json)
+[Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) · [4.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/263397c128919b31b0d63ec27f3d2bb33d96d79d/manifest.json) · [3.2.4 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c/manifest.json) · [3.2.3 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/badab0967cfaba9af3bdce151edf5823a10bfa29/manifest.json) · [3.2.2 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/72e55ef09e6bb17e9d6f878422c6781237099dd0/manifest.json) · [3.2.1 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/bc916db15fbd678004f6a8e661c1b3df24c70ca0/manifest.json) · [3.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/2f53301c9d28d75e41d944be9126580424adcaf3/manifest.json) · [3.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/02af85297473b76d6b8689a28626abb02fec728b/manifest.json) · [3.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/122060b62031ee6ba3d40b7be221f54ece21aaea/manifest.json)
 
 <details>
 <summary>使用与维护说明</summary>

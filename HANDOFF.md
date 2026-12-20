@@ -1,6 +1,15 @@
-# DOT · 当前正式交接基线 v3.2.4
+# DOT · 当前正式交接基线 v4.0.0
 
-以 [最新正式 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v3.2.4) 与 [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) 为准。交接时复核二者和签名，不把 main 的文档提交当成新发布。v3.2.4 源码为 `659c5d1cda0dc8388b1cbb32bd2ea32ae71f0c6c`，正式产物为 `ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c`，统一目录含 13,202 个五端订阅文件。
+以 [最新正式 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.0.0) 与 [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) 为准。交接时复核二者和签名，不把 main 的文档提交当成新发布。v4.0.0 源码为 `1e962bc9c544f1c191b88c96f070db20c5d0f7a6`，正式产物为 `263397c128919b31b0d63ec27f3d2bb33d96d79d`，统一目录含 14,795 个五端订阅文件。
+
+## 4.0 接管任务
+
+先按 [4.0 交接记录](docs/V4.md) 只读复核下列项目。获得用户接管指令后作为唯一维护者继续日检和周审，沿用发布审批。
+
+- 已覆盖并通过离线测试。机器目录与同名选型见 build/selection.py、tests/site.cjs。保留专用策略在地区兜底之前，地区补充版仅作可选派生工具。新增交叉须人工复核。
+- 已补并通过静态验收。按 tests/standalone.json 单独加载正式集，跨集重叠仅提示顺序，禁止据此删减。域名和网段分开检查。双向包含与局部交叉复核见 tests/independent.py 和 build/coverage_map.py。
+- 留待 DOT。以 4.0 Fixed 重测 YouTube、OpenAI、Apple 账户与推送、大陆兜底。分别记录单集覆盖、全库存在及真机命中。173 个官网入口不推断完整业务。禁止整包照搬。保留人工例外，重大策略变化、服务退出或旧链接删除先请用户确认。
+- 发布复核已通过。大批量回读曾遇 HTTP 429，后续评估限速和退避，维持全量哈希验收。
 
 接手先读 [正式验收与历史索引](docs/AUDIT.md)、[验收标准](docs/ACCEPTANCE.md)、[发布与回退](RELEASE.md)、[发布详解](docs/PROMOTION.md)、[维护](MAINTENANCE.md) 和 [设计](DESIGN-STANDARD.md)。一次只允许一名写入者。保留已有日检和周复核，不另设并行写任务。日常更新可形成候选，不替所有者批准发布。不将任何私人配置或图标变更写入本仓库。
 
