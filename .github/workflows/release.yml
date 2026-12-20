@@ -2,6 +2,10 @@ name: Promote reviewed release
 on:
   workflow_dispatch:
     inputs:
+      retirement_approval:
+        description: '仅涉及退役时填写，确认具体退出范围后复制 Verify 的 retirement_approval'
+        type: string
+        required: false
       reviewed_source:
         description: 'Verify 摘要中的完整 main 提交 SHA（40 位）'
         type: string
@@ -31,6 +35,7 @@ jobs:
     timeout-minutes: 75
     env:
       REVIEWED_SOURCE: ${{ inputs.reviewed_source }}
+      RETIREMENT_APPROVAL: ${{ inputs.retirement_approval }}
       CANDIDATE_RUN: ${{ inputs.candidate_run }}
       REVIEWED_RECEIPT: ${{ inputs.reviewed_receipt }}
       CGC_RELEASE_HOLD: ${{ vars.CGC_RELEASE_HOLD }}
@@ -57,5 +62,6 @@ jobs:
           subject-path: dist/manifest.json
       - name: Promote the verified artifact (Stable last)
         env:
+          CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
           GH_TOKEN: ${{ github.token }}
         run: bash build/release.sh promote

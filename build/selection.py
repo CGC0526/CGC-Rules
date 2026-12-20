@@ -17,24 +17,23 @@ def enrich(index):
         b = detail.get('bulk', {})
         scope = b.get('scope')
         region = scope == 'regional-fallback'
-        derived = region and b['variant'] == 'remainder'
+        if region and b['variant'] != 'standalone':
+            raise ValueError('each published regional ruleset must be independently usable: '+key)
         native = scope in ('surge-native','loon-native','native-ip-asn')
-        kind = ('regional-supplement' if derived else 'regional-standalone' if region
+        kind = ('regional-standalone' if region
                 else 'native' if native else item['kind'])
         fmt = {c:sorted(f) for c,f in detail['formats'].items()}
         if set(fmt) != set(detail['recommended']) or any(f not in fmt[c] for c,f in detail['recommended'].items()):
             raise ValueError('incomplete recommendations: '+key)
         contract = dict(
             purpose=item['displayName']+' · '+detail['classification']['role'],
-            variant=kind, standalone=not derived, optionalDerivative=derived,
+            variant=kind, standalone=True, optionalDerivative=False,
             supported=fmt, recommended=detail['recommended'],
             exclusiveWith=b.get('exclusiveWith',[]), stage=20 if region else 10,
             priority=detail.get('priority'), before=detail.get('before',[]),
             placement=b.get('precedence','review native precedence' if native else 'explicit policy'),
             syntax=scope or 'standard', ruleTypes=b.get('types',[]),
             device='unverified')
-        if derived:
-            contract['requires']='selected specialist subscriptions first; not equivalent to standalone'
         if region:
             contract['defaultEnabled']=False
         item['selection']=contract

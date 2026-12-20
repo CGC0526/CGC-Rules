@@ -33,8 +33,9 @@
 | Shadowrocket | [兼容列表](https://github.com/CGC0526/CGC-Rules/tree/stable/Shadowrocket/combined)（待实机复核） |
 | Mihomo | [YAML](https://github.com/CGC0526/CGC-Rules/tree/stable/mihomo) |
 
-- 细分规则优先于平台通用规则；聚合包与成员不必重复导入。广告、追踪规则按需启用。地区独立版大陆 7,989 条、海外 23,275 条；已有本库细分规则时，同一地区改选补充版（大陆 4,602 条、海外 9,755 条），不要叠加。覆盖以公开上游快照为界，不代表全网域名。
+- 细分规则优先于地区兜底；聚合包与成员不必重复导入。广告、追踪规则按需启用。大陆兜底规则和海外兜底规则各保留一套，可单独订阅，不依赖其他专项。地区是规则的覆盖范围，不保证实际访问、策略命中或全网覆盖。见[地区兜底说明](docs/REGIONAL-FALLBACK-V324.md)。
 - 自 v3.2.4 起，Stable 停用 278 条旧 `-domains` 别名，按[迁移对照](profiles/retired-short-paths.json)中的 `replacement` 换用同客户端、同格式的地址。旧版 Fixed 不变。
+- [正式订阅退役与回退](docs/RETIREMENT.md)
 - [设计标准](DESIGN-STANDARD.md) · [架构](ARCHITECTURE.md) · [维护](MAINTENANCE.md) · [发布与回退](RELEASE.md) · [交接](HANDOFF.md)
 - [架构记录](docs/V3.md) · [验收](docs/AUDIT.md) · [发布复审](docs/OPTIMIZATION-V31.md) · [覆盖深度](docs/DEPTH.md) · [兼容性](docs/COMPATIBILITY.md)
 

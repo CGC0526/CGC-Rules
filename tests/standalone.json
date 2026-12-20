@@ -2,7 +2,7 @@
   "youtube": [["www.youtube.com","i.ytimg.com","rr1.googlevideo.com"], ["notyoutube.com","youtube.com.invalid","accounts.google.com"]],
   "translate": [["translate.google.com","translate.googleapis.com"], ["sub.translate.google.com","translate.google.com.invalid","accounts.google.com"]],
   "apple-cn-cdn": [["a1.mzstatic.com","is1-ssl.mzstatic.com"], ["sub.a1.mzstatic.com","a1.mzstatic.com.invalid","account.apple.com"]],
-  "apns": [["api.push.apple.com"],["notpush.apple.com","apple.com"]],
+  "apns": [["api.push.apple.com","1.courier2-push-apple.com.akadns.net","2.courier2-push-apple.com.akadns.net"],["notpush.apple.com","apple.com","other.akadns.net","3.courier2-push-apple.com.akadns.net","sub.1.courier2-push-apple.com.akadns.net"]],
   "auth": [["account.apple.com","accounts.google.com"],["www.google.com","sub.account.apple.com"]],
   "openai": [["chatgpt.com","api.openai.com","cdn.oaistatic.com"],["openai.com.invalid","example.org"]],
   "emby": [["www.emby.media","mb3admin.com"],["emby.example.org","bademby.media"]],

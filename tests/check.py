@@ -73,19 +73,19 @@ class Test(unittest.TestCase):
                     for h in (v,'a.'+v,'fake'+v,v+'.invalid'):
                         self.assertEqual(hit(rows,h),hit(source,h),(p,h))
     def test_regional_fallback(self):
-        from build.region_fallback import CLASSES, CHECK_HOSTS, existing_domains, intersects, load
-        files={p:r for p,r in self.f.items() if r.get('id') not in CLASSES}
-        _,sets=load(self.s,existing_domains(files,root))
+        from build.region_fallback import CLASSES, intersects, load
+        _,sets=load(self.s)
+        self.assertEqual(set(CLASSES),{'mainland-regional','overseas-regional'})
+        self.assertTrue({'mainland-fallback','overseas-fallback'}.isdisjoint(self.m['services']))
         for k,(_,_,rows) in sets.items():
             meta=self.m['services'][k]['bulk']
             self.assertEqual(meta['scope'],'regional-fallback')
             self.assertFalse(meta['defaultEnabled'])
             self.assertFalse(any(k in members for members in self.groups.values()))
-            self.assertEqual(meta['variant'],'remainder' if k.endswith('-fallback') else 'standalone')
-            self.assertTrue(meta['exclusiveWith'])
-            self.assertIn(k,self.m['services'][meta['exclusiveWith'][0]]['bulk']['exclusiveWith'])
-            if meta['variant']=='remainder':
-                self.assertFalse(intersects(rows,[('DOMAIN',x) for x in CHECK_HOSTS]))
+            self.assertEqual(meta['variant'],'standalone')
+            self.assertFalse(meta.get('exclusiveWith'))
+            self.assertEqual(self.m['services'][k]['displayName'],
+                             {'mainland-regional':'大陆兜底规则','overseas-regional':'海外兜底规则'}[k])
             self.assertEqual((root/meta['matchesPath']).read_text().splitlines(),[t+','+v for t,v in rows])
             for c,f,part,data in formats(rows):
                 p=f'{c}/{f}/{k}.'+('yaml' if c in ('Stash','mihomo') else 'list')
@@ -104,10 +104,6 @@ class Test(unittest.TestCase):
             for hostname in probes:
                 self.assertTrue(hit(full,hostname),(area,hostname))
                 self.assertFalse(hit(other,hostname),(area,hostname))
-            self.assertFalse(hit(sets[area+'-fallback'][2],probes[0]))
-        # Standalone coverage is not merely a remainder of this repository's other rules.
-        for k in ('mainland','overseas'):
-            self.assertGreater(len(sets[k+'-regional'][2]),len(sets[k+'-fallback'][2]))
     def test_short_domain_names_all_clients(self):
         manifest=read(root/'manifest.json')
         files=manifest['files']; paths=manifest['shortPaths']
@@ -382,26 +378,13 @@ class CoverageTests(unittest.TestCase):
 
     def test_regional_delta(self):
         from build.coverage_map import report
-        manifest = read(root/'manifest.json')
-        ids = sorted(k for k,d in manifest['services'].items() if 'profile' in d)
-        ids += sorted(d['id'] for d in manifest['files'].values()
-                      if d.get('client')=='Loon' and d.get('format')=='combined'
-                      and d['id'].startswith('compat-'))
-        baseline = {
-            'mainland-plus':'233b8a47bdbadcb32a57a4dd0d44995b7de62dae3d15b00430e156530c2eba79',
-            'mainland-regional':'fb38f1ba0160cd546545125fd115195f6517519eb558eecc30a46a00747a8a3d',
-            'global-plus':'87bc0debe6a5eb1fa617cd10f36c29635aff0f527ec6c759ecd349f14187e90e',
-            'overseas-regional':'610bfc538ad2ebe8dae456b033757380989e2c4913f4ef9d5359f4d0009cb1b9',
-        }
-        for side, old in [('mainland','mainland-plus'),('overseas','global-plus')]:
-            regional = side+'-regional'
-            for target, selected in [(old,[regional]),(regional,ids+[side+'-fallback'])]:
-                with self.subTest(target=target):
-                    result = report(root,target,selected,True)
-                    delta = [(row,status) for row,status,*_ in result['rows'] if status!='covered']
-                    actual = digest(json.dumps(delta).encode())
-                    self.assertEqual(actual, baseline[target],
-                                     f"Review {target} migration before updating baseline: {delta[:3]}")
+        # Keep the previously reviewed migration floor; intended coverage expansion
+        # can reduce the gap, but must not silently create new uncovered traffic.
+        for region, curated, maximum_absent in [('mainland-regional','mainland-plus',4),
+                                                ('overseas-regional','global-plus',118)]:
+            with self.subTest(region=region):
+                result=report(root,curated,[region],True)
+                self.assertLessEqual(result['absent'],maximum_absent)
 
 class IndependentContract(unittest.TestCase):
     @classmethod
@@ -416,8 +399,8 @@ class IndependentContract(unittest.TestCase):
         for key,item in ids.items():
             s=item['selection']
             self.assertTrue(s['purpose'] and s['supported'])
-            self.assertEqual(s['standalone'],not s['optionalDerivative'])
-            self.assertEqual(s['optionalDerivative'],key in ('mainland-fallback','overseas-fallback'))
+            self.assertTrue(s['standalone'])
+            self.assertFalse(s['optionalDerivative'])
             for client,f in s['recommended'].items():
                 self.assertIn(f,s['supported'][client])
         for alias,expected in self.catalog['aliases'].items():
@@ -427,13 +410,10 @@ class IndependentContract(unittest.TestCase):
                 self.assertEqual([v['id'] for v in r['candidates']],expected)
         self.assertTrue(lookup(self.catalog,'AI · SukkaLab 兼容原版')['ambiguous'])
         for client in CLIENTS:
-            for side in ('mainland','overseas'):
-                sequence=[side+'-regional',side+'-fallback']
-                for pair in (sequence,sequence[::-1]):
-                    self.assertRaises(ValueError,validate_order,self.catalog,pair,client)
-            for region in ('overseas-regional','overseas-fallback'):
-                validate_order(self.catalog,['apple-cn-cdn',region],client)
-                self.assertRaisesRegex(ValueError,'precede',validate_order,self.catalog,[region,'apple-cn-cdn'],client)
+            validate_order(self.catalog,['mainland-regional','overseas-regional'],client)
+            validate_order(self.catalog,['apple-cn-cdn','overseas-regional'],client)
+            self.assertRaisesRegex(ValueError,'precede',validate_order,self.catalog,
+                                   ['overseas-regional','apple-cn-cdn'],client)
 
     def isolated(self,key,client):
         ref=self.catalog['ids'][key]
@@ -457,43 +437,60 @@ class IndependentContract(unittest.TestCase):
             self.assertEqual(matching,keys)
             self.assertEqual(matching[0],'apple-cn-cdn')
 
-    def test_vercel_overlap_review(self):
-        from build.region_fallback import reviewed_pairs,review_overlap
+    def test_download_specialists_precede_regional(self):
+        from build.coverage_map import CLIENTS
+        from build.selection import validate_order
+        region = 'overseas-regional'
+        cases = [
+            ('download-cn-selected', 'dl.delivery.mp.microsoft.com'),
+            ('download-vendor-selected', 'download.epicgames.com'),
+            ('apple-update', 'swcdn.apple.com'),
+            ('apple-update', 'gdmf.apple.com'),
+            ('apple-update', 'gdmf-ados.apple.com'),
+        ]
+        for client in CLIENTS:
+            fallback = self.isolated(region, client)
+            for specialist, host in cases:
+                with self.subTest(client=client, specialist=specialist, host=host):
+                    order = [specialist, region]
+                    validate_order(self.catalog, order, client)
+                    self.assertRaisesRegex(ValueError, 'precede', validate_order,
+                                           self.catalog, order[::-1], client)
+                    primary = self.isolated(specialist, client)
+                    self.assertTrue(hit(primary, host))
+                    self.assertTrue(hit(fallback, host))
+                    self.assertFalse(hit(primary, host + '.invalid'))
+                    self.assertFalse(hit(fallback, host + '.invalid'))
+                    self.assertEqual(next(k for k, rr in [(specialist, primary), (region, fallback)]
+                                          if hit(rr, host)), specialist)
+
+    def test_update_not_lost_to_general_apple(self):
+        from build.coverage_map import CLIENTS
+        for client in CLIENTS:
+            update=self.isolated('apple-update',client)
+            generic=self.isolated('apple',client)
+            for hostname in ('mesu.apple.com','gdmf.apple.com','gdmf-ados.apple.com'):
+                self.assertTrue(hit(update,hostname))
+                self.assertTrue(hit(generic,hostname))
+                priority=[('apple-update',update),('apple',generic)]
+                self.assertEqual(next(k for k,rows in priority if hit(rows,hostname)),'apple-update')
+                self.assertEqual(next(k for k,rows in reversed(priority) if hit(rows,hostname)),'apple')
+            self.assertFalse(hit(update,'account.apple.com'))
+
+    def test_vercel_priority_with_region(self):
         from build.selection import validate_order
         from build.coverage_map import CLIENTS
-        key='overseas-fallback'
-        registry=read('overrides/regional-overlaps.json')
-        self.assertEqual(registry,self.manifest['services'][key]['bulk']['reviewedOverlaps'])
+        key='overseas-regional'
         owner='compat-geox-vercel-rules'
-        pairs=[(owner,'DOMAIN-SUFFIX',name) for name in ('v0.com','turborepo.dev')]
-        self.assertEqual(reviewed_pairs(pairs,registry),set())
-        with self.assertRaisesRegex(ValueError,'stale'):
-            reviewed_pairs(pairs[:1],registry)
-        for extra in [('other','DOMAIN-SUFFIX','v0.com'),(owner,'DOMAIN','api.v0.com')]:
-            with self.assertRaisesRegex(ValueError,'manual review'):
-                review_overlap(key,[('DOMAIN-SUFFIX','v0.com')],reviewed_pairs(pairs+[extra],registry))
         for client in CLIENTS:
             validate_order(self.catalog,[owner,key],client)
             with self.assertRaisesRegex(ValueError,'precede'):
                 validate_order(self.catalog,[key,owner],client)
-            for k in (owner,key,'overseas-regional'):
-                item=self.catalog['ids'][k]
-                d=read(root/item['detail'])['ids'][k]
-                path=d['formats'][client][d['recommended'][client]]
-                rows=decode(path,(root/path).read_bytes())
-                for _,_,v in pairs:
+            for k in (owner,key):
+                rows=self.isolated(k,client)
+                for v in ('v0.com','turborepo.dev'):
                     self.assertTrue(hit(rows,'probe.'+v))
                     self.assertFalse(hit(rows,v+'.invalid'))
-
-    def test_supplement_review(self):
-        from build.region_fallback import review_overlap
-        for side in ('mainland','overseas'):
-            for a,b in [('DOMAIN','DOMAIN-SUFFIX'),('DOMAIN-SUFFIX','DOMAIN')]:
-                narrow=('DOMAIN','a1.mzstatic.com')
-                broad=('DOMAIN-SUFFIX','mzstatic.com')
-                with self.assertRaisesRegex(ValueError,'manual review'):
-                    review_overlap(side+'-fallback',[narrow if a=='DOMAIN' else broad],
-                                   {narrow if b=='DOMAIN' else broad})
 
     def test_scope_separation(self):
         from build.scope_report import Scope,both,assess

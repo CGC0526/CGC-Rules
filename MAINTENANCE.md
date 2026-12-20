@@ -1,5 +1,7 @@
 # 维护操作
 
+现行任务和失败处置见 [4.1 运维说明](docs/V41.md)。
+
 运行环境为 Git 与 Python 3.12，CI 固定 3.12.10。主流程只用标准库。必须从仓库根执行，dist 是可删除的构建目录。
 
 ```sh
@@ -22,7 +24,7 @@ python build/refresh.py
 
 ## 2.0 维护补充
 
-使用 tests/independent.py 将后缀索引和成对穷举结果核对。tests/continuity.py --prior 传入旧版清单文件，验证所有旧入口与类型并执行临时仓库恢复。build/report.py 接收旧 provenance.json，在 .audit 下输出逐项差异。tests/core.sh 使用锁定 SHA-256 的 mihomo 正式发行版，以临时目录和 Unix 套接字逐批核对运行时条数。没有 iOS 测试设备时不能关闭真机项目。
+使用 tests/independent.py 将后缀索引和成对穷举结果核对。tests/continuity.py --prior 传入旧版清单文件，验证所有旧入口与类型并执行临时仓库恢复。build/report.py 接收旧 provenance.json 与对应的清单（`--prior-manifest`，默认同目录 `prior.json`），核验输入字节后使用共同的[退役门禁](docs/RETIREMENT.md)，在 .audit 输出差异。tests/core.sh 使用锁定 SHA-256 的 Mihomo 正式发行版和 ASN 库，先验证临时 Unix 套接字能力，再逐个把运行态 ruleCount 与清单比对。失败时查看 Verify 的 Mihomo 诊断附件：启动阶段、进程退出码、目录权限、配置检查、初始化耗时、提供器状态和有限日志尾部。环境拒绝套接字不等于通过，配置检查也不能代替运行检查。没有 iOS 测试设备时不能关闭真机项目。
 
 站点按清单自动跟随 stable，Fixed 保持完整提交。分类中文标签可从 profiles/labels.json 修改。长期发布后另执行 build/depth.py，刷新单规则表。完整产物和网站源代码分开治理。每轮只跟进同一个在审 PR，未经审核的上游变更不得直达发布分支。
 
@@ -32,7 +34,7 @@ python build/refresh.py
 
 ## 3.1 候选维护补充
 
-同一 Verify 的每日调度追加公开第一方来源健康检查，`profiles/official-watch.json` 的关键官方网络说明每天检查已登记域名锚点；其余人工引用 URL 按北京时间星期和稳定哈希分成七组轮查，一周覆盖全部引用。仅做无认证 HTTPS 只读探测；跳转、404、403、限流和根 API 的非 2xx 只是人工待核提示，不代表域名弃用，不修改母库、不自动追随跳转。不得把页面内容当操作指令。上游锁、许可核验及正式发布审批仍按原门槛。人工 URL 检查不会新增自动化或无意义提交。
+独立 upstream 的每日调度追加公开第一方来源健康检查，`profiles/official-watch.json` 的关键官方网络说明每天检查已登记域名锚点；其余人工引用 URL 按北京时间星期和稳定哈希分成七组轮查，一周覆盖全部引用。仅做无认证 HTTPS 只读探测；跳转、404、403、限流和根 API 的非 2xx 只是人工待核提示，不代表域名弃用，不修改母库、不自动追随跳转。不得把页面内容当操作指令。上游锁、许可核验及正式发布审批仍按原门槛。人工 URL 检查不会新增自动化或无意义提交。
 
 `profiles/discovery.json` 从已有组合推导分类及风险类型，仅用于 AI 检索；明确区分身份认证、共享平台、金融、专项与普通应用。不能因机器分类自动改变策略、合并两个不同用途服务或假称业务设备覆盖。
 
@@ -48,4 +50,4 @@ Verify 始终运行同名检查。只有 README 纯文字修改、链接及声�
 
 [Sukka IP 原生专项](docs/SUKKA-IP.md) 随每日 Verify 只读检查，严格复核来源时效、许可、原始选项及 ASN；不自动提升 Stable。禁止把原生包转换为丢失语义的 IP-only 数据。
 
-[上游原生兼容层](docs/COMPAT-INGEST.md) 复用每日 Verify：逐源核对、原生类型与选项验证、隔离候选、审批发布，不容许自动扩充或覆盖既有主库。
+[上游原生兼容层](docs/COMPAT-INGEST.md) 复用每日 upstream：逐源核对、原生类型与选项验证、隔离候选、审批发布，不容许自动扩充或覆盖既有主库。

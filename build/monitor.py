@@ -1,5 +1,5 @@
 from verify import *
-import datetime,subprocess,tempfile
+import sys
 lock=json.loads(P('sources/lock.json').read_text())
 repo=lock['project']
 meta=json.loads(get('https://api.github.com/repos/'+repo))
@@ -22,16 +22,12 @@ def probe(p):
 def monitor():
     with ThreadPoolExecutor(4) as pool:changes=list(filter(None,pool.map(probe,lock['hashes'])))
     print('upstream',sha,'changes',len(changes),*changes,sep='\n')
-    if datetime.date.today().weekday()==6:
-        with tempfile.TemporaryDirectory() as d:
-            subprocess.run(['git','clone','--quiet','--depth=1','-b','stable','https://github.com/CGC0526/CGC-Rules.git',d],check=True)
-            verify('stable',d)
-            verify(subprocess.check_output(['git','-C',d,'rev-parse','HEAD'],text=True).strip(),d)
     if changes:print('::warning::Review upstream diff and licensing before changing lock. Retain approved snapshots.')
     return changes
 if __name__=='__main__':
     locked_sha=lock['commit']
     changes=monitor()
+    if "--strict" in sys.argv:sys.exit(bool(changes))
     outcome='No changes'
     if changes and '--candidate' in sys.argv:
         from refresh import stage

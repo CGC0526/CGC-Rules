@@ -114,7 +114,9 @@
     "compat-sukka-stream-us-rules": "美国流媒体规则",
     "dns-bogus-ip": "DNS 异常 IP",
     "global-reviewed-expanded": "海外业务",
+    "mainland-regional": "大陆兜底规则",
     "mainland-reviewed-expanded": "大陆业务",
+    "overseas-regional": "海外兜底规则",
     "sukka-reject-ip": "风险 IP 拦截"
   }
 }

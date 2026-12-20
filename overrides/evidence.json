@@ -6,6 +6,12 @@
   "@apple": [
     "https://support.apple.com/en-us/101555"
   ],
+  "@apns-cname": [
+    "https://support.apple.com/en-us/101555",
+    "https://support.apple.com/en-us/102266",
+    "https://dns.google/resolve?name=1-courier2.push.apple.com&type=A",
+    "https://dns.google/resolve?name=2-courier2.push.apple.com&type=A"
+  ],
   "@login": [
     "https://accounts.google.com/",
     "https://login.microsoftonline.com/",

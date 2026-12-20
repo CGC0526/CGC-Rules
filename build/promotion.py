@@ -103,7 +103,7 @@ def refs():
 
 
 def product_change(prior, now):
-    # Exact continuity, including any explicitly approved alias retirements, is enforced
+    # Exact continuity, including any explicitly approved path retirements, is enforced
     # separately by tests/continuity.py, never by a blanket deletion exception here.
     require(VERSION.fullmatch(prior['version']) and VERSION.fullmatch(now['version']), 'invalid version')
     version = lambda m: tuple(int(x) for x in m['version'].split('.'))
@@ -133,6 +133,16 @@ def read_baseline(prior):
     return baseline, provenance
 
 
+def retirement_digest(before, after):
+    removed=sorted(set(before['files'])-set(after['files']))
+    ids=sorted(set(before['services'])-set(after['services']))
+    if not removed and not ids:
+        return ''
+    scope=dict(paths=removed, ids=ids, source=after['source'], previous=before['source'],
+               registry=after.get('retiredPaths',{}))
+    return hashlib.sha256(json.dumps(scope,sort_keys=True).encode()).hexdigest()
+
+
 def prepare():
     require(os.environ.get('GITHUB_EVENT_NAME') == 'push' and os.environ.get('GITHUB_REF') == 'refs/heads/main',
             'only a full main push Verify may prepare a candidate')
@@ -148,8 +158,9 @@ def prepare():
     if not product_change(json.loads(baseline.read_bytes()), now):
         print('Stable already has this version; no candidate.')
         return
+    run(sys.executable, 'build/upstream.py')
     run(sys.executable, 'tests/continuity.py', '--prior', str(baseline))
-    run(sys.executable, 'build/report.py', str(provenance))
+    run(sys.executable, 'build/report.py', str(provenance), '--prior-manifest', str(baseline))
     tree, obj = product_objects(source, prior, now['version'])
     PACKAGE.mkdir()
     try:
@@ -180,14 +191,17 @@ def prepare():
         print('receipt=' + sha(path), file=f)
     with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
         print(f"### CGC-Rules v{r['version']} frozen release candidate", file=f)
+        scope=retirement_digest(json.loads(baseline.read_bytes()), now)
+        if scope:
+            print(f'- retirement_approval (only after explicit review): `{scope}`',file=f)
         for key, val in [('reviewed_source', source), ('candidate_run', os.environ['GITHUB_RUN_ID'] + '/' + os.environ['GITHUB_RUN_ATTEMPT']),
                          ('reviewed_receipt', sha(path)), ('prior Stable', prior), ('Fixed product', obj)]:
             print(f'- {key}: `{val}`', file=f)
         print(f"- Risk: {diff['risk']} ({', '.join(diff['review']) or 'none'}); "
               f"rule rows +{len(diff['added'])}/-{len(diff['removed'])}; "
-              f"new retired aliases: {len(retired)}", file=f)
+              f"new retired paths: {len(retired)}; published ID retirements: {len(diff.get('declaredRetirements', {}))}", file=f)
         if retired:
-            print('<details><summary>New retired aliases and preferred replacements</summary>', file=f)
+            print('<details><summary>New retired paths and preferred replacements</summary>', file=f)
             print(file=f)
             for path in sorted(retired):
                 print(f"- `{path}` → `{now['retiredPaths'][path]}`", file=f)
@@ -269,9 +283,12 @@ def restore():
     unpack(PACKAGE / 'candidate.tar.gz', r)
     now = verify_files(DIST, r, AUDIT / 'catalog.csv')
     baseline, provenance = read_baseline(r['prior_stable'])
+    scope=retirement_digest(json.loads(baseline.read_bytes()),now)
+    if scope:
+        require(os.getenv('RETIREMENT_APPROVAL')==scope, 'review and approve exact retirement scope')
     require(product_change(json.loads(baseline.read_bytes()), now), 'candidate version did not advance')
     run(sys.executable, 'tests/continuity.py', '--prior', str(baseline))
-    run(sys.executable, 'build/report.py', str(provenance), '--gate')
+    run(sys.executable, 'build/report.py', str(provenance), '--prior-manifest', str(baseline), '--gate')
     require(product_objects(source, r['prior_stable'], r['version']) == (r['tree'], r['product']),
             'artifact Git tree or product mismatch')
     p = AUDIT / 'catalog.csv'
@@ -350,6 +367,7 @@ def promote():
         '--signer-workflow', REPO + '/.github/workflows/release.yml',
         '--source-ref', 'refs/heads/main', '--source-digest', r['source'])
     if remote[stable] == prior:
+        run(sys.executable, "build/upstream.py")
         ensure_ref(candidate, obj)
         run(sys.executable, 'build/verify.py', obj)
         ensure_ref(verified, obj)

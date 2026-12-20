@@ -37,7 +37,7 @@ footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-si
 <div id="queue"></div>
 <div class="row"><input id="probe" placeholder="域名、IPv4 或 IPv6" aria-label="待匹配地址" autocomplete="off" spellcheck="false"><button id="empty">清空组合</button></div>
 <p id="trace" aria-live="polite"></p><p id="warn"></p>
-<div class="row"><button id="compareCN">对照国内独立版</button><button id="compareGlobal">对照海外独立版</button></div>
+<div class="row"><button id="compareCN">对照大陆兜底规则</button><button id="compareGlobal">对照海外兜底规则</button></div>
 <p id="scopeResult" aria-live="polite"></p>
 <div class="actions"><button id="bs">复制全部 Stable</button><button id="bf">复制全部 Fixed</button></div>
 </details>
@@ -67,7 +67,11 @@ function validate(raw){
  for(const [p,q] of Object.entries(obj.shortPaths||{})){const a=obj.files[p],b=obj.files[q];if(!a?.client||b?.aliasOf!==p||b.sha256!==a.sha256||b.bytes!==a.bytes)throw Error() }
  for(const [p,r] of Object.entries(obj.retiredPaths||{})){
   const a=obj.files[r.canonical],b=obj.files[r.replacement];
-  if(obj.files[p]||!/-domains\.(list|yaml)$/.test(p)||!a?.client||b?.aliasOf!==r.canonical||obj.shortPaths?.[r.canonical]!==r.replacement||a.sha256!==b.sha256||a.bytes!==b.bytes)throw Error();
+  if(r.kind==='regional-supplement'){
+   const hit=/^(?:(Surge|Loon|Shadowrocket|Stash|mihomo)\/(combined|domain|non-ip|classical)\/|(sources\/region-fallback)\/)(mainland|overseas)-fallback\.(list|yaml|tsv)$/.exec(p);
+   if(!hit||obj.files[p]||obj.services[r.oldId]||r.oldId!==hit[4]+'-fallback'||r.replacementId!==hit[4]+'-regional'||r.replacement!==p.replace(r.oldId+'.',r.replacementId+'.')||r.canonical!==r.replacement||!b||!obj.services[r.replacementId]||!/^[a-f0-9]{64}$/.test(r.sha256))throw Error();
+   if(hit[1]?(b.client!==hit[1]||b.format!==hit[2]||b.id!==r.replacementId):Boolean(b.client||b.id))throw Error();
+  }else if(obj.files[p]||!/-domains\.(list|yaml)$/.test(p)||!a?.client||b?.aliasOf!==r.canonical||obj.shortPaths?.[r.canonical]!==r.replacement||a.sha256!==b.sha256||a.bytes!==b.bytes)throw Error();
  }
  for(const d of Object.values(obj.services))if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
  for(const c of clients){
