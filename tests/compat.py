@@ -44,8 +44,22 @@ class Compat(unittest.TestCase):
                 self.assertEqual(sum(t=='URL-REGEX' for t,v,o in rows),2)
                 self.assertEqual(sum(o==('no-resolve',) for t,v,o in rows),187)
             else:
-                self.assertEqual(len(rows),241)
+                self.assertEqual(len(rows),249)
                 self.assertTrue(all(t in ('DOMAIN','DOMAIN-SUFFIX') and not o for t,v,o in rows))
+    def test_reviewed_geosite_growth(self):
+        _,_,snap=load()
+        reviewed={
+            'compat-geox-vercel-rules':(27,'4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d',
+                'turborepo.dev v0.app v0.com vercel-insights.com vercel-storage.com'),
+            'compat-loon-ai-non-cn':(241,'40e477752ddbf9821986ce620dfb7806db3a0d1d1beb1b9e8da4f593f5571bf9',
+                'bolt.new lovable.app lovable.dev lovableproject.com suno.ai suno.com v0.app v0.dev')}
+        for key,(count,previous,names) in reviewed.items():
+            rows,_=parse(snap[key],'RULE-SET')
+            added={'DOMAIN-SUFFIX,'+name for name in names.split()}
+            self.assertLessEqual(added,set(rows))
+            self.assertEqual(len(rows),count+len(added))
+            original=sorted(set(rows)-added)
+            self.assertEqual(digest(('\n'.join(original)+'\n').encode()),previous)
     def test_primary(self):
         from build.geox_primary import verify_locked,decode,transform
         lock,projects,snap=load()

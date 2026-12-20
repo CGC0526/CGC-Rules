@@ -1,0 +1,16 @@
+[
+  {
+    "derivative": "overseas-fallback",
+    "owner": "compat-geox-vercel-rules",
+    "type": "DOMAIN-SUFFIX",
+    "value": "v0.com",
+    "reason": "Vercel 专项优先。保留地区补充版原范围，未选 Vercel 时仍可命中。"
+  },
+  {
+    "derivative": "overseas-fallback",
+    "owner": "compat-geox-vercel-rules",
+    "type": "DOMAIN-SUFFIX",
+    "value": "turborepo.dev",
+    "reason": "Vercel 专项优先。保留地区补充版原范围，未选 Vercel 时仍可命中。"
+  }
+]

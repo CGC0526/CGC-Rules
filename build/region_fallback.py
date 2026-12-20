@@ -35,6 +35,22 @@ def review_overlap(key,rows,protected):
         raise ValueError(f'{key}: specialist intersection requires manual review; preserve standalone coverage, record rationale before editing the derivative: {sorted(overlap)[:6]}')
 
 
+def reviewed_pairs(existing,registry):
+    """Keep every other owner and every other selector under the full gate."""
+    pending={(r['owner'],r['type'],r['value']) for r in registry}
+    if len(pending)!=len(registry) or any(not r['reason'] for r in registry):
+        raise ValueError('duplicate or unexplained regional review')
+    protected=set()
+    for owner,t,v in existing:
+        if (owner,t,v) in pending:
+            pending.remove((owner,t,v))
+        else:
+            protected.add((t,v))
+    if pending:
+        raise ValueError('stale regional review: '+str(sorted(pending)))
+    return protected
+
+
 def load(core, existing=()):
     from build.compile import host,digest,need
     r=json.loads(LOCK.read_text())
@@ -43,8 +59,9 @@ def load(core, existing=()):
     need(re.fullmatch('[0-9]{14}',r['releaseTag']) and all(re.fullmatch('[a-f0-9]{64}',r[k]) for k in ('exportSha256','pslSha256','licenseSha256')),'region source metadata')
     need(digest(P('sources/LICENSE.v2fly').read_bytes())==r['licenseSha256'],'region license')
     need(r['sets'].keys()==CLASSES.keys(),'region set inventory')
+    reviewed=json.loads(P('overrides/regional-overlaps.json').read_bytes())
     protected=({(t,v) for rows in core.values() for t,v in rows if t in ('DOMAIN','DOMAIN-SUFFIX')}
-               |{('DOMAIN-SUFFIX',v) for v in SHARED}|{('DOMAIN',v) for v in CHECK_HOSTS}|set(existing))
+               |{('DOMAIN-SUFFIX',v) for v in SHARED}|{('DOMAIN',v) for v in CHECK_HOSTS}|reviewed_pairs(existing,reviewed))
     sets={}
     for k,(title,label) in CLASSES.items():
         rec=r['sets'][k]
@@ -59,7 +76,12 @@ def load(core, existing=()):
             rows.append(('DOMAIN' if t=='full' else 'DOMAIN-SUFFIX',v))
         need(len(rows)==len(set(rows))==rec['rows'] and rows,'region list inventory')
         if k.endswith('-fallback'):
+            # Only an identical selector in this derivative may be shared.
+            allowed={(x['type'],x['value']) for x in reviewed if x['derivative']==k}
+            shared={(x['type'],x['value']) for x in reviewed}
+            need(allowed<=set(rows) and intersects(rows,shared)==allowed,('regional review drift',k))
             review_overlap(k,rows,protected)
+            need(all(x['derivative'] in {pair[1] for pair in SAME_REGION} for x in reviewed),'unknown derivative')
         else:
             need(not intersects(rows,{('DOMAIN-SUFFIX',v) for v in SHARED}),('independent regional contains shared namespace',k))
         suffix={v for t,v in rows if t=='DOMAIN-SUFFIX'}
@@ -77,7 +99,7 @@ def existing_domains(files,out):
         if d.get('client')!='Loon' or d.get('format')!='combined':continue
         for line in (out/p).read_text(encoding='utf-8-sig').splitlines():
             t,_,v=line.partition(',')
-            if t in ('DOMAIN','DOMAIN-SUFFIX'):yield (t,v.lower())
+            if t in ('DOMAIN','DOMAIN-SUFFIX'):yield (d['id'],t,v.lower())
 def add(info,write,index,core,formats,files,out):
     from build.compile import digest
     r,sets=load(core,existing_domains(files,out))
@@ -101,6 +123,8 @@ def add(info,write,index,core,formats,files,out):
                 if variant=='remainder' else 'use for broad coverage without assuming any private configuration; overlaps specialists intentionally')
         aliases=[title,('Mainland' if label=='GEOLOCATION-CN' else 'Overseas')+
                  (' Remainder' if variant=='remainder' else ' Regional')]
+        if variant=='remainder':
+            bulk['reviewedOverlaps']=[x for x in json.loads(P('overrides/regional-overlaps.json').read_bytes()) if x['derivative']==k]
         info[k]=dict(aliases=aliases,source='@regional-fallback',count=len(rows),bulk=bulk)
         forms={}
         for client,fmt,part,data in formats(rows):

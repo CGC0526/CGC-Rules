@@ -13,7 +13,7 @@
     "revision": "8ab0c3ed11e36face92230aebb10ef45c22c7df7"
   },
   "geosite": {
-    "assetUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612182203/geosite.dat",
+    "assetUrl": "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612192203/geosite.dat",
     "comparison": {
       "compat-geox-abema-rules": {
         "added": 0,
@@ -431,11 +431,11 @@
       },
       "compat-geox-vercel-rules": {
         "added": 0,
-        "baselineCount": 27,
+        "baselineCount": 32,
         "name": "vercel",
         "removed": 0,
-        "selectorSha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d",
-        "sourceCount": 27,
+        "selectorSha256": "d57a90c56cb3d3391287c65283972c625b133f8afc9f38b8593bf50ccfe6e83d",
+        "sourceCount": 32,
         "status": "exact"
       },
       "compat-geox-visa-rules": {
@@ -476,11 +476,11 @@
       },
       "compat-loon-ai-non-cn": {
         "added": 0,
-        "baselineCount": 241,
+        "baselineCount": 249,
         "name": "category-ai-!cn",
         "removed": 0,
-        "selectorSha256": "06c1a73ab83392613122818d9fa384cebbd4ee1d41ba4dc7409b02061f1e4bc5",
-        "sourceCount": 241,
+        "selectorSha256": "1fa68da08629d7a40ebacdadf2fd7f824989d6f359cb13b08c88068f387b68b2",
+        "sourceCount": 249,
         "status": "exact"
       },
       "equivalent-apple-tvplus-nsza156": {
@@ -511,10 +511,10 @@
         "status": "exact"
       }
     },
-    "extractSha256": "363bcf32de7e21a34c76799bc1eb2bfbd8ae14b6a5f3882115f3f262291773d9",
-    "published": "2026-12-18T22:04:04Z",
-    "release": "202612182203",
+    "extractSha256": "d4c7c7838d48f15822b9eff9c14a37f53218a67af8b034861f8ccfb9502754f7",
+    "published": "2026-12-19T22:03:55Z",
+    "release": "202612192203",
     "schema": "https://github.com/v2fly/v2ray-core/blob/master/app/router/routercommon/common.proto",
-    "sha256": "c2ca0b42b2589dc224db3c9d7edc98c724b27e728b54207866a0689383b3a174"
+    "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
   }
 }

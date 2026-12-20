@@ -391,7 +391,7 @@ class CoverageTests(unittest.TestCase):
             'mainland-plus':'233b8a47bdbadcb32a57a4dd0d44995b7de62dae3d15b00430e156530c2eba79',
             'mainland-regional':'fb38f1ba0160cd546545125fd115195f6517519eb558eecc30a46a00747a8a3d',
             'global-plus':'87bc0debe6a5eb1fa617cd10f36c29635aff0f527ec6c759ecd349f14187e90e',
-            'overseas-regional':'973891ac4a339129cc0c3962cb6f99153d4f4e2d30fdae6d0ebd785d3230bb66',
+            'overseas-regional':'610bfc538ad2ebe8dae456b033757380989e2c4913f4ef9d5359f4d0009cb1b9',
         }
         for side, old in [('mainland','mainland-plus'),('overseas','global-plus')]:
             regional = side+'-regional'
@@ -456,6 +456,34 @@ class IndependentContract(unittest.TestCase):
             matching=[k for k in keys if hit(self.isolated(k,client),h)]
             self.assertEqual(matching,keys)
             self.assertEqual(matching[0],'apple-cn-cdn')
+
+    def test_vercel_overlap_review(self):
+        from build.region_fallback import reviewed_pairs,review_overlap
+        from build.selection import validate_order
+        from build.coverage_map import CLIENTS
+        key='overseas-fallback'
+        registry=read('overrides/regional-overlaps.json')
+        self.assertEqual(registry,self.manifest['services'][key]['bulk']['reviewedOverlaps'])
+        owner='compat-geox-vercel-rules'
+        pairs=[(owner,'DOMAIN-SUFFIX',name) for name in ('v0.com','turborepo.dev')]
+        self.assertEqual(reviewed_pairs(pairs,registry),set())
+        with self.assertRaisesRegex(ValueError,'stale'):
+            reviewed_pairs(pairs[:1],registry)
+        for extra in [('other','DOMAIN-SUFFIX','v0.com'),(owner,'DOMAIN','api.v0.com')]:
+            with self.assertRaisesRegex(ValueError,'manual review'):
+                review_overlap(key,[('DOMAIN-SUFFIX','v0.com')],reviewed_pairs(pairs+[extra],registry))
+        for client in CLIENTS:
+            validate_order(self.catalog,[owner,key],client)
+            with self.assertRaisesRegex(ValueError,'precede'):
+                validate_order(self.catalog,[key,owner],client)
+            for k in (owner,key,'overseas-regional'):
+                item=self.catalog['ids'][k]
+                d=read(root/item['detail'])['ids'][k]
+                path=d['formats'][client][d['recommended'][client]]
+                rows=decode(path,(root/path).read_bytes())
+                for _,_,v in pairs:
+                    self.assertTrue(hit(rows,'probe.'+v))
+                    self.assertFalse(hit(rows,v+'.invalid'))
 
     def test_supplement_review(self):
         from build.region_fallback import review_overlap
