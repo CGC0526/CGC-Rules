@@ -1313,5 +1313,524 @@
     "https://raw.githubusercontent.com/felixonmars/dnsmasq-china-list/2aec127fbbdd827ef30c363ff1fec4d1c818c650/bogus-nxdomain.china.conf",
     "https://github.com/felixonmars/dnsmasq-china-list",
     "https://ruleset.skk.moe/List/ip/reject.conf"
+  ],
+  "@nibib": [
+    "https://www.nibib.nih.gov/"
+  ],
+  "@nci": [
+    "https://www.cancer.gov/"
+  ],
+  "@nhlbi": [
+    "https://www.nhlbi.nih.gov/"
+  ],
+  "@niddk": [
+    "https://www.niddk.nih.gov/"
+  ],
+  "@niams": [
+    "https://www.niams.nih.gov/"
+  ],
+  "@nichd": [
+    "https://www.nichd.nih.gov/"
+  ],
+  "@nimh": [
+    "https://www.nimh.nih.gov/"
+  ],
+  "@nei": [
+    "https://www.nei.nih.gov/"
+  ],
+  "@nidcd": [
+    "https://www.nidcd.nih.gov/"
+  ],
+  "@nigms": [
+    "https://www.nigms.nih.gov/"
+  ],
+  "@nccih": [
+    "https://www.nccih.nih.gov/"
+  ],
+  "@ncats": [
+    "https://www.ncats.nih.gov/"
+  ],
+  "@nhgri": [
+    "https://www.genome.gov/"
+  ],
+  "@niehs": [
+    "https://www.niehs.nih.gov/"
+  ],
+  "@ninr": [
+    "https://www.ninr.nih.gov/"
+  ],
+  "@nimhd": [
+    "https://www.nimhd.nih.gov/"
+  ],
+  "@nidcr": [
+    "https://www.nidcr.nih.gov/"
+  ],
+  "@niaaa": [
+    "https://www.niaaa.nih.gov/"
+  ],
+  "@nihcc": [
+    "https://www.cc.nih.gov/"
+  ],
+  "@fda": [
+    "https://www.fda.gov/"
+  ],
+  "@cdc": [
+    "https://www.cdc.gov/"
+  ],
+  "@iaea": [
+    "https://www.iaea.org/"
+  ],
+  "@ecdc": [
+    "https://www.ecdc.europa.eu/"
+  ],
+  "@ema": [
+    "https://www.ema.europa.eu/"
+  ],
+  "@nhs": [
+    "https://www.nhs.uk/"
+  ],
+  "@ahrq": [
+    "https://www.ahrq.gov/"
+  ],
+  "@medlineplus": [
+    "https://medlineplus.gov/"
+  ],
+  "@uniprot": [
+    "https://www.uniprot.org/"
+  ],
+  "@ensembl": [
+    "https://www.ensembl.org/"
+  ],
+  "@rcsb": [
+    "https://www.rcsb.org/"
+  ],
+  "@imaios": [
+    "https://www.imaios.com/"
+  ],
+  "@radiologykey": [
+    "https://radiologykey.com/"
+  ],
+  "@snomed": [
+    "https://www.snomed.org/"
+  ],
+  "@asnr": [
+    "https://www.asnr.org/"
+  ],
+  "@worldbank": [
+    "https://www.worldbank.org/"
+  ],
+  "@bis": [
+    "https://www.bis.org/"
+  ],
+  "@adb": [
+    "https://www.adb.org/"
+  ],
+  "@aiib": [
+    "https://www.aiib.org/"
+  ],
+  "@oecd": [
+    "https://www.oecd.org/"
+  ],
+  "@fed": [
+    "https://www.federalreserve.gov/"
+  ],
+  "@nyfed": [
+    "https://www.newyorkfed.org/"
+  ],
+  "@fred": [
+    "https://fred.stlouisfed.org/"
+  ],
+  "@sec": [
+    "https://www.sec.gov/"
+  ],
+  "@cftc": [
+    "https://www.cftc.gov/"
+  ],
+  "@us-treasury": [
+    "https://home.treasury.gov/"
+  ],
+  "@bea": [
+    "https://www.bea.gov/"
+  ],
+  "@bls": [
+    "https://www.bls.gov/"
+  ],
+  "@census": [
+    "https://www.census.gov/"
+  ],
+  "@eia": [
+    "https://www.eia.gov/"
+  ],
+  "@iea": [
+    "https://www.iea.org/"
+  ],
+  "@opec": [
+    "https://www.opec.org/"
+  ],
+  "@wgc": [
+    "https://www.gold.org/"
+  ],
+  "@lbma": [
+    "https://www.lbma.org.uk/"
+  ],
+  "@lme": [
+    "https://www.lme.com/"
+  ],
+  "@cme": [
+    "https://www.cmegroup.com/"
+  ],
+  "@ice": [
+    "https://www.ice.com/"
+  ],
+  "@nyse": [
+    "https://www.nyse.com/"
+  ],
+  "@cboe": [
+    "https://www.cboe.com/"
+  ],
+  "@ecb": [
+    "https://www.ecb.europa.eu/"
+  ],
+  "@boe": [
+    "https://www.bankofengland.co.uk/"
+  ],
+  "@boj": [
+    "https://www.boj.or.jp/"
+  ],
+  "@rba": [
+    "https://www.rba.gov.au/"
+  ],
+  "@boc-ca": [
+    "https://www.bankofcanada.ca/"
+  ],
+  "@mas": [
+    "https://www.mas.gov.sg/"
+  ],
+  "@hkma": [
+    "https://www.hkma.gov.hk/"
+  ],
+  "@sgx": [
+    "https://www.sgx.com/"
+  ],
+  "@jpx": [
+    "https://www.jpx.co.jp/"
+  ],
+  "@hkex": [
+    "https://www.hkex.com.hk/"
+  ],
+  "@fca": [
+    "https://www.fca.org.uk/"
+  ],
+  "@unesco": [
+    "https://www.unesco.org/"
+  ],
+  "@unicef": [
+    "https://www.unicef.org/"
+  ],
+  "@fao": [
+    "https://www.fao.org/"
+  ],
+  "@unep": [
+    "https://www.unep.org/"
+  ],
+  "@ilo": [
+    "https://www.ilo.org/"
+  ],
+  "@icao": [
+    "https://www.icao.int/"
+  ],
+  "@iata": [
+    "https://www.iata.org/"
+  ],
+  "@iso": [
+    "https://www.iso.org/"
+  ],
+  "@iec": [
+    "https://www.iec.ch/"
+  ],
+  "@icann": [
+    "https://www.icann.org/"
+  ],
+  "@ietf": [
+    "https://www.ietf.org/"
+  ],
+  "@rfc-editor": [
+    "https://www.rfc-editor.org/"
+  ],
+  "@apnic": [
+    "https://www.apnic.net/"
+  ],
+  "@arin": [
+    "https://www.arin.net/"
+  ],
+  "@nasa": [
+    "https://www.nasa.gov/"
+  ],
+  "@esa": [
+    "https://www.esa.int/"
+  ],
+  "@noaa": [
+    "https://www.noaa.gov/"
+  ],
+  "@usgs": [
+    "https://www.usgs.gov/"
+  ],
+  "@ecmwf": [
+    "https://www.ecmwf.int/"
+  ],
+  "@wmo": [
+    "https://wmo.int/"
+  ],
+  "@nsf": [
+    "https://www.nsf.gov/"
+  ],
+  "@smithsonian": [
+    "https://www.si.edu/"
+  ],
+  "@metmuseum": [
+    "https://www.metmuseum.org/"
+  ],
+  "@louvre": [
+    "https://www.louvre.fr/"
+  ],
+  "@moma": [
+    "https://www.moma.org/"
+  ],
+  "@harvard": [
+    "https://www.harvard.edu/"
+  ],
+  "@stanford": [
+    "https://www.stanford.edu/"
+  ],
+  "@princeton": [
+    "https://www.princeton.edu/"
+  ],
+  "@berkeley": [
+    "https://www.berkeley.edu/"
+  ],
+  "@ucla": [
+    "https://www.ucla.edu/"
+  ],
+  "@ucsf": [
+    "https://www.ucsf.edu/"
+  ],
+  "@ucsd": [
+    "https://www.ucsd.edu/"
+  ],
+  "@ucdavis": [
+    "https://www.ucdavis.edu/"
+  ],
+  "@uci": [
+    "https://www.uci.edu/"
+  ],
+  "@ucsb": [
+    "https://www.ucsb.edu/"
+  ],
+  "@usc": [
+    "https://www.usc.edu/"
+  ],
+  "@caltech": [
+    "https://www.caltech.edu/"
+  ],
+  "@upenn": [
+    "https://www.upenn.edu/"
+  ],
+  "@pitt": [
+    "https://www.pitt.edu/"
+  ],
+  "@columbia": [
+    "https://www.columbia.edu/"
+  ],
+  "@jhu": [
+    "https://www.jhu.edu/"
+  ],
+  "@duke": [
+    "https://www.duke.edu/"
+  ],
+  "@emory": [
+    "https://www.emory.edu/"
+  ],
+  "@uchicago": [
+    "https://www.uchicago.edu/"
+  ],
+  "@bu": [
+    "https://www.bu.edu/"
+  ],
+  "@tufts": [
+    "https://www.tufts.edu/"
+  ],
+  "@brown": [
+    "https://www.brown.edu/"
+  ],
+  "@northwestern": [
+    "https://www.northwestern.edu/"
+  ],
+  "@umich": [
+    "https://umich.edu/"
+  ],
+  "@wustl": [
+    "https://washu.edu/"
+  ],
+  "@vanderbilt": [
+    "https://www.vanderbilt.edu/"
+  ],
+  "@cmu": [
+    "https://www.cmu.edu/"
+  ],
+  "@gatech": [
+    "https://www.gatech.edu/"
+  ],
+  "@purdue": [
+    "https://www.purdue.edu/"
+  ],
+  "@rice": [
+    "https://www.rice.edu/"
+  ],
+  "@utexas": [
+    "https://www.utexas.edu/"
+  ],
+  "@tamu": [
+    "https://www.tamu.edu/"
+  ],
+  "@unc": [
+    "https://www.unc.edu/"
+  ],
+  "@psu": [
+    "https://www.psu.edu/"
+  ],
+  "@umn": [
+    "https://twin-cities.umn.edu/"
+  ],
+  "@wisc": [
+    "https://www.wisc.edu/"
+  ],
+  "@uwash": [
+    "https://www.washington.edu/"
+  ],
+  "@ufl": [
+    "https://www.ufl.edu/"
+  ],
+  "@utah": [
+    "https://www.utah.edu/"
+  ],
+  "@arizona": [
+    "https://www.arizona.edu/"
+  ],
+  "@asu": [
+    "https://www.asu.edu/"
+  ],
+  "@ohsu": [
+    "https://www.ohsu.edu/"
+  ],
+  "@oxford": [
+    "https://www.ox.ac.uk/"
+  ],
+  "@ucl": [
+    "https://www.ucl.ac.uk/"
+  ],
+  "@kcl": [
+    "https://www.kcl.ac.uk/"
+  ],
+  "@manchester": [
+    "https://www.manchester.ac.uk/"
+  ],
+  "@glasgow": [
+    "https://www.gla.ac.uk/"
+  ],
+  "@bristol": [
+    "https://www.bristol.ac.uk/"
+  ],
+  "@warwick": [
+    "https://warwick.ac.uk/"
+  ],
+  "@leeds": [
+    "https://www.leeds.ac.uk/"
+  ],
+  "@birmingham": [
+    "https://www.birmingham.ac.uk/"
+  ],
+  "@sheffield": [
+    "https://sheffield.ac.uk/"
+  ],
+  "@lse": [
+    "https://www.lse.ac.uk/"
+  ],
+  "@lshtm": [
+    "https://www.lshtm.ac.uk/"
+  ],
+  "@utoronto": [
+    "https://www.utoronto.ca/"
+  ],
+  "@ubc": [
+    "https://www.ubc.ca/"
+  ],
+  "@mcgill": [
+    "https://www.mcgill.ca/"
+  ],
+  "@waterloo": [
+    "https://uwaterloo.ca/"
+  ],
+  "@mcmaster": [
+    "https://www.mcmaster.ca/"
+  ],
+  "@ualberta": [
+    "https://www.ualberta.ca/"
+  ],
+  "@unimelb": [
+    "https://www.unimelb.edu.au/"
+  ],
+  "@sydney": [
+    "https://www.sydney.edu.au/"
+  ],
+  "@monash": [
+    "https://www.monash.edu/"
+  ],
+  "@unsw": [
+    "https://www.unsw.edu.au/"
+  ],
+  "@anu": [
+    "https://www.anu.edu.au/"
+  ],
+  "@nus": [
+    "https://www.nus.edu.sg/"
+  ],
+  "@ntu-sg": [
+    "https://www.ntu.edu.sg/"
+  ],
+  "@utokyo": [
+    "https://www.u-tokyo.ac.jp/"
+  ],
+  "@kyoto-u": [
+    "https://www.kyoto-u.ac.jp/"
+  ],
+  "@ethz": [
+    "https://ethz.ch/"
+  ],
+  "@epfl": [
+    "https://www.epfl.ch/"
+  ],
+  "@karolinska": [
+    "https://ki.se/"
+  ],
+  "@tum": [
+    "https://www.tum.de/"
+  ],
+  "@ku-leuven": [
+    "https://www.kuleuven.be/"
+  ],
+  "@helsinki": [
+    "https://www.helsinki.fi/"
+  ],
+  "@leiden": [
+    "https://www.universiteitleiden.nl/"
+  ],
+  "@uu-nl": [
+    "https://www.uu.nl/"
+  ],
+  "@erasmus": [
+    "https://www.eur.nl/"
+  ],
+  "@kth": [
+    "https://www.kth.se/"
   ]
 }

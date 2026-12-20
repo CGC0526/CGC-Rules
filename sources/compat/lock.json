@@ -1037,7 +1037,7 @@
     }
   },
   "compat-geox-vercel-rules": {
-    "count": 27,
+    "count": 32,
     "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/vercel.conf",
     "outputPath": "Surge/combined/compat-geox-vercel-rules.list",
     "path": "geo/geosite/vercel.conf",
@@ -1047,13 +1047,13 @@
     "references": [],
     "reusePath": null,
     "ruleType": "RULE-SET",
-    "selectorSha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d",
-    "semanticSha256": "abf6eac0363457d2a79f6894da7a1c35d9ccc0cf87f55afced9938c101eab699",
-    "sha256": "4963813a324ecdd5feeadbe69c45a0ef51f18bbafa473c968780435c43ba6c8d",
-    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
-    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/vercel.conf",
+    "selectorSha256": "d57a90c56cb3d3391287c65283972c625b133f8afc9f38b8593bf50ccfe6e83d",
+    "semanticSha256": "42dc714b11c21d39915091b9a1bd69c09558f9186868207bbe5e66604d7e9672",
+    "sha256": "d57a90c56cb3d3391287c65283972c625b133f8afc9f38b8593bf50ccfe6e83d",
+    "sourceRevision": "3be444f032153eb5016bc5011571522c07923af5",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/3be444f032153eb5016bc5011571522c07923af5/geo/geosite/vercel.conf",
     "types": {
-      "DOMAIN-SUFFIX": 27
+      "DOMAIN-SUFFIX": 32
     }
   },
   "compat-geox-visa-rules": {
@@ -1162,7 +1162,7 @@
     }
   },
   "compat-loon-ai-non-cn": {
-    "count": 241,
+    "count": 249,
     "liveUrl": "https://cdn.jsdelivr.net/gh/NSZA156/surge-geox-rules@release/geo/geosite/category-ai-!cn.conf",
     "nativeClient": "Loon",
     "outputPath": "Loon/combined/compat-loon-ai-non-cn.list",
@@ -1173,14 +1173,14 @@
     "references": [],
     "reusePath": null,
     "ruleType": "RULE-SET",
-    "selectorSha256": "06c1a73ab83392613122818d9fa384cebbd4ee1d41ba4dc7409b02061f1e4bc5",
-    "semanticSha256": "509c84be41ee1f16034f886e8dad443f2dc4850ded915c00bfc909066b3be42a",
-    "sha256": "06c1a73ab83392613122818d9fa384cebbd4ee1d41ba4dc7409b02061f1e4bc5",
-    "sourceRevision": "7c355df66cd5a620be19fe419cf20f991b3090f7",
-    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/7c355df66cd5a620be19fe419cf20f991b3090f7/geo/geosite/category-ai-!cn.conf",
+    "selectorSha256": "1fa68da08629d7a40ebacdadf2fd7f824989d6f359cb13b08c88068f387b68b2",
+    "semanticSha256": "67a5ff41f5f86abea65821bf69fbd490cce7b37a506b971c82d46b55f86f4789",
+    "sha256": "1fa68da08629d7a40ebacdadf2fd7f824989d6f359cb13b08c88068f387b68b2",
+    "sourceRevision": "3be444f032153eb5016bc5011571522c07923af5",
+    "sourceUrl": "https://raw.githubusercontent.com/NSZA156/surge-geox-rules/3be444f032153eb5016bc5011571522c07923af5/geo/geosite/category-ai-!cn.conf",
     "types": {
       "DOMAIN": 45,
-      "DOMAIN-SUFFIX": 196
+      "DOMAIN-SUFFIX": 204
     }
   },
   "compat-moli-game-rules": {
@@ -1841,11 +1841,11 @@
     ],
     "reusePath": "Surge/domain/ads-hagezi-light.list",
     "ruleType": "DOMAIN-SET",
-    "selectorSha256": "7135c40b9880346b49abbb073b00cf89a8133c0d8350e6856fea73190311cf8f",
-    "semanticSha256": "035d80bbb699c01ea39cc414d0e3059c64ab84c8dc00d4a75ad40634b41339bb",
-    "sha256": "12f351d43e0c910c4c1b92ef3bc7c71061f6a3d5b38899d9775c864f57ec5040",
-    "sourceRevision": "f38317927e527b9d34fa6023aac98a16cc03028b",
-    "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/f38317927e527b9d34fa6023aac98a16cc03028b/wildcard/light-onlydomains.txt",
+    "selectorSha256": "3f7bda97b937357cfca6ba61009331395384f633d189e90c7bae92bbaf4723b2",
+    "semanticSha256": "8bfebeb011d9e7bd924d05ee9d8c2b5ad0a84e731cc097020ab9c20ec1e00b2d",
+    "sha256": "90ceaab416f4d42d34cb9baeb58940ab930d9c783116d0494c102e3f628f93b7",
+    "sourceRevision": "9cad8312374959ef8bbf618e58443fa4a41692c1",
+    "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9cad8312374959ef8bbf618e58443fa4a41692c1/wildcard/light-onlydomains.txt",
     "types": {
       "DOMAIN-SET": 92088
     }

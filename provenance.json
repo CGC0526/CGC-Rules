@@ -2997,6 +2997,78 @@
   "status": "reviewed"
  },
  {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "gg.apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "gs.apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "gdmf-ados.apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "gsra.apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "updates.cdn-apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "updates-http.cdn-apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "wkms-public.apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apple-update",
+  "type": "DOMAIN",
+  "value": "fcs-keys-pub-prod.cdn-apple.com",
+  "options": [],
+  "source": "apple-update",
+  "version": "eed93f0164d3309ec4e987dbac484223820e1b14",
+  "status": "reviewed"
+ },
+ {
   "owner": "apple",
   "type": "DOMAIN-SUFFIX",
   "value": "apple.com",
@@ -95082,6 +95154,1563 @@
   "options": [],
   "source": "@dns-bogus-ip",
   "version": "2aec127fbbdd827ef30c363ff1fec4d1c818c650",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nibib",
+  "type": "DOMAIN",
+  "value": "www.nibib.nih.gov",
+  "options": [],
+  "source": "@nibib",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nci",
+  "type": "DOMAIN",
+  "value": "www.cancer.gov",
+  "options": [],
+  "source": "@nci",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nhlbi",
+  "type": "DOMAIN",
+  "value": "www.nhlbi.nih.gov",
+  "options": [],
+  "source": "@nhlbi",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "niddk",
+  "type": "DOMAIN",
+  "value": "www.niddk.nih.gov",
+  "options": [],
+  "source": "@niddk",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "niams",
+  "type": "DOMAIN",
+  "value": "www.niams.nih.gov",
+  "options": [],
+  "source": "@niams",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nichd",
+  "type": "DOMAIN",
+  "value": "www.nichd.nih.gov",
+  "options": [],
+  "source": "@nichd",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nimh",
+  "type": "DOMAIN",
+  "value": "www.nimh.nih.gov",
+  "options": [],
+  "source": "@nimh",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nei",
+  "type": "DOMAIN",
+  "value": "www.nei.nih.gov",
+  "options": [],
+  "source": "@nei",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nidcd",
+  "type": "DOMAIN",
+  "value": "www.nidcd.nih.gov",
+  "options": [],
+  "source": "@nidcd",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nigms",
+  "type": "DOMAIN",
+  "value": "www.nigms.nih.gov",
+  "options": [],
+  "source": "@nigms",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nccih",
+  "type": "DOMAIN",
+  "value": "www.nccih.nih.gov",
+  "options": [],
+  "source": "@nccih",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ncats",
+  "type": "DOMAIN",
+  "value": "www.ncats.nih.gov",
+  "options": [],
+  "source": "@ncats",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nhgri",
+  "type": "DOMAIN",
+  "value": "www.genome.gov",
+  "options": [],
+  "source": "@nhgri",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "niehs",
+  "type": "DOMAIN",
+  "value": "www.niehs.nih.gov",
+  "options": [],
+  "source": "@niehs",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ninr",
+  "type": "DOMAIN",
+  "value": "www.ninr.nih.gov",
+  "options": [],
+  "source": "@ninr",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nimhd",
+  "type": "DOMAIN",
+  "value": "www.nimhd.nih.gov",
+  "options": [],
+  "source": "@nimhd",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nidcr",
+  "type": "DOMAIN",
+  "value": "www.nidcr.nih.gov",
+  "options": [],
+  "source": "@nidcr",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "niaaa",
+  "type": "DOMAIN",
+  "value": "www.niaaa.nih.gov",
+  "options": [],
+  "source": "@niaaa",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nihcc",
+  "type": "DOMAIN",
+  "value": "www.cc.nih.gov",
+  "options": [],
+  "source": "@nihcc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fda",
+  "type": "DOMAIN",
+  "value": "www.fda.gov",
+  "options": [],
+  "source": "@fda",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cdc",
+  "type": "DOMAIN",
+  "value": "www.cdc.gov",
+  "options": [],
+  "source": "@cdc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iaea",
+  "type": "DOMAIN",
+  "value": "www.iaea.org",
+  "options": [],
+  "source": "@iaea",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ecdc",
+  "type": "DOMAIN",
+  "value": "www.ecdc.europa.eu",
+  "options": [],
+  "source": "@ecdc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ema",
+  "type": "DOMAIN",
+  "value": "www.ema.europa.eu",
+  "options": [],
+  "source": "@ema",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nhs",
+  "type": "DOMAIN",
+  "value": "www.nhs.uk",
+  "options": [],
+  "source": "@nhs",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahrq",
+  "type": "DOMAIN",
+  "value": "www.ahrq.gov",
+  "options": [],
+  "source": "@ahrq",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "medlineplus",
+  "type": "DOMAIN",
+  "value": "medlineplus.gov",
+  "options": [],
+  "source": "@medlineplus",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "uniprot",
+  "type": "DOMAIN",
+  "value": "www.uniprot.org",
+  "options": [],
+  "source": "@uniprot",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ensembl",
+  "type": "DOMAIN",
+  "value": "www.ensembl.org",
+  "options": [],
+  "source": "@ensembl",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rcsb",
+  "type": "DOMAIN",
+  "value": "www.rcsb.org",
+  "options": [],
+  "source": "@rcsb",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imaios",
+  "type": "DOMAIN",
+  "value": "www.imaios.com",
+  "options": [],
+  "source": "@imaios",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "radiologykey",
+  "type": "DOMAIN",
+  "value": "radiologykey.com",
+  "options": [],
+  "source": "@radiologykey",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snomed",
+  "type": "DOMAIN",
+  "value": "www.snomed.org",
+  "options": [],
+  "source": "@snomed",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "asnr",
+  "type": "DOMAIN",
+  "value": "www.asnr.org",
+  "options": [],
+  "source": "@asnr",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "worldbank",
+  "type": "DOMAIN",
+  "value": "www.worldbank.org",
+  "options": [],
+  "source": "@worldbank",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bis",
+  "type": "DOMAIN",
+  "value": "www.bis.org",
+  "options": [],
+  "source": "@bis",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adb",
+  "type": "DOMAIN",
+  "value": "www.adb.org",
+  "options": [],
+  "source": "@adb",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aiib",
+  "type": "DOMAIN",
+  "value": "www.aiib.org",
+  "options": [],
+  "source": "@aiib",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "oecd",
+  "type": "DOMAIN",
+  "value": "www.oecd.org",
+  "options": [],
+  "source": "@oecd",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fed",
+  "type": "DOMAIN",
+  "value": "www.federalreserve.gov",
+  "options": [],
+  "source": "@fed",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nyfed",
+  "type": "DOMAIN",
+  "value": "www.newyorkfed.org",
+  "options": [],
+  "source": "@nyfed",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fred",
+  "type": "DOMAIN",
+  "value": "fred.stlouisfed.org",
+  "options": [],
+  "source": "@fred",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sec",
+  "type": "DOMAIN",
+  "value": "www.sec.gov",
+  "options": [],
+  "source": "@sec",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cftc",
+  "type": "DOMAIN",
+  "value": "www.cftc.gov",
+  "options": [],
+  "source": "@cftc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "us-treasury",
+  "type": "DOMAIN",
+  "value": "home.treasury.gov",
+  "options": [],
+  "source": "@us-treasury",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bea",
+  "type": "DOMAIN",
+  "value": "www.bea.gov",
+  "options": [],
+  "source": "@bea",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bls",
+  "type": "DOMAIN",
+  "value": "www.bls.gov",
+  "options": [],
+  "source": "@bls",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "census",
+  "type": "DOMAIN",
+  "value": "www.census.gov",
+  "options": [],
+  "source": "@census",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eia",
+  "type": "DOMAIN",
+  "value": "www.eia.gov",
+  "options": [],
+  "source": "@eia",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iea",
+  "type": "DOMAIN",
+  "value": "www.iea.org",
+  "options": [],
+  "source": "@iea",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "opec",
+  "type": "DOMAIN",
+  "value": "www.opec.org",
+  "options": [],
+  "source": "@opec",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wgc",
+  "type": "DOMAIN",
+  "value": "www.gold.org",
+  "options": [],
+  "source": "@wgc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lbma",
+  "type": "DOMAIN",
+  "value": "www.lbma.org.uk",
+  "options": [],
+  "source": "@lbma",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lme",
+  "type": "DOMAIN",
+  "value": "www.lme.com",
+  "options": [],
+  "source": "@lme",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cme",
+  "type": "DOMAIN",
+  "value": "www.cmegroup.com",
+  "options": [],
+  "source": "@cme",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ice",
+  "type": "DOMAIN",
+  "value": "www.ice.com",
+  "options": [],
+  "source": "@ice",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nyse",
+  "type": "DOMAIN",
+  "value": "www.nyse.com",
+  "options": [],
+  "source": "@nyse",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cboe",
+  "type": "DOMAIN",
+  "value": "www.cboe.com",
+  "options": [],
+  "source": "@cboe",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ecb",
+  "type": "DOMAIN",
+  "value": "www.ecb.europa.eu",
+  "options": [],
+  "source": "@ecb",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "boe",
+  "type": "DOMAIN",
+  "value": "www.bankofengland.co.uk",
+  "options": [],
+  "source": "@boe",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "boj",
+  "type": "DOMAIN",
+  "value": "www.boj.or.jp",
+  "options": [],
+  "source": "@boj",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rba",
+  "type": "DOMAIN",
+  "value": "www.rba.gov.au",
+  "options": [],
+  "source": "@rba",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "boc-ca",
+  "type": "DOMAIN",
+  "value": "www.bankofcanada.ca",
+  "options": [],
+  "source": "@boc-ca",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mas",
+  "type": "DOMAIN",
+  "value": "www.mas.gov.sg",
+  "options": [],
+  "source": "@mas",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hkma",
+  "type": "DOMAIN",
+  "value": "www.hkma.gov.hk",
+  "options": [],
+  "source": "@hkma",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sgx",
+  "type": "DOMAIN",
+  "value": "www.sgx.com",
+  "options": [],
+  "source": "@sgx",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jpx",
+  "type": "DOMAIN",
+  "value": "www.jpx.co.jp",
+  "options": [],
+  "source": "@jpx",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hkex",
+  "type": "DOMAIN",
+  "value": "www.hkex.com.hk",
+  "options": [],
+  "source": "@hkex",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fca",
+  "type": "DOMAIN",
+  "value": "www.fca.org.uk",
+  "options": [],
+  "source": "@fca",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unesco",
+  "type": "DOMAIN",
+  "value": "www.unesco.org",
+  "options": [],
+  "source": "@unesco",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unicef",
+  "type": "DOMAIN",
+  "value": "www.unicef.org",
+  "options": [],
+  "source": "@unicef",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fao",
+  "type": "DOMAIN",
+  "value": "www.fao.org",
+  "options": [],
+  "source": "@fao",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unep",
+  "type": "DOMAIN",
+  "value": "www.unep.org",
+  "options": [],
+  "source": "@unep",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ilo",
+  "type": "DOMAIN",
+  "value": "www.ilo.org",
+  "options": [],
+  "source": "@ilo",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "icao",
+  "type": "DOMAIN",
+  "value": "www.icao.int",
+  "options": [],
+  "source": "@icao",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iata",
+  "type": "DOMAIN",
+  "value": "www.iata.org",
+  "options": [],
+  "source": "@iata",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iso",
+  "type": "DOMAIN",
+  "value": "www.iso.org",
+  "options": [],
+  "source": "@iso",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iec",
+  "type": "DOMAIN",
+  "value": "www.iec.ch",
+  "options": [],
+  "source": "@iec",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "icann",
+  "type": "DOMAIN",
+  "value": "www.icann.org",
+  "options": [],
+  "source": "@icann",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ietf",
+  "type": "DOMAIN",
+  "value": "www.ietf.org",
+  "options": [],
+  "source": "@ietf",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rfc-editor",
+  "type": "DOMAIN",
+  "value": "www.rfc-editor.org",
+  "options": [],
+  "source": "@rfc-editor",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apnic",
+  "type": "DOMAIN",
+  "value": "www.apnic.net",
+  "options": [],
+  "source": "@apnic",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "arin",
+  "type": "DOMAIN",
+  "value": "www.arin.net",
+  "options": [],
+  "source": "@arin",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nasa",
+  "type": "DOMAIN",
+  "value": "www.nasa.gov",
+  "options": [],
+  "source": "@nasa",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "esa",
+  "type": "DOMAIN",
+  "value": "www.esa.int",
+  "options": [],
+  "source": "@esa",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "noaa",
+  "type": "DOMAIN",
+  "value": "www.noaa.gov",
+  "options": [],
+  "source": "@noaa",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "usgs",
+  "type": "DOMAIN",
+  "value": "www.usgs.gov",
+  "options": [],
+  "source": "@usgs",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ecmwf",
+  "type": "DOMAIN",
+  "value": "www.ecmwf.int",
+  "options": [],
+  "source": "@ecmwf",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wmo",
+  "type": "DOMAIN",
+  "value": "wmo.int",
+  "options": [],
+  "source": "@wmo",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nsf",
+  "type": "DOMAIN",
+  "value": "www.nsf.gov",
+  "options": [],
+  "source": "@nsf",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "smithsonian",
+  "type": "DOMAIN",
+  "value": "www.si.edu",
+  "options": [],
+  "source": "@smithsonian",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "metmuseum",
+  "type": "DOMAIN",
+  "value": "www.metmuseum.org",
+  "options": [],
+  "source": "@metmuseum",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "louvre",
+  "type": "DOMAIN",
+  "value": "www.louvre.fr",
+  "options": [],
+  "source": "@louvre",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "moma",
+  "type": "DOMAIN",
+  "value": "www.moma.org",
+  "options": [],
+  "source": "@moma",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "harvard",
+  "type": "DOMAIN",
+  "value": "www.harvard.edu",
+  "options": [],
+  "source": "@harvard",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "stanford",
+  "type": "DOMAIN",
+  "value": "www.stanford.edu",
+  "options": [],
+  "source": "@stanford",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "princeton",
+  "type": "DOMAIN",
+  "value": "www.princeton.edu",
+  "options": [],
+  "source": "@princeton",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "berkeley",
+  "type": "DOMAIN",
+  "value": "www.berkeley.edu",
+  "options": [],
+  "source": "@berkeley",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ucla",
+  "type": "DOMAIN",
+  "value": "www.ucla.edu",
+  "options": [],
+  "source": "@ucla",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ucsf",
+  "type": "DOMAIN",
+  "value": "www.ucsf.edu",
+  "options": [],
+  "source": "@ucsf",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ucsd",
+  "type": "DOMAIN",
+  "value": "www.ucsd.edu",
+  "options": [],
+  "source": "@ucsd",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ucdavis",
+  "type": "DOMAIN",
+  "value": "www.ucdavis.edu",
+  "options": [],
+  "source": "@ucdavis",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "uci",
+  "type": "DOMAIN",
+  "value": "www.uci.edu",
+  "options": [],
+  "source": "@uci",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ucsb",
+  "type": "DOMAIN",
+  "value": "www.ucsb.edu",
+  "options": [],
+  "source": "@ucsb",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "usc",
+  "type": "DOMAIN",
+  "value": "www.usc.edu",
+  "options": [],
+  "source": "@usc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "caltech",
+  "type": "DOMAIN",
+  "value": "www.caltech.edu",
+  "options": [],
+  "source": "@caltech",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "upenn",
+  "type": "DOMAIN",
+  "value": "www.upenn.edu",
+  "options": [],
+  "source": "@upenn",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pitt",
+  "type": "DOMAIN",
+  "value": "www.pitt.edu",
+  "options": [],
+  "source": "@pitt",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "columbia",
+  "type": "DOMAIN",
+  "value": "www.columbia.edu",
+  "options": [],
+  "source": "@columbia",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jhu",
+  "type": "DOMAIN",
+  "value": "www.jhu.edu",
+  "options": [],
+  "source": "@jhu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "duke",
+  "type": "DOMAIN",
+  "value": "www.duke.edu",
+  "options": [],
+  "source": "@duke",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "emory",
+  "type": "DOMAIN",
+  "value": "www.emory.edu",
+  "options": [],
+  "source": "@emory",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "uchicago",
+  "type": "DOMAIN",
+  "value": "www.uchicago.edu",
+  "options": [],
+  "source": "@uchicago",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bu",
+  "type": "DOMAIN",
+  "value": "www.bu.edu",
+  "options": [],
+  "source": "@bu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tufts",
+  "type": "DOMAIN",
+  "value": "www.tufts.edu",
+  "options": [],
+  "source": "@tufts",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "brown",
+  "type": "DOMAIN",
+  "value": "www.brown.edu",
+  "options": [],
+  "source": "@brown",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "northwestern",
+  "type": "DOMAIN",
+  "value": "www.northwestern.edu",
+  "options": [],
+  "source": "@northwestern",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "umich",
+  "type": "DOMAIN",
+  "value": "umich.edu",
+  "options": [],
+  "source": "@umich",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wustl",
+  "type": "DOMAIN",
+  "value": "washu.edu",
+  "options": [],
+  "source": "@wustl",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vanderbilt",
+  "type": "DOMAIN",
+  "value": "www.vanderbilt.edu",
+  "options": [],
+  "source": "@vanderbilt",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cmu",
+  "type": "DOMAIN",
+  "value": "www.cmu.edu",
+  "options": [],
+  "source": "@cmu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gatech",
+  "type": "DOMAIN",
+  "value": "www.gatech.edu",
+  "options": [],
+  "source": "@gatech",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "purdue",
+  "type": "DOMAIN",
+  "value": "www.purdue.edu",
+  "options": [],
+  "source": "@purdue",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rice",
+  "type": "DOMAIN",
+  "value": "www.rice.edu",
+  "options": [],
+  "source": "@rice",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "utexas",
+  "type": "DOMAIN",
+  "value": "www.utexas.edu",
+  "options": [],
+  "source": "@utexas",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tamu",
+  "type": "DOMAIN",
+  "value": "www.tamu.edu",
+  "options": [],
+  "source": "@tamu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unc",
+  "type": "DOMAIN",
+  "value": "www.unc.edu",
+  "options": [],
+  "source": "@unc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "psu",
+  "type": "DOMAIN",
+  "value": "www.psu.edu",
+  "options": [],
+  "source": "@psu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "umn",
+  "type": "DOMAIN",
+  "value": "twin-cities.umn.edu",
+  "options": [],
+  "source": "@umn",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wisc",
+  "type": "DOMAIN",
+  "value": "www.wisc.edu",
+  "options": [],
+  "source": "@wisc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "uwash",
+  "type": "DOMAIN",
+  "value": "www.washington.edu",
+  "options": [],
+  "source": "@uwash",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ufl",
+  "type": "DOMAIN",
+  "value": "www.ufl.edu",
+  "options": [],
+  "source": "@ufl",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "utah",
+  "type": "DOMAIN",
+  "value": "www.utah.edu",
+  "options": [],
+  "source": "@utah",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "arizona",
+  "type": "DOMAIN",
+  "value": "www.arizona.edu",
+  "options": [],
+  "source": "@arizona",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "asu",
+  "type": "DOMAIN",
+  "value": "www.asu.edu",
+  "options": [],
+  "source": "@asu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ohsu",
+  "type": "DOMAIN",
+  "value": "www.ohsu.edu",
+  "options": [],
+  "source": "@ohsu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "oxford",
+  "type": "DOMAIN",
+  "value": "www.ox.ac.uk",
+  "options": [],
+  "source": "@oxford",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ucl",
+  "type": "DOMAIN",
+  "value": "www.ucl.ac.uk",
+  "options": [],
+  "source": "@ucl",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kcl",
+  "type": "DOMAIN",
+  "value": "www.kcl.ac.uk",
+  "options": [],
+  "source": "@kcl",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "manchester",
+  "type": "DOMAIN",
+  "value": "www.manchester.ac.uk",
+  "options": [],
+  "source": "@manchester",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "glasgow",
+  "type": "DOMAIN",
+  "value": "www.gla.ac.uk",
+  "options": [],
+  "source": "@glasgow",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bristol",
+  "type": "DOMAIN",
+  "value": "www.bristol.ac.uk",
+  "options": [],
+  "source": "@bristol",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "warwick",
+  "type": "DOMAIN",
+  "value": "warwick.ac.uk",
+  "options": [],
+  "source": "@warwick",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "leeds",
+  "type": "DOMAIN",
+  "value": "www.leeds.ac.uk",
+  "options": [],
+  "source": "@leeds",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "birmingham",
+  "type": "DOMAIN",
+  "value": "www.birmingham.ac.uk",
+  "options": [],
+  "source": "@birmingham",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sheffield",
+  "type": "DOMAIN",
+  "value": "sheffield.ac.uk",
+  "options": [],
+  "source": "@sheffield",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lse",
+  "type": "DOMAIN",
+  "value": "www.lse.ac.uk",
+  "options": [],
+  "source": "@lse",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lshtm",
+  "type": "DOMAIN",
+  "value": "www.lshtm.ac.uk",
+  "options": [],
+  "source": "@lshtm",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "utoronto",
+  "type": "DOMAIN",
+  "value": "www.utoronto.ca",
+  "options": [],
+  "source": "@utoronto",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ubc",
+  "type": "DOMAIN",
+  "value": "www.ubc.ca",
+  "options": [],
+  "source": "@ubc",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mcgill",
+  "type": "DOMAIN",
+  "value": "www.mcgill.ca",
+  "options": [],
+  "source": "@mcgill",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "waterloo",
+  "type": "DOMAIN",
+  "value": "uwaterloo.ca",
+  "options": [],
+  "source": "@waterloo",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mcmaster",
+  "type": "DOMAIN",
+  "value": "www.mcmaster.ca",
+  "options": [],
+  "source": "@mcmaster",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ualberta",
+  "type": "DOMAIN",
+  "value": "www.ualberta.ca",
+  "options": [],
+  "source": "@ualberta",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unimelb",
+  "type": "DOMAIN",
+  "value": "www.unimelb.edu.au",
+  "options": [],
+  "source": "@unimelb",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sydney",
+  "type": "DOMAIN",
+  "value": "www.sydney.edu.au",
+  "options": [],
+  "source": "@sydney",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "monash",
+  "type": "DOMAIN",
+  "value": "www.monash.edu",
+  "options": [],
+  "source": "@monash",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unsw",
+  "type": "DOMAIN",
+  "value": "www.unsw.edu.au",
+  "options": [],
+  "source": "@unsw",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "anu",
+  "type": "DOMAIN",
+  "value": "www.anu.edu.au",
+  "options": [],
+  "source": "@anu",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nus",
+  "type": "DOMAIN",
+  "value": "www.nus.edu.sg",
+  "options": [],
+  "source": "@nus",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ntu-sg",
+  "type": "DOMAIN",
+  "value": "www.ntu.edu.sg",
+  "options": [],
+  "source": "@ntu-sg",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "utokyo",
+  "type": "DOMAIN",
+  "value": "www.u-tokyo.ac.jp",
+  "options": [],
+  "source": "@utokyo",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kyoto-u",
+  "type": "DOMAIN",
+  "value": "www.kyoto-u.ac.jp",
+  "options": [],
+  "source": "@kyoto-u",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ethz",
+  "type": "DOMAIN",
+  "value": "ethz.ch",
+  "options": [],
+  "source": "@ethz",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "epfl",
+  "type": "DOMAIN",
+  "value": "www.epfl.ch",
+  "options": [],
+  "source": "@epfl",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "karolinska",
+  "type": "DOMAIN",
+  "value": "ki.se",
+  "options": [],
+  "source": "@karolinska",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tum",
+  "type": "DOMAIN",
+  "value": "www.tum.de",
+  "options": [],
+  "source": "@tum",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ku-leuven",
+  "type": "DOMAIN",
+  "value": "www.kuleuven.be",
+  "options": [],
+  "source": "@ku-leuven",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "helsinki",
+  "type": "DOMAIN",
+  "value": "www.helsinki.fi",
+  "options": [],
+  "source": "@helsinki",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "leiden",
+  "type": "DOMAIN",
+  "value": "www.universiteitleiden.nl",
+  "options": [],
+  "source": "@leiden",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "uu-nl",
+  "type": "DOMAIN",
+  "value": "www.uu.nl",
+  "options": [],
+  "source": "@uu-nl",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "erasmus",
+  "type": "DOMAIN",
+  "value": "www.eur.nl",
+  "options": [],
+  "source": "@erasmus",
+  "version": "2026-12-19T06:09Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kth",
+  "type": "DOMAIN",
+  "value": "www.kth.se",
+  "options": [],
+  "source": "@kth",
+  "version": "2026-12-19T06:09Z",
   "status": "reviewed"
  }
 ]
