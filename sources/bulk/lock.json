@@ -1,14 +1,14 @@
 {
   "id": "ads-hagezi-light",
   "project": "hagezi/dns-blocklists",
-  "commit": "9cad8312374959ef8bbf618e58443fa4a41692c1",
-  "version": "2026.1219.2303.16",
-  "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9cad8312374959ef8bbf618e58443fa4a41692c1/wildcard/light-onlydomains.txt",
+  "commit": "50329e4e4e22b58a90d83defd973c8206d1464e4",
+  "version": "2026.1220.0746.35",
+  "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/50329e4e4e22b58a90d83defd973c8206d1464e4/wildcard/light-onlydomains.txt",
   "liveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt",
   "licenseUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/LICENSE",
-  "licenseSourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9cad8312374959ef8bbf618e58443fa4a41692c1/LICENSE",
+  "licenseSourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/50329e4e4e22b58a90d83defd973c8206d1464e4/LICENSE",
   "license": "GPL-3.0",
-  "count": 92088,
-  "sha256": "90ceaab416f4d42d34cb9baeb58940ab930d9c783116d0494c102e3f628f93b7",
+  "count": 92861,
+  "sha256": "732a775908bbd57998c5a0b79d9ecc34d5920ce7c09540298eaa2fdc12849c6f",
   "licenseSha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
 }

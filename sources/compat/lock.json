@@ -1826,7 +1826,7 @@
     }
   },
   "equivalent-ads-hagezi-light-hagezi": {
-    "count": 92088,
+    "count": 92861,
     "liveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt",
     "outputPath": "Surge/domain/ads-hagezi-light.list",
     "path": "wildcard/light-onlydomains.txt",
@@ -1841,13 +1841,13 @@
     ],
     "reusePath": "Surge/domain/ads-hagezi-light.list",
     "ruleType": "DOMAIN-SET",
-    "selectorSha256": "3f7bda97b937357cfca6ba61009331395384f633d189e90c7bae92bbaf4723b2",
-    "semanticSha256": "8bfebeb011d9e7bd924d05ee9d8c2b5ad0a84e731cc097020ab9c20ec1e00b2d",
-    "sha256": "90ceaab416f4d42d34cb9baeb58940ab930d9c783116d0494c102e3f628f93b7",
-    "sourceRevision": "9cad8312374959ef8bbf618e58443fa4a41692c1",
-    "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/9cad8312374959ef8bbf618e58443fa4a41692c1/wildcard/light-onlydomains.txt",
+    "selectorSha256": "02676c04462d4b911ccce6a37ce85d33a5b6eab2e7663ae7ced77e247b366458",
+    "semanticSha256": "67c3af89bdaca6add8d88e44d6221215e51dca1fd6639271cae86e73ea142f36",
+    "sha256": "732a775908bbd57998c5a0b79d9ecc34d5920ce7c09540298eaa2fdc12849c6f",
+    "sourceRevision": "50329e4e4e22b58a90d83defd973c8206d1464e4",
+    "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/50329e4e4e22b58a90d83defd973c8206d1464e4/wildcard/light-onlydomains.txt",
     "types": {
-      "DOMAIN-SET": 92088
+      "DOMAIN-SET": 92861
     }
   },
   "equivalent-apple-tvplus-nsza156": {
