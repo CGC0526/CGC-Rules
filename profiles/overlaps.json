@@ -769,6 +769,12 @@
   ],
   [
     "apple-music",
+    "amp-api-edge.media.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-music",
     "music.apple.com",
     "apple",
     "apple.com"
@@ -889,6 +895,12 @@
   ],
   [
     "apple-update",
+    "configuration.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
     "fcs-keys-pub-prod.cdn-apple.com",
     "apple",
     "cdn-apple.com"
@@ -925,6 +937,12 @@
   ],
   [
     "apple-update",
+    "ig.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
     "mesu.apple.com",
     "apple",
     "apple.com"
@@ -937,7 +955,25 @@
   ],
   [
     "apple-update",
+    "osrecovery.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
+    "skl.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
     "swcdn.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-update",
+    "swdist.apple.com",
     "apple",
     "apple.com"
   ],
