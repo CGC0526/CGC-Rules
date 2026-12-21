@@ -41,7 +41,7 @@ def convert(core, root):
             if normalized(kind,rows)!=normalized(kind,actual):
                 raise ValueError(('MRS scope changed',source))
             providers[name] = dict(type='file',format='mrs',behavior=kind,path=target.name)
-            expected[name] = dict(path=target.name,count=len(actual),sourceCount=len(rows),
+            expected[name] = dict(path=target.name,count=meta["count"],decodedCount=len(actual),
                                   yamlBytes=len(raw),mrsBytes=target.stat().st_size,
                                   sha256=hashlib.sha256(target.read_bytes()).hexdigest())
     cfg = dict(port=0,**{'rule-providers':providers},
