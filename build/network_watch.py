@@ -4,10 +4,12 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 if __package__:
     from .verify import get
-    from .source_signals import signal,authority
+    from .source_signals import signal,authority,ok
+    from .review_diff import evidence
 else:
     from verify import get
-    from source_signals import signal,authority
+    from source_signals import signal,authority,ok
+    from review_diff import evidence
 def digest(raw):return hashlib.sha256(raw).hexdigest()
 def extract(raw,fmt):
     if fmt=='voice-json':
@@ -63,19 +65,27 @@ def probe(id_,r,fetch=get):
     try:
         new=fetch(r['liveUrl'])
         a,b=extract(old,r['format']),extract(new,r['format'])
+        ok(id_,'availability')
+        if digest(new)==r['sha256']:ok(id_,'data')
         notes=[]
         if not licensed:notes.append('license check requires review')
         if digest(new)!=r['sha256']:
-            signal('drift',id_,'latest network bytes changed')
+            lost,gained=uncovered(a,b),uncovered(b,a)
+            withdrew=r['selection']!='all' and bool(set(r['selection'])-b)
+            large=len(a-b)>len(a)*.1 or len(b-a)>len(a)*.2
+            code='withdrawal' if withdrew else 'large-change' if large else 'scope-change' if lost else 'change' if a!=b else 'byte-change'
+            signal('drift',id_,'latest network bytes changed',code,before=r['sha256'],after=digest(new),
+                   added=len(b-a),removed=len(a-b),lostRanges=len(lost),gainedRanges=len(gained))
+            evidence('network',id_,r['sha256'],digest(new),a,b,lostRanges=lost[:256],gainedRanges=gained[:256],
+                     lostRangeCount=len(lost),gainedRangeCount=len(gained),selectionWithdrawn=withdrew)
             notes.append(f'source changed +{len(b-a)} -{len(a-b)}; review')
         if a!=b:
-            for label,before,after in [('lost',a,b),('gained',b,a)]:
-                delta=uncovered(before,after)
+            for label,delta in [('lost',lost),('gained',gained)]:
                 notes.append(f'upstream {label} {len(delta)} CIDRs: '+','.join(delta[:12])+(' ...' if len(delta)>12 else ''))
         if r['selection']!='all' and set(r['selection'])-b:notes.append('selected prefix withdrawn; review')
         return id_, '; '.join(notes) or 'unchanged'
     except Exception as e:
-        signal('drift',id_,'latest network candidate unavailable/invalid')
+        signal('drift',id_,'latest network candidate unavailable/invalid','availability')
         return id_, 'unavailable or invalid; retain last approved snapshot: '+type(e).__name__
 def main(strict=False):
     records=json.loads(Path('sources/network-lock.json').read_text())

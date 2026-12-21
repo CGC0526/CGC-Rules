@@ -1,0 +1,176 @@
+"""Alert lifecycle, safe artifact restore and isolated candidate boundaries."""
+import copy,datetime,hashlib,io,json,os,subprocess,sys,tempfile,unittest,zipfile
+from pathlib import Path
+from unittest.mock import patch
+sys.path.insert(0,'build')
+import alerts as a,prepare_review as c,review_diff as d,upstream
+
+DAY='2026-12-21T20:17:00+00:00'
+ORIGIN=dict(repo=a.REPO,workflow=a.WORKFLOW,run=1,attempt=1,sha='a'*40,preview=False)
+def sig(item='x',code='change',kind='drift',**details):
+    return dict(item=item,code=code,kind=kind,reason='observed',details=details)
+def report(events=None,confirmed=None,block=(),bad=(),partial=False):
+    events=events or {};confirmed=confirmed or {}
+    rows=[]
+    for k in sorted(a.FAMILIES):
+        ss=events.get(k,[])
+        rows.append(dict(source=k,status=124 if k in bad else int(bool(ss)),signals=ss,
+                         confirmed=confirmed.get(k,[]),evidence=[],invalidSignals=False))
+    decisions={k:dict(state='block' if k in block or k in bad else 'retain' if events.get(k) else 'pass') for k in a.FAMILIES}
+    return dict(complete=not partial,checks=rows,releaseDecisions=decisions,releaseGatePassed=not (block or bad))
+def recon(r,old=None,day=DAY):
+    return a.reconcile(r,old,day,ORIGIN,dict(state='test'))
+def active(state):
+    return [r for r in state['issues'].values() if r['state']=='open']
+def next_day(n):
+    return (a.timestamp(DAY)+datetime.timedelta(days=n)).isoformat()
+
+class Lifecycle(unittest.TestCase):
+    def test_group_by_explicit_ancestry_and_priorities(self):
+        doc=report({'bulk':[sig('hagezi','protected',protected=1,protectedDigest='a'*64)],
+                    'compat':[sig('equivalent-ads-hagezi-light-hagezi','scope-change'),sig('compat-loon-ai-non-cn','scope-change')],
+                    'geox':[sig('compat-loon-ai-non-cn','scope-change')],
+                    'network':[sig('cn-bgp-ip','scope-change')],'v2fly':[sig('sources/data/test')],
+                    'native':[sig('sukka','stale')]})
+        start=recon(doc)
+        self.assertEqual(len(active(start)),5)
+        self.assertEqual(sorted(r['priority'] for r in active(start)),[1,2,2,2,2])
+        self.assertEqual(len(start['notices']),5)
+        repeat=recon(doc,start,next_day(1))
+        self.assertFalse(repeat['notices'])
+        self.assertEqual(set(start['issues']),set(repeat['issues']))
+        self.assertTrue(all(r['firstSeen']==DAY for r in active(repeat)))
+        self.assertTrue(all(r['transition']=='unchanged' for r in active(repeat)))
+
+    def test_moving_content_dedup_and_protected_scope(self):
+        first=recon(report({'bulk':[sig('hagezi','protected',after='a'*64,protectedDigest='c'*64)]}))
+        later=recon(report({'bulk':[sig('hagezi','protected',after='b'*64,protectedDigest='c'*64)]}),first,next_day(1))
+        self.assertFalse(later['notices'])
+        self.assertEqual(active(later)[0]['transition'],'updated')
+        changed=recon(report({'bulk':[sig('hagezi','protected',after='d'*64,protectedDigest='e'*64)]}),later,next_day(2))
+        self.assertEqual(changed['notices'][0][1],'protected-scope-changed')
+
+    def test_escalate_elapsed_days_not_same_day_runs(self):
+        doc=report({'v2fly':[sig()]})
+        st=recon(doc)
+        for _ in range(8):st=recon(doc,st,DAY)
+        self.assertEqual(active(st)[0]['priority'],1)
+        for n in (1,4,7):st=recon(doc,st,next_day(n))
+        self.assertEqual(active(st)[0]['priority'],2)
+        self.assertEqual(st['notices'][0][1],'escalated')
+        self.assertFalse(recon(doc,st,next_day(8))['notices'])
+
+    def test_no_false_recovery_on_missing_or_partial_evidence(self):
+        st=recon(report({'bulk':[sig('hagezi','protected')],'compat':[sig('equivalent-ads-hagezi-light-hagezi','scope-change')]}))
+        oldkey=next(iter(st['issues']))
+        for r in [report(partial=True),report(bad=('bulk',)),report(),report(confirmed={'bulk':[['hagezi','data']]})]:
+            updated=recon(r,st,next_day(1))
+            self.assertEqual(updated['issues'][oldkey]['state'],'open')
+        resolved=recon(report({'compat':[sig('other')]},confirmed={'bulk':[['hagezi','data']],
+                             'compat':[['equivalent-ads-hagezi-light-hagezi','data']]}),st,next_day(1))
+        self.assertEqual(resolved['issues'][oldkey]['state'],'resolved')
+        reopened=recon(report({'bulk':[sig('hagezi','protected')]}),resolved,next_day(2))
+        self.assertEqual(reopened['issues'][oldkey]['reopenCount'],1)
+        self.assertTrue(any(e=='reopened' for _,e,_ in reopened['notices']))
+
+    def test_critical_cannot_downgrade_on_unavailability(self):
+        old=recon(report({'bulk':[sig('hagezi/license','authority','critical')]}))
+        new=recon(report({'bulk':[sig('hagezi/license','availability','temporary')]}),old,next_day(1))
+        self.assertEqual(active(new)[0]['priority'],3)
+        self.assertEqual(len(active(new)),1)
+        recovered=recon(report(confirmed={'bulk':[['hagezi/license','authority']]}),new,next_day(2))
+        self.assertFalse(active(recovered))
+
+    def test_gate_and_checker_failures_and_info(self):
+        st=recon(report({'v2fly':[sig('file','byte-change')]},block=('network',),bad=('regional',)))
+        self.assertEqual(sorted(r['priority'] for r in active(st)),[0,3,3])
+        self.assertEqual(len(st['notices']),2)
+        self.assertTrue(any(r['scope']=='gate' for r in active(st)))
+
+    def test_sharded_reference_recovery_requires_recheck(self):
+        r=report();r['referenceHealth']=dict(complete=True,references=[dict(url='https://example.org/',status='missing-review',code=404,sources=['service'])],official=[])
+        st=recon(r);key=next(iter(st['issues']))
+        self.assertEqual(active(st)[0]['priority'],1)
+        self.assertEqual(recon(report(),st,next_day(7))['issues'][key]['state'],'open')
+        r['referenceHealth']['references'][0]['status']='reachable'
+        self.assertEqual(recon(r,st,next_day(7))['issues'][key]['state'],'resolved')
+
+class Artifacts(unittest.TestCase):
+    def blob(self,doc,name='ledger.json'):
+        buf=io.BytesIO()
+        with zipfile.ZipFile(buf,'w') as z:z.writestr(name,json.dumps(doc))
+        return buf.getvalue()
+
+    def test_trusted_history_and_no_pr_state(self):
+        old=recon(report())
+        runs={'workflow_runs':[dict(id=4,run_attempt=1,head_branch='main',event='pull_request',path=a.WORKFLOW,head_repository={'full_name':a.REPO}),
+                               dict(id=1,run_attempt=1,head_sha='a'*40,head_branch='main',event='schedule',path=a.WORKFLOW,head_repository={'full_name':a.REPO})]}
+        artifact=dict(id=8,name='alert-ledger-1-1',expired=False,size_in_bytes=500,workflow_run={'id':1})
+        with patch.object(a,'obj',side_effect=[runs,{'artifacts':[artifact]}]),patch.object(a,'gh',return_value=self.blob(old)):
+            state,history=a.load_history(2)
+        self.assertEqual(state,old)
+        self.assertEqual(history['state'],'restored')
+        self.assertEqual(history['run'],1)
+        run=runs['workflow_runs'][1]
+        for buf in (self.blob(old,'../ledger.json'),self.blob(dict(old,origin=dict(ORIGIN,preview=True)))):
+            with self.assertRaises(ValueError):a.unpack_state(buf,artifact,run)
+        with patch.object(a,'obj',side_effect=OSError('transport')):
+            with self.assertRaises(OSError):a.load_history(2)
+
+    def test_proof_parser_keeps_complete_list(self):
+        from source_signals import OK_PREFIX,PREFIX
+        points=[[f'long-source-{i}','data'] for i in range(1200)]
+        result=subprocess.CompletedProcess([],1,PREFIX+json.dumps(sig())+'\n'+OK_PREFIX+json.dumps(points),'')
+        with patch.object(upstream.subprocess,'run',return_value=result):
+            row=upstream.inspect('v2fly',[])
+        self.assertEqual(len(row['confirmed']),1200)
+        self.assertFalse(row['invalidSignals'])
+        self.assertTrue(a.healthy(row))
+
+    def test_review_report_bounds_and_sample_filter(self):
+        with tempfile.TemporaryDirectory() as tmp,patch.dict(os.environ,{'CGC_REVIEW_DIFF_DIR':tmp}):
+            old={'a.example'}
+            new={f'x{i}.example' for i in range(350)}|{'https://bad.invalid/private'}
+            d.evidence('bulk','test','a','b',old,new)
+            payload=json.loads(next(Path(tmp).glob('bulk/*.json')).read_text())
+            self.assertEqual(payload['added']['count'],351)
+            self.assertEqual(len(payload['added']['examples']),256)
+            self.assertFalse(payload['added']['complete'])
+            self.assertNotIn('https://bad.invalid/private',payload['added']['examples'])
+
+class Candidate(unittest.TestCase):
+    def test_captured_input_binding_and_no_implicit_adoption(self):
+        base=Path.cwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                os.chdir(tmp);p=Path('sources/data/test');p.parent.mkdir(parents=True);p.write_bytes(b'one\n')
+                old=c.sha(p.read_bytes());new=b'one\ntwo\n';newhash=c.sha(new)
+                lock=dict(hashes={str(p):old})
+                folder=Path('capture');folder.mkdir();(folder/c.sha(str(p).encode())).write_bytes(new)
+                ev=sig(str(p),'change',before=old,after=newhash,revision='a'*40)
+                r=report({'v2fly':[ev]})
+                material,reason=c.inputs(r,lock,folder)
+                self.assertEqual((reason,material),('eligible',('a'*40,{str(p):new})))
+                self.assertEqual(c.inputs(report({'v2fly':[dict(ev,code='large-change')]}),lock,folder)[0],None)
+                self.assertEqual(c.inputs(report({'v2fly':[ev]},block=('v2fly',)),lock,folder)[0],None)
+                (folder/c.sha(str(p).encode())).write_bytes(b'other')
+                with self.assertRaisesRegex(ValueError,'digest'):c.inputs(r,lock,folder)
+                self.assertEqual(p.read_bytes(),b'one\n')
+            finally:os.chdir(base)
+
+    def test_patch_temp_index(self):
+        base=Path.cwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                os.chdir(tmp);subprocess.run(['git','init','-q'],check=True)
+                subprocess.run(['git','config','user.name','Test'],check=True);subprocess.run(['git','config','user.email','test@example.org'],check=True)
+                Path('sources').mkdir();Path('sources/file').write_text('old\n')
+                subprocess.run(['git','add','.'],check=True);subprocess.run(['git','commit','-qm','base'],check=True)
+                t=Path('.audit/stage/sources');t.mkdir(parents=True);(t/'file').write_text('new\n')
+                path=Path('.audit/patch');result=c.export_patch(t.parent,['sources/file'],path)
+                self.assertEqual(result,c.sha(path.read_bytes()))
+                self.assertEqual(Path('sources/file').read_text(),'old\n')
+                self.assertFalse(subprocess.check_output(['git','diff','--cached']))
+            finally:os.chdir(base)
+
+if __name__=='__main__':unittest.main()

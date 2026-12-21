@@ -5,7 +5,8 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,str(P.cwd()))
 from build.compat import load,parse,semantic,digest,types,require
 from build.verify import get
-from build.source_signals import signal,authority,temporary
+from build.source_signals import signal,authority,temporary,ok
+from build.review_diff import evidence
 def primary_url(r):
     # If the reviewed artifact was reproduced byte-for-byte from the source repository,
     # check its current official GitHub path, not the CDN copy. Producer-only formats
@@ -83,18 +84,31 @@ def watch(strict=False,stage=False,fetch=get):
     source_graph_changes={}
     for k,p in projects.items():
         status=source_documentation(p,fetch)
+        if status in ('unchanged','cosmetic only'):ok(k+'/documentation','authority','availability')
         if status=='cosmetic only':print(k,'documentation presentation updated; provenance text unchanged')
         elif status not in ('unchanged','untracked'):source_graph_changes[k]=status
     for k,d in source_graph_changes.items():
-        signal('temporary' if d=='documentation temporarily unavailable' else 'critical',k+'/documentation',d)
+        signal('temporary' if d=='documentation temporarily unavailable' else 'critical',k+'/documentation',d,'availability' if d=='documentation temporarily unavailable' else 'authority')
         print('::warning::',k,d,'review ancestry before update')
     for k,p in projects.items():
         if not p.get('licenseLiveUrl'):continue
         if not authority(fetch,p['licenseLiveUrl'],p['licenseSha256'],k+'/license'):
             license_changes[k]='requires review'
     print('Compatibility source inventory',len(results),'unchanged',len(results)-len(changes),'changed or unavailable',len(changes),'license changes',len(license_changes))
-    for k,d in changes.items():
-        signal('drift',k,d['state'])
+    for k,d,b in results:
+        if b is not None:ok(k,'availability')
+        if k not in changes:
+            ok(k,'data')
+            continue
+        row=reg[k]
+        if b is None:
+            signal('drift',k,d['state'],'availability')
+        else:
+            code='byte-change' if d['state']=='byte-only' else 'scope-change' if row['reusePath'] else 'large-change' if abs(d['count']-row['count'])>row['count']*.2 else 'change'
+            signal('drift',k,d['state'],code,before=row['sha256'],after=d['sha256'],newCount=d['count'],oldCount=row['count'])
+            if k in snap:
+                evidence('compat',k,row['sha256'],d['sha256'],parse(snap[k],row['ruleType'])[0],parse(b,row['ruleType'])[0],
+                         semanticBefore=row['semanticSha256'],semanticAfter=d['semantic'])
         print('::warning::',k,d['state'],d.get('count'),d.get('reason',''))
     for k,d in license_changes.items():print('::warning::',k,'license',d)
     if stage and changes:

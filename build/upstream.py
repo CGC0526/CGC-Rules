@@ -6,7 +6,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
-from source_signals import PREFIX,KINDS
+from source_signals import PREFIX,OK_PREFIX,AREAS,valid
 from source_gate import baseline,decisions,verify_new_pins
 
 CHECKS = {
@@ -26,23 +26,32 @@ def inspect(name, args):
         lines, status = ['timeout'], 124
     print(name, 'exit', status, flush=True)
     for line in lines:
-        print(' |',line[:500])
+        if not line.startswith(OK_PREFIX):print(' |',line[:500])
     evidence = [s[:500] for s in lines if s.startswith(('sources/', '::warning::','Traceback (most recent call last)'))]
-    evidence = (evidence or lines[-5:]) if status else []
+    evidence = (evidence or [s[:500] for s in lines if not s.startswith(OK_PREFIX)][-5:]) if status else []
     signals=[]
     invalid=False
+    confirmed=[]
     for line in lines:
+        if line.startswith(OK_PREFIX):
+            try:
+                proof=json.loads(line[len(OK_PREFIX):])
+                if not isinstance(proof,list) or len(proof)>10000 or any(not isinstance(x,list) or len(x)!=2 or not isinstance(x[0],str) or not 0<len(x[0])<=500 or x[1] not in AREAS for x in proof):
+                    raise ValueError('invalid positive source proof')
+                confirmed.extend(proof)
+            except (ValueError,TypeError):invalid=True
+            continue
         if not line.startswith(PREFIX):
             continue
         try:
             event=json.loads(line[len(PREFIX):])
-            if set(event)!={'kind','item','reason'} or event['kind'] not in KINDS or not all(isinstance(v,str) and v for v in event.values()):
+            if not valid(event):
                 raise ValueError('invalid signal')
             signals.append(event)
         except (ValueError,TypeError):
             invalid=True
     key = hashlib.sha256(json.dumps([name, status, sorted(evidence)]).encode()).hexdigest()
-    return dict(source=name, status=status, fingerprint=key, evidence=evidence,signals=signals,invalidSignals=invalid)
+    return dict(source=name, status=status, fingerprint=key, evidence=evidence,signals=signals,confirmed=confirmed,invalidSignals=invalid)
 
 def review_groups(queue):
     """Group related signals for review, retaining each original release gate."""
@@ -67,10 +76,15 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--observe',action='store_true')
     parser.add_argument('--prior-stable',help='published product commit; required for scoped release gate')
+    parser.add_argument('--quiet-alerts',action='store_true',help='leave notifications to the daily alert ledger')
+    parser.add_argument('--capture-candidates',action='store_true',help='save bounded read-only source differences')
     args=parser.parse_args()
     context=baseline(args.prior_stable) if args.prior_stable else None
     folder=Path('.audit/upstream')
     folder.mkdir(parents=True,exist_ok=True)
+    if args.capture_candidates:
+        os.environ['CGC_REVIEW_DIFF_DIR']=str((folder/'diffs').resolve())
+        os.environ['CGC_V2FLY_CAPTURE_DIR']=str((folder/'private-v2fly').resolve())
     queue=[]
     for name,cmd in CHECKS.items():
         result=inspect(name,cmd)
@@ -93,7 +107,7 @@ def main():
             print('Release gate',family,result['state'],result['reason'],flush=True)
     failed=[r['source'] for r in queue if r['status']]
     if failed:
-        print('::warning::Source observation requires review: '+', '.join(failed))
+        print(('' if args.quiet_alerts else '::warning::')+'Source observation requires review: '+', '.join(failed))
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
             print('### Upstream checks',file=out)

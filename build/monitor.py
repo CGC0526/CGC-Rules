@@ -1,35 +1,58 @@
 from verify import *
 import sys
-from source_signals import signal, temporary
+from source_signals import signal, temporary, ok
+from review_diff import evidence
+from threading import Lock
+_CAPTURE_LOCK=Lock()
+_CAPTURE_BYTES=0
 lock=json.loads(P('sources/lock.json').read_text())
 repo=lock['project']
 def latest():
     try:
         meta=json.loads(get('https://api.github.com/repos/'+repo))
         if meta['archived'] or meta['full_name']!=repo:
-            signal('critical',repo,'project moved or archived')
+            signal('critical',repo,'project moved or archived','identity')
             raise SystemExit(1)
-        return json.loads(get('https://api.github.com/repos/'+repo+'/commits/'+meta['default_branch'],5000000))['sha']
+        result=json.loads(get('https://api.github.com/repos/'+repo+'/commits/'+meta['default_branch'],5000000))['sha']
+        if not re.fullmatch('[a-f0-9]{40}',result):raise ValueError('invalid revision')
+        ok(repo,'identity','availability')
+        return result
     except Exception as e:
-        signal('temporary' if temporary(e) else 'critical',repo,'repository identity unavailable')
+        signal('temporary' if temporary(e) else 'critical',repo,'repository identity unavailable','availability')
         raise SystemExit(1)
 sha=latest()
 def probe(p):
+    global _CAPTURE_BYTES
     try:
         url=lock['telegram'] if p.endswith('.txt') else f'https://raw.githubusercontent.com/{repo}/{sha}/'+('LICENSE' if 'LICENSE' in p else p.removeprefix('sources/'))
         raw=get(url)
-        if sha256(raw).hexdigest()==lock['hashes'][p]:return ''
+        if sha256(raw).hexdigest()==lock['hashes'][p]:
+            ok(p,'authority' if 'LICENSE' in p else 'data','availability')
+            return ''
         old=set(P(p).read_text().splitlines());new=set(raw.decode().splitlines())
         reasons=['content changed']
         if 'LICENSE' in p:reasons.append('license review required')
-        signal('critical' if 'LICENSE' in p else 'drift',p,'latest bytes changed')
-        if len(old-new)>0.1*len(old) or len(new-old)>0.2*len(old):reasons.append('large delta')
+        large=len(old-new)>0.1*len(old) or len(new-old)>0.2*len(old)
+        if large:reasons.append('large delta')
+        code='authority' if 'LICENSE' in p else 'large-change' if large else 'change' if old!=new else 'byte-change'
         if p.endswith('.txt'):
             import ipaddress
             for n in new:ipaddress.ip_network(n)
+        ok(p,'availability')
+        h=sha256(raw).hexdigest()
+        signal('critical' if 'LICENSE' in p else 'drift',p,'latest bytes changed',code,
+               before=lock['hashes'][p],after=h,added=len(new-old),removed=len(old-new),revision=sha)
+        if os.environ.get('CGC_V2FLY_CAPTURE_DIR') and code in ('change','byte-change'):
+            root=P(os.environ['CGC_V2FLY_CAPTURE_DIR']);root.mkdir(parents=True,exist_ok=True)
+            with _CAPTURE_LOCK:
+                if len(raw)<=2_000_000 and _CAPTURE_BYTES+len(raw)<=32_000_000:
+                    (root/sha256(p.encode()).hexdigest()).write_bytes(raw)
+                    _CAPTURE_BYTES+=len(raw)
+        if 'LICENSE' not in p:
+            evidence('v2fly',p,lock['hashes'][p],h,old,new,revision=sha)
         return f'{p}: +{len(new-old)} -{len(old-new)} '+', '.join(reasons)
     except Exception as e:
-        signal(('temporary' if temporary(e) else 'critical') if 'LICENSE' in p else 'drift',p,'latest endpoint unavailable/invalid')
+        signal(('temporary' if temporary(e) else 'critical') if 'LICENSE' in p else 'drift',p,'latest endpoint unavailable/invalid','availability')
         return f'{p}: {e}'
 def monitor():
     with ThreadPoolExecutor(4) as pool:changes=list(filter(None,pool.map(probe,lock['hashes'])))

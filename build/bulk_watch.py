@@ -4,7 +4,8 @@ from pathlib import Path as P
 sys.path.insert(0,str(P.cwd()))
 from build.bulk import load,parse,digest,require,ROOT
 from build.verify import get
-from build.source_signals import signal,authority
+from build.source_signals import signal,authority,ok
+from build.review_diff import evidence
 def check(stage=False,strict=False,fetch=get):
     r,raw,license,old=load()
     licensed=authority(fetch,r['licenseUrl'],r['licenseSha256'],'hagezi/license')
@@ -15,10 +16,17 @@ def check(stage=False,strict=False,fetch=get):
     try:
         new=fetch(r['liveUrl']); lic=license
         vals,ver=parse(new)
+        ok('hagezi','availability')
+        if digest(new)==r['sha256']:ok('hagezi','data')
         a,b=set(old),set(vals)
         protected=set(P('overrides/protect.txt').read_text().splitlines())&b
         same=digest(new)==r['sha256'] and digest(lic)==r['licenseSha256'] and licensed
-        if digest(new)!=r['sha256']:signal('drift','hagezi','latest snapshot changed; protected matches='+str(len(protected)))
+        if digest(new)!=r['sha256']:
+            large=len(a-b)>len(a)*.1 or len(b-a)>len(a)*.2
+            code='protected' if protected else 'large-change' if large else 'change' if a!=b else 'byte-change'
+            signal('drift','hagezi','latest snapshot changed',code,before=r['sha256'],after=digest(new),
+                   added=len(b-a),removed=len(a-b),protected=len(protected),protectedDigest=digest(json.dumps(sorted(protected)).encode()),version=ver)
+            evidence('bulk','hagezi',r['sha256'],digest(new),a,b,version=ver,protected=sorted(protected))
         status='unchanged' if same else f'candidate {ver}: +{len(b-a)} -{len(a-b)}; license verified={licensed}; protected matches={len(protected)}'
         print('HaGeZi Light:',status)
         if not same and stage:
@@ -38,7 +46,7 @@ def check(stage=False,strict=False,fetch=get):
         if not same:print('::warning::HaGeZi Light requires review; no automatic publication')
         return int(strict and (not same or not pins))
     except Exception as e:
-        signal('drift','hagezi','latest candidate unavailable/invalid')
+        signal('drift','hagezi','latest candidate unavailable/invalid','availability')
         print('::warning::HaGeZi Light unavailable or invalid; retain approved snapshot:',type(e).__name__,str(e)[:200])
         return int(strict or stage)
 if __name__=='__main__':
