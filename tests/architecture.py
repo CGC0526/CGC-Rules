@@ -50,6 +50,39 @@ class Architecture(unittest.TestCase):
         self.assertEqual(metrics.sizes(dict(files=dict(a=row,b=row,c={}))),
                          {'Stash/domain':dict(files=2,bytes=20)})
 
+    def test_review_groups(self):
+        queue=[dict(source=k,status=1,evidence=signals,fingerprint='test') for k,signals in
+               [('bulk',['HaGeZi Light']),('compat',['hagezi','compat-loon-ai-non-cn','unknown']),
+                ('geox',['compat-loon-ai-non-cn'])]]
+        groups=upstream.review_groups(queue)
+        self.assertEqual(set(groups),{'hagezi','loon-ai-geosite','compat'})
+        self.assertEqual(sum(map(len,groups.values())),5)
+
+    def test_partial_readback(self):
+        checked=[]
+        def flaky(p):
+            checked.append(p)
+            if p=='b' and checked.count('b')==1:
+                raise RuntimeError('timeout') from TimeoutError()
+        with patch.object(verify.time,'sleep'):
+            verify.read_all(['a','b','c'],flaky,1)
+        self.assertEqual(checked,['a','b','c','b'])
+        def bad(p):
+            raise RuntimeError('bad bytes') from ValueError('digest differs')
+        with self.assertRaisesRegex(RuntimeError,'bad bytes'):
+            verify.read_all(['a'],bad,1)
+        def unavailable(p):
+            raise RuntimeError(p) from TimeoutError()
+        with patch.object(verify.time,'sleep'),self.assertRaisesRegex(RuntimeError,'unverified public paths'):
+            verify.read_all(['b'],unavailable,1)
+
+    def test_mrs_boundaries(self):
+        from mrs import normalized
+        self.assertNotEqual(normalized('domain',['+.example.org']),normalized('domain',['example.org']))
+        ips=['192.0.2.0/25','192.0.2.128/25','2001:db8::/48']
+        self.assertEqual(normalized('ipcidr',ips),normalized('ipcidr',['192.0.2.0/24',ips[-1]]))
+        self.assertNotEqual(normalized('ipcidr',ips),normalized('ipcidr',ips[:2]))
+
     def test_schedule_boundaries(self):
         self.assertNotIn('weekday()',Path('build/monitor.py').read_text())
         workflows=Path('.github/workflows')

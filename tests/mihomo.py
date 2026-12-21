@@ -317,6 +317,8 @@ def run(core, config_only, preflight_only, dest):
             metrics.parent.mkdir(exist_ok=True)
             metrics.write_text(json.dumps(dict(providers=len(files),batches=batches)))
             print('runtime ruleCount matches manifest')
+            from mrs import verify as verify_mrs
+            verify_mrs(core, runtime_batch, dest)
         print('mihomo -t: clean configuration,', len(files), 'file providers')
 
 

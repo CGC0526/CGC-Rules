@@ -30,6 +30,25 @@ def inspect(name, args):
     key = hashlib.sha256(json.dumps([name, status, sorted(evidence)]).encode()).hexdigest()
     return dict(source=name, status=status, fingerprint=key, evidence=evidence)
 
+def review_groups(queue):
+    """Group related signals for review, retaining each original release gate."""
+    groups={}
+    for row in queue:
+        if not row['status']:
+            continue
+        for signal in row['evidence'] or ['missing diagnostic']:
+            lower=signal.lower()
+            key=row['source']
+            if 'hagezi' in lower:
+                key='hagezi'
+            elif 'compat-loon-ai-non-cn' in lower:
+                key='loon-ai-geosite'
+            elif 'cn-bgp-ip' in lower:
+                key='cn-bgp-ip'
+            groups.setdefault(key,[]).append(dict(source=row['source'],signal=signal,
+                                                   fingerprint=row['fingerprint']))
+    return groups
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--observe',action='store_true')
@@ -41,7 +60,7 @@ def main():
         result=inspect(name,cmd)
         queue.append(result)
         (folder/'checks.json').write_text(json.dumps(dict(source=os.getenv('GITHUB_SHA'),
-            complete=len(queue)==len(CHECKS),checks=queue),indent=2))
+            complete=len(queue)==len(CHECKS),checks=queue,reviewGroups=review_groups(queue)),indent=2))
     failed=[r['source'] for r in queue if r['status']]
     if failed:
         print('::warning::Review before release: '+', '.join(failed))

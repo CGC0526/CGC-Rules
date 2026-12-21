@@ -24,5 +24,6 @@ if __name__=='__main__':
     runtime.update(p50=times[(len(times)-1)//2],p95=times[(95*len(times)-1)//100])
     Path('.audit/metrics.json').write_text(json.dumps(dict(
         prior=old,current=new,device=None,linuxMihomo=runtime,
+        mrsTrial=json.loads(Path('.audit/mrs.json').read_bytes()),
         linux_harness_including_download=Path(sys.argv[2]).read_text().splitlines()
     ),indent=2))

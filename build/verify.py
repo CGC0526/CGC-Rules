@@ -93,6 +93,40 @@ def absent(url):
             if i==2:raise
         if i<2:time.sleep(2**i)
     raise ValueError('retired path is still reachable: '+url)
+def read_all(paths, one, workers=8):
+    """Retry transient failures within this verification only. No trusted disk cache."""
+    def attempt(path):
+        try:
+            one(path)
+        except RuntimeError as err:
+            cause=err.__cause__
+            if isinstance(cause, HTTPError):
+                transient=cause.code in (408,429,500,502,503,504)
+            else:
+                transient=isinstance(cause,(OSError,http.client.HTTPException)) or bool(
+                    re.match(r'HTTP (408|429|500|502|503|504) ',str(cause)))
+            if not transient:
+                raise
+            return path
+    pending=list(paths)
+    with ThreadPoolExecutor(workers) as pool:
+        for round_no in range(3):
+            failed=[]
+            for i,path in enumerate(pool.map(attempt,pending),1):
+                if path is not None:
+                    failed.append(path)
+                if i%500==0:
+                    print('readback',i,'of',len(pending),'deferred',len(failed),flush=True)
+                if len(failed)>=32:
+                    raise RuntimeError('widespread readback failure; retain prior release')
+            if not failed:
+                return
+            pending=failed
+            if round_no<2:
+                print('retry unresolved paths',len(pending),flush=True)
+                time.sleep(5*(2**round_no))
+    raise RuntimeError(('unverified public paths',pending))
+
 def verify(ref,folder='dist',base='https://raw.githubusercontent.com/CGC0526/CGC-Rules'):
     if not re.fullmatch('[a-zA-Z0-9._-]+',ref):raise ValueError(ref)
     root=P(folder)
@@ -103,9 +137,10 @@ def verify(ref,folder='dist',base='https://raw.githubusercontent.com/CGC0526/CGC
     def one(p):
         if sha256((root/p).read_bytes()).hexdigest()!=hashes[p]:raise ValueError(p)
         get(f'{base}/{ref}/{p}',expected=hashes[p])
-    with ThreadPoolExecutor(8) as pool:
-        for i,_ in enumerate(pool.map(one,hashes),1):
-            if i%100==0:print(ref,i,flush=True)
+    print('verifying',ref,len(hashes),flush=True)
+    read_all(hashes,one)
+    # Check the public version again after retries and concurrent downloads.
+    get(f'{base}/{ref}/manifest.json',expected=hashes['manifest.json'])
     reg=json.loads(m).get('retiredPaths',{})
     if reg:
         if __package__:
