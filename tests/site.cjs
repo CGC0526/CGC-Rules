@@ -16,7 +16,17 @@ vm.runInNewContext(script.slice(0,script.lastIndexOf('init().catch'))+`
 m=validate(JSON.stringify(data));ref='a'.repeat(40);paths=Object.entries(m.files);
 for(const r of rules)(rows[r.owner]??=[]).push(r);
 let copied;copy=x=>copied=x;
-picked.add('google');picked.add('translate');$('probe').value='translate.google.com';
+for(client of clients){
+ for(const k of ['youtube','telegram','mainland-regional']){
+  picked.clear();picked.add(k);batch();$('bf').onclick();
+  const f=m.files[copied.slice((root+ref+'/').length)];assert.equal((f.aliasOf?m.files[f.aliasOf]:f).format,m.services[k].recommended[client]);
+ }
+ for(const pack of ['download-cn-selected','download-vendor-selected']){
+  picked.clear();picked.add(pack);picked.add('apple-update');batch();assert.ok($('bf').disabled);
+  picked.clear();picked.add('apple-update');picked.add(pack);batch();assert.ok(!$('bf').disabled);
+ }
+}
+picked.clear();picked.add('google');picked.add('translate');$('probe').value='translate.google.com';
 for(client of clients){
  batch();assert.ok($('trace').textContent.includes('首次命中 '+pretty('google')));
  assert.match($('warn').textContent,/遮蔽/);

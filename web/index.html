@@ -304,11 +304,16 @@ function compareRegion(target,ids){
  return pretty(target)+' · 完整覆盖 '+delta.covered+' · 局部 '+delta.partial+' · 无交集 '+delta.absent+'。按目标域名条目统计，不含 IP、DNS 和策略差异。';
 }
 let scopeKey='';
+function recommended(k,c){
+ return m.services[k].recommended?.[c]||(['Stash','mihomo'].includes(c)?'classical':'combined');
+}
 function batch(){
  const ids=[...picked],list=$('queue'),seen=new Set(),warn=new Set(),hits=[];
  const invalidPair=ids.some(k=>m.services[k].bulk?.exclusiveWith?.some(x=>picked.has(x)));
  const firstRegion=ids.findIndex(k=>m.services[k].bulk?.scope==='regional-fallback');
+ const conflict=ids.find((k,i)=>m.services[k].beforeBundles?.some(g=>ids.slice(0,i).includes(g)));
  const invalidOrder=firstRegion>=0&&ids.slice(firstRegion+1).some(k=>m.services[k].bulk?.scope!=='regional-fallback');
+ if(conflict)warn.add('请将'+pretty(conflict)+'移到含该服务的下载组合之前');
  if(invalidOrder)warn.add('请将明确的专项规则移到地区规则之前，再复制组合');
  const key=JSON.stringify([client,ids,bulkSets.size]);
  if(key!==scopeKey){$('scopeResult').textContent='';scopeKey=key}
@@ -319,7 +324,7 @@ function batch(){
  list.replaceChildren();$('n').textContent=ids.length;
  const q=$('probe').value.toLowerCase().trim().replace(/\.$/,''),addr=ip(q);
  const valid=addr||(!/^[0-9.]+$/.test(q)&&q.length<=253&&q.split('.').every(x=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/.test(x)));
- const map=new Map(paths.filter(([,d])=>d.client===client&&['combined','classical'].includes(d.format)).map(([p,d])=>[d.id,p]));
+ const map=new Map(paths.filter(([,d])=>d.client===client&&d.format===recommended(d.id,client)).map(([p,d])=>[d.id,p]));
  for(const [i,k] of ids.entries()){
   const line=node('div',''),up=node('button','上移'),del=node('button','移除');
   line.className='row';up.disabled=!i;
@@ -343,7 +348,7 @@ function batch(){
  $('warn').textContent=[...warn].slice(0,6).join(' · ')+(warn.size>6?' … 共 '+warn.size+' 项':'');
  $('trace').textContent=!q?'':!valid?'请输入有效地址，国际域名请用 Punycode':!hits.length?(ids.some(k=>m.services[k].bulk&&!bulkSets.has(k))?'专项数据尚未验证或需客户端 ASN/DNS，无法确定未命中':'所选组合未命中'):(ids.slice(0,ids.indexOf(hits[0])).some(k=>m.services[k].bulk&&!bulkSets.has(k))?'前置规则未完整验证 · 已知命中 ':'首次命中 ')+pretty(hits[0])+(hits.length>1?' · 后续匹配 '+hits.slice(1).map(pretty).join('、'):'');
  for(const [b,branch] of [['bs','stable'],['bf',ref]]){
-  $(b).disabled=invalidPair||invalidOrder||!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
+  $(b).disabled=invalidPair||!!conflict||invalidOrder||!ids.length||ids.some(k=>!map.has(k))||(fallback&&b==='bs');
   $(b).onclick=()=>copy(ids.map(k=>root+branch+'/'+(m.shortPaths?.[map.get(k)]||map.get(k))).join('\n'));
  }
 }
@@ -369,10 +374,10 @@ function showMigration(){
 function draw(){
  batch();showMigration();
  const q=$('q').value.trim().toLowerCase(),key=clean(q),g=$('category').value,fmt=$('fmt').value;
- const f=fmt==='auto'?(['Stash','mihomo'].includes(client)?'classical':'combined'):fmt;
+
  let hits=[];
  for(const [p,d] of paths){
- if(d.client!==client||d.format!==f)continue;const k=d.id,v=m.services[k],a=info[k];
+ if(d.client!==client)continue;const f=fmt==='auto'?recommended(d.id,client):fmt;if(d.format!==f)continue;const k=d.id,v=m.services[k],a=info[k];
  if(g==='single'&&v.members||g==='groups'&&!v.members||g==='special'&&!risk(k)||m.services[g]?.members&&g!==k&&!a.parents.includes(g))continue;
  let score=featured.includes(k)?featured.indexOf(k):100;
  if(q){let service=key===clean(k)||key===clean(pretty(k))||v.aliases.some(x=>clean(x)===key);
@@ -383,7 +388,7 @@ function draw(){
  hits.push([p,d,score])}
  hits.sort((a,b)=>a[2]-b[2]||a[1].id.localeCompare(b[1].id));
  $('grid').replaceChildren(...hits.slice(0,limit).map(([p,d])=>card(p,d)));
- $('total').textContent=hits.length?client+' · '+hits.length+' 项 · '+f:'没有匹配项，请调整类别或格式';$('more').hidden=hits.length<=limit
+ $('total').textContent=hits.length?client+' · '+hits.length+' 项 · '+(fmt==='auto'?'推荐格式':fmt):'没有匹配项，请调整类别或格式';$('more').hidden=hits.length<=limit
 }
 init().catch(()=>$('status').textContent='无法验证清单，请从 GitHub 核对固定版本。')
 </script></body></html>
