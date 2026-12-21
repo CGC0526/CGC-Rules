@@ -8,3 +8,7 @@
 6. Git 分支 main 维护源码，candidate-* 供核验，verified-* 或版本标签保留验收版本，stable 指向发布树。web/index.html 在线读取清单，已验收版本的 manifest 和来源记录作为网站本地备用快照。固定地址使用产物 Git SHA，避免在同一清单内递归引用自身。
 
 7. AI 目录按同一编译数据生成：ai/catalog.json 为 ID/别名及分片索引，ai/domains.json 按精确/后缀/IP 分类，ai/details/ 按 ID 首字符分片。全部作为 manifest 内的普通校验文件，不增加客户端订阅计数。路径从实际输出中取得，Schema 3 与历史入口保持不变。Fixed 引用验收产物而非源码；详情来源和设备状态不作推断。见 [AI 调用](docs/AI.md)。
+
+## 4.2 来源核验
+
+正式发布和维护统一遵循 [来源门禁](docs/SOURCE-GATE.md)。已锁输入与未来上游候选分离，按上一正式 Stable 对应的源码快照判断范围。仍须完整回归、所有者审批和公开地址验证。

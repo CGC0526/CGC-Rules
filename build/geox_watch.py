@@ -5,6 +5,7 @@ from urllib.request import build_opener,HTTPRedirectHandler,Request
 from urllib.parse import urlsplit
 sys.path.insert(0,str(Path.cwd()))
 from build.verify import get
+from build.source_signals import signal
 from build.geox_primary import decode,transform
 class AssetRedirect(HTTPRedirectHandler):
     def redirect_request(self,req,fp,code,msg,headers,newurl):
@@ -42,7 +43,9 @@ def check(strict=False):
             if hashlib.sha256(b).hexdigest()!=r['sha256']:notes.append('GeoIP primary changed: '+k)
             else:print('GeoIP primary unchanged',k)
         except Exception as e:notes.append('GeoIP primary unavailable: '+k)
-    for msg in notes:print('::warning::'+msg)
+    for msg in notes:
+        signal('drift','geox',msg)
+        print('::warning::'+msg)
     return int(strict and bool(notes))
 if __name__=='__main__':
     import argparse

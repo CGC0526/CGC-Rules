@@ -1,7 +1,8 @@
 """Offline release invariant and monitoring regressions."""
-import copy,json,sys,unittest,tempfile,os
+import copy,json,sys,unittest,tempfile,os,subprocess,hashlib
 from pathlib import Path
 from unittest.mock import patch
+sys.path.insert(0,'.')
 sys.path.insert(0,'build')
 import promotion,verify,upstream,metrics
 
@@ -35,6 +36,94 @@ class Architecture(unittest.TestCase):
                     self.assertEqual(len(report['checks']),7)
             finally:
                 os.chdir(start)
+
+    def test_source_decisions(self):
+        from source_gate import decide
+        for kind in ('drift','temporary'):
+            row=dict(source='bulk',status=1,evidence=[],signals=[dict(kind=kind,item='source',reason='changed')])
+            self.assertEqual(decide(row,[])[0],'retain')
+            self.assertEqual(decide(row,['bulk'])[0],'block')
+            self.assertEqual(decide(dict(row,source='regional'),[])[0],'block')
+            self.assertEqual(decide(dict(row,status=0),[])[0],'block')
+        for row in [
+            dict(source='bulk',status=1,evidence=[],signals=[dict(kind='critical',item='license',reason='changed')]),
+            dict(source='bulk',status=1,evidence=[],signals=[]),
+            dict(source='bulk',status=124,evidence=[],signals=[]),
+            dict(source='bulk',status=0,evidence=[],invalidSignals=True),
+            dict(source='bulk',status=1,evidence=['Traceback (most recent call last)'],
+                 signals=[dict(kind='drift',item='x',reason='changed')])]:
+            self.assertEqual(decide(row,[])[0],'block')
+        self.assertEqual(decide(dict(source='bulk',status=0,evidence=[]),['bulk'])[0],'pass')
+
+    def test_scope_bound_to_stable_manifest(self):
+        import source_gate
+        start=os.getcwd()
+        def git(*args):return subprocess.check_output(['git',*args],text=True).strip()
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                os.chdir(tmp);git('init','-q')
+                git('config','user.name','Test');git('config','user.email','test@example.org')
+                Path('sources').mkdir();Path('sources/lock.json').write_text('old')
+                git('add','.');git('commit','-qm','old source')
+                old=git('rev-parse','HEAD')
+                Path('manifest.json').write_text(json.dumps(dict(source=old)))
+                git('add','.');git('commit','-qm','published')
+                prior=git('rev-parse','HEAD')
+                Path('README.md').write_text('new docs');git('add','.');git('commit','-qm','docs')
+                self.assertEqual(source_gate.baseline(prior)['changedFamilies'],[])
+                Path('sources/lock.json').write_text('new')
+                with self.assertRaisesRegex(ValueError,'clean committed'):
+                    source_gate.baseline(prior)
+                git('add','.');git('commit','-qm','changed lock')
+                Path('README.md').write_text('unrelated docs')
+                self.assertEqual(source_gate.baseline(prior)['changedFamilies'],['v2fly'])
+                self.assertEqual(source_gate.baseline(prior)['priorSource'],old)
+                Path('sources/unknown').write_text('new')
+                git('add','sources');git('commit','-qm','unknown source')
+                self.assertEqual(set(source_gate.baseline(prior)['changedFamilies']),source_gate.FAMILIES)
+            finally:os.chdir(start)
+
+    def test_pinned_source_evidence(self):
+        import source_gate
+        url='https://raw.githubusercontent.com/example/source/'+'a'*40+'/data'
+        good=b'expected'
+        with patch.object(source_gate,'pinned_requests',return_value=[(url,hashlib.sha256(good).hexdigest())]):
+            self.assertEqual(source_gate.verify_new_pins('network',lambda _:good),1)
+            with self.assertRaisesRegex(ValueError,'digest mismatch'):
+                source_gate.verify_new_pins('network',lambda _:b'different')
+
+    def test_structured_source_observation(self):
+        import source_signals
+        from urllib.error import HTTPError
+        from contextlib import redirect_stdout
+        import io
+        buf=io.StringIO()
+        def fail(code):
+            def f(_):raise HTTPError('https://example.org',code,'error',{},None)
+            return f
+        with redirect_stdout(buf):
+            self.assertFalse(source_signals.authority(fail(503),'url','a'*64,'license'))
+            self.assertFalse(source_signals.authority(fail(404),'url','a'*64,'license'))
+            self.assertFalse(source_signals.authority(lambda _:b'modified','url','a'*64,'license'))
+        self.assertEqual([json.loads(x.removeprefix(source_signals.PREFIX))['kind'] for x in buf.getvalue().splitlines()],
+                         ['temporary','critical','critical'])
+        fake=subprocess.CompletedProcess([],1,buf.getvalue(),'')
+        with patch.object(upstream.subprocess,'run',return_value=fake),redirect_stdout(io.StringIO()):
+            self.assertEqual(len(upstream.inspect('compat',[])['signals']),3)
+
+    def test_hagezi_documentation_counts_only(self):
+        from build.compat_watch import source_documentation
+        raw=b'| 123 | [Link](https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/light.txt) |\nLicense terms unchanged\n'
+        row=dict(repository='https://github.com/hagezi/dns-blocklists',documentationLiveUrl='live',
+                 documentation='pin',documentationSha256=hashlib.sha256(raw).hexdigest())
+        for candidate,expected in [
+            (raw.replace(b'123',b'456'),'cosmetic only'),
+            (raw.replace(b'License terms unchanged',b'Redistribution prohibited'),'provenance or licensing text changed'),
+            (raw.replace(b'light.txt',b'other.txt'),'provenance or licensing text changed'),
+            (raw.replace(b'123',b'456')+b'New terms\n','provenance or licensing text changed')]:
+            self.assertEqual(source_documentation(row,lambda u:raw if u=='pin' else candidate),expected)
+        self.assertEqual(source_documentation(row,lambda u:b'incorrect pinned' if u=='pin' else raw+b'new'),
+                         'pinned documentation hash mismatch')
 
     def test_retry_after(self):
         with patch.object(verify,'_resume',0),patch.object(verify,'_interval',1/32):

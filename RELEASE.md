@@ -47,3 +47,7 @@ python web/prepare.py /path/to/verified-tree "$GOOD" /path/to/site/dist /path/to
 ```
 
 图标维护不改正式规则或生成另一份规则清单。检查已选固定 URL 在现用索引中仍有效，并确认新版 icon-meta.json 与 icons.json 对应相同服务 ID；更新站点仍使用同一正式产物。
+
+## 4.2 来源核验
+
+正式发布和维护统一遵循 [来源门禁](docs/SOURCE-GATE.md)。已锁输入与未来上游候选分离，按上一正式 Stable 对应的源码快照判断范围。仍须完整回归、所有者审批和公开地址验证。

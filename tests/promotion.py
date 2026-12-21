@@ -89,12 +89,14 @@ class Candidate(unittest.TestCase):
 
 
 class Promotion(unittest.TestCase):
-    def scenario(self, remote, fail_catalog=False, fail_readback=False):
+    def scenario(self, remote, fail_catalog=False, fail_readback=False, fail_source=False):
         calls = []
         receipt = {'source': SRC, 'prior_stable': PRIOR, 'version': '3.2.1', 'tree': TREE,
                    'product': OBJ, 'catalog_sha256': 'c' * 64}
         def call(*args):
             calls.append(args)
+            if fail_source and 'build/upstream.py' in args:
+                raise subprocess.CalledProcessError(1,args)
             if args[:2] == ('git', 'push'):
                 remote[STABLE] = OBJ
             if args[-2:] == ('build/verify.py', 'stable') and fail_readback:
@@ -129,6 +131,17 @@ class Promotion(unittest.TestCase):
         self.assertIsNone(err)
         self.assertIn(('catalog', False), calls)
         self.assertFalse(any(c[:2] == ('git', 'push') for c in calls))
+
+    def test_source_gate_before_any_publication(self):
+        remote={MAIN:SRC,STABLE:PRIOR}
+        with self.assertRaises(subprocess.CalledProcessError):
+            self.scenario(remote,fail_source=True)
+        self.assertEqual(remote,{MAIN:SRC,STABLE:PRIOR})
+        calls,err=self.scenario(remote)
+        self.assertIsNone(err)
+        check=(sys.executable,'build/upstream.py','--prior-stable',PRIOR)
+        self.assertIn(check,calls)
+        self.assertLess(calls.index(check),calls.index(('ref',VERSION_REFS[0])))
 
     def test_bad_catalog_or_conflicting_release_never_cuts_stable(self):
         remote = {MAIN: SRC, STABLE: PRIOR}

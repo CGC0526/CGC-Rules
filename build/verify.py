@@ -60,9 +60,9 @@ def get(url,limit=12000000,expected=None):
                     thread.conn=http.client.HTTPSConnection('raw.githubusercontent.com',timeout=22)
                 thread.conn.request('GET','/'+url.split('/',3)[3],headers={'User-Agent':'CGC-Rules-verifier/2'})
                 f=thread.conn.getresponse()
-                if f.status==429:cooldown(f.headers.get("Retry-After"),i)
                 raw=f.read(limit+1)
-                if not raw.strip() or len(raw)>limit or raw.lstrip().startswith(b'<') or f.status!=200:raise ValueError(f'HTTP {f.status} or invalid body')
+                if f.status!=200:raise HTTPError(url,f.status,f.reason,f.headers,None)
+                if not raw.strip() or len(raw)>limit or raw.lstrip().startswith(b'<'):raise ValueError('invalid body')
                 if expected and sha256(raw).hexdigest()!=expected:raise ValueError('digest differs')
                 return raw
             with build_opener(Strict).open(Request(url,headers=upstream_headers(url)),timeout=18) as f:

@@ -65,3 +65,11 @@ jobs:
           CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
           GH_TOKEN: ${{ github.token }}
         run: bash build/release.sh promote
+      - name: Preserve promotion source gate
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: promotion-sources-${{ github.run_attempt }}
+          path: .audit/upstream/checks.json
+          if-no-files-found: ignore
+          retention-days: 30

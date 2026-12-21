@@ -4,8 +4,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 if __package__:
     from .verify import get
+    from .source_signals import signal,authority
 else:
     from verify import get
+    from source_signals import signal,authority
 def digest(raw):return hashlib.sha256(raw).hexdigest()
 def extract(raw,fmt):
     if fmt=='voice-json':
@@ -55,21 +57,26 @@ def uncovered(left, right):
     return result
 
 def probe(id_,r,fetch=get):
+    old=Path(r['path']).read_bytes()
+    if digest(old)!=r['sha256']:raise ValueError('local snapshot hash')
+    licensed=not r.get('licenseUrl') or authority(fetch,r['licenseUrl'],r['licenseSha256'],id_+'/license')
     try:
-        old=Path(r['path']).read_bytes()
-        if digest(old)!=r['sha256']:raise ValueError('local snapshot hash')
         new=fetch(r['liveUrl'])
         a,b=extract(old,r['format']),extract(new,r['format'])
         notes=[]
-        if r.get('licenseUrl') and digest(fetch(r['licenseUrl']))!=r['licenseSha256']:notes.append('license changed; review')
-        if digest(new)!=r['sha256']:notes.append(f'source changed +{len(b-a)} -{len(a-b)}; review')
+        if not licensed:notes.append('license check requires review')
+        if digest(new)!=r['sha256']:
+            signal('drift',id_,'latest network bytes changed')
+            notes.append(f'source changed +{len(b-a)} -{len(a-b)}; review')
         if a!=b:
             for label,before,after in [('lost',a,b),('gained',b,a)]:
                 delta=uncovered(before,after)
                 notes.append(f'upstream {label} {len(delta)} CIDRs: '+','.join(delta[:12])+(' ...' if len(delta)>12 else ''))
         if r['selection']!='all' and set(r['selection'])-b:notes.append('selected prefix withdrawn; review')
         return id_, '; '.join(notes) or 'unchanged'
-    except Exception as e:return id_, 'unavailable or invalid; retain last approved snapshot: '+type(e).__name__
+    except Exception as e:
+        signal('drift',id_,'latest network candidate unavailable/invalid')
+        return id_, 'unavailable or invalid; retain last approved snapshot: '+type(e).__name__
 def main(strict=False):
     records=json.loads(Path('sources/network-lock.json').read_text())
     with ThreadPoolExecutor(4) as pool:rows=list(pool.map(lambda it:probe(*it),records.items()))
