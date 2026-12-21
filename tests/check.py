@@ -362,6 +362,8 @@ class CoverageTests(unittest.TestCase):
         m = read(root/'manifest.json')
         catalog = read(root/'ai/catalog.json')['ids']
         evidence = read('overrides/evidence.json')
+        endpoints = read('tests/portal-endpoints.json')
+        verified = {}
         for group in ('uni-portals','med-portals','markets-portals','public-portals'):
             for k in [group]+m['services'][group]['members']:
                 self.assertEqual(catalog[k]['reviewReasons'], ['website-entry-only'])
@@ -370,11 +372,23 @@ class CoverageTests(unittest.TestCase):
                 path = 'Loon/combined/'+k+'.list'
                 rows = decode(path,(root/path).read_bytes())
                 self.assertTrue(rows)
+                source_evidence = evidence[m['services'][k]['source']]
+                registered = endpoints.get(k, {})
+                homepage_count = 0
                 for kind, name in rows:
                     self.assertEqual(kind, 'DOMAIN')
-                    self.assertIn('https://'+name+'/', evidence[m['services'][k]['source']])
+                    if name in registered:
+                        proof = registered[name]
+                        self.assertTrue(proof.startswith('https://'))
+                        self.assertIn(proof, source_evidence)
+                        verified.setdefault(k, {})[name] = proof
+                    else:
+                        self.assertIn('https://'+name+'/', source_evidence)
+                        homepage_count += 1
                     self.assertFalse(hit(rows,'sub.'+name))
                     self.assertFalse(hit(rows,name+'.invalid'))
+                self.assertEqual(homepage_count, 1)
+        self.assertEqual(verified, endpoints)
 
     def test_regional_delta(self):
         from build.coverage_map import report
