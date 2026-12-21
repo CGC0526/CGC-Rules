@@ -127,6 +127,32 @@ class Artifacts(unittest.TestCase):
         self.assertFalse(row['invalidSignals'])
         self.assertTrue(a.healthy(row))
 
+    def test_same_run_retry_restores_prior_attempt(self):
+        old=recon(report({'v2fly':[sig()]}))
+        run=dict(id=1,run_attempt=2,head_sha='a'*40,head_branch='main',event='schedule',path=a.WORKFLOW,
+                 head_repository={'full_name':a.REPO})
+        art=dict(id=8,name='alert-ledger-1-1',expired=False,size_in_bytes=500,workflow_run={'id':1})
+        with patch.object(a,'obj',side_effect=[run,{'artifacts':[art]},{'workflow_runs':[]}]),patch.object(a,'gh',return_value=self.blob(old)):
+            restored,history=a.load_history(1,2)
+        self.assertEqual(restored,old)
+        self.assertEqual(history['attempt'],1)
+        self.assertFalse(recon(report({'v2fly':[sig()]}),restored,DAY)['notices'])
+
+    def test_large_replacement_and_range_expansion(self):
+        sys.path.insert(0,'.')
+        from build.compat_watch import change_risk
+        from build.network_watch import expands_substantially
+        row=dict(reusePath=None,types={'DOMAIN':100})
+        result=dict(state='selector-changed',types={'DOMAIN':100})
+        old={f'old{i}.example' for i in range(100)}
+        new={f'new{i}.example' for i in range(100)}
+        self.assertEqual(change_risk(row,result,old,new),('large-change',dict(added=100,removed=100)))
+        self.assertEqual(change_risk(row,result,old,old)[0],'scope-change')
+        self.assertEqual(change_risk(row,dict(result,state='byte-only'),old,old)[0],'byte-change')
+        self.assertTrue(expands_substantially(['8.8.8.0/24'],['9.0.0.0/8']))
+        self.assertFalse(expands_substantially(['8.0.0.0/8'],['9.9.9.0/24']))
+        self.assertTrue(expands_substantially(['8.8.8.0/24'],['2001:4860::/32']))
+
     def test_review_report_bounds_and_sample_filter(self):
         with tempfile.TemporaryDirectory() as tmp,patch.dict(os.environ,{'CGC_REVIEW_DIFF_DIR':tmp}):
             old={'a.example'}

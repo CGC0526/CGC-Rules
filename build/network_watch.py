@@ -58,6 +58,15 @@ def uncovered(left, right):
             emit(start,end)
     return result
 
+def expands_substantially(previous,gained):
+    """Assess union size per address family, not raw CIDR count. No floats/128-bit JSON."""
+    for version in (4,6):
+        old=list(ipaddress.collapse_addresses(n for n in map(ipaddress.ip_network,previous) if n.version==version))
+        growth=sum(n.num_addresses for n in map(ipaddress.ip_network,gained) if n.version==version)
+        size=sum(n.num_addresses for n in old)
+        if growth*5>size:return True
+    return False
+
 def probe(id_,r,fetch=get):
     old=Path(r['path']).read_bytes()
     if digest(old)!=r['sha256']:raise ValueError('local snapshot hash')
@@ -73,7 +82,7 @@ def probe(id_,r,fetch=get):
             lost,gained=uncovered(a,b),uncovered(b,a)
             withdrew=r['selection']!='all' and bool(set(r['selection'])-b)
             large=len(a-b)>len(a)*.1 or len(b-a)>len(a)*.2
-            code='withdrawal' if withdrew else 'large-change' if large else 'scope-change' if lost else 'change' if a!=b else 'byte-change'
+            code='withdrawal' if withdrew else 'large-change' if large else 'scope-change' if lost or expands_substantially(a,gained) else 'change' if a!=b else 'byte-change'
             signal('drift',id_,'latest network bytes changed',code,before=r['sha256'],after=digest(new),
                    added=len(b-a),removed=len(a-b),lostRanges=len(lost),gainedRanges=len(gained))
             evidence('network',id_,r['sha256'],digest(new),a,b,lostRanges=lost[:256],gainedRanges=gained[:256],

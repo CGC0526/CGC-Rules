@@ -229,30 +229,49 @@ def unpack_state(blob,artifact,run):
         raise ValueError('artifact/run mismatch')
     return doc
 
-def load_history(current):
-    """Read only the latest valid scheduled/manual main ledger. A missing/failed
-    lookup never claims an all-clear or silently falls back to an older known state.
-    """
+def trusted_main(run):
+    return (run.get('head_branch')=='main' and run.get('event') in ('schedule','workflow_dispatch')
+            and run.get('path','').split('@')[0]==WORKFLOW
+            and (run.get('head_repository') or {}).get('full_name')==REPO)
+
+def read_attempt(run,attempt=None):
+    expected=f"alert-ledger-{run['id']}-{attempt or run['run_attempt']}"
+    artifacts=obj([f"repos/{REPO}/actions/runs/{run['id']}/artifacts?per_page=100"])
+    matches=[a for a in artifacts['artifacts'] if a['name']==expected]
+    if not matches:return None,None
+    if len(matches)==1 and matches[0]['expired']:
+        return None,dict(state='history-expired',run=run['id'],reason='previous ledger unavailable; no implied recovery')
+    if len(matches)!=1 or not 0<matches[0]['size_in_bytes']<=LIMIT:raise ValueError('previous ledger artifact invalid')
+    art=matches[0]
+    bound=dict(run,run_attempt=attempt or run['run_attempt'])
+    state=unpack_state(gh([f"repos/{REPO}/actions/artifacts/{art['id']}/zip"]),art,bound)
+    return state,dict(state='restored',run=run['id'],attempt=bound['run_attempt'])
+
+def load_history(current,attempt=1):
+    """Read only trusted completed main daily ledgers. Previous attempts of a
+    rerun remain eligible; preview artifacts and transport failures are excluded."""
+    prior=None;prior_history=None
+    if attempt>1:
+        run=obj([f'repos/{REPO}/actions/runs/{current}'])
+        if trusted_main(run):
+            if run['id']!=current or run['run_attempt']!=attempt:raise ValueError('current run identity mismatch')
+            # Retry the immediately preceding attempt; if it did not emit a
+            # ledger, inspect the other completed attempts, bounded to 10.
+            for earlier in range(attempt-1,max(0,attempt-11),-1):
+                prior,prior_history=read_attempt(run,earlier)
+                if prior or prior_history:break
     doc=obj([f'repos/{REPO}/actions/workflows/upstream.yml/runs?branch=main&status=completed&per_page=30'])
     skipped=0
     for run in sorted(doc['workflow_runs'],key=lambda r:r.get('updated_at',''),reverse=True):
-        if run['id']==current or run.get('head_branch')!='main' or run.get('event') not in ('schedule','workflow_dispatch'):
-            continue
-        if run.get('path','').split('@')[0]!=WORKFLOW or run.get('head_repository',{}).get('full_name')!=REPO:
-            continue
-        expected=f"alert-ledger-{run['id']}-{run['run_attempt']}"
-        artifacts=obj([f"repos/{REPO}/actions/runs/{run['id']}/artifacts?per_page=100"])
-        matches=[a for a in artifacts['artifacts'] if a['name']==expected]
-        if not matches:
+        if run['id']==current or not trusted_main(run):continue
+        old,history=read_attempt(run)
+        if history is None:
             skipped+=1
             continue
-        if len(matches)==1 and matches[0]['expired']:
-            return None,dict(state='history-expired',run=run['id'],reason='previous ledger unavailable; no implied recovery')
-        if len(matches)!=1 or not 0<matches[0]['size_in_bytes']<=LIMIT:
-            raise ValueError('previous ledger artifact invalid or expired')
-        a=matches[0]
-        old=unpack_state(gh([f"repos/{REPO}/actions/artifacts/{a['id']}/zip"]),a,run)
-        return old,dict(state='restored',run=run['id'],attempt=run['run_attempt'],skippedRuns=skipped)
+        if prior and (not old or timestamp(prior['observedAt'])>=timestamp(old['observedAt'])):
+            return prior,dict(prior_history,skippedRuns=skipped)
+        return old,dict(history,skippedRuns=skipped)
+    if prior or prior_history:return prior,dict(prior_history,skippedRuns=skipped)
     return None,dict(state='bootstrap',reason='no previous main alert ledger found in last 30 completed runs')
 
 def summary(ledger,notify=True):
@@ -296,7 +315,7 @@ def main():
     if args.references.exists():report['referenceHealth']=json.loads(args.references.read_text())
     # A failed history lookup must fail visibly. Do not create a replacement
     # empty ledger that would erase the prior records on the next run.
-    previous,history=load_history(origin['run'])
+    previous,history=load_history(origin['run'],origin['attempt'] if daily else 1)
     now=dt.datetime.now(dt.timezone.utc).isoformat()
     ledger=reconcile(report,previous,now,origin,history)
     payload=json.dumps(ledger,ensure_ascii=True,indent=2)+'\n'

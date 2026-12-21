@@ -76,6 +76,17 @@ def source_documentation(p,fetch=get):
             a,b=hagezi_statistics(a),hagezi_statistics(b)
         return 'cosmetic only' if a==b else 'provenance or licensing text changed'
     except Exception as e:return 'documentation temporarily unavailable' if temporary(e) else 'documentation unavailable or invalid'
+def change_risk(row,result,previous,current):
+    """Count replacements, not just net change. Preserve order/type concerns."""
+    if result['state']=='byte-only':return 'byte-change',{}
+    if row['reusePath']:return 'scope-change',{}
+    old,new=set(previous),set(current)
+    added,removed=len(new-old),len(old-new)
+    if added>len(old)*.2 or removed>len(old)*.1:code='large-change'
+    elif old==new or set(row['types'])!=set(result['types']):code='scope-change'
+    else:code='change'
+    return code,dict(added=added,removed=removed)
+
 def watch(strict=False,stage=False,fetch=get):
     reg,projects,snap=load()
     with ThreadPoolExecutor(8) as ex:results=list(ex.map(lambda it:probe(it,fetch),reg.items()))
@@ -104,10 +115,11 @@ def watch(strict=False,stage=False,fetch=get):
         if b is None:
             signal('drift',k,d['state'],'availability')
         else:
-            code='byte-change' if d['state']=='byte-only' else 'scope-change' if row['reusePath'] else 'large-change' if abs(d['count']-row['count'])>row['count']*.2 else 'change'
-            signal('drift',k,d['state'],code,before=row['sha256'],after=d['sha256'],newCount=d['count'],oldCount=row['count'])
+            previous,current=(parse(snap[k],row['ruleType'])[0],parse(b,row['ruleType'])[0]) if k in snap else ([],[])
+            code,delta=change_risk(row,d,previous,current)
+            signal('drift',k,d['state'],code,before=row['sha256'],after=d['sha256'],newCount=d['count'],oldCount=row['count'],**delta)
             if k in snap:
-                evidence('compat',k,row['sha256'],d['sha256'],parse(snap[k],row['ruleType'])[0],parse(b,row['ruleType'])[0],
+                evidence('compat',k,row['sha256'],d['sha256'],previous,current,
                          semanticBefore=row['semanticSha256'],semanticAfter=d['semantic'])
         print('::warning::',k,d['state'],d.get('count'),d.get('reason',''))
     for k,d in license_changes.items():print('::warning::',k,'license',d)
