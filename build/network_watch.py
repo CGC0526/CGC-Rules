@@ -28,6 +28,32 @@ def extract(raw,fmt):
         n=ipaddress.ip_network(value,strict=True)
         if str(n)!=value or not n.is_global:raise ValueError('noncanonical or nonpublic prefix')
     return set(vals)
+def uncovered(left, right):
+    """Return disjoint CIDRs for left minus right, preserving address family."""
+    left, right = ([ipaddress.ip_network(x) for x in values] for values in (left, right))
+    result=[]
+    for version, address in [(4,ipaddress.IPv4Address),(6,ipaddress.IPv6Address)]:
+        def ranges(items):
+            return [(int(n.network_address),int(n.broadcast_address))
+                    for n in ipaddress.collapse_addresses(x for x in items if x.version==version)]
+        intervals=ranges(right)
+        j=0
+        def emit(a,b):
+            if a<=b:
+                result.extend(str(n) for n in ipaddress.summarize_address_range(address(a),address(b)))
+        for start,end in ranges(left):
+            while j<len(intervals) and intervals[j][1]<start:
+                j+=1
+            while j<len(intervals) and intervals[j][0]<=end:
+                lo,hi=intervals[j]
+                emit(start,lo-1)
+                start=max(start,hi+1)
+                if hi>=end:
+                    break
+                j+=1
+            emit(start,end)
+    return result
+
 def probe(id_,r,fetch=get):
     try:
         old=Path(r['path']).read_bytes()
@@ -37,6 +63,10 @@ def probe(id_,r,fetch=get):
         notes=[]
         if r.get('licenseUrl') and digest(fetch(r['licenseUrl']))!=r['licenseSha256']:notes.append('license changed; review')
         if digest(new)!=r['sha256']:notes.append(f'source changed +{len(b-a)} -{len(a-b)}; review')
+        if a!=b:
+            for label,before,after in [('lost',a,b),('gained',b,a)]:
+                delta=uncovered(before,after)
+                notes.append(f'upstream {label} {len(delta)} CIDRs: '+','.join(delta[:12])+(' ...' if len(delta)>12 else ''))
         if r['selection']!='all' and set(r['selection'])-b:notes.append('selected prefix withdrawn; review')
         return id_, '; '.join(notes) or 'unchanged'
     except Exception as e:return id_, 'unavailable or invalid; retain last approved snapshot: '+type(e).__name__
