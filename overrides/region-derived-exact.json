@@ -123,6 +123,34 @@
       "boundary": "仅 DOMAIN,www.en.cityu.edu.hk；不纳入 cityu.edu.hk、en.cityu.edu.hk 或其子域，不把东莞校区 cityu-dg.edu.cn、其他院系、共享Google/YouTube、SSO归同区。MAES页亦招大陆和国际学生，指向香港课程的申请人来源并非大陆办学；仍未证实设备路由。另市大招生母站JUPAS官方正文此次打开失败，仅供线索未作准入证据。 仅开发试点；不证明设备路由、完整服务域或实际接入物理位置。",
       "scope": "derived-exact-regional",
       "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "consumer.panasonic.cn",
+      "owner": "panasonic",
+      "ownerSuffix": "panasonic.cn",
+      "region": "mainland-regional",
+      "evidenceId": "A4-PILOT-E005",
+      "priorEvidenceId": "B7R02-P-E029",
+      "reviewed": "2026-12-22",
+      "hostProof": [
+        {
+          "url": "https://consumer.panasonic.cn/support",
+          "locator": "服务与支持 L264–302、319–342",
+          "fact": "该精确主机提供家电安装预约、在线报修、网点及保修查询，属于品牌消费家电实际服务门户。"
+        }
+      ],
+      "regionProof": [
+        {
+          "url": "https://consumer.panasonic.cn/panasonic-experience-store/",
+          "locator": "店铺一览、授权经销商名录 L263–318、页脚 L347–357",
+          "fact": "省份筛选和授权经销商目录列有重庆、西安、江苏、上海等大陆经营机构，页脚标明中国大陆站；证明本地商业服务而非仅凭域名。"
+        }
+      ],
+      "ownership": "dedicated-service",
+      "boundary": "只纳入精确 consumer.panasonic.cn；保留 panasonic.cn 原独立服务后缀。父域、子域、其他松下产品域、第三方经销商、微信、登录、支付和 CDN 不推导。仅开发试点；未验证真实安装订单、报修提交、设备路由或实际物理接入位置。",
+      "scope": "derived-exact-regional",
+      "status": "reviewed-dev"
     }
   ]
 }
