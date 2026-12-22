@@ -60,7 +60,17 @@ def priority(s):
     if c=='change' and s['kind']=='drift':return 1
     return 2
 
-def collect(report):
+def reference_complete(report):
+    refs=(report or {}).get('referenceHealth',{})
+    return (isinstance(refs,dict) and refs.get('complete') is True
+            and isinstance(refs.get('references'),list) and isinstance(refs.get('official'),list) and bool(refs['official'])
+            and all(isinstance(r,dict) and isinstance(r.get('url'),str) and isinstance(r.get('status'),str)
+                    and isinstance(r.get('sources'),list) and all(isinstance(x,str) for x in r['sources'])
+                    for r in refs['references'])
+            and all(isinstance(r,dict) and isinstance(r.get('item'),str) and isinstance(r.get('status'),str)
+                    and isinstance(r.get('missing'),list) for r in refs['official']))
+
+def collect(report,expect_references=False):
     """Structured signals plus explicit failures. Do not hide risk under a green observer."""
     groups={}
     def add(family,item,scope,level,event):
@@ -83,7 +93,9 @@ def collect(report):
         if state=='block' and healthy(row) and not any(s['kind']=='critical' for s in row.get('signals',[])):
             add(family,'release gate','gate',3,dict(reason='scoped source gate blocked'))
     references=(report or {}).get('referenceHealth',{})
-    if references.get('complete') is True:
+    if expect_references and not reference_complete(report):
+        add('reference','observation','checker',3,dict(reason='missing or incomplete first-party reference observation'))
+    if reference_complete(report):
         for row in references.get('references',[]):
             if row['status']!='reachable':
                 add('reference',row['url'],'reference',2 if row['status']=='invalid-reference' else 1,
@@ -104,7 +116,12 @@ def collect(report):
 
 def complete(report):
     checks=(report or {}).get('checks',[])
-    return (bool(report) and report.get('complete') is True and len(checks)==len(FAMILIES)
+    baseline=(report or {}).get('baseline',{})
+    sha_pattern=re.compile('[a-f0-9]{40}')
+    return (bool(report) and isinstance(baseline,dict)
+            and all(isinstance(baseline.get(k),str) and sha_pattern.fullmatch(baseline[k])
+                    for k in ('priorStable','priorSource','candidateSource'))
+            and report.get('source')==baseline['candidateSource'] and report.get('complete') is True and len(checks)==len(FAMILIES)
             and {r.get('source') for r in checks}==FAMILIES and set(report.get('releaseDecisions',{}))==FAMILIES
             and all(r.get('state') in ('pass','retain','block') for r in report['releaseDecisions'].values())
             and type(report.get('releaseGatePassed')) is bool
@@ -115,7 +132,8 @@ def cleared(issue,report):
     references=(report or {}).get('referenceHealth',{})
     for family,item,scope in issue['members']:
         if family=='reference':
-            if not references.get('complete'):return False
+            if not reference_complete(report):return False
+            if scope=='checker':continue
             verified={r['url'] for r in references.get('references',[]) if r['status']=='reachable'}
             verified.update(r['item'] for r in references.get('official',[]) if r['status']=='anchors-present')
             if item not in verified:return False
@@ -152,13 +170,13 @@ def validate(previous):
         if not isinstance(r.get('members'),list) or any(not isinstance(m,list) or len(m)!=3 or m[0] not in FAMILIES|{'system','reference'} or not isinstance(m[1],str) or m[2] not in AREAS|{'checker','gate','reference'} for m in r['members']):
             raise ValueError('invalid issue membership')
 
-def reconcile(report,previous,now,origin,history):
+def reconcile(report,previous,now,origin,history,expect_references=False):
     validate(previous)
     when=timestamp(now)
     if previous and timestamp(previous['observedAt'])>when:raise ValueError('alert history is from the future')
     day=observed_day(now)
     old=(previous or {}).get('issues',{})
-    seen=collect(report)
+    seen=collect(report,expect_references)
     issues={}
     notices=[]
     for key,new in seen.items():
@@ -197,7 +215,7 @@ def reconcile(report,previous,now,origin,history):
         elif when-timestamp(prior['resolvedAt'])>90*DAY:continue
         issues[key]=row
     ledger=dict(schema=SCHEMA,origin=origin,history=history,observedAt=now,
-                complete=complete(report),issues=issues,notices=notices)
+                complete=complete(report) and (not expect_references or reference_complete(report)),issues=issues,notices=notices)
     candidate=(previous or {}).get('candidate')
     if candidate and candidate.get('date'):
         age=(when.astimezone(CHINA).date()-dt.date.fromisoformat(candidate['date'])).days
@@ -247,32 +265,47 @@ def read_attempt(run,attempt=None):
     state=unpack_state(gh([f"repos/{REPO}/actions/artifacts/{art['id']}/zip"]),art,bound)
     return state,dict(state='restored',run=run['id'],attempt=bound['run_attempt'])
 
+def recent_attempt(run,limit):
+    """A failed later attempt must not discard an earlier valid ledger."""
+    expired=None
+    for attempt in range(limit,max(0,limit-11),-1):
+        state,history=read_attempt(run,attempt)
+        if state:return state,history
+        if history and expired is None:expired=history
+    return None,expired
+
 def load_history(current,attempt=1):
-    """Read only trusted completed main daily ledgers. Previous attempts of a
-    rerun remain eligible; preview artifacts and transport failures are excluded."""
-    prior=None;prior_history=None
+    """Restore the latest actual observation, not merely the latest rerun.
+    Search prior attempts of trusted completed runs if an attempt has no ledger.
+    Transport and integrity errors remain fatal.
+    """
+    prior=None;prior_history=None;expired=None
     if attempt>1:
         run=obj([f'repos/{REPO}/actions/runs/{current}'])
         if trusted_main(run):
             if run['id']!=current or run['run_attempt']!=attempt:raise ValueError('current run identity mismatch')
-            # Retry the immediately preceding attempt; if it did not emit a
-            # ledger, inspect the other completed attempts, bounded to 10.
-            for earlier in range(attempt-1,max(0,attempt-11),-1):
-                prior,prior_history=read_attempt(run,earlier)
-                if prior or prior_history:break
+            prior,prior_history=recent_attempt(run,attempt-1)
+            if prior is None:expired=prior_history
     doc=obj([f'repos/{REPO}/actions/workflows/upstream.yml/runs?branch=main&status=completed&per_page=30'])
-    skipped=0
+    skipped=0;expired_runs=int(expired is not None)
     for run in sorted(doc['workflow_runs'],key=lambda r:r.get('updated_at',''),reverse=True):
         if run['id']==current or not trusted_main(run):continue
-        old,history=read_attempt(run)
-        if history is None:
-            skipped+=1
-            continue
-        if prior and (not old or timestamp(prior['observedAt'])>=timestamp(old['observedAt'])):
-            return prior,dict(prior_history,skippedRuns=skipped)
-        return old,dict(history,skippedRuns=skipped)
-    if prior or prior_history:return prior,dict(prior_history,skippedRuns=skipped)
-    return None,dict(state='bootstrap',reason='no previous main alert ledger found in last 30 completed runs')
+        # updated_at bounds observation time. A valid older attempt in a
+        # recently rerun workflow must not supersede a newer observation.
+        if prior and run.get('updated_at') and timestamp(run['updated_at'])<=timestamp(prior['observedAt']):
+            break
+        old,history=recent_attempt(run,run['run_attempt'])
+        if old:
+            if not prior or timestamp(old['observedAt'])>timestamp(prior['observedAt']):
+                prior,prior_history=old,history
+        elif history:
+            expired_runs+=1
+            if expired is None:expired=history
+        else:skipped+=1
+    if prior:
+        return prior,dict(prior_history,skippedRuns=skipped,expiredRuns=expired_runs)
+    if expired:return None,dict(expired,skippedRuns=skipped)
+    return None,dict(state='bootstrap',reason='no previous main alert ledger found in last 30 completed runs',skippedRuns=skipped)
 
 def summary(ledger,notify=True):
     rows=ledger['issues']
@@ -286,7 +319,9 @@ def summary(ledger,notify=True):
            '| Priority | Topic / scope | First observed | Status |','| --- | --- | --- | --- |']
     for key,row in sorted(active,key=lambda it:(-it[1]['priority'],it[1]['topic']))[:60]:
         safe=lambda s:re.sub(r'[^A-Za-z0-9_./@ -]','?',s)[:180]
-        lines.append(f"| P{row['priority']} | {safe(row['topic'])} / {row['scope']} | {row['firstSeen'][:10]} | {row['transition']} |")
+        lines.append(f"| P{row['priority']} | {safe(row['topic'])} / {row['scope']} | {observed_day(row['firstSeen'])} | {row['transition']} |")
+    if ledger['history'].get('expiredRuns'):
+        lines.append(f"History: {ledger['history']['expiredRuns']} run(s) with expired ledgers; no inferred recovery.")
     if len(active)>60:lines.append(f'Full ledger includes {len(active)} open alerts.')
     if output:
         with open(output,'a',encoding='utf-8') as f:print('\n'.join(lines),file=f)
@@ -295,8 +330,16 @@ def summary(ledger,notify=True):
         for (event,level),count in sorted(Counter((e,l) for _,e,l in ledger['notices']).items()):
             cmd='notice' if event=='resolved' or level==1 else 'warning' if level==2 else 'error'
             print(f'::{cmd}::{count} source alert(s) {event} P{level}; see ledger')
-        if ledger['history']['state']=='history-expired':
+        if ledger['history']['state']=='history-expired' or ledger['history'].get('expiredRuns'):
             print('::warning::Previous alert ledger expired; history gap is explicit, no issues inferred resolved')
+
+def read_report(path):
+    """Malformed/missing current evidence is a failed check, not an empty success."""
+    try:
+        doc=json.loads(path.read_text())
+        return doc if isinstance(doc,dict) else {}
+    except (OSError,ValueError):
+        return {}
 
 def main():
     p=argparse.ArgumentParser()
@@ -311,18 +354,24 @@ def main():
     daily=not args.preview
     if origin['repo']!=REPO or (daily and os.getenv('GITHUB_REF')!='refs/heads/main'):
         raise ValueError('alert workflow must use repository main, or explicit preview')
-    report=json.loads(args.report.read_text()) if args.report.exists() else {}
-    if args.references.exists():report['referenceHealth']=json.loads(args.references.read_text())
+    report=read_report(args.report)
+    if report and report.get('source')!=origin['sha']:
+        # A report from a different checkout cannot clear prior alerts.
+        report={}
+    if args.references.exists():
+        refs=read_report(args.references)
+        if isinstance(refs,dict) and refs.get('source')==origin['sha']:
+            report['referenceHealth']=refs
     # A failed history lookup must fail visibly. Do not create a replacement
     # empty ledger that would erase the prior records on the next run.
     previous,history=load_history(origin['run'],origin['attempt'] if daily else 1)
     now=dt.datetime.now(dt.timezone.utc).isoformat()
-    ledger=reconcile(report,previous,now,origin,history)
+    ledger=reconcile(report,previous,now,origin,history,expect_references=daily)
     payload=json.dumps(ledger,ensure_ascii=True,indent=2)+'\n'
     if len(payload.encode())>LIMIT:raise ValueError('alert ledger exceeds limit')
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(payload,encoding='utf-8')
     summary(ledger,notify=daily)
-    return 0
+    return int(not ledger['complete'])
 
 if __name__=='__main__':raise SystemExit(main())

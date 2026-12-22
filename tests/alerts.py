@@ -17,9 +17,10 @@ def report(events=None,confirmed=None,block=(),bad=(),partial=False):
         rows.append(dict(source=k,status=124 if k in bad else int(bool(ss)),signals=ss,
                          confirmed=confirmed.get(k,[]),evidence=[],invalidSignals=False))
     decisions={k:dict(state='block' if k in block or k in bad else 'retain' if events.get(k) else 'pass') for k in a.FAMILIES}
-    return dict(complete=not partial,checks=rows,releaseDecisions=decisions,releaseGatePassed=not (block or bad))
-def recon(r,old=None,day=DAY):
-    return a.reconcile(r,old,day,ORIGIN,dict(state='test'))
+    return dict(source='a'*40,baseline=dict(priorStable='b'*40,priorSource='c'*40,candidateSource='a'*40),
+                complete=not partial,checks=rows,releaseDecisions=decisions,releaseGatePassed=not (block or bad))
+def recon(r,old=None,day=DAY,expect_references=False):
+    return a.reconcile(r,old,day,ORIGIN,dict(state='test'),expect_references=expect_references)
 def active(state):
     return [r for r in state['issues'].values() if r['state']=='open']
 def next_day(n):
@@ -88,12 +89,57 @@ class Lifecycle(unittest.TestCase):
         self.assertTrue(any(r['scope']=='gate' for r in active(st)))
 
     def test_sharded_reference_recovery_requires_recheck(self):
-        r=report();r['referenceHealth']=dict(complete=True,references=[dict(url='https://example.org/',status='missing-review',code=404,sources=['service'])],official=[])
+        r=report();r['referenceHealth']=dict(complete=True,references=[dict(url='https://example.org/',status='missing-review',code=404,sources=['service'])],official=[dict(item='official/test',status='anchors-present',missing=[])])
         st=recon(r);key=next(iter(st['issues']))
         self.assertEqual(active(st)[0]['priority'],1)
         self.assertEqual(recon(report(),st,next_day(7))['issues'][key]['state'],'open')
         r['referenceHealth']['references'][0]['status']='reachable'
         self.assertEqual(recon(r,st,next_day(7))['issues'][key]['state'],'resolved')
+
+    def test_daily_reference_failure_is_not_success_or_recovery(self):
+        incomplete=report()
+        previous=recon(incomplete,expect_references=True)
+        self.assertFalse(previous['complete'])
+        issue=next(iter(previous['issues']))
+        self.assertEqual(previous['issues'][issue]['priority'],3)
+        self.assertEqual(previous['issues'][issue]['topic'],'reference/observation')
+        for invalid in ({},dict(complete=True),dict(complete=True,references=[{}],official=[])):
+            r=report();r['referenceHealth']=invalid
+            current=recon(r,previous,next_day(1),expect_references=True)
+            self.assertFalse(current['complete'])
+            self.assertEqual(current['issues'][issue]['state'],'open')
+            self.assertFalse(current['notices'])
+        good=report()
+        good['referenceHealth']=dict(complete=True,references=[dict(url='https://example.org/',status='reachable',sources=['service'])],official=[dict(item='official/test',status='anchors-present',missing=[])])
+        recovered=recon(good,previous,next_day(2),expect_references=True)
+        self.assertTrue(recovered['complete'])
+        self.assertEqual(recovered['issues'][issue]['state'],'resolved')
+        self.assertFalse(recon(report())['issues']) # PR preview is intentionally not the daily reference scan
+
+    def test_cli_preserves_failure_ledger_and_rejects_stale_references(self):
+        env=dict(GITHUB_REPOSITORY=a.REPO,GITHUB_REF='refs/heads/main',GITHUB_SHA='a'*40,
+                 GITHUB_RUN_ID='1',GITHUB_RUN_ATTEMPT='1',GITHUB_STEP_SUMMARY='')
+        with tempfile.TemporaryDirectory() as tmp,patch.dict(os.environ,env),patch.object(a,'load_history',return_value=(None,dict(state='bootstrap'))):
+            root=Path(tmp);current=root/'checks.json';refs=root/'reference.json';out=root/'ledger.json'
+            current.write_text(json.dumps(report()))
+            good=dict(source='a'*40,complete=True,references=[],official=[dict(item='official/test',status='anchors-present',missing=[])])
+            args=['alerts','--report',str(current),'--references',str(refs),'--output',str(out)]
+            with patch.object(sys,'argv',args):
+                for payload in ('malformed',json.dumps(dict(good,source='d'*40))):
+                    refs.write_text(payload)
+                    self.assertEqual(a.main(),1)
+                    self.assertFalse(json.loads(out.read_text())['complete'])
+                refs.write_text(json.dumps(good))
+                self.assertEqual(a.main(),0)
+                self.assertTrue(json.loads(out.read_text())['complete'])
+
+    def test_complete_report_must_bind_to_source_and_stable(self):
+        self.assertTrue(a.complete(report()))
+        for bad in (dict(source='d'*40),dict(baseline={}),dict(baseline=dict(priorStable='invalid',priorSource='c'*40,candidateSource='a'*40))):
+            self.assertFalse(a.complete(dict(report(),**bad)))
+        previous=recon(report({'v2fly':[sig()]}))
+        wrong=dict(report(confirmed={'v2fly':[['x','data']]}),source='d'*40)
+        self.assertEqual(next(r for r in active(recon(wrong,previous,next_day(1))) if r['topic']=='v2fly/x')['state'],'open')
 
 class Artifacts(unittest.TestCase):
     def blob(self,doc,name='ledger.json'):
@@ -138,6 +184,24 @@ class Artifacts(unittest.TestCase):
         self.assertEqual(history['attempt'],1)
         self.assertFalse(recon(report({'v2fly':[sig()]}),restored,DAY)['notices'])
 
+    def test_failed_rerun_preserves_prior_attempt_and_newer_observation(self):
+        def run(i,attempt,day):
+            return dict(id=i,run_attempt=attempt,head_sha='a'*40,head_branch='main',event='schedule',path=a.WORKFLOW,
+                        head_repository={'full_name':a.REPO},updated_at=next_day(day))
+        old=recon(report({'v2fly':[sig()]}))
+        latest=recon(report({'bulk':[sig('hagezi')]}),old,next_day(1))
+        one,two=run(1,2,3),run(2,1,2)
+        def reader(row,attempt):
+            if row['id']==1 and attempt==1:return old,dict(state='restored',run=1,attempt=1)
+            if row['id']==2 and attempt==1:return latest,dict(state='restored',run=2,attempt=1)
+            return None,None
+        with patch.object(a,'obj',return_value={'workflow_runs':[one]}),patch.object(a,'read_attempt',side_effect=reader):
+            state,history=a.load_history(3)
+            self.assertEqual((state,history['attempt']),(old,1))
+        with patch.object(a,'obj',return_value={'workflow_runs':[one,two]}),patch.object(a,'read_attempt',side_effect=reader):
+            state,history=a.load_history(3)
+            self.assertEqual((state,history['run']),(latest,2))
+
     def test_large_replacement_and_range_expansion(self):
         sys.path.insert(0,'.')
         from build.compat_watch import change_risk
@@ -175,12 +239,15 @@ class Candidate(unittest.TestCase):
                 folder=Path('capture');folder.mkdir();(folder/c.sha(str(p).encode())).write_bytes(new)
                 ev=sig(str(p),'change',before=old,after=newhash,revision='a'*40)
                 r=report({'v2fly':[ev]})
-                material,reason=c.inputs(r,lock,folder)
-                self.assertEqual((reason,material),('eligible',('a'*40,{str(p):new})))
-                self.assertEqual(c.inputs(report({'v2fly':[dict(ev,code='large-change')]}),lock,folder)[0],None)
-                self.assertEqual(c.inputs(report({'v2fly':[ev]},block=('v2fly',)),lock,folder)[0],None)
-                (folder/c.sha(str(p).encode())).write_bytes(b'other')
-                with self.assertRaisesRegex(ValueError,'digest'):c.inputs(r,lock,folder)
+                with patch.object(c.subprocess,'check_output',return_value='a'*40+'\n'):
+                    material,reason=c.inputs(r,lock,folder)
+                    self.assertEqual((reason,material),('eligible',('a'*40,{str(p):new})))
+                    self.assertEqual(c.inputs(report({'v2fly':[dict(ev,code='large-change')]}),lock,folder)[0],None)
+                    self.assertEqual(c.inputs(report({'v2fly':[ev]},block=('v2fly',)),lock,folder)[0],None)
+                    (folder/c.sha(str(p).encode())).write_bytes(b'other')
+                    with self.assertRaisesRegex(ValueError,'digest'):c.inputs(r,lock,folder)
+                with patch.object(c.subprocess,'check_output',return_value='d'*40+'\n'):
+                    self.assertEqual(c.inputs(r,lock,folder),(None,'source review does not match current checkout'))
                 self.assertEqual(p.read_bytes(),b'one\n')
             finally:os.chdir(base)
 

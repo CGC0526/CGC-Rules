@@ -21,6 +21,8 @@ def sha(raw):return hashlib.sha256(raw).hexdigest()
 
 def inputs(report,lock,folder):
     if not complete(report):return None,'incomplete source review'
+    if report['baseline']['candidateSource']!=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip():
+        return None,'source review does not match current checkout'
     row=next(r for r in report['checks'] if r['source']=='v2fly')
     if not healthy(row) or report['releaseDecisions']['v2fly']['state']=='block':
         return None,'V2Fly authority / gate requires review'

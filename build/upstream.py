@@ -89,7 +89,7 @@ def main():
     for name,cmd in CHECKS.items():
         result=inspect(name,cmd)
         queue.append(result)
-        (folder/'checks.json').write_text(json.dumps(dict(source=os.getenv('GITHUB_SHA'),
+        (folder/'checks.json').write_text(json.dumps(dict(source=context['candidateSource'] if context else os.getenv('GITHUB_SHA'),
             complete=len(queue)==len(CHECKS),checks=queue,reviewGroups=review_groups(queue)),indent=2))
     scoped=decisions(queue,context) if context else None
     if scoped is not None:
@@ -117,7 +117,7 @@ def main():
                 print('### Release source gate',file=out)
                 for family,result in scoped.items():print('-',family,result['state'],result['reason'],file=out)
     # Fail infrastructure faults even in observation mode.
-    crashed=any(r['status'] not in (0,1) or r.get('invalidSignals') or
+    crashed=any(r['status'] not in (0,1) or bool(r['status'])!=bool(r['signals']) or r.get('invalidSignals') or
                 any('Traceback (most recent call last)' in line for line in r['evidence'])
                 for r in queue)
     blocked=any(r['state']=='block' for r in scoped.values()) if scoped is not None else bool(failed)

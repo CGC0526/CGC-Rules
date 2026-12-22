@@ -123,4 +123,6 @@ if __name__=='__main__':
     docs=run_watch()
     if args.report:
         args.report.parent.mkdir(parents=True,exist_ok=True)
-        args.report.write_text(json.dumps(dict(references=refs,official=docs,complete=True),ensure_ascii=True,indent=2)+'\n')
+        import subprocess
+        source=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+        args.report.write_text(json.dumps(dict(source=source,references=refs,official=docs,complete=True),ensure_ascii=True,indent=2)+'\n')

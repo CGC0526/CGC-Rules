@@ -23,7 +23,8 @@ class Architecture(unittest.TestCase):
 
     def test_observe_does_not_approve(self):
         def result(name,args):
-            return dict(source=name,status=int(name=='bulk'),fingerprint='deadbeef',evidence=[])
+            return dict(source=name,status=int(name=='bulk'),fingerprint='deadbeef',evidence=[],
+                        signals=[dict(kind='drift',item='bulk',reason='new bytes')] if name=='bulk' else [])
         start=os.getcwd()
         with tempfile.TemporaryDirectory() as tmp,patch.object(upstream,'inspect',side_effect=result),patch.dict(os.environ,{'GITHUB_STEP_SUMMARY':''}):
             try:
@@ -34,6 +35,10 @@ class Architecture(unittest.TestCase):
                     report=json.loads(Path('.audit/upstream/checks.json').read_bytes())
                     self.assertTrue(report['complete'])
                     self.assertEqual(len(report['checks']),7)
+                def unclassified(name,args):
+                    return dict(result(name,args),signals=[])
+                with patch.object(upstream,'inspect',side_effect=unclassified),patch.object(sys,'argv',['upstream','--observe']):
+                    self.assertEqual(upstream.main(),1)
             finally:
                 os.chdir(start)
 
