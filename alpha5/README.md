@@ -28,3 +28,14 @@ python -m unittest alpha5.test_catalog alpha5.test_evidence
 ```
 
 card.schema.json 约束基础档案。未完成来源复查前不提升能力状态。evidence.py 专用于首批归档回放，固定输入摘要及参考顺序，不能直接接收第二批。published 指基于正式版的观察，candidate49 是 afc9a6e 两个主机的独立模拟。只比较不带选项的 DOMAIN 和 DOMAIN-SUFFIX。通配样本只接受覆盖整个范围的后缀。首命中仅限参考顺序，未知主机不计入已验证项。测试不能证明外部材料真实性、客户端真实策略或设备行为。
+
+## 第二批与单选择器复核
+
+在仓库根目录运行。SECOND_ZIP 指向原始第二批 ZIP。压缩包和证据不提交仓库。复核工具按名单读取 01、03、07 和内部校验清单。第二批另绑定已审阅的包摘要。其他名单需要独立确认输入真实性，不能仅信包内摘要。
+
+```sh
+python -m alpha5.batch "$FIXED" "$SECOND_ZIP" alpha5/second.txt /tmp/new-batch-report
+python -m unittest alpha5.test_batch
+```
+
+限 4.2.0 单精确或单后缀、五端推荐格式、相同列名及受支持的可比谓词。每项必须有选中主机、sub. 子域和 .invalid 反例。按样本类型分组，五端齐全。七维输出区分静态结果和业务未知。仅显示显式可比域名，未模拟 DNS、IP、脚本或最终拒绝。来源 URL 与证据绑定不代表内容或许可审核。现阶段不能自动批准更新。
