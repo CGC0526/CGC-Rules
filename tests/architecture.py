@@ -42,6 +42,37 @@ class Architecture(unittest.TestCase):
             finally:
                 os.chdir(start)
 
+    def test_network_dependency_proof(self):
+        import source_gate as gate
+        raw=b'203.0.113.0/24\n'
+        def snapshot(version,data):
+            return {'cn-bgp-ip':dict(path=gate.BGP_DATA,version=version,
+                    url='https://raw.githubusercontent.com/gaoyifan/china-operator-ip/'+version+'/china46.txt',
+                    sha256=hashlib.sha256(data).hexdigest(),selection='all',license='MIT'),
+                    'other':dict(selection='all')}
+        old=snapshot('a'*40,b'old')
+        new=snapshot('b'*40,raw)
+        self.assertTrue(gate.bgp_rotation(old,new,old,raw))
+        self.assertFalse(gate.bgp_rotation(old,new,old,b'wrong'))
+        for field in ('url','license','selection','path','sha256','version'):
+            bad=copy.deepcopy(new)
+            bad['cn-bgp-ip'][field]='unexpected'
+            self.assertFalse(gate.bgp_rotation(old,bad,old,raw))
+        bad=copy.deepcopy(new)
+        bad['other']['selection']='changed'
+        self.assertFalse(gate.bgp_rotation(old,bad,old,raw))
+        paths=[gate.NETWORK_LOCK,gate.BGP_DATA]
+        self.assertFalse(gate.independent_network('old','new',paths+['sources/compat/lock.json']))
+        self.assertFalse(gate.independent_network('old','new',paths[:1]))
+        with patch.object(gate,'ensure_commit'),patch.object(gate,'git',return_value='build/compat.py'):
+            self.assertFalse(gate.independent_network('old','new',paths))
+        for family in ('compat','geox'):
+            row=dict(source=family,status=1,evidence=[],signals=[dict(kind='critical')])
+            self.assertEqual(gate.decide(row,{'network'})[0],'block')
+            row['signals']=[dict(kind='drift')]
+            self.assertEqual(gate.decide(row,{'network'})[0],'retain')
+            self.assertEqual(gate.decide(row,{'network',family})[0],'block')
+
     def test_source_decisions(self):
         from source_gate import decide
         for kind in ('drift','temporary'):

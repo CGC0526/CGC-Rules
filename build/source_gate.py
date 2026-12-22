@@ -35,6 +35,60 @@ def families(path):
     # Unknown inputs and licensing metadata must not silently bypass a gate.
     return set(FAMILIES)
 
+# Reviewed build graph: services.tsv routes @cn-bgp-ip directly to the
+# network compiler. Neither compat reusePath nor GeoX consumes those files.
+# This anchor certifies dependency edges only. Stable remains the data baseline.
+GRAPH = '52440f8f63f866d48efc269ac2c081f532371588'
+NETWORK_LOCK = 'sources/network-lock.json'
+BGP_DATA = 'sources/network-data/cn-bgp-ip.txt'
+
+def bgp_rotation(old, new, approved, raw):
+    import hashlib
+    key = 'cn-bgp-ip'
+    for lock in (old, new, approved):
+        if not isinstance(lock, dict) or not isinstance(lock.get(key), dict):
+            return False
+    def static(lock):
+        row = {k:v for k,v in lock[key].items() if k not in ('sha256','version','url')}
+        return dict(lock, **{key:row})
+    if not static(old) == static(new) == static(approved):
+        return False
+    for row in (old[key], new[key]):
+        version = row.get('version')
+        if not isinstance(version,str) or not SHA.fullmatch(version):
+            return False
+        if row.get('url') != 'https://raw.githubusercontent.com/gaoyifan/china-operator-ip/'+version+'/china46.txt':
+            return False
+    return (new[key]['path']==BGP_DATA and old[key]['version']!=new[key]['version']
+            and old[key]['sha256']!=new[key]['sha256']
+            and hashlib.sha256(raw).hexdigest()==new[key]['sha256'])
+
+def independent_network(old, current, paths):
+    if set(paths) != {NETWORK_LOCK,BGP_DATA}:
+        return False
+    try:
+        ensure_commit(GRAPH)
+        # Any new consumer, selector, metadata, or shared input invalidates
+        # the proof. Never infer independence from the name of a dataset.
+        changed = git('diff','--no-renames','--name-only',GRAPH,current,'--',
+                      'build','rules','profiles','overrides','sources','LICENSE').splitlines()
+        if set(changed) - {NETWORK_LOCK,BGP_DATA,'build/source_gate.py'}:
+            return False
+        for path in (NETWORK_LOCK,BGP_DATA):
+            if not git('ls-tree',current,'--',path).startswith('100644 blob '):
+                return False
+        def unique(pairs):
+            if len(dict(pairs)) != len(pairs):
+                raise ValueError('duplicate lock key')
+            return dict(pairs)
+        def lock(ref):
+            return json.loads(git('show',ref+':'+NETWORK_LOCK),object_pairs_hook=unique)
+        raw = subprocess.check_output(['git','show',current+':'+BGP_DATA])
+        return bgp_rotation(lock(old),lock(current),lock(GRAPH),raw)
+    except (subprocess.CalledProcessError,ValueError,KeyError,TypeError):
+        return False
+
+
 def baseline(prior):
     ensure_commit(prior)
     published=json.loads(git('show',prior+':manifest.json'))
@@ -46,7 +100,10 @@ def baseline(prior):
         raise ValueError('source inputs are not a clean committed tree')
     paths=git('diff','--name-only','--no-renames',old,current,'--','sources','LICENSE').splitlines()
     changed=set().union(*(families(p) for p in paths))
-    return dict(priorStable=prior,priorSource=old,candidateSource=current,
+    independent = independent_network(old,current,paths)
+    if independent:
+        changed = {'network'}
+    return dict(dependencyProof=GRAPH if independent else None,priorStable=prior,priorSource=old,candidateSource=current,
                 changedPaths=paths,changedFamilies=sorted(changed))
 
 def decide(row, changed):
