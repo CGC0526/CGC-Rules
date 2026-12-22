@@ -5,6 +5,8 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0,str(P.cwd()))
 from build.compat import load,parse,semantic,digest,types,require
 from build.verify import get
+from build.source_signals import signal,authority,temporary,ok
+from build.review_diff import evidence
 def primary_url(r):
     # If the reviewed artifact was reproduced byte-for-byte from the source repository,
     # check its current official GitHub path, not the CDN copy. Producer-only formats
@@ -35,6 +37,33 @@ def source_doc_body(raw):
         out.append(clean)
     return tuple(out)
 
+def hagezi_statistics(body):
+    """Ignore only numeric cells of known generated report rows; preserve text/links."""
+    rows=[]
+    link=r'\[Link\]\(https://(?:cdn\.jsdelivr\.net/gh/|github\.com/)hagezi/(?:dns-blocklists|nrd)[^ )]*\)'
+    def download_cell(field):
+        return bool(re.fullmatch(link+'|(?::one: '+link+'<br>:two: '+link+'(?:<br>:three: '+link+')?)',field))
+    for line in body:
+        cells=[x.strip() for x in line.split('|')]
+        if line.startswith('|') and line.endswith('|'):
+            fields=cells[1:-1]
+            if (len(fields)==5 and re.fullmatch(r':[a-z_]+:\[(Light|Normal|Pro|Pro\+\+|Ultimate|TIF)\]\(#[a-z]+\)',fields[0])
+                    and re.fullmatch(r'\d+',fields[3])
+                    and re.fullmatch(r'-|(?:Light|Mini|Medium): \d+(?:<br>Mini: \d+)?',fields[4])):
+                fields[3]='<count>'
+                fields[4]=re.sub(r'\d+','<count>',fields[4])
+                line='|'.join(fields)
+            elif (len(fields)>=2 and
+                  (re.fullmatch(r'\d+',fields[0]) and all(download_cell(f) for f in fields[1:])
+                   or len(fields)>=3 and re.fullmatch(r'Past \d+ days|\d+ days ago to (?:yesterday|\d+ days ago)',fields[0])
+                   and re.fullmatch(r'\d+',fields[1]) and all(download_cell(f) for f in fields[2:]))):
+                fields[0 if fields[0].isdigit() else 1]='<count>'
+                line='|'.join(fields)
+        if re.fullmatch(r'> - Stamus Labs: :green_circle: - [A-Z][a-z]{2}, \d{1,2} [A-Z][a-z]{2} \d{4} \d{2}:\d{2}:\d{2} UTC / \d+ domains',line):
+            line='> - Stamus Labs: :green_circle: - <generated statistics>'
+        rows.append(line)
+    return tuple(rows)
+
 def source_documentation(p,fetch=get):
     if not p.get('documentationLiveUrl'):return 'untracked'
     try:
@@ -42,8 +71,22 @@ def source_documentation(p,fetch=get):
         if digest(current)==p['documentationSha256']:return 'unchanged'
         previous=fetch(p['documentation'])
         if digest(previous)!=p['documentationSha256']:return 'pinned documentation hash mismatch'
-        return 'cosmetic only' if source_doc_body(current)==source_doc_body(previous) else 'provenance or licensing text changed'
-    except Exception:return 'documentation unavailable or invalid'
+        a,b=source_doc_body(current),source_doc_body(previous)
+        if p.get('repository')=='https://github.com/hagezi/dns-blocklists':
+            a,b=hagezi_statistics(a),hagezi_statistics(b)
+        return 'cosmetic only' if a==b else 'provenance or licensing text changed'
+    except Exception as e:return 'documentation temporarily unavailable' if temporary(e) else 'documentation unavailable or invalid'
+def change_risk(row,result,previous,current):
+    """Count replacements, not just net change. Preserve order/type concerns."""
+    if result['state']=='byte-only':return 'byte-change',{}
+    if row['reusePath']:return 'scope-change',{}
+    old,new=set(previous),set(current)
+    added,removed=len(new-old),len(old-new)
+    if added>len(old)*.2 or removed>len(old)*.1:code='large-change'
+    elif old==new or set(row['types'])!=set(result['types']):code='scope-change'
+    else:code='change'
+    return code,dict(added=added,removed=removed)
+
 def watch(strict=False,stage=False,fetch=get):
     reg,projects,snap=load()
     with ThreadPoolExecutor(8) as ex:results=list(ex.map(lambda it:probe(it,fetch),reg.items()))
@@ -52,16 +95,33 @@ def watch(strict=False,stage=False,fetch=get):
     source_graph_changes={}
     for k,p in projects.items():
         status=source_documentation(p,fetch)
+        if status in ('unchanged','cosmetic only'):ok(k+'/documentation','authority','availability')
         if status=='cosmetic only':print(k,'documentation presentation updated; provenance text unchanged')
         elif status not in ('unchanged','untracked'):source_graph_changes[k]=status
-    for k,d in source_graph_changes.items():print('::warning::',k,d,'review ancestry before update')
+    for k,d in source_graph_changes.items():
+        signal('temporary' if d=='documentation temporarily unavailable' else 'critical',k+'/documentation',d,'availability' if d=='documentation temporarily unavailable' else 'authority')
+        print('::warning::',k,d,'review ancestry before update')
     for k,p in projects.items():
         if not p.get('licenseLiveUrl'):continue
-        try:
-            if digest(fetch(p['licenseLiveUrl']))!=p['licenseSha256']:license_changes[k]='changed'
-        except Exception:license_changes[k]='unavailable'
+        if not authority(fetch,p['licenseLiveUrl'],p['licenseSha256'],k+'/license'):
+            license_changes[k]='requires review'
     print('Compatibility source inventory',len(results),'unchanged',len(results)-len(changes),'changed or unavailable',len(changes),'license changes',len(license_changes))
-    for k,d in changes.items():print('::warning::',k,d['state'],d.get('count'),d.get('reason',''))
+    for k,d,b in results:
+        if b is not None:ok(k,'availability')
+        if k not in changes:
+            ok(k,'data')
+            continue
+        row=reg[k]
+        if b is None:
+            signal('drift',k,d['state'],'availability')
+        else:
+            previous,current=(parse(snap[k],row['ruleType'])[0],parse(b,row['ruleType'])[0]) if k in snap else ([],[])
+            code,delta=change_risk(row,d,previous,current)
+            signal('drift',k,d['state'],code,before=row['sha256'],after=d['sha256'],newCount=d['count'],oldCount=row['count'],**delta)
+            if k in snap:
+                evidence('compat',k,row['sha256'],d['sha256'],previous,current,
+                         semanticBefore=row['semanticSha256'],semanticAfter=d['semantic'])
+        print('::warning::',k,d['state'],d.get('count'),d.get('reason',''))
     for k,d in license_changes.items():print('::warning::',k,'license',d)
     if stage and changes:
         require(not license_changes and not source_graph_changes and all(d['state']!='unavailable-or-invalid' for d in changes.values()),'source or license unavailable; manual review')

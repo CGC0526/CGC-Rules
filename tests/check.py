@@ -232,6 +232,7 @@ class V3(unittest.TestCase):
                 if f.get('id')==k:expected.setdefault(f['client'],{})[f['format']]=p
             self.assertEqual(d['formats'],expected)
             self.assertEqual(d['selection'],v['selection'])
+            self.assertEqual(official['recommended'],d['recommended'])
             self.assertEqual(d['selection']['supported'],{c:sorted(f) for c,f in expected.items()})
             self.assertEqual(d['shortFormats'],{c:{f:m['shortPaths'].get(p,p) for f,p in fm.items()} for c,fm in expected.items()})
             for client,fmt in d['recommended'].items():
@@ -240,7 +241,20 @@ class V3(unittest.TestCase):
                     self.assertEqual(fmt,'domain' if client=='Surge' and official['bulk']['ruleType']=='DOMAIN-SET' else 'classical' if client in ('Stash','mihomo') else 'combined')
                 elif client=='Surge':
                     self.assertEqual(fmt,'combined' if 'ip' in expected[client] else 'domain')
-                elif client in ('Stash','mihomo'):self.assertEqual(fmt,'classical')
+                elif client in ('Stash','mihomo'):
+                    choices=expected[client]
+                    preferred='classical'
+                    if official.get('bulk',{}).get('scope')!='native-ip-asn':
+                        for form in ('domain','ipcidr'):
+                            if form in choices and m['files'][choices[form]]['count']==official['count']:
+                                preferred=form
+                                break
+                    self.assertEqual(fmt,preferred,(client,k))
+                    if preferred!='classical':
+                        def parsed(f):
+                            path=choices[f]
+                            return decode(path,(root/path).read_bytes())
+                        self.assertEqual(parsed(preferred),parsed('classical'),(client,k))
                 else:self.assertEqual(fmt,'combined')
             if 'bulk' in official:
                 self.assertTrue(d['requiresReview'])
@@ -362,19 +376,39 @@ class CoverageTests(unittest.TestCase):
         m = read(root/'manifest.json')
         catalog = read(root/'ai/catalog.json')['ids']
         evidence = read('overrides/evidence.json')
+        endpoints = read('tests/portal-endpoints.json')
+        verified = {}
         for group in ('uni-portals','med-portals','markets-portals','public-portals'):
             for k in [group]+m['services'][group]['members']:
-                self.assertEqual(catalog[k]['reviewReasons'], ['website-entry-only'])
+                reason = 'documented-endpoints' if k in endpoints else 'website-entry-only'
+                if k == group:
+                    expected={'documented-endpoints' if x in endpoints else 'website-entry-only' for x in m['services'][group]['members']}
+                    self.assertEqual(set(catalog[k]['reviewReasons']),expected)
+                else:
+                    self.assertEqual(catalog[k]['reviewReasons'],[reason])
+                    self.assertEqual(catalog[k]['selection']['documentedEndpoints'],len(endpoints.get(k,{})))
                 if k == group:
                     continue
                 path = 'Loon/combined/'+k+'.list'
                 rows = decode(path,(root/path).read_bytes())
                 self.assertTrue(rows)
+                source_evidence = evidence[m['services'][k]['source']]
+                registered = endpoints.get(k, {})
+                homepage_count = 0
                 for kind, name in rows:
                     self.assertEqual(kind, 'DOMAIN')
-                    self.assertIn('https://'+name+'/', evidence[m['services'][k]['source']])
+                    if name in registered:
+                        proof = registered[name]
+                        self.assertTrue(proof.startswith('https://'))
+                        self.assertIn(proof, source_evidence)
+                        verified.setdefault(k, {})[name] = proof
+                    else:
+                        self.assertIn('https://'+name+'/', source_evidence)
+                        homepage_count += 1
                     self.assertFalse(hit(rows,'sub.'+name))
                     self.assertFalse(hit(rows,name+'.invalid'))
+                self.assertEqual(homepage_count, 1)
+        self.assertEqual(verified, endpoints)
 
     def test_regional_delta(self):
         from build.coverage_map import report
@@ -463,6 +497,48 @@ class IndependentContract(unittest.TestCase):
                     self.assertFalse(hit(fallback, host + '.invalid'))
                     self.assertEqual(next(k for k, rr in [(specialist, primary), (region, fallback)]
                                           if hit(rr, host)), specialist)
+
+    def test_portal_standalone(self):
+        from build.coverage_map import CLIENTS
+        for k,endpoints in read('tests/portal-endpoints.json').items():
+            source=self.manifest['services'][k]
+            self.assertEqual(source['portalProof']['endpoints'],endpoints)
+            for client in CLIENTS:
+                rows=self.isolated(k,client)
+                for h in [source['portalProof']['homepage'],*endpoints]:
+                    with self.subTest(client=client,portal=k,host=h):
+                        self.assertTrue(hit(rows,h))
+                        for bad in ('sub.'+h,h+'.invalid','example.org'):
+                            self.assertFalse(hit(rows,bad))
+
+    def test_supplement_proof(self):
+        from build.compile import supplement
+        name='api.example.org'
+        url='https://example.org/api'
+        proof={'host':name,'purpose':'API','proof':url,'ownership':'dedicated','reviewed':'2026-12-21'}
+        evidence={'@exact-demo-'+name:[url]}
+        cases={'demo':[[name],['sub.'+name,name+'.invalid']]}
+        self.assertEqual(supplement('demo',proof,evidence,cases)[0],name)
+        for delta in ({'ownership':'shared'},{'host':'*.example.org'},{'proof':'https://example.com/'},{'purpose':''}):
+            with self.assertRaises(ValueError):
+                supplement('demo',{**proof,**delta},evidence,cases)
+        for refs,tests in (({},cases),(evidence,{})):
+            with self.assertRaises(ValueError):
+                supplement('demo',proof,refs,tests)
+
+    def test_update_vs_download(self):
+        from build.coverage_map import CLIENTS
+        from build.selection import validate_order
+        for client in CLIENTS:
+            for pack in ('download-cn-selected','download-vendor-selected'):
+                order=['apple-update',pack,'overseas-regional']
+                validate_order(self.catalog,order,client)
+                with self.assertRaisesRegex(ValueError,'precede'):
+                    validate_order(self.catalog,[pack,'apple-update'],client)
+                for key in order:
+                    rows=self.isolated(key,client)
+                    self.assertTrue(hit(rows,'swcdn.apple.com'))
+                    self.assertFalse(hit(rows,'swcdn.apple.com.invalid'))
 
     def test_update_not_lost_to_general_apple(self):
         from build.coverage_map import CLIENTS

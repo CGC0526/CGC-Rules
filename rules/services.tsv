@@ -1,5 +1,5 @@
 translate 翻译|GoogleTranslate @translate =translate.googleapis.com =translate.google.com
-apns 苹果推送|ApplePush @apns-cname push.apple.com =1.courier2-push-apple.com.akadns.net =2.courier2-push-apple.com.akadns.net
+apns 苹果推送|ApplePush @apns-cname push.apple.com =1.courier2-push-apple.com.akadns.net =2.courier2-push-apple.com.akadns.net =18.courier2-push-apple.com.akadns.net
 auth 身份认证|Login @login =accounts.google.com =login.microsoftonline.com =login.live.com =account.apple.com =appleid.apple.com
 wechatpay 微信支付|WeixinPay tencent wechatpay.cn
 alipay 支付宝 alibaba alipay.com alipay.cn alipay.com.cn alipayobjects.com alipayplus.com
@@ -21,7 +21,7 @@ outlook 微软邮箱 @outlook-verified outlook.com hotmail.com outlook.cn =outlo
 onedrive 微软云盘 @onedrive-verified 1drv.com 1drv.ms livefilestore.com onedrive.com onedrive.net onedrive.live.com storage.live.com onedrive.eu onedrive.co.uk onedrive.org =oneclient.sfx.ms
 icloud 苹果云盘 icloud icloud.com icloud.com.cn icloud-content.com icloud-content.com.cn
 dropbox 云存储 @dropbox-verified dropbox.com dropboxapi.com dropboxusercontent.com dropboxstatic.com dropboxcaptcha.com db.tt getdropbox.com =paper-attachments.s3.amazonaws.com =dropbox.zendesk.com
-youtube 油管|YT youtube youtube.com youtube-nocookie.com googlevideo.com youtu.be youtube.googleapis.com youtubei.googleapis.com ytimg.com youtube.co.jp youtube.com.hk youtube.com.tw youtube.co.uk youtube.ca youtube.de youtube.fr youtube.kr youtube.com.au youtube.in youtube.co.in youtube.com.sg youtube-ui.l.google.com
+youtube 油管|YT youtube youtube.com youtube-nocookie.com googlevideo.com youtu.be youtube.googleapis.com youtubei.googleapis.com ytimg.com youtube.co.jp youtube.com.hk youtube.com.tw youtube.co.uk youtube.ca youtube.de youtube.fr youtube.kr youtube.com.au youtube.in youtube.co.in youtube.com.sg youtube-ui.l.google.com =yt3.googleusercontent.com
 netflix 奈飞|网飞 netflix netflix.com netflix.net nflxext.com nflximg.com nflximg.net nflxso.net nflxvideo.net nflxsearch.net netflix.ca netflixtechblog.com netflixdnstest0.com netflixdnstest1.com netflixdnstest2.com netflixdnstest3.com netflixdnstest4.com netflixdnstest5.com netflixdnstest6.com netflixdnstest7.com netflixdnstest8.com netflixdnstest9.com netflixdnstest10.com
 disney 迪士尼|Disney+ disney disneyplus.com disney-plus.net dssott.com
 spotify 声破天 spotify spotify.com scdn.co spotifycdn.com spotifycdn.net spotifycharts.com spotifycodes.com spoti.fi spotify.link byspotify.com spotify-everywhere.com
@@ -51,11 +51,11 @@ zhihu 知乎 zhihu zhihu.com zhimg.com
 xiaomi 小米|MIUI xiaomi xiaomi.com mi.com miui.com
 huawei 华为 huawei huawei.com huawei.cn
 amazon 亚马逊 amazon amazon.com amazon.co.jp amazon.co.uk amazon.de amazon.fr amazon.ca amazon.com.au amazon.cn amazon.in
-apple-update 苹果更新 apple-update appldnld.apple.com mesu.apple.com swcdn.apple.com swdownload.apple.com swscan.apple.com oscdn.apple.com gdmf.apple.com =gg.apple.com =gs.apple.com =gdmf-ados.apple.com =gsra.apple.com =updates.cdn-apple.com =updates-http.cdn-apple.com =wkms-public.apple.com =fcs-keys-pub-prod.cdn-apple.com
+apple-update 苹果更新 apple-update appldnld.apple.com mesu.apple.com swcdn.apple.com swdownload.apple.com swscan.apple.com oscdn.apple.com gdmf.apple.com =gg.apple.com =gs.apple.com =gdmf-ados.apple.com =gsra.apple.com =updates.cdn-apple.com =updates-http.cdn-apple.com =wkms-public.apple.com =fcs-keys-pub-prod.cdn-apple.com =configuration.apple.com =ig.apple.com =osrecovery.apple.com =skl.apple.com =swdist.apple.com
 apple 苹果 @apple-verified apple.com apple.cn apple.com.cn cdn-apple.com apple.co.jp apple.com.tw apple.co.uk apple.ca apple.com.au apple.de apple.fr =app-site-association.networking.apple
 google 谷歌 google google.com google.co.jp google.com.hk google.com.tw google.co.uk google.ca google.com.au google.de google.fr google.co.in google.com.sg google.co.kr google.it google.es
 shared-google 共享服务|GoogleCDN google googleapis.com gstatic.com googleusercontent.com
-microsoft 微软 @microsoft-verified microsoft.com live.com office.com office.net microsoftonline.com windowsupdate.com live.net microsoftonline.cn microsoftonline-p.com cloud.microsoft static.microsoft usercontent.microsoft mx.microsoft svc.ms
+microsoft 微软 @microsoft-verified microsoft.com live.com office.com office.net microsoftonline.com windowsupdate.com live.net microsoftonline.cn microsoftonline-p.com cloud.microsoft static.microsoft usercontent.microsoft mx.microsoft svc.ms =edge.activity.windows.com =store-images.s-microsoft.com
 lan 内网|Local @lan =localhost local home.arpa
 ads 基础广告 google =pagead.l.google.com
 ads-extra 增强广告 google doubleclick.net googlesyndication.com googleadservices.com
@@ -65,7 +65,7 @@ ads-cn 国内广告 baidu =adscdn.baidu.com =cpro.baidu.com =cbjs.baidu.com
 ads-media 媒体广告 iqiyi =ad.m.iqiyi.com =afp.iqiyi.com
 apple-dev 苹果开发者 apple-dev developer.apple.com devimages-cdn.apple.com devstreaming-cdn.apple.com developerservices2.apple.com webkit.org apple-cloudkit.com
 apple-intelligence 苹果智能|AppleIntelligence @apple-intelligence-verified =apple-relay.apple.com =apple-relay.cloudflare.com =apple-relay.fastly-edge.com =apple-relay.mask.apple-dns.net =cp4.cloudflare.com
-apple-music 苹果音乐 apple-music applemusic.com music.apple.com musickit.net
+apple-music 苹果音乐 apple-music applemusic.com music.apple.com musickit.net =amp-api-edge.media.apple.com
 apple-tvplus 苹果电视|AppleTV+ apple-tvplus =apple-tv-plus-press.apple.com tv.apple.com =tv.applemusic.com =hls.itunes.apple.com =hls-amt.itunes.apple.com =np-edge.itunes.apple.com =uts-api.itunes.apple.com =play-edge.itunes.apple.com
 apple-podcasts 苹果播客 apple-podcasts applepodcasts.com podcasts.apple.com
 apple-pki 苹果证书 apple-pki =crl.apple.com =ocsp.apple.com =certs.apple.com =ocsp2.apple.com =valid.apple.com =crl-lb.apple.com.akadns.net =certs-lb.apple.com.akadns.net =valid.origin-apple.com.akadns.net
@@ -741,7 +741,7 @@ google-photos 谷歌相册 @google-photos =photos.google.com =photoslibrary.goog
 google-docs 谷歌文档 @google-docs =slides.google.com =sheets.google.com =forms.google.com =docs.googleapis.com =sheets.googleapis.com =slides.googleapis.com docs.google.com
 google-meet 谷歌会议 @google-meet =meet.google.com =meetings.googleapis.com =stream.meet.google.com =meet.turns.goog =workspace.turns.goog
 google-cloud 谷歌云|GCP @google-cloud =cloud.google.com =console.cloud.google.com =storage.googleapis.com =cloudresourcemanager.googleapis.com
-google-search 谷歌搜索 @google-search =www.google.com =www.google.com.hk =www.google.co.jp
+google-search 谷歌搜索 @google-search =www.google.com =www.google.com.hk =www.google.co.jp =lens.google =search.google
 google-calendar 谷歌日历 @google-calendar =calendar.google.com =calendar.googleapis.com
 google-news 谷歌新闻 @google-news =news.google.com
 youtube-music 油管音乐 @youtube-music =music.youtube.com
@@ -1341,7 +1341,7 @@ game-download-global-selected 国际游戏下载端点精选 category-game-platf
 google-download-cn-selected Google大陆软件下载端点 google =dl.google.com =dl.l.google.com =download.mlcc.google.com =download.tensorflow.google.com
 dns-bogus-ip DNS异常应答地址|BogusNXDOMAIN|DNS劫持IP @dns-bogus-ip @network
 nibib 生物医学成像与生物工程|www.nibib.nih.gov @nibib =www.nibib.nih.gov
-nci 美国国家癌症研究所|www.cancer.gov @nci =www.cancer.gov
+nci 美国国家癌症研究所|www.cancer.gov @nci =www.cancer.gov =clinicaltrialsapi.cancer.gov
 nhlbi 心肺与血液研究|www.nhlbi.nih.gov @nhlbi =www.nhlbi.nih.gov
 niddk 糖尿病消化与肾病研究|www.niddk.nih.gov @niddk =www.niddk.nih.gov
 niams 关节炎肌骨与皮肤病研究|www.niams.nih.gov @niams =www.niams.nih.gov
@@ -1359,55 +1359,55 @@ nimhd 少数族裔健康与健康差异|www.nimhd.nih.gov @nimhd =www.nimhd.nih.
 nidcr 牙科与颅面研究|www.nidcr.nih.gov @nidcr =www.nidcr.nih.gov
 niaaa 酒精相关疾病研究|www.niaaa.nih.gov @niaaa =www.niaaa.nih.gov
 nihcc 美国国立卫生研究院临床中心|www.cc.nih.gov @nihcc =www.cc.nih.gov
-fda 美国食品药品监督管理局|www.fda.gov @fda =www.fda.gov
-cdc 美国疾控中心|www.cdc.gov @cdc =www.cdc.gov
+fda 美国食品药品监督管理局|www.fda.gov @fda =www.fda.gov =api.fda.gov =open.fda.gov
+cdc 美国疾控中心|www.cdc.gov @cdc =www.cdc.gov =data.cdc.gov
 iaea 国际原子能机构|www.iaea.org @iaea =www.iaea.org
 ecdc 欧洲疾控中心|www.ecdc.europa.eu @ecdc =www.ecdc.europa.eu
-ema 欧洲药品管理局|www.ema.europa.eu @ema =www.ema.europa.eu
+ema 欧洲药品管理局|www.ema.europa.eu @ema =www.ema.europa.eu =www.adrreports.eu
 nhs 英国国家医疗服务|www.nhs.uk @nhs =www.nhs.uk
 ahrq 医疗质量研究|www.ahrq.gov @ahrq =www.ahrq.gov
-medlineplus 美国医学百科|medlineplus.gov @medlineplus =medlineplus.gov
-uniprot 蛋白质数据库|www.uniprot.org @uniprot =www.uniprot.org
-ensembl 基因组浏览器|www.ensembl.org @ensembl =www.ensembl.org
-rcsb 蛋白质结构数据库|www.rcsb.org @rcsb =www.rcsb.org
-imaios 医学解剖|www.imaios.com @imaios =www.imaios.com
+medlineplus 美国医学百科|medlineplus.gov @medlineplus =medlineplus.gov =connect.medlineplus.gov
+uniprot 蛋白质数据库|www.uniprot.org @uniprot =www.uniprot.org =rest.uniprot.org
+ensembl 基因组浏览器|www.ensembl.org @ensembl =www.ensembl.org =rest.ensembl.org
+rcsb 蛋白质结构数据库|www.rcsb.org @rcsb =www.rcsb.org =data.rcsb.org =search.rcsb.org =files.rcsb.org
+imaios 医学解剖|www.imaios.com @imaios =www.imaios.com =support.imaios.com =files.imaios.com
 radiologykey 放射学参考|radiologykey.com @radiologykey =radiologykey.com
-snomed 临床术语|www.snomed.org @snomed =www.snomed.org
-asnr 美国神经放射学会|www.asnr.org @asnr =www.asnr.org
-worldbank 世界银行|www.worldbank.org @worldbank =www.worldbank.org
-bis 国际清算银行|www.bis.org @bis =www.bis.org
+snomed 临床术语|www.snomed.org @snomed =www.snomed.org =browser.ihtsdotools.org
+asnr 美国神经放射学会|www.asnr.org @asnr =www.asnr.org =www.ajnr.org
+worldbank 世界银行|www.worldbank.org @worldbank =www.worldbank.org =api.worldbank.org
+bis 国际清算银行|www.bis.org @bis =www.bis.org =data.bis.org =stats.bis.org
 adb 亚洲开发银行|www.adb.org @adb =www.adb.org
 aiib 亚洲基础设施投资银行|www.aiib.org @aiib =www.aiib.org
-oecd 经合组织|www.oecd.org @oecd =www.oecd.org
+oecd 经合组织|www.oecd.org @oecd =www.oecd.org =sdmx.oecd.org
 fed 美联储|www.federalreserve.gov @fed =www.federalreserve.gov
-nyfed 纽约联储|www.newyorkfed.org @nyfed =www.newyorkfed.org
-fred 圣路易斯经济数据|fred.stlouisfed.org @fred =fred.stlouisfed.org
-sec 美国证券交易委员会|www.sec.gov @sec =www.sec.gov
+nyfed 纽约联储|www.newyorkfed.org @nyfed =www.newyorkfed.org =markets.newyorkfed.org
+fred 圣路易斯经济数据|fred.stlouisfed.org @fred =fred.stlouisfed.org =api.stlouisfed.org
+sec 美国证券交易委员会|www.sec.gov @sec =www.sec.gov =data.sec.gov
 cftc 美国商品期货交易委员会|www.cftc.gov @cftc =www.cftc.gov
-us-treasury 美国财政部|home.treasury.gov @us-treasury =home.treasury.gov
-bea 美国经济分析局|www.bea.gov @bea =www.bea.gov
-bls 美国劳工统计局|www.bls.gov @bls =www.bls.gov
+us-treasury 美国财政部|home.treasury.gov @us-treasury =home.treasury.gov =fiscaldata.treasury.gov =api.fiscaldata.treasury.gov
+bea 美国经济分析局|www.bea.gov @bea =www.bea.gov =apps.bea.gov
+bls 美国劳工统计局|www.bls.gov @bls =www.bls.gov =api.bls.gov
 census 美国人口普查局|www.census.gov @census =www.census.gov
-eia 美国能源信息署|www.eia.gov @eia =www.eia.gov
-iea 国际能源署|www.iea.org @iea =www.iea.org
-opec 石油输出国组织|www.opec.org @opec =www.opec.org
+eia 美国能源信息署|www.eia.gov @eia =www.eia.gov =api.eia.gov
+iea 国际能源署|www.iea.org @iea =www.iea.org =data.iea.org
+opec 石油输出国组织|www.opec.org @opec =www.opec.org =publications.opec.org
 wgc 世界黄金协会|www.gold.org @wgc =www.gold.org
-lbma 伦敦金银市场协会|www.lbma.org.uk @lbma =www.lbma.org.uk
-lme 伦敦金属交易所|www.lme.com @lme =www.lme.com
-cme 芝商所|www.cmegroup.com @cme =www.cmegroup.com
-ice 洲际交易所|www.ice.com @ice =www.ice.com
-nyse 纽约证券交易所|www.nyse.com @nyse =www.nyse.com
-cboe 芝加哥期权交易所|www.cboe.com @cboe =www.cboe.com
-ecb 欧洲央行|www.ecb.europa.eu @ecb =www.ecb.europa.eu
+lbma 伦敦金银市场协会|www.lbma.org.uk @lbma =www.lbma.org.uk =portal.lbma.org.uk
+lme 伦敦金属交易所|www.lme.com @lme =www.lme.com =www.lmelive.com
+cme 芝商所|www.cmegroup.com @cme =www.cmegroup.com =auth.cmegroup.com =datamine.new.cmegroup.com
+ice 洲际交易所|www.ice.com @ice =www.ice.com =wsstream1.dataservices.ice.com =wsstream1-005.dataservices.theice.com
+nyse 纽约证券交易所|www.nyse.com @nyse =www.nyse.com =sftp.nyse.com
+cboe 芝加哥期权交易所|www.cboe.com @cboe =www.cboe.com =datashop.cboe.com =api.livevol.com
+ecb 欧洲央行|www.ecb.europa.eu @ecb =www.ecb.europa.eu =data.ecb.europa.eu =data-api.ecb.europa.eu
 boe 英格兰银行|www.bankofengland.co.uk @boe =www.bankofengland.co.uk
-boj 日本银行|www.boj.or.jp @boj =www.boj.or.jp
+boj 日本银行|www.boj.or.jp @boj =www.boj.or.jp =www.stat-search.boj.or.jp
 rba 澳大利亚储备银行|www.rba.gov.au @rba =www.rba.gov.au
 boc-ca 加拿大央行|www.bankofcanada.ca @boc-ca =www.bankofcanada.ca
 mas 新加坡金融管理局|www.mas.gov.sg @mas =www.mas.gov.sg
 hkma 香港金融管理局|www.hkma.gov.hk @hkma =www.hkma.gov.hk
 sgx 新加坡交易所|www.sgx.com @sgx =www.sgx.com
 jpx 日本交易所集团|www.jpx.co.jp @jpx =www.jpx.co.jp
-hkex 香港交易所|www.hkex.com.hk @hkex =www.hkex.com.hk
+hkex 香港交易所|www.hkex.com.hk @hkex =www.hkex.com.hk =www.hkexnews.hk =data.hkex.com.hk =connect.hkex.com.hk =www1.esubmission.hkex.com.hk =sdinotice.hkex.com.hk
 fca 英国金融行为监管局|www.fca.org.uk @fca =www.fca.org.uk
 unesco 联合国教科文组织|www.unesco.org @unesco =www.unesco.org
 unicef 联合国儿童基金会|www.unicef.org @unicef =www.unicef.org
@@ -1417,16 +1417,16 @@ ilo 国际劳工组织|www.ilo.org @ilo =www.ilo.org
 icao 国际民航组织|www.icao.int @icao =www.icao.int
 iata 国际航空运输协会|www.iata.org @iata =www.iata.org
 iso 国际标准化组织|www.iso.org @iso =www.iso.org
-iec 国际电工委员会|www.iec.ch @iec =www.iec.ch
+iec 国际电工委员会|www.iec.ch @iec =www.iec.ch =webstore.iec.ch
 icann 互联网名称与数字地址分配机构|www.icann.org @icann =www.icann.org
-ietf 互联网工程任务组|www.ietf.org @ietf =www.ietf.org
+ietf 互联网工程任务组|www.ietf.org @ietf =www.ietf.org =datatracker.ietf.org
 rfc-editor RFC文档|www.rfc-editor.org @rfc-editor =www.rfc-editor.org
 apnic 亚太网络信息中心|www.apnic.net @apnic =www.apnic.net
 arin 北美互联网号码注册|www.arin.net @arin =www.arin.net
-nasa 美国航天局|www.nasa.gov @nasa =www.nasa.gov
+nasa 美国航天局|www.nasa.gov @nasa =www.nasa.gov =earthdata.nasa.gov =data.nasa.gov =api.nasa.gov
 esa 欧洲航天局|www.esa.int @esa =www.esa.int
-noaa 美国海洋和大气管理局|www.noaa.gov @noaa =www.noaa.gov
-usgs 美国地质调查局|www.usgs.gov @usgs =www.usgs.gov
+noaa 美国海洋和大气管理局|www.noaa.gov @noaa =www.noaa.gov =www.ncei.noaa.gov
+usgs 美国地质调查局|www.usgs.gov @usgs =www.usgs.gov =earthquake.usgs.gov =api.waterdata.usgs.gov
 ecmwf 欧洲中期天气预报中心|www.ecmwf.int @ecmwf =www.ecmwf.int
 wmo 世界气象组织|wmo.int @wmo =wmo.int
 nsf 美国国家科学基金会|www.nsf.gov @nsf =www.nsf.gov
@@ -1434,12 +1434,12 @@ smithsonian 史密森学会|www.si.edu @smithsonian =www.si.edu
 metmuseum 大都会艺术博物馆|www.metmuseum.org @metmuseum =www.metmuseum.org
 louvre 卢浮宫|www.louvre.fr @louvre =www.louvre.fr
 moma 现代艺术博物馆|www.moma.org @moma =www.moma.org
-harvard 哈佛大学|www.harvard.edu @harvard =www.harvard.edu
+harvard 哈佛大学|www.harvard.edu @harvard =www.harvard.edu =dataverse.harvard.edu
 stanford 斯坦福大学|www.stanford.edu @stanford =www.stanford.edu
 princeton 普林斯顿大学|www.princeton.edu @princeton =www.princeton.edu
 berkeley 加州大学伯克利分校|www.berkeley.edu @berkeley =www.berkeley.edu
 ucla 加州大学洛杉矶分校|www.ucla.edu @ucla =www.ucla.edu
-ucsf 加州大学旧金山分校|www.ucsf.edu @ucsf =www.ucsf.edu
+ucsf 加州大学旧金山分校|www.ucsf.edu @ucsf =www.ucsf.edu =irb.ucsf.edu
 ucsd 加州大学圣迭戈分校|www.ucsd.edu @ucsd =www.ucsd.edu
 ucdavis 加州大学戴维斯分校|www.ucdavis.edu @ucdavis =www.ucdavis.edu
 uci 加州大学尔湾分校|www.uci.edu @uci =www.uci.edu
@@ -1449,7 +1449,7 @@ caltech 加州理工学院|www.caltech.edu @caltech =www.caltech.edu
 upenn 宾夕法尼亚大学|www.upenn.edu @upenn =www.upenn.edu
 pitt 匹兹堡大学|www.pitt.edu @pitt =www.pitt.edu
 columbia 哥伦比亚大学|www.columbia.edu @columbia =www.columbia.edu
-jhu 约翰霍普金斯大学|www.jhu.edu @jhu =www.jhu.edu
+jhu 约翰霍普金斯大学|www.jhu.edu @jhu =www.jhu.edu =archive.data.jhu.edu
 duke 杜克大学|www.duke.edu @duke =www.duke.edu
 emory 埃默里大学|www.emory.edu @emory =www.emory.edu
 uchicago 芝加哥大学|www.uchicago.edu @uchicago =www.uchicago.edu
@@ -1476,7 +1476,7 @@ utah 犹他大学|www.utah.edu @utah =www.utah.edu
 arizona 亚利桑那大学|www.arizona.edu @arizona =www.arizona.edu
 asu 亚利桑那州立大学|www.asu.edu @asu =www.asu.edu
 ohsu 俄勒冈健康与科学大学|www.ohsu.edu @ohsu =www.ohsu.edu
-oxford 牛津大学|www.ox.ac.uk @oxford =www.ox.ac.uk
+oxford 牛津大学|www.ox.ac.uk @oxford =www.ox.ac.uk =ora.ox.ac.uk
 ucl 伦敦大学学院|www.ucl.ac.uk @ucl =www.ucl.ac.uk
 kcl 伦敦国王学院|www.kcl.ac.uk @kcl =www.kcl.ac.uk
 manchester 曼彻斯特大学|www.manchester.ac.uk @manchester =www.manchester.ac.uk
@@ -1487,7 +1487,7 @@ leeds 利兹大学|www.leeds.ac.uk @leeds =www.leeds.ac.uk
 birmingham 伯明翰大学|www.birmingham.ac.uk @birmingham =www.birmingham.ac.uk
 sheffield 谢菲尔德大学|sheffield.ac.uk @sheffield =sheffield.ac.uk
 lse 伦敦政治经济学院|www.lse.ac.uk @lse =www.lse.ac.uk
-lshtm 伦敦卫生与热带医学院|www.lshtm.ac.uk @lshtm =www.lshtm.ac.uk
+lshtm 伦敦卫生与热带医学院|www.lshtm.ac.uk @lshtm =www.lshtm.ac.uk =datacompass.lshtm.ac.uk
 utoronto 多伦多大学|www.utoronto.ca @utoronto =www.utoronto.ca
 ubc 英属哥伦比亚大学|www.ubc.ca @ubc =www.ubc.ca
 mcgill 麦吉尔大学|www.mcgill.ca @mcgill =www.mcgill.ca
@@ -1505,7 +1505,7 @@ utokyo 东京大学|www.u-tokyo.ac.jp @utokyo =www.u-tokyo.ac.jp
 kyoto-u 京都大学|www.kyoto-u.ac.jp @kyoto-u =www.kyoto-u.ac.jp
 ethz 苏黎世联邦理工学院|ethz.ch @ethz =ethz.ch
 epfl 洛桑联邦理工学院|www.epfl.ch @epfl =www.epfl.ch
-karolinska 卡罗琳斯卡医学院|ki.se @karolinska =ki.se
+karolinska 卡罗琳斯卡医学院|ki.se @karolinska =ki.se =openarchive.ki.se
 tum 慕尼黑工业大学|www.tum.de @tum =www.tum.de
 ku-leuven 鲁汶大学|www.kuleuven.be @ku-leuven =www.kuleuven.be
 helsinki 赫尔辛基大学|www.helsinki.fi @helsinki =www.helsinki.fi

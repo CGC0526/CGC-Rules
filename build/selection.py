@@ -5,7 +5,7 @@ import unicodedata
 from pathlib import Path
 
 
-def enrich(index):
+def enrich(index, manifest_services, files):
     catalog = index['ai/catalog.json']
     catalog['selection'].update(
         exactIdFirst=False, explicitId='Only explicit ID mode selects one record.',
@@ -25,6 +25,15 @@ def enrich(index):
         fmt = {c:sorted(f) for c,f in detail['formats'].items()}
         if set(fmt) != set(detail['recommended']) or any(f not in fmt[c] for c,f in detail['recommended'].items()):
             raise ValueError('incomplete recommendations: '+key)
+        # Only whole, lossless providers can replace a combined recommendation.
+        if not native:
+            for client in ('Stash','mihomo'):
+                for form in ('domain','ipcidr'):
+                    path=detail['formats'].get(client,{}).get(form)
+                    if path and files[path]['count']==item['count']:
+                        detail['recommended'][client]=form
+                        break
+        manifest_services[key]['recommended']=detail['recommended']
         contract = dict(
             purpose=item['displayName']+' · '+detail['classification']['role'],
             variant=kind, standalone=True, optionalDerivative=False,
@@ -34,6 +43,14 @@ def enrich(index):
             placement=b.get('precedence','review native precedence' if native else 'explicit policy'),
             syntax=scope or 'standard', ruleTypes=b.get('types',[]),
             device='unverified')
+        if key=='apple-update':
+            targets={'download-cn-selected','download-vendor-selected'}
+            if not targets.issubset(detail['groups']):
+                raise ValueError('Apple update aggregation changed; review order')
+            contract['before']=sorted(set(contract['before']) | targets)
+            manifest_services[key]['beforeBundles']=sorted(targets)
+        if 'portalProof' in detail:
+            contract['documentedEndpoints']=len(detail['portalProof']['endpoints'])
         if region:
             contract['defaultEnabled']=False
         item['selection']=contract

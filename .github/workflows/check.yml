@@ -32,7 +32,7 @@ jobs:
             git fetch --no-tags --depth=1 origin "$BASE_SHA" || true
           fi
           echo "mode=$(python tests/doc_gate.py --classify)" >> "$GITHUB_OUTPUT"
-      - run: python tests/doc_gate.py && python tests/architecture.py
+      - run: python tests/doc_gate.py && python tests/architecture.py && python tests/alerts.py
       - if: steps.scope.outputs.mode == 'light'
         run: python tests/audit.py --source-only && python tests/doc_gate.py --links
       - if: steps.scope.outputs.mode != 'light'
@@ -96,7 +96,18 @@ jobs:
           if-no-files-found: error
           compression-level: 0
           retention-days: 14
+      - name: Preserve freeze source gate
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: freeze-sources-${{ github.run_attempt }}
+          path: .audit/upstream/checks.json
+          if-no-files-found: ignore
+          retention-days: 30
   observations:
+    permissions:
+      contents: read
+      actions: read
     if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 65
@@ -110,12 +121,33 @@ jobs:
       - name: Observe all source families
         env:
           CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
-        run: python build/upstream.py --observe
+        run: |
+          # Preview the same gate used before freezing and promoting an approved artifact.
+          git fetch --no-tags --depth=1 origin refs/heads/stable
+          python build/upstream.py --observe --prior-stable "$(git rev-parse FETCH_HEAD)" --capture-candidates --quiet-alerts
+      - name: Preview daily alert reconciliation
+        id: alerts
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python build/alerts.py --preview
+      - name: Preview isolated candidate review
+        if: always() && !cancelled() && steps.alerts.outcome == 'success'
+        run: |
+          if [ -f .audit/upstream/checks.json ]; then
+            python build/prepare_review.py
+          fi
       - name: Preserve source queue
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: upstream-${{ github.run_id }}-${{ github.run_attempt }}
-          path: .audit/upstream/checks.json
+          path: |
+            .audit/upstream/checks.json
+            .audit/upstream/ledger.json
+            .audit/upstream/diffs
+            .audit/upstream/candidate-review.json
+            .audit/upstream/candidate.patch
+          include-hidden-files: true
           if-no-files-found: error
           retention-days: 30

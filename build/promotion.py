@@ -158,7 +158,7 @@ def prepare():
     if not product_change(json.loads(baseline.read_bytes()), now):
         print('Stable already has this version; no candidate.')
         return
-    run(sys.executable, 'build/upstream.py')
+    run(sys.executable, 'build/upstream.py', '--prior-stable', prior)
     run(sys.executable, 'tests/continuity.py', '--prior', str(baseline))
     run(sys.executable, 'build/report.py', str(provenance), '--prior-manifest', str(baseline))
     tree, obj = product_objects(source, prior, now['version'])
@@ -367,7 +367,7 @@ def promote():
         '--signer-workflow', REPO + '/.github/workflows/release.yml',
         '--source-ref', 'refs/heads/main', '--source-digest', r['source'])
     if remote[stable] == prior:
-        run(sys.executable, "build/upstream.py")
+        run(sys.executable, 'build/upstream.py', '--prior-stable', prior)
         ensure_ref(candidate, obj)
         run(sys.executable, 'build/verify.py', obj)
         ensure_ref(verified, obj)

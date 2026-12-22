@@ -20,6 +20,16 @@ class Network(unittest.TestCase):
             def unchanged(url):return Path(r['licensePath'] if url==r.get('licenseUrl') else r['path']).read_bytes()
             self.assertEqual(probe(k,r,unchanged),(k,'unchanged'))
             self.assertIn('retain last approved',probe(k,r,lambda _:b'10.0.0.0/8\n')[1])
+    def test_scope_diff(self):
+        from build.network_watch import uncovered
+        a=['192.0.2.0/24','2001:db8::/32']
+        b=['192.0.2.0/25','192.0.2.128/25','2001:db8::/33']
+        self.assertEqual(uncovered(a,b),['2001:db8:8000::/33'])
+        self.assertEqual(uncovered(b,a),[])
+        self.assertEqual(uncovered(['::/126'],['::1/128']),['::/128','::2/127'])
+        self.assertEqual(uncovered(['192.0.2.0/28','192.0.2.64/28'],a),[])
+        self.assertEqual(uncovered(['0.0.0.0/32'],['::/128']),['0.0.0.0/32'])
+
     def test_publish_gate(self):
         from unittest.mock import patch
         import contextlib,io

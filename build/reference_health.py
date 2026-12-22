@@ -88,12 +88,14 @@ def run_watch(path='profiles/official-watch.json'):
         checks=list(pool.map(watch_document,targets.values()))
     for (id_, target),(status,missing) in zip(targets.items(),checks):
         print('official-domain evidence',id_,status,'missing/unread',missing)
+    rows=[dict(item='official/'+k,status=status,missing=missing) for k,(status,missing) in zip(targets,checks)]
     import os
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as out:
             print('## Key official domain evidence (read only)',file=out)
             for k,(status,missing) in zip(targets,checks):
                 print(f'- {k}: {status}; {len(missing)} anchors need review',file=out)
+    return rows
 
 def run(all_refs=False, day=None, evidence_path='overrides/evidence.json'):
     refs=references(json.loads(Path(evidence_path).read_text()))
@@ -115,6 +117,12 @@ def run(all_refs=False, day=None, evidence_path='overrides/evidence.json'):
     return rows
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser();ap.add_argument('--all',action='store_true');ap.add_argument('--day',type=int,choices=range(7));args=ap.parse_args()
-    run(args.all,args.day)
-    run_watch()
+    ap=argparse.ArgumentParser();ap.add_argument('--all',action='store_true');ap.add_argument('--day',type=int,choices=range(7))
+    ap.add_argument('--report',type=Path);args=ap.parse_args()
+    refs=run(args.all,args.day)
+    docs=run_watch()
+    if args.report:
+        args.report.parent.mkdir(parents=True,exist_ok=True)
+        import subprocess
+        source=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+        args.report.write_text(json.dumps(dict(source=source,references=refs,official=docs,complete=True),ensure_ascii=True,indent=2)+'\n')

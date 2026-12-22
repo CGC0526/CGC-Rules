@@ -37,6 +37,9 @@ def make_index(version, info, catalog, files, evidence, lock, taxonomy):
         assert primary is not None, ('missing classification',k)
         reasons = set(taxonomy['reviewOverrides'].get(k,[]))
         reasons.update(taxonomy['reviewCategories'][g] for g in groups if g in taxonomy['reviewCategories'])
+        if d.get('portalProof',{}).get('endpoints'):
+            reasons.remove('website-entry-only')
+            reasons.add('documented-endpoints')
         if special(k):reasons.add('optional-special')
         classification[k] = dict(primary=primary, categories=alternatives or [primary],
                                  reviewReasons=sorted(reasons),
@@ -63,6 +66,8 @@ def make_index(version, info, catalog, files, evidence, lock, taxonomy):
                      aliases=d['aliases'], count=d['count'], recommended=recommended,
                      formats=dict(options), requiresReview=bool(meta['reviewReasons']),
                      device='unverified', classification=meta)
+        if 'portalProof' in d:
+            entry['portalProof']=d['portalProof']
         if profile is not None:
             entry.update(groups=profile['parents'], role=meta['role'], related=profile['related'],
                          priority=profile['priority'], before=sorted({x[0] for x in profile['before']}),

@@ -1,0 +1,148 @@
+{
+  "asnr": {
+    "www.ajnr.org": "https://www.asnr.org/about-us/"
+  },
+  "bea": {
+    "apps.bea.gov": "https://apps.bea.gov/api/"
+  },
+  "bis": {
+    "data.bis.org": "https://data.bis.org/",
+    "stats.bis.org": "https://stats.bis.org/api-doc/v2/"
+  },
+  "bls": {
+    "api.bls.gov": "https://www.bls.gov/developers/api_signature_v2.htm"
+  },
+  "boj": {
+    "www.stat-search.boj.or.jp": "https://www.stat-search.boj.or.jp/info/nme_aphelp_en.html"
+  },
+  "cboe": {
+    "api.livevol.com": "https://datashop.cboe.com/cboe-all-access-api-new-endpoints-available",
+    "datashop.cboe.com": "https://datashop.cboe.com/login"
+  },
+  "cdc": {
+    "data.cdc.gov": "https://www.cdc.gov/ophdst/solutions/data-cdc-gov.html"
+  },
+  "cme": {
+    "auth.cmegroup.com": "https://www.cmegroup.com/datamine/datamine-api.html",
+    "datamine.new.cmegroup.com": "https://www.cmegroup.com/datamine/datamine-api.html"
+  },
+  "ecb": {
+    "data-api.ecb.europa.eu": "https://data.ecb.europa.eu/help/api/data",
+    "data.ecb.europa.eu": "https://data.ecb.europa.eu/help/api/overview"
+  },
+  "eia": {
+    "api.eia.gov": "https://www.eia.gov/opendata/documentation.php"
+  },
+  "ema": {
+    "www.adrreports.eu": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/pharmacovigilance-research-development/eudravigilance/eudravigilance-system-overview"
+  },
+  "ensembl": {
+    "rest.ensembl.org": "https://rest.ensembl.org/documentation/info/rest"
+  },
+  "fda": {
+    "api.fda.gov": "https://open.fda.gov/apis/drug/label/how-to-use-the-endpoint/",
+    "open.fda.gov": "https://open.fda.gov/apis/drug/label/how-to-use-the-endpoint/"
+  },
+  "fred": {
+    "api.stlouisfed.org": "https://fred.stlouisfed.org/docs/api/fred/series_observations.html"
+  },
+  "harvard": {
+    "dataverse.harvard.edu": "https://dataverse.harvard.edu/"
+  },
+  "hkex": {
+    "connect.hkex.com.hk": "https://www.hkex.com.hk/Global/Exchange/HKEX-Privacy-Notices/General-Privacy-Notice?sc_lang=en",
+    "data.hkex.com.hk": "https://www.hkex.com.hk/Global/Exchange/HKEX-Privacy-Notices/General-Privacy-Notice?sc_lang=en",
+    "sdinotice.hkex.com.hk": "https://www.hkex.com.hk/Global/Exchange/HKEX-Privacy-Notices/General-Privacy-Notice?sc_lang=en",
+    "www.hkexnews.hk": "https://www.hkex.com.hk/Global/Exchange/HKEX-Privacy-Notices/General-Privacy-Notice?sc_lang=en",
+    "www1.esubmission.hkex.com.hk": "https://www.hkex.com.hk/Global/Exchange/FAQ/ESS-All-FAQs/Access-to-eSubmission-System-ESS?sc_lang=en"
+  },
+  "ice": {
+    "wsstream1-005.dataservices.theice.com": "https://www.ice.com/publicdocs/Connect_System_Network_Requirements.pdf#page=6",
+    "wsstream1.dataservices.ice.com": "https://www.ice.com/publicdocs/Connect_System_Network_Requirements.pdf#page=6"
+  },
+  "iea": {
+    "data.iea.org": "https://www.iea.org/terms"
+  },
+  "iec": {
+    "webstore.iec.ch": "https://webstore.iec.ch/faq"
+  },
+  "ietf": {
+    "datatracker.ietf.org": "https://www.ietf.org/about/open-records/"
+  },
+  "imaios": {
+    "files.imaios.com": "https://files.imaios.com/Userguides/userguide_eanatomy_en.pdf",
+    "support.imaios.com": "https://support.imaios.com/hc/en-us/articles/22520177803805-How-can-I-access-all-the-modules-and-features-of-e-Anatomy"
+  },
+  "jhu": {
+    "archive.data.jhu.edu": "https://dataservices.library.jhu.edu/data-sharing/"
+  },
+  "karolinska": {
+    "openarchive.ki.se": "https://kib.ki.se/en/databaser/ki-open-archive"
+  },
+  "lbma": {
+    "portal.lbma.org.uk": "https://www.lbma.org.uk/prices-and-data/lbma-precious-metal-prices"
+  },
+  "lme": {
+    "www.lmelive.com": "https://www.lme.com/legal"
+  },
+  "lshtm": {
+    "datacompass.lshtm.ac.uk": "https://datacompass.lshtm.ac.uk/information.html"
+  },
+  "medlineplus": {
+    "connect.medlineplus.gov": "https://medlineplus.gov/medlineplus-connect/web-service/"
+  },
+  "nasa": {
+    "api.nasa.gov": "https://api.nasa.gov/",
+    "data.nasa.gov": "https://data.nasa.gov/about",
+    "earthdata.nasa.gov": "https://science.nasa.gov/earth/data/climate-data/"
+  },
+  "nci": {
+    "clinicaltrialsapi.cancer.gov": "https://clinicaltrialsapi.cancer.gov/developer-guide"
+  },
+  "noaa": {
+    "www.ncei.noaa.gov": "https://www.ncei.noaa.gov/access-search"
+  },
+  "nyfed": {
+    "markets.newyorkfed.org": "https://markets.newyorkfed.org/static/docs/markets-api.html"
+  },
+  "nyse": {
+    "sftp.nyse.com": "https://www.nyse.com/publicdocs/nyse/data/NYSE_Group_Security_Master_Client_Specification_v5.0.pdf#page=6"
+  },
+  "oecd": {
+    "sdmx.oecd.org": "https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html"
+  },
+  "opec": {
+    "publications.opec.org": "https://publications.opec.org/asb"
+  },
+  "oxford": {
+    "ora.ox.ac.uk": "https://ora.ox.ac.uk/about"
+  },
+  "rcsb": {
+    "data.rcsb.org": "https://www.rcsb.org/docs/programmatic-access/web-apis-overview",
+    "files.rcsb.org": "https://www2.rcsb.org/news/647631bd1d621d75127a7a55",
+    "search.rcsb.org": "https://www.rcsb.org/docs/programmatic-access/web-apis-overview"
+  },
+  "sec": {
+    "data.sec.gov": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+  },
+  "snomed": {
+    "browser.ihtsdotools.org": "https://docs.snomed.org/snomed-ct-user-guides/snomed-ct-browser-guide/how-to/open-the-snomed-ct-browser-landing-page-accept-the-sct-browser-license-agreement"
+  },
+  "ucsf": {
+    "irb.ucsf.edu": "https://irb.ucsf.edu/irb-review"
+  },
+  "uniprot": {
+    "rest.uniprot.org": "https://www.uniprot.org/help/sequence_annotation"
+  },
+  "us-treasury": {
+    "api.fiscaldata.treasury.gov": "https://fiscaldata.treasury.gov/api-documentation/",
+    "fiscaldata.treasury.gov": "https://fiscaldata.treasury.gov/api-documentation/"
+  },
+  "usgs": {
+    "api.waterdata.usgs.gov": "https://waterservices.usgs.gov/",
+    "earthquake.usgs.gov": "https://earthquake.usgs.gov/fdsnws/event/1/"
+  },
+  "worldbank": {
+    "api.worldbank.org": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries"
+  }
+}

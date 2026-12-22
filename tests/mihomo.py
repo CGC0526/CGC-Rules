@@ -282,6 +282,7 @@ def run(core, config_only, preflight_only, dest):
             startup['error'] = 'required ASN fixture missing'
             save_failure(dest, startup)
             raise RuntimeError(startup['error'])
+        batches=[]
         for start in range(0, len(files), BATCH):
             batch = files[start:start+BATCH]
             expected = {f'p{i}':meta[p] for i,p in enumerate(batch)}
@@ -307,10 +308,17 @@ def run(core, config_only, preflight_only, dest):
                 raise RuntimeError('Mihomo config check failed: '+(r.stdout+r.stderr)[-1300:].decode(errors='replace'))
             if not config_only:
                 runtime_batch(core, root, diag, expected, dest)
+                batches.append(dict(providers=len(batch),readySeconds=diag['elapsed_s'],
+                                    configSeconds=diag['config_check']['elapsed_s']))
                 print(f'mihomo runtime batch {start//BATCH+1}: {len(batch)} providers, '
                       f'{diag["elapsed_s"]:.3f}s, exact counts', flush=True)
         if not config_only:
+            metrics=Path('.audit/mihomo-ready.json')
+            metrics.parent.mkdir(exist_ok=True)
+            metrics.write_text(json.dumps(dict(providers=len(files),batches=batches)))
             print('runtime ruleCount matches manifest')
+            from mrs import verify as verify_mrs
+            verify_mrs(core, runtime_batch, dest)
         print('mihomo -t: clean configuration,', len(files), 'file providers')
 
 

@@ -55,6 +55,30 @@ def network_rows(key,record):
     rows=[net(x) for x in chosen]
     need(all(ipaddress.ip_network(x).is_global for _,x in rows),key)
     return rows
+def validate_portal(key, rows, proof, refs):
+    home = proof['homepage']
+    extra = proof['endpoints']
+    need(home not in extra and 'https://'+home+'/' in refs, ('homepage',key))
+    need(set(rows)=={(D,h) for h in [home,*extra]}, ('portal scope',key))
+    for name,url in extra.items():
+        need(url.startswith('https://') and url in refs, ('endpoint proof',key,name))
+
+def supplement(key, item, evidence, tests):
+    """An explicit, independently reviewed host. Never relax primary membership."""
+    from urllib.parse import urlsplit
+    need(set(item)=={'host','purpose','proof','reviewed','ownership'},key)
+    name=host(item['host'])
+    source='@exact-'+key+'-'+name
+    proof=item['proof']
+    url=urlsplit(proof)
+    need(url.scheme=='https' and url.hostname and not url.username and not url.password
+         and evidence.get(source)==[proof],('unregistered proof',key,name))
+    need(item['ownership']=='dedicated' and item['purpose'].strip(),('shared or unclassified',name))
+    need(datetime.date.fromisoformat(item['reviewed']).isoformat()==item['reviewed'],name)
+    yes,no=tests.get(key,([],[]))
+    need(name in yes and 'sub.'+name in no and name+'.invalid' in no,('missing cases',name))
+    return name,source
+
 def load():
     lock=read('sources/lock.json')
     for p,h in lock['hashes'].items(): need(digest(P(p).read_bytes())==h,p)
@@ -85,6 +109,20 @@ def load():
             source=('telegram.txt' if k=='telegram' and t in (I,V) else src)
             records.append(dict(owner=k,type=t,value=v,options=[],source=source,version=network_lock[k]['version'] if k in network_used else lock['commit'] if not source.startswith('@') and source!='telegram.txt' else lock['retrieved'],status='reviewed'))
     need(network_used==set(network_lock),'unused network lock')
+    extras=read('overrides/exact-additions.json')
+    registered=set()
+    cases=read('tests/standalone.json')
+    for key,items in extras.items():
+        need(key in services and not info[key]['source'].startswith('@') and items,key)
+        for item in items:
+            name,source=supplement(key,item,evidence,cases)
+            need(source not in registered,source)
+            registered.add(source)
+            services[key].append((D,name))
+            records.append(dict(owner=key,type=D,value=name,options=[],source=source,
+                                version=item['reviewed'],status='reviewed'))
+        info[key]['exactAdditions']=items
+    need(registered=={k for k in evidence if k.startswith('@exact-')},'orphan supplement evidence')
     order_index={owner:i for i,owner in enumerate(read('profiles/order.json'))}
     collisions=[]
     def shared(a,b,value):
@@ -194,6 +232,12 @@ def compile_all(sha,incremental=False):
     need(set(order)==services.keys() and len(set(order))==len(order),'order')
     for a,_,b,_ in overlaps: need(order.index(a)<order.index(b),(a,b))
     groups=read('profiles/groups.json')
+    proofs=read('overrides/portal-proofs.json')
+    need(set(proofs)=={k for g,ids in groups.items() if g.endswith('-portals') for k in ids},'portal inventory')
+    evidence=read('overrides/evidence.json')
+    for key,proof in proofs.items():
+        validate_portal(key,services[key],proof,evidence[info[key]['source']])
+        info[key]['portalProof']=proof
     catalog=dict(services)
     labels=read('profiles/labels.json')
     for k,members in groups.items():
@@ -281,7 +325,7 @@ def compile_all(sha,incremental=False):
         need(not info.keys() & retire.REGIONAL_IDS.keys(),'retired regional ID remains live')
         retire.verify_regional_coverage(regional_retirement,files,out)
     from build.selection import enrich
-    enrich(index)
+    enrich(index,info,files)
     for path,data in index.items():
         write(path,json.dumps(data,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n')
     if incremental:

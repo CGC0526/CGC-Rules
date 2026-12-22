@@ -3,7 +3,7 @@ import sys,json,hashlib,tempfile,shutil,subprocess,datetime,difflib
 from pathlib import Path as P
 from verify import get
 from concurrent.futures import ThreadPoolExecutor
-def stage(repo,sha,lock):
+def stage(repo,sha,lock,observed=None):
     if not __import__('re').fullmatch('[a-f0-9]{40}',sha):raise ValueError('bad commit')
     target=P('.audit')/sha
     if target.exists():raise ValueError('review existing candidate first')
@@ -14,7 +14,7 @@ def stage(repo,sha,lock):
         shutil.copy(name,target)
     def fetch(p):
         url=lock['telegram'] if p.endswith('.txt') else f'https://raw.githubusercontent.com/{repo}/{sha}/'+('LICENSE' if 'LICENSE' in p else p.removeprefix('sources/'))
-        return p,get(url)
+        return p,observed[p] if observed is not None else get(url)
     changes=[]
     changed_inputs=[]
     with ThreadPoolExecutor(4) as pool:

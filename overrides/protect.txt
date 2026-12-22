@@ -21,3 +21,4 @@ printer.local
 router.home.arpa
 translate.googleapis.com
 mb3admin.com
+assets.adobe.com
