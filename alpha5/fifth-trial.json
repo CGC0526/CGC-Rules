@@ -1,0 +1,52 @@
+[
+  {
+    "id": "cern",
+    "host": "repository.cern",
+    "evidence": "B5-E019"
+  },
+  {
+    "id": "cern",
+    "host": "catalogue.library.cern",
+    "evidence": "B5-E019"
+  },
+  {
+    "id": "cern",
+    "host": "home.cern",
+    "evidence": "B5-E020"
+  },
+  {
+    "id": "cern",
+    "host": "opendata.cern",
+    "evidence": "B5-E021"
+  },
+  {
+    "id": "snapcraft",
+    "host": "storage.snapcraftcontent.com",
+    "evidence": "B5-E043"
+  },
+  {
+    "id": "snapcraft",
+    "host": "canonical-lgw01.cdn.snapcraftcontent.com",
+    "evidence": "B5-E043"
+  },
+  {
+    "id": "snapcraft",
+    "host": "canonical-lcy01.cdn.snapcraftcontent.com",
+    "evidence": "B5-E043"
+  },
+  {
+    "id": "snapcraft",
+    "host": "canonical-lcy02.cdn.snapcraftcontent.com",
+    "evidence": "B5-E043"
+  },
+  {
+    "id": "snapcraft",
+    "host": "canonical-bos01.cdn.snapcraftcontent.com",
+    "evidence": "B5-E043"
+  },
+  {
+    "id": "snapcraft",
+    "host": "cloudfront.cdn.snapcraftcontent.com",
+    "evidence": "B5-E043"
+  }
+]

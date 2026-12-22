@@ -114,6 +114,8 @@ def run(root,archive,roster,out):
         check(digest(raw)=='6ffa16644fb594e0b57ec51884a5d172b96f9db96453a7447e19a8aa206435e0','third batch changed')
     if set(ids)==set(Path(__file__).with_name('fourth.txt').read_text().splitlines()):
         check(digest(raw)=='087f338eabc39f69bd2f903990ca46e20c334ce5f32aaa8406382678dfc19822','fourth batch changed')
+    if set(ids)==set(Path(__file__).with_name('fifth.txt').read_text().splitlines()):
+        check(digest(raw)=='1ca8d089c336fd0dba1e9068124ec2087518cdb71bce3b668b330212f286d173','fifth batch changed')
     report=validate(root,replay(root)[0],order,set(ids),tables)
     data=dict(manifest=PIN,archive=digest(raw),counts=list(map(len,tables)),services=report)
     out.mkdir(parents=True)

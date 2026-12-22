@@ -74,3 +74,11 @@ python -m unittest alpha5.test_intake
 输入示例 [{"id":"sourcehut","host":"meta.sr.ht","action":"add","kind":"DOMAIN","verified":true,"evidence":"B4R-SH-01"}]
 
 每项独立检查。verified 由复核者提供，程序只检查声明与证据编号存在，不验证来源正文。已有其他参考首命中即保守暂缓。possibleGroups 仅为成员关系，未编译。所有结果均禁止自动发布。fifth.txt 用于第五批 20 项只读调查，收到证据后再校验原包。
+
+## Alpha 3 · 第五批验收与通用精确增量编译
+
+python -m alpha5.fifth "$FIXED" "$FIFTH_ZIP" compare.json /tmp/new-b5-review
+python -m alpha5.delta "$FIXED" alpha5/fifth-trial.json /tmp/new-b5-delta
+python -m unittest alpha5.test_fifth
+
+compare.json 来自 GitHub 固定 commit compare，保留原始字段。对照 source lock、候选五端静态命中、参考顺序与组成员、shortPaths。仅能判断直接登记的源文件影响，对 include、其他上游、间接依赖仍需审查。delta 在内存重编普通订阅，限制候选在五端当前均无可比命中，校验删除新增行后原文件字节及顺序完全一致；含 shortPaths。特殊订阅只重放基线，元数据及 manifest 未重新生成，不能用于发布。fifth-trial.json 是 CERN 4 项与 Snapcraft 6 项的审查输入，非正式规则。六批 roster 分开；收到第六批证据后独立登记哈希。
