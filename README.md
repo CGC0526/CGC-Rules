@@ -4,7 +4,7 @@
 
 **[打开 CGC 规则库](https://cgc-rules.pristinegenet1.chatgpt.site)**　·　[订阅与使用指南](docs/USAGE.md)　·　[完整目录](docs/CATALOG.md)
 
-**正式版本**：[v4.1.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0)
+**正式版本**：[v4.2.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.2.0)
 
 <a name="规则工作台"></a>
 
@@ -39,6 +39,7 @@
 **Stable**：跟随正式发布。 **Fixed**：固定到指定版本，适合复现与回退。
 
 - [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json)
+- [4.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/b2abe38d65c79947e215747bff21b951acb7486c/manifest.json)
 - [4.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/106412606f774c16930a9fe70d18b0f97221a8ab/manifest.json)
 - [4.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/263397c128919b31b0d63ec27f3d2bb33d96d79d/manifest.json)
 - [3.2.4 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/ca4185ce92a25c310a3bc39c5afc4b6f6ea63d5c/manifest.json)

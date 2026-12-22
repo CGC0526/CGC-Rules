@@ -1,6 +1,6 @@
 # 维护操作
 
-现行任务和失败处置见 [4.1 运维说明](docs/V41.md)。
+现行任务和失败处置见 [4.2 运维说明](docs/V42.md)、[告警处置](docs/ALERTS.md)及[来源门禁](docs/SOURCE-GATE.md)。
 
 运行环境为 Git 与 Python 3.12，CI 固定 3.12.10。主流程只用标准库。必须从仓库根执行，dist 是可删除的构建目录。
 
@@ -12,7 +12,7 @@ python build/monitor.py
 python build/refresh.py
 ```
 
-前 3 条离线运行。monitor 与 refresh 需要联网。每日 UTC 20:17（北京时间次日 04:17）由 Verify 读取归档状态、提交和原文。每周 UTC 周日增加 stable 和 Fixed 回读。GitHub 调度可能延后。提交、PR 与手动检查同样跑本地回归。无需安装未经审核的远程脚本。离线原文即已验收缓存。
+前 3 条离线运行。monitor 与 refresh 需要联网。每日 UTC 20:17（北京时间次日 04:17）由 upstream 只读核验来源；health 每日 UTC 22:37（北京时间次日 06:37）复核发布健康，audit 每周 UTC 周日增加全量检查。GitHub 调度可能延后。提交、PR 与手动检查同样跑本地回归。无需安装未经审核的远程脚本。离线原文即已验收缓存。
 
 1. 有变化时查看 Actions 摘要和日志，对照来源文件。每日脚本按 [告警处置规范](docs/ALERTS.md) 报告变化，对合格的 V2Fly 变化进行隔离试构建，稳定版不自动采纳。网络失败重试，保留最新通过快照。无变化不提交。没有开启额外邮件或机器人通知。
 2. refresh 把原文下载到 .audit/提交号，校验许可、大小变化、语义与热点用例，保存 review.diff。该目录仅供审查，不能对外同步。大幅删除、增长、许可变化需单独调查。对未通过的目录先保存证据并移走再重试。单个服务删除只表示待核。DNS 查询失败不能单独作为移除依据。
@@ -46,9 +46,9 @@ Verify 始终运行同名检查。只有 README 纯文字修改、链接及声�
 
 ### 独立大型过滤包
 
-依 [HaGeZi Light](docs/HAGEZI-LIGHT.md) 的隔离维护流程，每日 Verify 检查源及许可变化。只在完成全量语义与保护主机验证后提交候选，不自动改变任何 Stable 引用。
+依 [HaGeZi Light](docs/HAGEZI-LIGHT.md) 的隔离维护流程，每日 upstream 检查源及许可变化。只在完成全量语义与保护主机验证后提交候选，不自动改变任何 Stable 引用。
 
-[Sukka IP 原生专项](docs/SUKKA-IP.md) 随每日 Verify 只读检查，严格复核来源时效、许可、原始选项及 ASN；不自动提升 Stable。禁止把原生包转换为丢失语义的 IP-only 数据。
+[Sukka IP 原生专项](docs/SUKKA-IP.md) 随每日 upstream 只读检查，严格复核来源时效、许可、原始选项及 ASN；不自动提升 Stable。禁止把原生包转换为丢失语义的 IP-only 数据。
 
 [上游原生兼容层](docs/COMPAT-INGEST.md) 复用每日 upstream：逐源核对、原生类型与选项验证、隔离候选、审批发布，不容许自动扩充或覆盖既有主库。
 

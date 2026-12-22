@@ -1,5 +1,13 @@
 # 正式验收与历史索引
 
+## v4.2.0 · 2026-12-22
+
+[正式版](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.2.0) · [冻结 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/50943919519) · [推广验收](https://github.com/CGC0526/CGC-Rules/actions/runs/50946071155) · [构建证明](https://github.com/CGC0526/CGC-Rules/attestations/84914403)
+
+- 发布源码 `8bef8f0801252f6b3dfa06358955a4b1e79c0c61`，Stable、Fixed 与标签 `b2abe38d65c79947e215747bff21b951acb7486c`，清单 SHA-256 `9bea78b4124811fb66585cf41e508877aeca9f8007ad76f9bffee70c2eb06eea`。
+- 发布流水线三个入口分别回读 15,389 份路径（含清单），与上版相比无清单路径增删。五端订阅 14,777 份。全量回读与 Linux 内核验证不代表真机结果。
+- [首次上游巡检](https://github.com/CGC0526/CGC-Rules/actions/runs/50951384788) 实际于北京时间 10:10 启动并生成告警账本；跨两个真实观察日的衔接留待下一次调度核实。
+
 ## v4.1.0 · 2026-12-20
 
 [正式版](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0) · [合并前验证](https://github.com/CGC0526/CGC-Rules/actions/runs/50625550178) · [候选冻结](https://github.com/CGC0526/CGC-Rules/actions/runs/50625925545) · [发布回读](https://github.com/CGC0526/CGC-Rules/actions/runs/50626782781)

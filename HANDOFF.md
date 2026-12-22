@@ -1,6 +1,15 @@
-# DOT · 当前正式交接基线 v4.1.0
+# DOT · 当前正式交接基线 v4.2.0
 
-以 [最新正式 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0) 与 [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json) 为准。交接时复核二者和签名，不把 main 的文档提交当成新发布。v4.1.0 源码为 `bca6450d20983deceb71356a679f0399067432e6`，正式产物为 `106412606f774c16930a9fe70d18b0f97221a8ab`，统一目录含 14,777 个五端订阅文件。
+[正式 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.2.0) · [冻结 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/50943919519)（尝试 1） · [正式推广](https://github.com/CGC0526/CGC-Rules/actions/runs/50946071155) · [构建证明](https://github.com/CGC0526/CGC-Rules/attestations/84914403)
+
+- 发布源码：`8bef8f0801252f6b3dfa06358955a4b1e79c0c61`；Stable、Fixed 与版本标签：`b2abe38d65c79947e215747bff21b951acb7486c`。
+- 清单 SHA-256：`9bea78b4124811fb66585cf41e508877aeca9f8007ad76f9bffee70c2eb06eea`。发布作业核验 Fixed、标签和 Stable 各 15,389 份路径（含清单）；五端订阅为 14,777 份。
+- 2026-12-22 10:21（北京时间）所有者恢复日常维护。先读 [4.2 说明](docs/V42.md)、[来源门禁](docs/SOURCE-GATE.md)、[告警处置](docs/ALERTS.md)、[维护](MAINTENANCE.md) 和 [发布审批](docs/PROMOTION.md)。未经单独批准，不合并、不发布、不切 Stable、不退役订阅、不降低审核标准。
+- 保留现有 upstream（北京时间 04:17）、health（06:37）和周审，不因计划时间推定已运行。首个新账本见 [upstream](https://github.com/CGC0526/CGC-Rules/actions/runs/50951384788)，第二个真实观察日再核对历史继承。保留来源锁与人工例外；分开记录静态、Linux Mihomo 及真机结果。
+
+## v4.1.0 接管基线（历史）
+
+以 [v4.1.0 Release](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.1.0) 与 [v4.1.0 Fixed 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/106412606f774c16930a9fe70d18b0f97221a8ab/manifest.json) 为准。交接时复核二者和签名，不把 main 的文档提交当成新发布。v4.1.0 源码为 `bca6450d20983deceb71356a679f0399067432e6`，正式产物为 `106412606f774c16930a9fe70d18b0f97221a8ab`，统一目录含 14,777 个五端订阅文件。
 
 ## 4.1 接管任务
 
@@ -75,4 +84,4 @@ bash tests/core.sh
 
 DOT 接管后按 [每日来源告警](docs/ALERTS.md) 使用既有工作流工件跟踪未解除问题。首次正式调度后复核 30 天工件历史恢复，第二次确认跨日去重。不得因 PR 预览或候选测试通过而声称 Stable 已采用。
 
-4.2.0 候选验收以 PR #45 最终提交为准。合并前不生成正式发布引用；正式交接仅在 main 冻结、所有者批准、Fixed 与 Stable 全量线上回读成功后进行。
+此前 PR #45 的候选阶段已结束，现行依据见本文顶部的正式推广记录。
