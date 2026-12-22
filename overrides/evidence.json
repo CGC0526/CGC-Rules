@@ -1894,5 +1894,41 @@
   ],
   "@kth": [
     "https://www.kth.se/"
+  ],
+  "@exact-cern-repository.cern": [
+    "https://library.cern/online-resources/"
+  ],
+  "@exact-cern-catalogue.library.cern": [
+    "https://library.cern/online-resources/"
+  ],
+  "@exact-cern-home.cern": [
+    "https://home.cern/computer-security-phished/"
+  ],
+  "@exact-cern-opendata.cern": [
+    "https://opendata.cern/docs/about"
+  ],
+  "@exact-snapcraft-storage.snapcraftcontent.com": [
+    "https://snapcraft.io/docs/reference/administration/network-requirements/"
+  ],
+  "@exact-snapcraft-canonical-lgw01.cdn.snapcraftcontent.com": [
+    "https://snapcraft.io/docs/reference/administration/network-requirements/"
+  ],
+  "@exact-snapcraft-canonical-lcy01.cdn.snapcraftcontent.com": [
+    "https://snapcraft.io/docs/reference/administration/network-requirements/"
+  ],
+  "@exact-snapcraft-canonical-lcy02.cdn.snapcraftcontent.com": [
+    "https://snapcraft.io/docs/reference/administration/network-requirements/"
+  ],
+  "@exact-snapcraft-canonical-bos01.cdn.snapcraftcontent.com": [
+    "https://snapcraft.io/docs/reference/administration/network-requirements/"
+  ],
+  "@exact-snapcraft-cloudfront.cdn.snapcraftcontent.com": [
+    "https://snapcraft.io/docs/reference/administration/network-requirements/"
+  ],
+  "@exact-le-g3.letv.cn": [
+    "https://mobile.le.com/pc"
+  ],
+  "@exact-bandcamp-get.bandcamp.help": [
+    "https://bandcamp.com/"
   ]
 }

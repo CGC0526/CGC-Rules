@@ -1,1 +1,94 @@
-{}
+{
+  "cern": [
+    {
+      "host": "repository.cern",
+      "purpose": "CERN institutional site or service (isolated hypothetical exact selector only)",
+      "proof": "https://library.cern/online-resources/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "catalogue.library.cern",
+      "purpose": "CERN institutional site or service (isolated hypothetical exact selector only)",
+      "proof": "https://library.cern/online-resources/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "home.cern",
+      "purpose": "CERN institutional site or service (isolated hypothetical exact selector only)",
+      "proof": "https://home.cern/computer-security-phished/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "opendata.cern",
+      "purpose": "CERN institutional site or service (isolated hypothetical exact selector only)",
+      "proof": "https://opendata.cern/docs/about",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    }
+  ],
+  "snapcraft": [
+    {
+      "host": "storage.snapcraftcontent.com",
+      "purpose": "Snap Store documented download CDN (isolated hypothetical exact selector only)",
+      "proof": "https://snapcraft.io/docs/reference/administration/network-requirements/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "canonical-lgw01.cdn.snapcraftcontent.com",
+      "purpose": "Snap Store documented download CDN (isolated hypothetical exact selector only)",
+      "proof": "https://snapcraft.io/docs/reference/administration/network-requirements/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "canonical-lcy01.cdn.snapcraftcontent.com",
+      "purpose": "Snap Store documented download CDN (isolated hypothetical exact selector only)",
+      "proof": "https://snapcraft.io/docs/reference/administration/network-requirements/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "canonical-lcy02.cdn.snapcraftcontent.com",
+      "purpose": "Snap Store documented download CDN (isolated hypothetical exact selector only)",
+      "proof": "https://snapcraft.io/docs/reference/administration/network-requirements/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "canonical-bos01.cdn.snapcraftcontent.com",
+      "purpose": "Snap Store documented download CDN (isolated hypothetical exact selector only)",
+      "proof": "https://snapcraft.io/docs/reference/administration/network-requirements/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "cloudfront.cdn.snapcraftcontent.com",
+      "purpose": "Snap Store documented download CDN (isolated hypothetical exact selector only)",
+      "proof": "https://snapcraft.io/docs/reference/administration/network-requirements/",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    }
+  ],
+  "le": [
+    {
+      "host": "g3.letv.cn",
+      "proof": "https://mobile.le.com/pc",
+      "purpose": "Le official desktop client installer link (isolated hypothetical exact selector only)",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    }
+  ],
+  "bandcamp": [
+    {
+      "host": "get.bandcamp.help",
+      "proof": "https://bandcamp.com/",
+      "purpose": "Bandcamp official help link (isolated hypothetical exact selector only)",
+      "reviewed": "2026-12-22",
+      "ownership": "dedicated"
+    }
+  ]
+}

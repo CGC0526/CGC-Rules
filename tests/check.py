@@ -75,6 +75,13 @@ class Test(unittest.TestCase):
     def test_regional_fallback(self):
         from build.region_fallback import CLASSES, intersects, load
         _,sets=load(self.s)
+        from build.region_supplements import REGISTRY,read_registry
+        raw,entries=read_registry()
+        self.assertTrue(entries,'dev exact regional registry missing')
+        self.assertEqual((root/REGISTRY).read_text(),raw)
+        self.assertEqual(self.f[str(REGISTRY)]['sha256'],digest(raw.encode()))
+        for entry in entries:
+            self.assertIn(('DOMAIN',entry['host']),sets[entry['region']][2])
         self.assertEqual(set(CLASSES),{'mainland-regional','overseas-regional'})
         self.assertTrue({'mainland-fallback','overseas-fallback'}.isdisjoint(self.m['services']))
         for k,(_,_,rows) in sets.items():

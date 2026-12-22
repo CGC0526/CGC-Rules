@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "type": "DOMAIN",
+      "host": "repository.cern",
+      "owner": "cern",
+      "region": "overseas-regional",
+      "ownerRoot": "cern.ch",
+      "evidenceId": "B7R-P0-E001",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://repository.cern/docs/",
+        "https://home.cern/about/",
+        "https://www.iana.org/domains/root/db/cern.html"
+      ],
+      "basis": "CERN官方科研、图书馆及开放数据服务；机构由法瑞边境的官方机构资料与IANA委托资料交叉确认。只判业务归属，不推断实际连接位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "catalogue.library.cern",
+      "owner": "cern",
+      "region": "overseas-regional",
+      "ownerRoot": "cern.ch",
+      "evidenceId": "B7R-P0-E002",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://library.cern/online-resources/",
+        "https://home.cern/new-cern-library-one-year/",
+        "https://home.cern/library-open-again-247/",
+        "https://catalogue.library.cern/",
+        "https://home.cern/about/",
+        "https://www.iana.org/domains/root/db/cern.html"
+      ],
+      "basis": "CERN官方科研、图书馆及开放数据服务；机构由法瑞边境的官方机构资料与IANA委托资料交叉确认。只判业务归属，不推断实际连接位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "home.cern",
+      "owner": "cern",
+      "region": "overseas-regional",
+      "ownerRoot": "cern.ch",
+      "evidenceId": "B7R-P0-E003",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://home.cern/",
+        "https://home.cern/about/",
+        "https://www.iana.org/domains/root/db/cern.html"
+      ],
+      "basis": "CERN官方科研、图书馆及开放数据服务；机构由法瑞边境的官方机构资料与IANA委托资料交叉确认。只判业务归属，不推断实际连接位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "opendata.cern",
+      "owner": "cern",
+      "region": "overseas-regional",
+      "ownerRoot": "cern.ch",
+      "evidenceId": "B7R-P0-E004",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://opendata.cern/docs/about",
+        "https://home.cern/about/",
+        "https://www.iana.org/domains/root/db/cern.html"
+      ],
+      "basis": "CERN官方科研、图书馆及开放数据服务；机构由法瑞边境的官方机构资料与IANA委托资料交叉确认。只判业务归属，不推断实际连接位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "storage.snapcraftcontent.com",
+      "owner": "snapcraft",
+      "region": "overseas-regional",
+      "ownerRoot": "snapcraft.io",
+      "evidenceId": "B7R-P0-E005",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://snapcraft.io/docs/reference/administration/network-requirements/",
+        "https://canonical.com/legal/terms-and-policies/snap-store-terms"
+      ],
+      "basis": "Canonical官方Snap网络要求明确列出该专用精确端点，结合官方商店条款及既有Snapcraft归区；不扩共享CDN，不推断节点地理位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "canonical-lgw01.cdn.snapcraftcontent.com",
+      "owner": "snapcraft",
+      "region": "overseas-regional",
+      "ownerRoot": "snapcraft.io",
+      "evidenceId": "B7R-P0-E006",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://snapcraft.io/docs/reference/administration/network-requirements/",
+        "https://canonical.com/legal/terms-and-policies/snap-store-terms"
+      ],
+      "basis": "Canonical官方Snap网络要求明确列出该专用精确端点，结合官方商店条款及既有Snapcraft归区；不扩共享CDN，不推断节点地理位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "canonical-lcy01.cdn.snapcraftcontent.com",
+      "owner": "snapcraft",
+      "region": "overseas-regional",
+      "ownerRoot": "snapcraft.io",
+      "evidenceId": "B7R-P0-E007",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://snapcraft.io/docs/reference/administration/network-requirements/",
+        "https://canonical.com/legal/terms-and-policies/snap-store-terms"
+      ],
+      "basis": "Canonical官方Snap网络要求明确列出该专用精确端点，结合官方商店条款及既有Snapcraft归区；不扩共享CDN，不推断节点地理位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "canonical-lcy02.cdn.snapcraftcontent.com",
+      "owner": "snapcraft",
+      "region": "overseas-regional",
+      "ownerRoot": "snapcraft.io",
+      "evidenceId": "B7R-P0-E008",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://snapcraft.io/docs/reference/administration/network-requirements/",
+        "https://canonical.com/legal/terms-and-policies/snap-store-terms"
+      ],
+      "basis": "Canonical官方Snap网络要求明确列出该专用精确端点，结合官方商店条款及既有Snapcraft归区；不扩共享CDN，不推断节点地理位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "canonical-bos01.cdn.snapcraftcontent.com",
+      "owner": "snapcraft",
+      "region": "overseas-regional",
+      "ownerRoot": "snapcraft.io",
+      "evidenceId": "B7R-P0-E009",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://snapcraft.io/docs/reference/administration/network-requirements/",
+        "https://canonical.com/legal/terms-and-policies/snap-store-terms"
+      ],
+      "basis": "Canonical官方Snap网络要求明确列出该专用精确端点，结合官方商店条款及既有Snapcraft归区；不扩共享CDN，不推断节点地理位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "cloudfront.cdn.snapcraftcontent.com",
+      "owner": "snapcraft",
+      "region": "overseas-regional",
+      "ownerRoot": "snapcraft.io",
+      "evidenceId": "B7R-P0-E010",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://snapcraft.io/docs/reference/administration/network-requirements/",
+        "https://canonical.com/legal/terms-and-policies/snap-store-terms"
+      ],
+      "basis": "Canonical官方Snap网络要求明确列出该专用精确端点，结合官方商店条款及既有Snapcraft归区；不扩共享CDN，不推断节点地理位置。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "g3.letv.cn",
+      "owner": "le",
+      "region": "mainland-regional",
+      "ownerRoot": "le.com",
+      "evidenceId": "B7R-P0-E011",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://mobile.le.com/pc",
+        "https://www.le.com/aboutus/userVip",
+        "https://www.le.com/aboutus/privacy"
+      ],
+      "basis": "乐视官方PC下载页列明该精确主机，结合官方会员及隐私条款确认大陆业务；不扩大父域。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "get.bandcamp.help",
+      "owner": "bandcamp",
+      "region": "overseas-regional",
+      "ownerRoot": "bandcamp.com",
+      "evidenceId": "B7R-P0-E012",
+      "reviewed": "2026-12-22",
+      "proof": [
+        "https://bandcamp.com/",
+        "https://get.bandcamp.help/en/",
+        "https://bandcamp.com/terms_of_use",
+        "https://bandcamp.com/privacy",
+        "https://www.intercom.com/help/en/articles/1039696-set-up-a-custom-domain-for-your-help-center"
+      ],
+      "basis": "Bandcamp官网、官方帮助站及条款确认专属帮助业务；Intercom自定义域说明仅佐证托管方式，不扩共享平台。",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    }
+  ]
+}
