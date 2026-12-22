@@ -65,3 +65,12 @@ python -m alpha5.shadow "$FIXED" /tmp/new-sourcehut-shadow
 从固定版 provenance 在内存中追加单条 DOMAIN,meta.sr.ht，调用原聚合去重与五端格式生成函数。全量比对普通订阅路径，逐个移除新增行校验原始摘要。特殊订阅只做基线回放。输出仅含计数、路径和摘要等审计信息，不修改母库、发布清单或订阅。未执行客户端联网测试。
 
 B4R-02 修正：按 Fixed shortPaths 补算 global-plus 兼容路径。27 份规范订阅与 9 份兼容副本合计 36 份，兼容副本不重复计入推荐格式。只统计订阅，另有元数据和 manifest 需全构建检查。运行 python -m unittest alpha5.test_shadow 时设置 FIXED。
+
+## Alpha 3 · 第五批与精确候选初筛
+
+python -m alpha5.intake "$FIXED" candidates.json
+python -m unittest alpha5.test_intake
+
+输入示例 [{"id":"sourcehut","host":"meta.sr.ht","action":"add","kind":"DOMAIN","verified":true,"evidence":"B4R-SH-01"}]
+
+每项独立检查。verified 由复核者提供，程序只检查声明与证据编号存在，不验证来源正文。已有其他参考首命中即保守暂缓。possibleGroups 仅为成员关系，未编译。所有结果均禁止自动发布。fifth.txt 用于第五批 20 项只读调查，收到证据后再校验原包。
