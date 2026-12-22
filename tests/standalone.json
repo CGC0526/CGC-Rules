@@ -6,6 +6,7 @@
   "apple-cn-cdn": [["a1.mzstatic.com","is1-ssl.mzstatic.com"], ["sub.a1.mzstatic.com","a1.mzstatic.com.invalid","account.apple.com"]],
   "apns": [["api.push.apple.com","1.courier2-push-apple.com.akadns.net","2.courier2-push-apple.com.akadns.net","18.courier2-push-apple.com.akadns.net"],["notpush.apple.com","apple.com","other.akadns.net","3.courier2-push-apple.com.akadns.net","sub.1.courier2-push-apple.com.akadns.net","sub.18.courier2-push-apple.com.akadns.net"]],
   "apple-update": [["configuration.apple.com", "ig.apple.com", "osrecovery.apple.com", "skl.apple.com", "swdist.apple.com"], ["xp.apple.com", "account.apple.com", "sub.osrecovery.apple.com"]],
+  "apple-account": [["appleid.cdn-apple.com","idmsa.apple.com","account.apple.com","gsa.apple.com"],["sub.account.apple.com","account.apple.com.invalid","sub.gsa.apple.com","gsa.apple.com.invalid","api.push.apple.com","music.apple.com"]],
   "apple-music": [["music.apple.com", "amp-api-edge.media.apple.com"], ["account.apple.com", "apple.com", "other.media.apple.com", "sub.amp-api-edge.media.apple.com"]],
   "auth": [["account.apple.com","accounts.google.com"],["www.google.com","sub.account.apple.com"]],
   "openai": [["chatgpt.com","api.openai.com","cdn.oaistatic.com","ws.chatgpt.com","files.oaiusercontent.com","auth0.openai.com","ab.chatgpt.com","ios.chat.openai.com","cdn.openaimerge.com"],["openai.com.invalid","example.org","foo.oaistatsig.com","unrelated.workos.com","challenges.cloudflare.com","o207216.ingest.sentry.io","example.chatgpt.site"]],

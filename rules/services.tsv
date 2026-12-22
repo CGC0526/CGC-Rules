@@ -728,7 +728,7 @@ yahoo 雅虎 yahoo yahoo.com yahooinc.com yahoomusic.com yahoo.cn yahoo.com.cn y
 yandex Yandex yandex yandex.com yandex.net yandexcloud.net yandex.org yandex.de yandex.fr yandex.ru yandex.com.ru yandex.net.ru
 naver Naver naver naver.com navercorp.com naver.net naver.com.akadns.net naver.jp naver.me
 sogou Sogou sogou sogou.com sogoucdn.com sogou-inc.com sogou.cn sogou.com.cn sogou.net
-apple-account 苹果账户|AppleID @apple-account =appleid.cdn-apple.com =idmsa.apple.com
+apple-account 苹果账户|AppleID @apple-account =appleid.cdn-apple.com =idmsa.apple.com =account.apple.com =gsa.apple.com
 apple-pay 苹果支付|ApplePay @apple-pay =apple-pay-gateway.apple.com =apple-pay-gateway-cert.apple.com =smp-paymentservices.apple.com
 app-store 应用商店|AppStore @app-store =apps.apple.com =itunes.apple.com =buy.itunes.apple.com =apps.mzstatic.com =appstoreconnect.apple.com
 testflight 苹果测试|TF @testflight =testflight.apple.com
