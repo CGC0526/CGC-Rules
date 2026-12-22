@@ -74,12 +74,25 @@ def load(core, existing=()):
         for k,(path,raw,rows) in sets.items():
             rows.extend(additions[k])
         need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'supplement crosses regions')
+    # Alpha 4: separate evidence-backed exact derivation, after unchanged direct admission.
+    from build.region_derived import read_registry as read_derived,validate as validate_derived
+    _,derived=read_derived()
+    if derived:
+        additions=validate_derived(core,sets,derived,entries)
+        for k,(path,raw,rows) in sets.items():
+            rows.extend(additions[k])
+        need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'derived crosses regions')
     return r,sets
 def add(info,write,index,core,formats,files,out):
     from build.compile import digest
     from build.region_supplements import REGISTRY,read_registry
     r,sets=load(core)
     registry,entries=read_registry()
+    from build.region_derived import REGISTRY as DERIVED_REGISTRY,read_registry as read_derived
+    derived_registry,derived_entries=read_derived()
+    # Empty pilot registry is a strict no-op for the published product inventory.
+    if derived_entries:
+        write(str(DERIVED_REGISTRY),derived_registry)
     if registry is not None:
         write(str(REGISTRY),registry)
     cat=index['ai/catalog.json'];primary={'id':'regional-fallback','label':'地区规则与兜底'}
@@ -116,6 +129,15 @@ def add(info,write,index,core,formats,files,out):
                 rows=len(supplemental),sourceType='independent-exact-evidence'))
             bulk['regionalSupplement']=dict(path=str(REGISTRY),rows=len(supplemental),
                 sha256=digest(registry.encode()),status='reviewed-dev',type='DOMAIN')
+        derived=[item for item in derived_entries if item['region']==k]
+        if derived:
+            bulk.setdefault('additionalSources',[]).append(dict(
+                license='MIT',licensePath='LICENSE',version=digest(derived_registry.encode()),
+                rowProvenancePath=str(DERIVED_REGISTRY),sourceSha256=digest(derived_registry.encode()),
+                rows=len(derived),sourceType='derived-exact-evidence'))
+            bulk['regionalDerivedSupplement']=dict(path=str(DERIVED_REGISTRY),rows=len(derived),
+                sha256=digest(derived_registry.encode()),status='reviewed-dev',type='DOMAIN',
+                ownerSelectorType='DOMAIN-SUFFIX')
         aliases=[title, '国内地区' if mainland else '海外地区', 'Mainland Regional' if mainland else 'Overseas Regional']
         info[k]=dict(aliases=aliases,source='@regional-fallback',count=len(rows),bulk=bulk)
         forms={}
@@ -131,6 +153,10 @@ def add(info,write,index,core,formats,files,out):
         if supplemental:
             detail['sourceReferences']['@regional-exact-additions']=sorted({u for item in supplemental for u in item['proof']})
             detail['coverageBoundary']['evidence']='snapshot+reviewed-exact'
+        if derived:
+            detail['sourceReferences']['@regional-derived-exact']=sorted({
+                p['url'] for item in derived for kind in ('hostProof','regionProof') for p in item[kind]})
+            detail['coverageBoundary']['evidence']+= '+reviewed-derived-exact'
         index.setdefault(bucket,dict(schema=1,releaseVersion=cat['releaseVersion'],ids={}))['ids'][k]=detail
         cat['ids'][k]=dict(kind='special',aliases=aliases,count=len(rows),detail=bucket,groups=[],requiresReview=True,primaryCategory=primary['id'],reviewReasons=reasons)
         for a in [k,*aliases]:
