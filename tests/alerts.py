@@ -266,4 +266,37 @@ class Candidate(unittest.TestCase):
                 self.assertFalse(subprocess.check_output(['git','diff','--cached']))
             finally:os.chdir(base)
 
+class Intake(unittest.TestCase):
+    def test_effective_predicates(self):
+        from collections import Counter
+        row=('one','DOMAIN','a.example.org',())
+        new=Counter([row])
+        risk=c.predicate_risk
+        self.assertEqual(risk(new,new,set()),'no-selection-delta')
+        self.assertEqual(risk(Counter(),new,set()),'exact-candidate')
+        self.assertEqual(risk(Counter(),new,{'a.example.org'}),'isolate')
+        old=Counter([('two','DOMAIN-SUFFIX','example.org',())])
+        for before,after in [(old,old+new),(new,old),(Counter(),old),(new,Counter()),
+                            (Counter(),Counter([('one','DOMAIN',str(i)+'.org',()) for i in range(6)]))]:
+            self.assertEqual(risk(before,after,set()),'review')
+
+    def test_shared_protection_and_scope(self):
+        r=report({'bulk':[sig('hagezi','protected')],
+                  'compat':[sig('equivalent-ads-hagezi-light-hagezi','scope-change'),sig('compat-loon-ai-non-cn')],
+                  'geox':[sig('compat-loon-ai-non-cn','scope-change')],
+                  'native':[sig('sukka','stale')]})
+        groups=c.route(r,{},r['source'])['groups']
+        self.assertEqual(len(groups),3)
+        self.assertEqual(groups['hagezi-light']['action'],'isolate')
+        self.assertEqual(groups['loon-ai-geosite']['action'],'review')
+        self.assertEqual(groups['native/sukka']['action'],'retry')
+        self.assertEqual(c.route(r,{},'c'*40)['action'],'stop')
+
+    def test_fresh_patch_required(self):
+        review=dict(state='tested',risk='exact-candidate',patchSha256='d'*64)
+        for blocked,reused,expected in [(False,False,'exact-candidate'),(True,False,'review'),(False,True,'review')]:
+            r=report({'v2fly':[sig('x')]},block=['network'] if blocked else [])
+            plan=c.route(r,dict(review,reused=reused),r['source'])
+            self.assertEqual(plan['groups']['v2fly/x']['action'],expected)
+
 if __name__=='__main__':unittest.main()

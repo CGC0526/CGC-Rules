@@ -12,6 +12,7 @@ import tempfile
 from pathlib import Path as P
 from collections import Counter
 from refresh import stage
+from intake import predicate_risk, route
 from alerts import healthy, complete, digest
 
 ROOT=P('.audit/upstream')
@@ -102,7 +103,10 @@ def main():
             if not staged:raise ValueError('observed changes did not reproduce')
             after=rule_keys(json.loads((target/'dist/provenance.json').read_text()))
             review.update(revision=revision,added=sum((after-before).values()),removed=sum((before-after).values()),tests='compile, region membership, full rule checks passed')
-            if before==after:
+            review['risk']=predicate_risk(before,after,set(P('overrides/protect.txt').read_text().splitlines()))
+            if review['risk']=='isolate':
+                review.update(state='review-failed',reason='protected host in selected rules')
+            elif before==after:
                 review.update(state='verified-no-selection-delta',reason='no change to selected matching predicates')
             else:
                 paths=[p for p,b in observed.items() if sha(b)!=lock['hashes'][p]]+['sources/lock.json','sources/region-classification.json']
@@ -116,7 +120,10 @@ def main():
     if not review.get('reused'):
         import datetime
         review.update(run=ledger['origin']['run'],attempt=ledger['origin']['attempt'],date=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).date().isoformat())
-    (ROOT/'candidate-review.json').write_text(json.dumps(review,indent=2)+'\n')
+    checkout=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+    plan=route(report,review,checkout)
+    print('Intake:',json.dumps(plan,sort_keys=True))
+    (ROOT/'candidate-review.json').write_text(json.dumps(dict(review,intake=plan),indent=2)+'\n')
     ledger['candidate']=review
     (ROOT/'ledger.json').write_text(json.dumps(ledger,ensure_ascii=True,indent=2)+'\n')
     print('Isolated candidate review:',review['state'],review.get('reason',''))
@@ -127,6 +134,8 @@ def main():
             print('::notice::Isolated candidate tests now pass; still requires human review')
     if os.getenv('GITHUB_STEP_SUMMARY'):
         with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+            counts=Counter(v['action'] for v in plan.get('groups',{}).values())
+            print('### Intake',plan['action'],dict(counts),file=f)
             print('### Isolated V2Fly candidate review\n- State: '+review['state']+'\n- No automatic adoption or source-lock writes.',file=f)
 
 if __name__=='__main__':main()
