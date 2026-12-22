@@ -15,6 +15,7 @@ def read_tables(raw):
             sha,name=line.split('  ',1)
             check(name not in sums and digest(z.read(name))==sha,name)
             sums[name]=sha
+        check(set(sums)==set(z.namelist())-{'SHA256SUMS.txt'},'unregistered files')
         tables=[]
         for code,fields in HEADERS.items():
             names=[p for p in z.namelist() if p.startswith(code+'-') and p.endswith('.csv')]
@@ -116,6 +117,8 @@ def run(root,archive,roster,out):
         check(digest(raw)=='087f338eabc39f69bd2f903990ca46e20c334ce5f32aaa8406382678dfc19822','fourth batch changed')
     if set(ids)==set(Path(__file__).with_name('fifth.txt').read_text().splitlines()):
         check(digest(raw)=='1ca8d089c336fd0dba1e9068124ec2087518cdb71bce3b668b330212f286d173','fifth batch changed')
+    if set(ids)==set(Path(__file__).with_name('sixth.txt').read_text().splitlines()):
+        check(digest(raw)=='3e17c7c051f90cb23f7c0e10e6453fb76e45296207300447de288c75c80ead21','sixth batch changed')
     report=validate(root,replay(root)[0],order,set(ids),tables)
     data=dict(manifest=PIN,archive=digest(raw),counts=list(map(len,tables)),services=report)
     out.mkdir(parents=True)

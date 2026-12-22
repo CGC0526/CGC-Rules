@@ -21,21 +21,21 @@ def source_delta(services,lock,compare):
                 direct=sorted(direct),licenseChanged='LICENSE' in changed,
                 scope='direct recorded sources only; includes, special sources and indirect dependencies require separate review')
 
-def run(root,archive,compare,out):
-    b.run(root,archive,Path(__file__).with_name('fifth.txt'),out)
+def run(root,archive,compare,out,batch_name="fifth",candidate_count=17):
+    b.run(root,archive,Path(__file__).with_name(batch_name+'.txt'),out)
     m=b.replay(root)[0]
     services=m['services']
     lock=json.loads((root/'sources/lock.json').read_bytes())
     order=json.loads(Path('profiles/order.json').read_bytes())
     delta=source_delta(services,lock,json.loads(compare.read_bytes()))
-    ids=set(roster())
+    ids=set(roster()) if batch_name=="fifth" else set(Path(__file__).with_name(batch_name+".txt").read_text().splitlines())
     with zipfile.ZipFile(archive) as z:
         rows=list(csv.DictReader(io.StringIO(z.read('09-上游与候选.csv').decode('utf-8-sig'))))
         qa=json.loads(z.read('08-QA.json'))
     ref={x['证据ID']:x for x in b.read_tables(archive.read_bytes())[1]}
     observed=[x for x in rows if not x['候选主机']]
     proposals=[x for x in rows if x['候选主机']]
-    b.check(len(observed)==20 and {x['ID'] for x in observed}==ids and len(proposals)==17,'09 inventory')
+    b.check(len(observed)==20 and {x['ID'] for x in observed}==ids and len(proposals)==candidate_count,'09 inventory')
     b.check(not delta['licenseChanged'] and not ids.intersection(delta['direct']),'B5 source changed')
     for x in observed:
         k=x['ID']
@@ -50,13 +50,13 @@ def run(root,archive,compare,out):
     aliases={(p,q) for p,q in pairs.items() if m['files'][p]['id'] in targets}
     b.check(aliases=={tuple(a) for a in qa['shortPaths_scope_pairs']} and len(aliases)==18,'scope aliases')
     hosts={x['候选主机'] for x in proposals}
-    b.check(len(hosts)==17,'duplicate candidate')
+    b.check(len(hosts)==candidate_count,'duplicate candidate')
     idx=b.index(root,m,{t for h in hosts for t in b.tails(h)})
     client_order=['Surge','Loon','Shadowrocket','Stash','mihomo']
     result=[]
     for r in proposals:
         k,h,i=r['ID'],r['候选主机'],r['证据ID']
-        b.check(k in ids and ref[i]['服务ID']==k,(k,i))
+        b.check(k in ids and all(ref[j]['服务ID']==k for j in i.split(';')),(k,i))
         groups=closure(services,k)-{k}
         b.check(groups==set(r['关联聚合'].split('；')[0].split('|')),k)
         expected={p+'→'+q for p,q in pairs.items() if m['files'][p]['id'] in groups|{k}}
@@ -66,11 +66,11 @@ def run(root,archive,compare,out):
         for c in client_order:
             t=trace(idx,c,h,order); a=trace(idx,c,h,order,{h:k})
             hits=sorted(t['ranked']+t['outside'])
-            actual.append(c+' 单集='+('命中' if k in hits else '未命中')+'；全库='+('|'.join(hits) or '无可比域名命中'))
+            actual.append(c+' 单集='+('命中' if k in hits else '未命中')+'；全库='+('|'.join(hits)))
             before_after.append(c+':'+(t['first'] or '无参考顺序命中')+'→'+(a['first'] or '无参考顺序命中'))
-        b.check(r['现有五端单集及全仓可比']=='；'.join(actual),(k,h,'hits'))
+        b.check(r['现有五端单集及全仓可比'].replace('全库=无可比域名命中','全库=')=='；'.join(actual),(k,h,'hits'))
         b.check(r['参考顺序冲突（仅静态假设）'].split('；')[:5]==before_after,(k,h,'order'))
-        result.append(dict(id=k,host=h,evidence=i,source=ref[i]['来源URL'],order=before_after,
+        result.append(dict(id=k,host=h,evidence=i,source=ref[i]['来源URL'] if i in ref else [ref[j]['来源URL'] for j in i.split(';')],order=before_after,
                     groups=sorted(groups),aliases=sorted(expected),claim=r['决策、状态'],publish=False))
     data=dict(upstream=delta,aliasPairs=len(aliases),candidates=result)
     (out/'review.json').write_text(json.dumps(data,indent=2,ensure_ascii=False)+'\n')

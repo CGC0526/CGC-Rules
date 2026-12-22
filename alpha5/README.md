@@ -82,3 +82,11 @@ python -m alpha5.delta "$FIXED" alpha5/fifth-trial.json /tmp/new-b5-delta
 python -m unittest alpha5.test_fifth
 
 compare.json 来自 GitHub 固定 commit compare，保留原始字段。对照 source lock、候选五端静态命中、参考顺序与组成员、shortPaths。仅能判断直接登记的源文件影响，对 include、其他上游、间接依赖仍需审查。delta 在内存重编普通订阅，限制候选在五端当前均无可比命中，校验删除新增行后原文件字节及顺序完全一致；含 shortPaths。特殊订阅只重放基线，元数据及 manifest 未重新生成，不能用于发布。fifth-trial.json 是 CERN 4 项与 Snapcraft 6 项的审查输入，非正式规则。六批 roster 分开；收到第六批证据后独立登记哈希。
+
+## Alpha 3 · 第六批及跨批交叉编译
+
+python -m alpha5.sixth "$FIXED" "$SIXTH_ZIP" "$UPSTREAM_COMPARE" /tmp/new-b6-review
+python -m alpha5.delta "$FIXED" alpha5/combined-trial.json /tmp/new-combined-review
+python -m unittest alpha5.test_sixth
+
+第六批包的完整登记摘要及成员均核验。五端独立计算 B6 的22个候选，以及 B5R 的54份订阅、8份元数据摘要、5个服务的 renderKey/outputKey 和260条样本。元数据用 Fixed 与实际隔离输入重建。manifest仅对报送范围及服务结构做对照，生成时间不同，未复原候选manifest字节。需要固定源码的原始 build/compile.py 字节，不能以文本导出附加换行改变摘要。combined-trial.json 含12项独立候选，从未有可比域名命中的精确主机入手，一次核对90份规范路径、9份兼容路径；未重建该联合候选的元数据和manifest。第七批单列20项，证据返回再固定摘要。所有试验均不可发布。
