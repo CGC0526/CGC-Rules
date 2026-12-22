@@ -1,4 +1,4 @@
-# 服务目录 · 4.1.0
+# 服务目录 · 4.2.0
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -114,7 +114,7 @@
 | apkmirror | APKMirror | 1 | 独立规则 |
 | apkpure | APKPure | 4 | 独立规则 |
 | apnic | Apnic | 1 | 独立规则 |
-| apns | APNs | 3 | 独立规则 |
+| apns | APNs | 4 | 独立规则 |
 | app-store | AppStore | 5 | 独立规则 |
 | apple | Apple | 12 | 独立规则 |
 | apple-account | Apple Account | 2 | 独立规则 |
@@ -123,17 +123,17 @@
 | apple-cn-endpoints | Apple CN Endpoints | 17 | 独立规则 |
 | apple-cn-selected | 苹果大陆端点 | 55 | 聚合 · 2 项 |
 | apple-dev | Apple Dev | 6 | 独立规则 |
-| apple-family | 苹果生态 | 38 | 聚合 · 21 项 |
+| apple-family | 苹果生态 | 39 | 聚合 · 21 项 |
 | apple-intelligence | AppleIntelligence | 5 | 独立规则 |
 | apple-maps | AppleMaps | 2 | 独立规则 |
-| apple-music | Apple Music | 3 | 独立规则 |
+| apple-music | Apple Music | 4 | 独立规则 |
 | apple-news | Apple News | 2 | 独立规则 |
 | apple-pay | ApplePay | 3 | 独立规则 |
 | apple-pki | Apple Pki | 8 | 独立规则 |
 | apple-podcasts | Apple Podcasts | 2 | 独立规则 |
-| apple-suite | 苹果组合 | 18 | 聚合 · 4 项 |
+| apple-suite | 苹果组合 | 19 | 聚合 · 4 项 |
 | apple-tvplus | Apple TV+ | 8 | 独立规则 |
-| apple-update | Apple Update | 15 | 独立规则 |
+| apple-update | Apple Update | 20 | 独立规则 |
 | applysquare | Applysquare | 2 | 独立规则 |
 | aptoide | Aptoide | 1 | 独立规则 |
 | aqara | Aqara | 1 | 独立规则 |
@@ -147,7 +147,7 @@
 | arxiv | Arxiv | 1 | 独立规则 |
 | asahi | Asahi | 1 | 独立规则 |
 | asana | Asana | 1 | 独立规则 |
-| asnr | Asnr | 1 | 独立规则 |
+| asnr | Asnr | 2 | 独立规则 |
 | asu | Asu | 1 | 独立规则 |
 | asus | Asus | 3 | 独立规则 |
 | atlassian | Atlassian | 3 | 独立规则 |
@@ -188,7 +188,7 @@
 | baseten | Baseten | 6 | 独立规则 |
 | basic | 基础拦截 | 6 | 聚合 · 3 项 |
 | bbc | Bbc | 7 | 独立规则 |
-| bea | Bea | 1 | 独立规则 |
+| bea | Bea | 2 | 独立规则 |
 | beats | Beats | 2 | 独立规则 |
 | beisen | Beisen | 4 | 独立规则 |
 | bell | Bell | 1 | 独立规则 |
@@ -204,7 +204,7 @@
 | bing | Bing | 4 | 独立规则 |
 | biorxiv | bioRxiv | 1 | 独立规则 |
 | birmingham | Birmingham | 1 | 独立规则 |
-| bis | Bis | 1 | 独立规则 |
+| bis | Bis | 3 | 独立规则 |
 | bitauto | Bitauto | 2 | 独立规则 |
 | bitcoin | Bitcoin | 1 | 独立规则 |
 | bitfinex | Bitfinex | 1 | 独立规则 |
@@ -219,7 +219,7 @@
 | blockchain | Blockchain | 1 | 独立规则 |
 | blogspot | Blogspot | 9 | 独立规则 |
 | bloomberg | Bloomberg | 9 | 独立规则 |
-| bls | Bls | 1 | 独立规则 |
+| bls | Bls | 2 | 独立规则 |
 | bluearchive | BlueArchive | 2 | 独立规则 |
 | bluepoch | Bluepoch | 1 | 独立规则 |
 | bluesky | Bluesky | 3 | 独立规则 |
@@ -230,7 +230,7 @@
 | boc-ca | Boc Ca | 1 | 独立规则 |
 | boe | Boe | 1 | 独立规则 |
 | bohemia | Bohemia | 8 | 独立规则 |
-| boj | Boj | 1 | 独立规则 |
+| boj | Boj | 2 | 独立规则 |
 | bolt | Bolt | 1 | 独立规则 |
 | booking | Booking | 2 | 独立规则 |
 | boostmobile | BoostMobile | 1 | 独立规则 |
@@ -266,11 +266,11 @@
 | cashapp | CashApp | 1 | 独立规则 |
 | catchplay | Catchplay | 1 | 独立规则 |
 | cathay | Cathay | 1 | 独立规则 |
-| cboe | Cboe | 1 | 独立规则 |
+| cboe | Cboe | 3 | 独立规则 |
 | cbs | CBS | 1 | 独立规则 |
 | ccb | Ccb | 3 | 独立规则 |
 | cctv | Cctv | 3 | 独立规则 |
-| cdc | Cdc | 1 | 独立规则 |
+| cdc | Cdc | 2 | 独立规则 |
 | cdek | CDEK | 2 | 独立规则 |
 | cdn-cn-selected | 国内CDN厂商 | 12 | 聚合 · 6 项 |
 | cdn-global-selected | 境外CDN厂商 | 19 | 聚合 · 7 项 |
@@ -327,9 +327,9 @@
 | clubhouse | Clubhouse | 2 | 独立规则 |
 | cmb | 招商银行 | 3 | 独立规则 |
 | cmbc | Cmbc | 1 | 独立规则 |
-| cme | Cme | 1 | 独立规则 |
+| cme | Cme | 3 | 独立规则 |
 | cmu | Cmu | 1 | 独立规则 |
-| cn-bgp-ip | CN Bgp IP | 5412 | 独立规则 |
+| cn-bgp-ip | CN Bgp IP | 5419 | 独立规则 |
 | cn-social | 中文社区 | 84 | 聚合 · 32 项 |
 | cn-video | 国内影音 | 66 | 聚合 · 22 项 |
 | cnbc | Cnbc | 1 | 独立规则 |
@@ -512,8 +512,8 @@
 | douyin | Douyin | 4 | 独立规则 |
 | douyu | Douyu | 4 | 独立规则 |
 | dowjones | Dowjones | 2 | 独立规则 |
-| download-cn-selected | 大陆游戏与厂商下载 | 84 | 聚合 · 4 项 |
-| download-vendor-selected | 厂商软件下载端点 | 135 | 聚合 · 8 项 |
+| download-cn-selected | 大陆游戏与厂商下载 | 89 | 聚合 · 4 项 |
+| download-vendor-selected | 厂商软件下载端点 | 140 | 聚合 · 8 项 |
 | drawio | draw.io | 3 | 独立规则 |
 | dreame | Dreame | 1 | 独立规则 |
 | dribbble | Dribbble | 1 | 独立规则 |
@@ -533,7 +533,7 @@
 | ea | Ea | 2 | 独立规则 |
 | eastmoney | Eastmoney | 2 | 独立规则 |
 | ebay | Ebay | 9 | 独立规则 |
-| ecb | Ecb | 1 | 独立规则 |
+| ecb | Ecb | 3 | 独立规则 |
 | ecdc | Ecdc | 1 | 独立规则 |
 | ecmwf | Ecmwf | 1 | 独立规则 |
 | ecobee | ecobee | 1 | 独立规则 |
@@ -545,13 +545,13 @@
 | edx | Edx | 1 | 独立规则 |
 | ee | EE | 1 | 独立规则 |
 | egghead | egghead | 1 | 独立规则 |
-| eia | Eia | 1 | 独立规则 |
+| eia | Eia | 2 | 独立规则 |
 | electron | Electron | 1 | 独立规则 |
 | eleme | Eleme | 4 | 独立规则 |
 | elevenlabs | Elevenlabs | 2 | 独立规则 |
 | elicit | Elicit | 1 | 独立规则 |
 | elsevier | Elsevier | 5 | 独立规则 |
-| ema | Ema | 1 | 独立规则 |
+| ema | Ema | 2 | 独立规则 |
 | email | 邮箱 | 10 | 聚合 · 3 项 |
 | embark | Embark | 4 | 独立规则 |
 | embedly | Embedly | 2 | 独立规则 |
@@ -562,7 +562,7 @@
 | emory | Emory | 1 | 独立规则 |
 | eneba | Eneba | 2 | 独立规则 |
 | enhanced | 增强拦截 | 12 | 聚合 · 5 项 |
-| ensembl | Ensembl | 1 | 独立规则 |
+| ensembl | Ensembl | 2 | 独立规则 |
 | entrust | Entrust | 3 | 独立规则 |
 | envato | Envato | 2 | 独立规则 |
 | epfl | Epfl | 1 | 独立规则 |
@@ -602,7 +602,7 @@
 | faststone | FastStone | 1 | 独立规则 |
 | fca | Fca | 1 | 独立规则 |
 | fcbox | Fcbox | 1 | 独立规则 |
-| fda | Fda | 1 | 独立规则 |
+| fda | Fda | 3 | 独立规则 |
 | fed | Fed | 1 | 独立规则 |
 | fedex | FedEx | 1 | 独立规则 |
 | fedora | Fedora | 2 | 独立规则 |
@@ -632,7 +632,7 @@
 | fox | Fox | 2 | 独立规则 |
 | fqnovel | Fqnovel | 2 | 独立规则 |
 | framer | Framer | 3 | 独立规则 |
-| fred | Fred | 1 | 独立规则 |
+| fred | Fred | 2 | 独立规则 |
 | freecodecamp | Freecodecamp | 1 | 独立规则 |
 | ft | Ft | 1 | 独立规则 |
 | ftv | FTV | 2 | 独立规则 |
@@ -669,7 +669,7 @@
 | gitv | Gitv | 2 | 独立规则 |
 | glasgow | Glasgow | 1 | 独立规则 |
 | global | 海外 | 25 | 聚合 · 3 项 |
-| global-reviewed-expanded | 海外业务 | 1530 | 聚合 · 506 项 |
+| global-reviewed-expanded | 海外业务 | 1531 | 聚合 · 506 项 |
 | globalsign | Globalsign | 9 | 独立规则 |
 | globalvoices | GlobalVoices | 2 | 独立规则 |
 | globo | Globo | 5 | 独立规则 |
@@ -686,14 +686,14 @@
 | google-docs | Google Docs | 7 | 独立规则 |
 | google-download-cn-selected | Google Download CN Selected | 4 | 独立规则 |
 | google-drive | Google Drive | 7 | 独立规则 |
-| google-family | 谷歌生态 | 123 | 聚合 · 27 项 |
+| google-family | 谷歌生态 | 125 | 聚合 · 27 项 |
 | google-maps | Google Maps | 4 | 独立规则 |
 | google-meet | Google Meet | 5 | 独立规则 |
 | google-news | Google News | 1 | 独立规则 |
 | google-photos | Google Photos | 2 | 独立规则 |
 | google-play | Google Play | 6 | 独立规则 |
 | google-scholar | Google Scholar | 76 | 独立规则 |
-| google-search | Google Search | 3 | 独立规则 |
+| google-search | Google Search | 5 | 独立规则 |
 | google-suite | 谷歌组合 | 37 | 聚合 · 6 项 |
 | google-trust-services | Google Trust Services | 1 | 独立规则 |
 | googlefcm | Googlefcm | 10 | 独立规则 |
@@ -717,7 +717,7 @@
 | haodf | Haodf | 1 | 独立规则 |
 | hardware | 设备厂商 | 174 | 聚合 · 42 项 |
 | harpercollins | HarperCollins | 7 | 独立规则 |
-| harvard | Harvard | 1 | 独立规则 |
+| harvard | Harvard | 2 | 独立规则 |
 | hashicorp | Hashicorp | 5 | 独立规则 |
 | haskell | Haskell | 1 | 独立规则 |
 | haveibeenpwned | Haveibeenpwned | 2 | 独立规则 |
@@ -737,7 +737,7 @@
 | hkbu | Hkbu | 2 | 独立规则 |
 | hkedcity | Hkedcity | 3 | 独立规则 |
 | hketgroup | Hketgroup | 1 | 独立规则 |
-| hkex | Hkex | 1 | 独立规则 |
+| hkex | Hkex | 6 | 独立规则 |
 | hkgolden | Hkgolden | 2 | 独立规则 |
 | hkma | Hkma | 1 | 独立规则 |
 | hkt | Hkt | 4 | 独立规则 |
@@ -779,15 +779,15 @@
 | icann | Icann | 1 | 独立规则 |
 | icao | Icao | 1 | 独立规则 |
 | icbc | Icbc | 9 | 独立规则 |
-| ice | Ice | 1 | 独立规则 |
+| ice | Ice | 3 | 独立规则 |
 | icloud | Icloud | 4 | 独立规则 |
 | icloudprivaterelay | Icloudprivaterelay | 3 | 独立规则 |
 | identrust | Identrust | 3 | 独立规则 |
 | ideogram | Ideogram | 1 | 独立规则 |
-| iea | Iea | 1 | 独立规则 |
-| iec | Iec | 1 | 独立规则 |
+| iea | Iea | 2 | 独立规则 |
+| iec | Iec | 2 | 独立规则 |
 | ieee | Ieee | 3 | 独立规则 |
-| ietf | Ietf | 1 | 独立规则 |
+| ietf | Ietf | 2 | 独立规则 |
 | ifanr | Ifanr | 3 | 独立规则 |
 | iflytek | Iflytek | 2 | 独立规则 |
 | ihg | IHG | 1 | 独立规则 |
@@ -796,7 +796,7 @@
 | ikea | Ikea | 9 | 独立规则 |
 | ilo | Ilo | 1 | 独立规则 |
 | imageshack | ImageShack | 2 | 独立规则 |
-| imaios | Imaios | 1 | 独立规则 |
+| imaios | Imaios | 3 | 独立规则 |
 | imdb | Imdb | 2 | 独立规则 |
 | imgbb | ImgBB | 3 | 独立规则 |
 | imgix | Imgix | 2 | 独立规则 |
@@ -831,7 +831,7 @@
 | jetbrains | JetBrains | 9 | 独立规则 |
 | jetbrains-ai | JetbrainsAi | 3 | 独立规则 |
 | jfrog | Jfrog | 2 | 独立规则 |
-| jhu | Jhu | 1 | 独立规则 |
+| jhu | Jhu | 2 | 独立规则 |
 | jianshu | Jianshu | 3 | 独立规则 |
 | jiemian | Jiemian | 2 | 独立规则 |
 | jiguang | Jiguang | 4 | 独立规则 |
@@ -848,7 +848,7 @@
 | kaggle | Kaggle | 3 | 独立规则 |
 | kagi | Kagi | 1 | 独立规则 |
 | kakao | Kakao | 7 | 独立规则 |
-| karolinska | Karolinska | 1 | 独立规则 |
+| karolinska | Karolinska | 2 | 独立规则 |
 | kaspersky | Kaspersky | 9 | 独立规则 |
 | kayak | KAYAK | 1 | 独立规则 |
 | kcl | Kcl | 1 | 独立规则 |
@@ -890,7 +890,7 @@
 | lastfm | Lastfm | 3 | 独立规则 |
 | lastpass | Lastpass | 2 | 独立规则 |
 | launchpad | Launchpad | 2 | 独立规则 |
-| lbma | Lbma | 1 | 独立规则 |
+| lbma | Lbma | 2 | 独立规则 |
 | le | Le | 1 | 独立规则 |
 | leeds | Leeds | 1 | 独立规则 |
 | leiden | Leiden | 1 | 独立规则 |
@@ -917,7 +917,7 @@
 | lizhi | Lizhi | 2 | 独立规则 |
 | lkcoffee | Lkcoffee | 1 | 独立规则 |
 | lmarena | LMArena | 1 | 独立规则 |
-| lme | Lme | 1 | 独立规则 |
+| lme | Lme | 2 | 独立规则 |
 | localizejs | LocalizeJS | 3 | 独立规则 |
 | logistics | 物流快递 | 42 | 聚合 · 19 项 |
 | logitech | Logitech | 5 | 独立规则 |
@@ -929,7 +929,7 @@
 | lovable | Lovable | 1 | 独立规则 |
 | lowiro | Lowiro | 1 | 独立规则 |
 | lse | Lse | 1 | 独立规则 |
-| lshtm | Lshtm | 1 | 独立规则 |
+| lshtm | Lshtm | 2 | 独立规则 |
 | ltn | Ltn | 1 | 独立规则 |
 | lucid | Lucid | 9 | 独立规则 |
 | lumaai | LumaAI | 1 | 独立规则 |
@@ -947,7 +947,7 @@
 | manchester | Manchester | 1 | 独立规则 |
 | manus | Manus | 2 | 独立规则 |
 | mapbox | Mapbox | 2 | 独立规则 |
-| markets-portals | 经济数据与金融机构官网 | 35 | 聚合 · 35 项 |
+| markets-portals | 经济数据与金融机构官网 | 66 | 聚合 · 35 项 |
 | marriott | Marriott | 1 | 独立规则 |
 | marvel | Marvel | 1 | 独立规则 |
 | mas | Mas | 1 | 独立规则 |
@@ -960,14 +960,14 @@
 | mcmaster | Mcmaster | 1 | 独立规则 |
 | mdcalc | MDCalc | 1 | 独立规则 |
 | mdn | Mdn | 5 | 独立规则 |
-| med-portals | 医学机构与数据库官网 | 34 | 聚合 · 34 项 |
+| med-portals | 医学机构与数据库官网 | 49 | 聚合 · 34 项 |
 | media-cn | 国内媒体 | 10 | 聚合 · 3 项 |
 | media-cn-expanded | 国内影音服务 | 73 | 聚合 · 24 项 |
-| media-global | 海外媒体 | 73 | 聚合 · 7 项 |
+| media-global | 海外媒体 | 74 | 聚合 · 7 项 |
 | medical-imaging | 医学影像与放射学 | 20 | 聚合 · 17 项 |
 | medicine | 医学健康与临床 | 54 | 聚合 · 42 项 |
 | medium | Medium | 2 | 独立规则 |
-| medlineplus | Medlineplus | 1 | 独立规则 |
+| medlineplus | Medlineplus | 2 | 独立规则 |
 | medlive | Medlive | 1 | 独立规则 |
 | medrxiv | medRxiv | 1 | 独立规则 |
 | medscape | Medscape | 1 | 独立规则 |
@@ -983,11 +983,11 @@
 | metabrainz | MetaBrainz | 5 | 独立规则 |
 | metacritic | Metacritic | 1 | 独立规则 |
 | metmuseum | Metmuseum | 1 | 独立规则 |
-| microsoft | Microsoft | 14 | 独立规则 |
+| microsoft | Microsoft | 16 | 独立规则 |
 | microsoft-cn-download | Microsoft CN Download | 9 | 独立规则 |
 | microsoft-dev | Microsoft Dev | 4 | 独立规则 |
 | microsoft-pki | Microsoft Pki | 5 | 独立规则 |
-| microsoft-suite | 微软组合 | 26 | 聚合 · 3 项 |
+| microsoft-suite | 微软组合 | 28 | 聚合 · 3 项 |
 | midea | Midea | 3 | 独立规则 |
 | midjourney | Midjourney | 1 | 独立规则 |
 | mihoyo-cn | Mihoyo CN | 5 | 独立规则 |
@@ -1019,7 +1019,7 @@
 | morisawa | Morisawa | 2 | 独立规则 |
 | motorola | Motorola | 9 | 独立规则 |
 | mozilla | Mozilla | 9 | 独立规则 |
-| ms-family | 微软生态 | 78 | 聚合 · 20 项 |
+| ms-family | 微软生态 | 80 | 聚合 · 20 项 |
 | ms-office | Ms Office | 3 | 独立规则 |
 | ms-teams | Ms Teams | 4 | 独立规则 |
 | msdmanuals | MSDManuals | 1 | 独立规则 |
@@ -1035,7 +1035,7 @@
 | mytvsuper | Mytvsuper | 1 | 独立规则 |
 | n26 | N26 | 3 | 独立规则 |
 | narwal | Narwal | 2 | 独立规则 |
-| nasa | Nasa | 1 | 独立规则 |
+| nasa | Nasa | 4 | 独立规则 |
 | nationalgeographic | NationalGeographic | 3 | 独立规则 |
 | nature | Nature | 1 | 独立规则 |
 | naver | Naver | 6 | 独立规则 |
@@ -1043,7 +1043,7 @@
 | ncats | Ncats | 1 | 独立规则 |
 | nccih | Nccih | 1 | 独立规则 |
 | nccn | Nccn | 1 | 独立规则 |
-| nci | Nci | 1 | 独立规则 |
+| nci | Nci | 2 | 独立规则 |
 | nei | Nei | 1 | 独立规则 |
 | neon | Neon | 1 | 独立规则 |
 | neowin | Neowin | 2 | 独立规则 |
@@ -1092,7 +1092,7 @@
 | nintendo | Nintendo | 4 | 独立规则 |
 | nist | NIST | 2 | 独立规则 |
 | nixos | Nixos | 2 | 独立规则 |
-| noaa | Noaa | 1 | 独立规则 |
+| noaa | Noaa | 2 | 独立规则 |
 | nodejs | Nodejs | 1 | 独立规则 |
 | nodeseek | NodeSeek | 2 | 独立规则 |
 | nordstrom | Nordstrom | 2 | 独立规则 |
@@ -1107,12 +1107,12 @@
 | ntu-sg | Ntu Sg | 1 | 独立规则 |
 | nus | Nus | 1 | 独立规则 |
 | nvidia | Nvidia | 9 | 独立规则 |
-| nyfed | Nyfed | 1 | 独立规则 |
-| nyse | Nyse | 1 | 独立规则 |
+| nyfed | Nyfed | 2 | 独立规则 |
+| nyse | Nyse | 2 | 独立规则 |
 | nytimes | Nytimes | 1 | 独立规则 |
 | o2 | O2 | 1 | 独立规则 |
 | obsidian | Obsidian | 1 | 独立规则 |
-| oecd | Oecd | 1 | 独立规则 |
+| oecd | Oecd | 2 | 独立规则 |
 | office-tools | 办公协作 | 156 | 聚合 · 68 项 |
 | ohif | OHIF | 1 | 独立规则 |
 | ohsu | Ohsu | 1 | 独立规则 |
@@ -1123,7 +1123,7 @@
 | onedrive | OneDrive | 11 | 独立规则 |
 | onekey | OneKey | 3 | 独立规则 |
 | oneplus | Oneplus | 4 | 独立规则 |
-| opec | Opec | 1 | 独立规则 |
+| opec | Opec | 2 | 独立规则 |
 | openai | ChatGPT | 11 | 独立规则 |
 | openalex | OpenAlex | 1 | 独立规则 |
 | opencollective | OpenCollective | 1 | 独立规则 |
@@ -1149,7 +1149,7 @@
 | outlook | Outlook | 4 | 独立规则 |
 | overleaf | Overleaf | 1 | 独立规则 |
 | overseas-regional | 海外兜底规则 | 23360 | 独立规则 |
-| oxford | Oxford | 1 | 独立规则 |
+| oxford | Oxford | 2 | 独立规则 |
 | ozon | Ozon | 7 | 独立规则 |
 | pagecdn | Pagecdn | 2 | 独立规则 |
 | panasonic | Panasonic | 3 | 独立规则 |
@@ -1204,7 +1204,7 @@
 | psu | Psu | 1 | 独立规则 |
 | ptt | Ptt | 1 | 独立规则 |
 | pubg | Pubg | 1 | 独立规则 |
-| public-portals | 国际组织与公共科研文化官网 | 25 | 聚合 · 25 项 |
+| public-portals | 国际组织与公共科研文化官网 | 33 | 聚合 · 25 项 |
 | pubmed | Pubmed | 2 | 独立规则 |
 | purdue | Purdue | 1 | 独立规则 |
 | pypi | PyPI | 2 | 独立规则 |
@@ -1239,7 +1239,7 @@
 | rakuten | Rakuten | 8 | 独立规则 |
 | razer | Razer | 3 | 独立规则 |
 | rba | Rba | 1 | 独立规则 |
-| rcsb | Rcsb | 1 | 独立规则 |
+| rcsb | Rcsb | 4 | 独立规则 |
 | reading | 阅读出版 | 60 | 聚合 · 24 项 |
 | readthedocs | Readthedocs | 3 | 独立规则 |
 | readwise | Readwise | 1 | 独立规则 |
@@ -1293,7 +1293,7 @@
 | scmp | Scmp | 1 | 独立规则 |
 | search | 搜索服务 | 56 | 聚合 · 15 项 |
 | seasun | Seasun | 2 | 独立规则 |
-| sec | Sec | 1 | 独立规则 |
+| sec | Sec | 2 | 独立规则 |
 | secom | SECOM | 3 | 独立规则 |
 | sectigo | Sectigo | 1 | 独立规则 |
 | security-tools | 安全与证书 | 135 | 聚合 · 40 项 |
@@ -1338,7 +1338,7 @@
 | snapcraft | Snapcraft | 1 | 独立规则 |
 | snk | Snk | 2 | 独立规则 |
 | snmmi | SNMMI | 1 | 独立规则 |
-| snomed | Snomed | 1 | 独立规则 |
+| snomed | Snomed | 2 | 独立规则 |
 | social | 社交 | 85 | 聚合 · 16 项 |
 | softbank | Softbank | 3 | 独立规则 |
 | softether | Softether | 2 | 独立规则 |
@@ -1379,7 +1379,7 @@
 | straitsx | StraitsX | 1 | 独立规则 |
 | stream-us-selected | 美国流媒体服务 | 72 | 聚合 · 20 项 |
 | streamable | Streamable | 1 | 独立规则 |
-| streaming | 海外影音 | 168 | 聚合 · 55 项 |
+| streaming | 海外影音 | 169 | 聚合 · 55 项 |
 | strikingly | Strikingly | 2 | 独立规则 |
 | stripe | Stripe | 6 | 独立规则 |
 | suishouji | Suishouji | 5 | 独立规则 |
@@ -1507,7 +1507,7 @@
 | ucloud | Ucloud | 3 | 独立规则 |
 | ucsb | Ucsb | 1 | 独立规则 |
 | ucsd | Ucsd | 1 | 独立规则 |
-| ucsf | Ucsf | 1 | 独立规则 |
+| ucsf | Ucsf | 2 | 独立规则 |
 | udacity | Udacity | 1 | 独立规则 |
 | udemy | Udemy | 2 | 独立规则 |
 | udio | Udio | 1 | 独立规则 |
@@ -1520,11 +1520,11 @@
 | unep | Unep | 1 | 独立规则 |
 | unesco | Unesco | 1 | 独立规则 |
 | unext | Unext | 2 | 独立规则 |
-| uni-portals | 高校官网 | 79 | 聚合 · 79 项 |
+| uni-portals | 高校官网 | 85 | 聚合 · 79 项 |
 | unicef | Unicef | 1 | 独立规则 |
 | unimelb | Unimelb | 1 | 独立规则 |
 | unionpay | Unionpay | 2 | 独立规则 |
-| uniprot | Uniprot | 1 | 独立规则 |
+| uniprot | Uniprot | 2 | 独立规则 |
 | united | United | 1 | 独立规则 |
 | unity | Unity | 2 | 独立规则 |
 | unitychina | Unitychina | 2 | 独立规则 |
@@ -1534,10 +1534,10 @@
 | upenn | Upenn | 1 | 独立规则 |
 | ups | UPS | 1 | 独立规则 |
 | uptodate | Uptodate | 1 | 独立规则 |
-| us-treasury | US Treasury | 1 | 独立规则 |
+| us-treasury | US Treasury | 3 | 独立规则 |
 | usbank | USBank | 1 | 独立规则 |
 | usc | Usc | 1 | 独立规则 |
-| usgs | Usgs | 1 | 独立规则 |
+| usgs | Usgs | 3 | 独立规则 |
 | usmobile | USMobile | 1 | 独立规则 |
 | usps | USPS | 1 | 独立规则 |
 | utah | Utah | 1 | 独立规则 |
@@ -1624,7 +1624,7 @@
 | wolai | Wolai | 1 | 独立规则 |
 | wordpress | Wordpress | 4 | 独立规则 |
 | work-cn | 招聘与企业 | 29 | 聚合 · 13 项 |
-| worldbank | Worldbank | 1 | 独立规则 |
+| worldbank | Worldbank | 2 | 独立规则 |
 | wps | Wps | 2 | 独立规则 |
 | wrike | Wrike | 1 | 独立规则 |
 | wsj | Wsj | 3 | 独立规则 |
@@ -1659,7 +1659,7 @@
 | youcom | You.com | 2 | 独立规则 |
 | youku | Youku | 2 | 独立规则 |
 | youmind | YouMind | 3 | 独立规则 |
-| youtube | YouTube | 20 | 独立规则 |
+| youtube | YouTube | 21 | 独立规则 |
 | youtube-music | Youtube Music | 1 | 独立规则 |
 | youzan | Youzan | 4 | 独立规则 |
 | yto-express | Yto Express | 1 | 独立规则 |
