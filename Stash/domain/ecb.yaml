@@ -1,2 +1,4 @@
 payload:
   - "www.ecb.europa.eu"
+  - "data.ecb.europa.eu"
+  - "data-api.ecb.europa.eu"

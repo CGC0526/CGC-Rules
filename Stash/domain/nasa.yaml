@@ -1,2 +1,5 @@
 payload:
   - "www.nasa.gov"
+  - "earthdata.nasa.gov"
+  - "data.nasa.gov"
+  - "api.nasa.gov"

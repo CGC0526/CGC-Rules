@@ -10,7 +10,8 @@
     "https://support.apple.com/en-us/101555",
     "https://support.apple.com/en-us/102266",
     "https://dns.google/resolve?name=1-courier2.push.apple.com&type=A",
-    "https://dns.google/resolve?name=2-courier2.push.apple.com&type=A"
+    "https://dns.google/resolve?name=2-courier2.push.apple.com&type=A",
+    "https://dns.google/resolve?name=18-courier2.push.apple.com&type=A"
   ],
   "@login": [
     "https://accounts.google.com/",
@@ -127,7 +128,9 @@
   "@google-search": [
     "https://www.google.com/",
     "https://www.google.com.hk/",
-    "https://www.google.co.jp/"
+    "https://www.google.co.jp/",
+    "https://lens.google/",
+    "https://search.google/ways-to-search/lens/"
   ],
   "@google-calendar": [
     "https://calendar.google.com/",
@@ -1271,7 +1274,8 @@
   ],
   "@microsoft-verified": [
     "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/microsoft",
-    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
+    "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide",
+    "https://learn.microsoft.com/en-us/windows/privacy/windows-11-endpoints-non-enterprise-editions"
   ],
   "@apple-intelligence-verified": [
     "https://github.com/v2fly/domain-list-community/blob/a66d7331c93a0268eb9517b57ca288d1e05f9722/data/apple-intelligence",
@@ -1324,7 +1328,8 @@
     "https://www.nibib.nih.gov/"
   ],
   "@nci": [
-    "https://www.cancer.gov/"
+    "https://www.cancer.gov/",
+    "https://clinicaltrialsapi.cancer.gov/developer-guide"
   ],
   "@nhlbi": [
     "https://www.nhlbi.nih.gov/"
@@ -1378,10 +1383,12 @@
     "https://www.cc.nih.gov/"
   ],
   "@fda": [
-    "https://www.fda.gov/"
+    "https://www.fda.gov/",
+    "https://open.fda.gov/apis/drug/label/how-to-use-the-endpoint/"
   ],
   "@cdc": [
-    "https://www.cdc.gov/"
+    "https://www.cdc.gov/",
+    "https://www.cdc.gov/ophdst/solutions/data-cdc-gov.html"
   ],
   "@iaea": [
     "https://www.iaea.org/"
@@ -1390,7 +1397,8 @@
     "https://www.ecdc.europa.eu/"
   ],
   "@ema": [
-    "https://www.ema.europa.eu/"
+    "https://www.ema.europa.eu/",
+    "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/pharmacovigilance-research-development/eudravigilance/eudravigilance-system-overview"
   ],
   "@nhs": [
     "https://www.nhs.uk/"
@@ -1399,34 +1407,46 @@
     "https://www.ahrq.gov/"
   ],
   "@medlineplus": [
-    "https://medlineplus.gov/"
+    "https://medlineplus.gov/",
+    "https://medlineplus.gov/medlineplus-connect/web-service/"
   ],
   "@uniprot": [
-    "https://www.uniprot.org/"
+    "https://www.uniprot.org/",
+    "https://www.uniprot.org/help/sequence_annotation"
   ],
   "@ensembl": [
-    "https://www.ensembl.org/"
+    "https://www.ensembl.org/",
+    "https://rest.ensembl.org/documentation/info/rest"
   ],
   "@rcsb": [
-    "https://www.rcsb.org/"
+    "https://www.rcsb.org/",
+    "https://www.rcsb.org/docs/programmatic-access/web-apis-overview",
+    "https://www2.rcsb.org/news/647631bd1d621d75127a7a55"
   ],
   "@imaios": [
-    "https://www.imaios.com/"
+    "https://www.imaios.com/",
+    "https://support.imaios.com/hc/en-us/articles/22520177803805-How-can-I-access-all-the-modules-and-features-of-e-Anatomy",
+    "https://files.imaios.com/Userguides/userguide_eanatomy_en.pdf"
   ],
   "@radiologykey": [
     "https://radiologykey.com/"
   ],
   "@snomed": [
-    "https://www.snomed.org/"
+    "https://www.snomed.org/",
+    "https://docs.snomed.org/snomed-ct-user-guides/snomed-ct-browser-guide/how-to/open-the-snomed-ct-browser-landing-page-accept-the-sct-browser-license-agreement"
   ],
   "@asnr": [
-    "https://www.asnr.org/"
+    "https://www.asnr.org/",
+    "https://www.asnr.org/about-us/"
   ],
   "@worldbank": [
-    "https://www.worldbank.org/"
+    "https://www.worldbank.org/",
+    "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries"
   ],
   "@bis": [
-    "https://www.bis.org/"
+    "https://www.bis.org/",
+    "https://data.bis.org/",
+    "https://stats.bis.org/api-doc/v2/"
   ],
   "@adb": [
     "https://www.adb.org/"
@@ -1435,73 +1455,93 @@
     "https://www.aiib.org/"
   ],
   "@oecd": [
-    "https://www.oecd.org/"
+    "https://www.oecd.org/",
+    "https://www.oecd.org/en/data/insights/data-explainers/2024/09/api.html"
   ],
   "@fed": [
     "https://www.federalreserve.gov/"
   ],
   "@nyfed": [
-    "https://www.newyorkfed.org/"
+    "https://www.newyorkfed.org/",
+    "https://markets.newyorkfed.org/static/docs/markets-api.html"
   ],
   "@fred": [
-    "https://fred.stlouisfed.org/"
+    "https://fred.stlouisfed.org/",
+    "https://fred.stlouisfed.org/docs/api/fred/series_observations.html"
   ],
   "@sec": [
-    "https://www.sec.gov/"
+    "https://www.sec.gov/",
+    "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
   ],
   "@cftc": [
     "https://www.cftc.gov/"
   ],
   "@us-treasury": [
-    "https://home.treasury.gov/"
+    "https://home.treasury.gov/",
+    "https://fiscaldata.treasury.gov/api-documentation/"
   ],
   "@bea": [
-    "https://www.bea.gov/"
+    "https://www.bea.gov/",
+    "https://apps.bea.gov/api/"
   ],
   "@bls": [
-    "https://www.bls.gov/"
+    "https://www.bls.gov/",
+    "https://www.bls.gov/developers/api_signature_v2.htm"
   ],
   "@census": [
     "https://www.census.gov/"
   ],
   "@eia": [
-    "https://www.eia.gov/"
+    "https://www.eia.gov/",
+    "https://www.eia.gov/opendata/documentation.php"
   ],
   "@iea": [
-    "https://www.iea.org/"
+    "https://www.iea.org/",
+    "https://www.iea.org/terms"
   ],
   "@opec": [
-    "https://www.opec.org/"
+    "https://www.opec.org/",
+    "https://publications.opec.org/asb"
   ],
   "@wgc": [
     "https://www.gold.org/"
   ],
   "@lbma": [
-    "https://www.lbma.org.uk/"
+    "https://www.lbma.org.uk/",
+    "https://www.lbma.org.uk/prices-and-data/lbma-precious-metal-prices"
   ],
   "@lme": [
-    "https://www.lme.com/"
+    "https://www.lme.com/",
+    "https://www.lme.com/legal"
   ],
   "@cme": [
-    "https://www.cmegroup.com/"
+    "https://www.cmegroup.com/",
+    "https://www.cmegroup.com/datamine/datamine-api.html"
   ],
   "@ice": [
-    "https://www.ice.com/"
+    "https://www.ice.com/",
+    "https://www.ice.com/publicdocs/Connect_System_Network_Requirements.pdf#page=6"
   ],
   "@nyse": [
-    "https://www.nyse.com/"
+    "https://www.nyse.com/",
+    "https://www.nyse.com/publicdocs/nyse/data/NYSE_Group_Security_Master_Client_Specification_v5.0.pdf#page=6"
   ],
   "@cboe": [
-    "https://www.cboe.com/"
+    "https://www.cboe.com/",
+    "https://datashop.cboe.com/login",
+    "https://datashop.cboe.com/cboe-all-access-api-new-endpoints-available"
   ],
   "@ecb": [
-    "https://www.ecb.europa.eu/"
+    "https://www.ecb.europa.eu/",
+    "https://data.ecb.europa.eu/help/api/overview",
+    "https://data.ecb.europa.eu/help/api/data"
   ],
   "@boe": [
     "https://www.bankofengland.co.uk/"
   ],
   "@boj": [
-    "https://www.boj.or.jp/"
+    "https://www.boj.or.jp/",
+    "https://www.stat-search.boj.or.jp/info/nme_aphelp_en.html"
   ],
   "@rba": [
     "https://www.rba.gov.au/"
@@ -1522,7 +1562,9 @@
     "https://www.jpx.co.jp/"
   ],
   "@hkex": [
-    "https://www.hkex.com.hk/"
+    "https://www.hkex.com.hk/",
+    "https://www.hkex.com.hk/Global/Exchange/HKEX-Privacy-Notices/General-Privacy-Notice?sc_lang=en",
+    "https://www.hkex.com.hk/Global/Exchange/FAQ/ESS-All-FAQs/Access-to-eSubmission-System-ESS?sc_lang=en"
   ],
   "@fca": [
     "https://www.fca.org.uk/"
@@ -1552,13 +1594,15 @@
     "https://www.iso.org/"
   ],
   "@iec": [
-    "https://www.iec.ch/"
+    "https://www.iec.ch/",
+    "https://webstore.iec.ch/faq"
   ],
   "@icann": [
     "https://www.icann.org/"
   ],
   "@ietf": [
-    "https://www.ietf.org/"
+    "https://www.ietf.org/",
+    "https://www.ietf.org/about/open-records/"
   ],
   "@rfc-editor": [
     "https://www.rfc-editor.org/"
@@ -1570,16 +1614,22 @@
     "https://www.arin.net/"
   ],
   "@nasa": [
-    "https://www.nasa.gov/"
+    "https://www.nasa.gov/",
+    "https://science.nasa.gov/earth/data/climate-data/",
+    "https://data.nasa.gov/about",
+    "https://api.nasa.gov/"
   ],
   "@esa": [
     "https://www.esa.int/"
   ],
   "@noaa": [
-    "https://www.noaa.gov/"
+    "https://www.noaa.gov/",
+    "https://www.ncei.noaa.gov/access-search"
   ],
   "@usgs": [
-    "https://www.usgs.gov/"
+    "https://www.usgs.gov/",
+    "https://earthquake.usgs.gov/fdsnws/event/1/",
+    "https://waterservices.usgs.gov/"
   ],
   "@ecmwf": [
     "https://www.ecmwf.int/"
@@ -1603,7 +1653,8 @@
     "https://www.moma.org/"
   ],
   "@harvard": [
-    "https://www.harvard.edu/"
+    "https://www.harvard.edu/",
+    "https://dataverse.harvard.edu/"
   ],
   "@stanford": [
     "https://www.stanford.edu/"
@@ -1618,7 +1669,8 @@
     "https://www.ucla.edu/"
   ],
   "@ucsf": [
-    "https://www.ucsf.edu/"
+    "https://www.ucsf.edu/",
+    "https://irb.ucsf.edu/irb-review"
   ],
   "@ucsd": [
     "https://www.ucsd.edu/"
@@ -1648,7 +1700,8 @@
     "https://www.columbia.edu/"
   ],
   "@jhu": [
-    "https://www.jhu.edu/"
+    "https://www.jhu.edu/",
+    "https://dataservices.library.jhu.edu/data-sharing/"
   ],
   "@duke": [
     "https://www.duke.edu/"
@@ -1729,7 +1782,8 @@
     "https://www.ohsu.edu/"
   ],
   "@oxford": [
-    "https://www.ox.ac.uk/"
+    "https://www.ox.ac.uk/",
+    "https://ora.ox.ac.uk/about"
   ],
   "@ucl": [
     "https://www.ucl.ac.uk/"
@@ -1762,7 +1816,8 @@
     "https://www.lse.ac.uk/"
   ],
   "@lshtm": [
-    "https://www.lshtm.ac.uk/"
+    "https://www.lshtm.ac.uk/",
+    "https://datacompass.lshtm.ac.uk/information.html"
   ],
   "@utoronto": [
     "https://www.utoronto.ca/"
@@ -1816,7 +1871,8 @@
     "https://www.epfl.ch/"
   ],
   "@karolinska": [
-    "https://ki.se/"
+    "https://ki.se/",
+    "https://kib.ki.se/en/databaser/ki-open-archive"
   ],
   "@tum": [
     "https://www.tum.de/"

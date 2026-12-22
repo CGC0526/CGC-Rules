@@ -1,2 +1,4 @@
 payload:
   - "www.usgs.gov"
+  - "earthquake.usgs.gov"
+  - "api.waterdata.usgs.gov"

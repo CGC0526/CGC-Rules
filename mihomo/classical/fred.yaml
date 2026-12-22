@@ -1,2 +1,3 @@
 payload:
   - "DOMAIN,fred.stlouisfed.org"
+  - "DOMAIN,api.stlouisfed.org"

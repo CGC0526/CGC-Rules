@@ -1,9 +1,11 @@
 www.harvard.edu
+dataverse.harvard.edu
 www.stanford.edu
 www.princeton.edu
 www.berkeley.edu
 www.ucla.edu
 www.ucsf.edu
+irb.ucsf.edu
 www.ucsd.edu
 www.ucdavis.edu
 www.uci.edu
@@ -14,6 +16,7 @@ www.upenn.edu
 www.pitt.edu
 www.columbia.edu
 www.jhu.edu
+archive.data.jhu.edu
 www.duke.edu
 www.emory.edu
 www.uchicago.edu
@@ -41,6 +44,7 @@ www.arizona.edu
 www.asu.edu
 www.ohsu.edu
 www.ox.ac.uk
+ora.ox.ac.uk
 www.ucl.ac.uk
 www.kcl.ac.uk
 www.manchester.ac.uk
@@ -52,6 +56,7 @@ www.birmingham.ac.uk
 sheffield.ac.uk
 www.lse.ac.uk
 www.lshtm.ac.uk
+datacompass.lshtm.ac.uk
 www.utoronto.ca
 www.ubc.ca
 www.mcgill.ca
@@ -70,6 +75,7 @@ www.kyoto-u.ac.jp
 ethz.ch
 www.epfl.ch
 ki.se
+openarchive.ki.se
 www.tum.de
 www.kuleuven.be
 www.helsinki.fi

@@ -1,2 +1,5 @@
 payload:
   - "www.rcsb.org"
+  - "data.rcsb.org"
+  - "search.rcsb.org"
+  - "files.rcsb.org"

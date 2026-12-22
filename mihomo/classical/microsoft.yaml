@@ -13,3 +13,5 @@ payload:
   - "DOMAIN-SUFFIX,usercontent.microsoft"
   - "DOMAIN-SUFFIX,mx.microsoft"
   - "DOMAIN-SUFFIX,svc.ms"
+  - "DOMAIN,edge.activity.windows.com"
+  - "DOMAIN,store-images.s-microsoft.com"

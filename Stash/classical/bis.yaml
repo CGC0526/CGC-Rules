@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN,www.bis.org"
+  - "DOMAIN,data.bis.org"
+  - "DOMAIN,stats.bis.org"

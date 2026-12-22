@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN,home.treasury.gov"
+  - "DOMAIN,fiscaldata.treasury.gov"
+  - "DOMAIN,api.fiscaldata.treasury.gov"

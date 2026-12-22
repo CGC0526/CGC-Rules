@@ -1,2 +1,4 @@
 payload:
   - "www.cboe.com"
+  - "datashop.cboe.com"
+  - "api.livevol.com"

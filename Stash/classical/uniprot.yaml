@@ -1,2 +1,3 @@
 payload:
   - "DOMAIN,www.uniprot.org"
+  - "DOMAIN,rest.uniprot.org"

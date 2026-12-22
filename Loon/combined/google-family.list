@@ -120,4 +120,6 @@ DOMAIN,maps.google.cn
 DOMAIN-SUFFIX,googledrive.com
 DOMAIN,meet.turns.goog
 DOMAIN,workspace.turns.goog
+DOMAIN,lens.google
+DOMAIN,search.google
 DOMAIN,notebooklm.google

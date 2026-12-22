@@ -121,4 +121,6 @@ payload:
   - "+.googledrive.com"
   - "meet.turns.goog"
   - "workspace.turns.goog"
+  - "lens.google"
+  - "search.google"
   - "notebooklm.google"

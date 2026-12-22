@@ -2,3 +2,5 @@ payload:
   - "DOMAIN,www.google.com"
   - "DOMAIN,www.google.com.hk"
   - "DOMAIN,www.google.co.jp"
+  - "DOMAIN,lens.google"
+  - "DOMAIN,search.google"

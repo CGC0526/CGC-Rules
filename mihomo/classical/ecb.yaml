@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN,www.ecb.europa.eu"
+  - "DOMAIN,data.ecb.europa.eu"
+  - "DOMAIN,data-api.ecb.europa.eu"

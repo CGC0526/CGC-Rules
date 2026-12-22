@@ -1,2 +1,3 @@
 payload:
   - "DOMAIN,www.nyse.com"
+  - "DOMAIN,sftp.nyse.com"

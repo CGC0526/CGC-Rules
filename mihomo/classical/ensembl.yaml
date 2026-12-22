@@ -1,2 +1,3 @@
 payload:
   - "DOMAIN,www.ensembl.org"
+  - "DOMAIN,rest.ensembl.org"

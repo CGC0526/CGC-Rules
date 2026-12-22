@@ -1,2 +1,5 @@
 payload:
   - "DOMAIN,www.rcsb.org"
+  - "DOMAIN,data.rcsb.org"
+  - "DOMAIN,search.rcsb.org"
+  - "DOMAIN,files.rcsb.org"

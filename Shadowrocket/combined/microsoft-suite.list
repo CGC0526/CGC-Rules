@@ -12,6 +12,8 @@ DOMAIN-SUFFIX,static.microsoft
 DOMAIN-SUFFIX,usercontent.microsoft
 DOMAIN-SUFFIX,mx.microsoft
 DOMAIN-SUFFIX,svc.ms
+DOMAIN,edge.activity.windows.com
+DOMAIN,store-images.s-microsoft.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,livefilestore.com

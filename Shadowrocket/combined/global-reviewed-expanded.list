@@ -48,6 +48,7 @@ DOMAIN-SUFFIX,amazon.in
 DOMAIN-SUFFIX,applemusic.com
 DOMAIN-SUFFIX,music.apple.com
 DOMAIN-SUFFIX,musickit.net
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN-SUFFIX,applepodcasts.com
 DOMAIN-SUFFIX,podcasts.apple.com
 DOMAIN-SUFFIX,itunes.com

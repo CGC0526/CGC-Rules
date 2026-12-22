@@ -1,2 +1,4 @@
 payload:
   - "www.fda.gov"
+  - "api.fda.gov"
+  - "open.fda.gov"

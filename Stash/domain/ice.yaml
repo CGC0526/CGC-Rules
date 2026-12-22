@@ -1,2 +1,4 @@
 payload:
   - "www.ice.com"
+  - "wsstream1.dataservices.ice.com"
+  - "wsstream1-005.dataservices.theice.com"

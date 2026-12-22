@@ -1,2 +1,4 @@
 payload:
   - "DOMAIN,www.cboe.com"
+  - "DOMAIN,datashop.cboe.com"
+  - "DOMAIN,api.livevol.com"
