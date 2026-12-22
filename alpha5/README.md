@@ -50,3 +50,10 @@ python -m alpha5.trace "$FIXED" "$THIRD_ZIP" /tmp/cgc-third-report
 ```
 
 trace.json 按客户端和去重主机输出，ranked 仅列参考顺序内的命中，outside 不参与首选。trialFirst 模拟仅向 gmail 和 wechatpay 单集各加两条精确域名，不重编聚合或推荐格式。178 个主机 × 5 端，20 个首命中变化。保留 mailweb、shared-google、wechat-pay-api 原有分工。s.mzstatic.com、hamivideo.hinet.net 和 track.sohu.com 均先命中细分集合，后者需核对实际策略。未推断设备行为。移除试验只需停用此命令。
+
+## Alpha 2 · 第四批聚合影响
+
+python -m alpha5.impact "$FIXED" "$FOURTH_ZIP" /tmp/new-b4-impact
+python -m unittest alpha5.test_impact
+
+第四批固定证据包和全新输出目录。audit.json 为五端静态校验，impact.json 中 regression 各列为客户端、主机、当前与假设首命中。trace 中 directFirst 仅模拟 sourcehut 增加精确 meta.sr.ht，unionAdded 按成员关系推算并集增量，不含聚合排除、编译去重或输出格式转换。未写入生产规则，未验证设备。确认语义前须在隔离构建中复核实际产物。来源编号仅验证关联，未全面复核网页。
