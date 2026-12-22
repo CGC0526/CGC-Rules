@@ -16,3 +16,15 @@ python -m unittest alpha5.test_catalog
 - impact.json 反查输入键、特殊文件、复用关系和 GeoX 比较依赖。outputs 表示潜在影响，不代表内容实际变化。未覆盖所有动态引用、授权传递、短链、编译器和网站索引，禁止用于缩小发布检查。缺少映射不能推断独立。
 
 本工具不触发上游下载、不修改发布清单、不替代原有 Verify。发布、合并及启用自动 PR 不在本阶段范围内。
+
+## 首批证据离线复核
+
+安装开发测试依赖 jsonschema 4.x。PILOT_ZIP 使用原始首批五项交接压缩包，不能重新打包。该文件由维护者私下提供，不进 Git，不放入公开流水线。缺少附件时仍可独立运行上面的基线测试。
+
+```sh
+export PILOT_ZIP=/path/to/pilot.zip
+python -m alpha5.evidence "$FIXED" "$PILOT_ZIP" /tmp/cgc-evidence-new
+python -m unittest alpha5.test_catalog alpha5.test_evidence
+```
+
+card.schema.json 约束基础档案。未完成来源复查前不提升能力状态。evidence.py 专用于首批归档回放，固定输入摘要及参考顺序，不能直接接收第二批。published 指基于正式版的观察，candidate49 是 afc9a6e 两个主机的独立模拟。只比较不带选项的 DOMAIN 和 DOMAIN-SUFFIX。通配样本只接受覆盖整个范围的后缀。首命中仅限参考顺序，未知主机不计入已验证项。测试不能证明外部材料真实性、客户端真实策略或设备行为。
