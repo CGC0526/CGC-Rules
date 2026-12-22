@@ -57,3 +57,9 @@ python -m alpha5.impact "$FIXED" "$FOURTH_ZIP" /tmp/new-b4-impact
 python -m unittest alpha5.test_impact
 
 第四批固定证据包和全新输出目录。audit.json 为五端静态校验，impact.json 中 regression 各列为客户端、主机、当前与假设首命中。trace 中 directFirst 仅模拟 sourcehut 增加精确 meta.sr.ht，unionAdded 按成员关系推算并集增量，不含聚合排除、编译去重或输出格式转换。未写入生产规则，未验证设备。确认语义前须在隔离构建中复核实际产物。来源编号仅验证关联，未全面复核网页。
+
+## Alpha 2 · SourceHut 隔离编译
+
+python -m alpha5.shadow "$FIXED" /tmp/new-sourcehut-shadow
+
+从固定版 provenance 在内存中追加单条 DOMAIN,meta.sr.ht，调用原聚合去重与五端格式生成函数。全量比对普通订阅路径，逐个移除新增行校验原始摘要。特殊订阅只做基线回放。输出仅含计数、路径和摘要等审计信息，不修改母库、发布清单或订阅。未执行客户端联网测试。
