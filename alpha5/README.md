@@ -63,3 +63,5 @@ python -m unittest alpha5.test_impact
 python -m alpha5.shadow "$FIXED" /tmp/new-sourcehut-shadow
 
 从固定版 provenance 在内存中追加单条 DOMAIN,meta.sr.ht，调用原聚合去重与五端格式生成函数。全量比对普通订阅路径，逐个移除新增行校验原始摘要。特殊订阅只做基线回放。输出仅含计数、路径和摘要等审计信息，不修改母库、发布清单或订阅。未执行客户端联网测试。
+
+B4R-02 修正：按 Fixed shortPaths 补算 global-plus 兼容路径。27 份规范订阅与 9 份兼容副本合计 36 份，兼容副本不重复计入推荐格式。只统计订阅，另有元数据和 manifest 需全构建检查。运行 python -m unittest alpha5.test_shadow 时设置 FIXED。

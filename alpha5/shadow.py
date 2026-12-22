@@ -42,7 +42,13 @@ def run(root,out):
     check(seen=={p for k in paths if k not in special for p in paths[k]},'inventory')
     check(set(changes)=={p for k in TARGETS for p in paths[k]},'changed paths')
     check(sum(x['recommended'] for x in changes.values())==15,'recommended')
-    data=dict(manifest=PIN,counts=counts,checked=len(seen),changes=changes)
+    canonical=len(changes)
+    for p,q in m['shortPaths'].items():
+        if p not in changes:continue
+        check(q not in changes and m['files'][q]['sha256']==changes[p]['before'],q)
+        changes[q]=dict(changes[p],aliasOf=p,recommended=False)
+    check(canonical==27 and len(changes)==36,'alias inventory')
+    data=dict(canonical=canonical,aliases=len(changes)-canonical,manifest=PIN,counts=counts,checked=len(seen),changes=changes)
     out.mkdir(parents=True)
     (out/'shadow.json').write_text(json.dumps(data,indent=2)+'\n')
     print(counts,len(seen),len(changes),Counter(p.split('/')[0] for p in changes))
