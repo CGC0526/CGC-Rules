@@ -39,3 +39,14 @@ python -m unittest alpha5.test_batch
 ```
 
 限 4.2.0 单精确或单后缀、五端推荐格式、相同列名及受支持的可比谓词。每项必须有选中主机、sub. 子域和 .invalid 反例。按样本类型分组，五端齐全。七维输出区分静态结果和业务未知。仅显示显式可比域名，未模拟 DNS、IP、脚本或最终拒绝。来源 URL 与证据绑定不代表内容或许可审核。现阶段不能自动批准更新。
+
+## Alpha 2 · 离线顺序回放
+
+从仓库根目录运行，THIRD_ZIP 指向第三批原始证据包，输出目录须不存在。
+
+```sh
+python -m unittest alpha5.test_trace
+python -m alpha5.trace "$FIXED" "$THIRD_ZIP" /tmp/cgc-third-report
+```
+
+trace.json 按客户端和去重主机输出，ranked 仅列参考顺序内的命中，outside 不参与首选。trialFirst 模拟仅向 gmail 和 wechatpay 单集各加两条精确域名，不重编聚合或推荐格式。178 个主机 × 5 端，20 个首命中变化。保留 mailweb、shared-google、wechat-pay-api 原有分工。s.mzstatic.com、hamivideo.hinet.net 和 track.sohu.com 均先命中细分集合，后者需核对实际策略。未推断设备行为。移除试验只需停用此命令。

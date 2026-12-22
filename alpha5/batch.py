@@ -110,6 +110,8 @@ def run(root,archive,roster,out):
     tables=read_tables(raw)
     if set(ids)==set(Path(__file__).with_name('second.txt').read_text().splitlines()):
         check(digest(raw)=='7eaeba23165ce1b24b7434613829d16cdac241ff5bb6397371aa439de7ad535e','second batch changed')
+    if set(ids)==set(Path(__file__).with_name('third.txt').read_text().splitlines()):
+        check(digest(raw)=='6ffa16644fb594e0b57ec51884a5d172b96f9db96453a7447e19a8aa206435e0','third batch changed')
     report=validate(root,replay(root)[0],order,set(ids),tables)
     data=dict(manifest=PIN,archive=digest(raw),counts=list(map(len,tables)),services=report)
     out.mkdir(parents=True)
