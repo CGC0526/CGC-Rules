@@ -14,6 +14,8 @@
   "login.live.com": "auth",
   "login.microsoftonline.com": "auth",
   "accounts.google.com": "auth",
+  "account.apple.com": "auth",
+  "gsa.apple.com": "apple-account",
   "pay.weixin.qq.com": "weixin",
   "wechatpay.cn": "wechatpay",
   "www.alipay.com": "alipay",

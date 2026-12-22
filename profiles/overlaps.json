@@ -397,9 +397,21 @@
   ],
   [
     "apple-account",
+    "account.apple.com",
+    "apple",
+    "apple.com"
+  ],
+  [
+    "apple-account",
     "appleid.cdn-apple.com",
     "apple",
     "cdn-apple.com"
+  ],
+  [
+    "apple-account",
+    "gsa.apple.com",
+    "apple",
+    "apple.com"
   ],
   [
     "apple-account",
@@ -1012,6 +1024,12 @@
     "account.apple.com",
     "apple",
     "apple.com"
+  ],
+  [
+    "auth",
+    "account.apple.com",
+    "apple-account",
+    "account.apple.com"
   ],
   [
     "auth",

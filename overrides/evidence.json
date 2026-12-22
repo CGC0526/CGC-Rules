@@ -59,7 +59,9 @@
   "@apple-account": [
     "https://support.apple.com/en-us/101555",
     "https://appleid.cdn-apple.com/",
-    "https://idmsa.apple.com/"
+    "https://idmsa.apple.com/",
+    "https://account.apple.com/",
+    "https://gsa.apple.com/"
   ],
   "@apple-pay": [
     "https://support.apple.com/en-us/101555",
