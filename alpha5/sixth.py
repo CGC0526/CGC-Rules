@@ -10,7 +10,7 @@ from .baseline import reduce_group,formats
 def readcsv(z,name):
     return list(csv.DictReader(io.StringIO(z.read(name).decode('utf-8-sig')),strict=True))
 
-def reconstruct_metadata(root,m,extras,compiled,services_after):
+def reconstruct_metadata(root,m,extras,compiled,services_after,raw_files=False):
     def read(p):return json.loads((root/p).read_bytes())
     def encode(x,indent=None):
         return (json.dumps(x,ensure_ascii=False,indent=indent,sort_keys=indent is None,
@@ -64,7 +64,7 @@ def reconstruct_metadata(root,m,extras,compiled,services_after):
     files={'provenance.json':encode(p,1),'overrides/evidence.json':encode(e,2),
            'ai/catalog.json':encode(catalog),'ai/domains.json':encode(domains)}
     files.update({n:encode(v) for n,v in details.items()})
-    return {k:b.digest(v) for k,v in files.items()}
+    return files if raw_files else {k:b.digest(v) for k,v in files.items()}
 
 def verify_b5r(root,archive,out):
     trial=Path(__file__).with_name('fifth-trial.json')

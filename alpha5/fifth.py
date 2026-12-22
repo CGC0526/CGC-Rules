@@ -21,7 +21,7 @@ def source_delta(services,lock,compare):
                 direct=sorted(direct),licenseChanged='LICENSE' in changed,
                 scope='direct recorded sources only; includes, special sources and indirect dependencies require separate review')
 
-def run(root,archive,compare,out,batch_name="fifth",candidate_count=17):
+def run(root,archive,compare,out,batch_name="fifth",candidate_count=17,expected_alias_count=18):
     b.run(root,archive,Path(__file__).with_name(batch_name+'.txt'),out)
     m=b.replay(root)[0]
     services=m['services']
@@ -48,7 +48,7 @@ def run(root,archive,compare,out,batch_name="fifth",candidate_count=17):
     b.check(len(pairs)==qa['shortPaths_total_equal']==453,'alias total')
     targets=set().union(*(closure(services,k) for k in ids))
     aliases={(p,q) for p,q in pairs.items() if m['files'][p]['id'] in targets}
-    b.check(aliases=={tuple(a) for a in qa['shortPaths_scope_pairs']} and len(aliases)==18,'scope aliases')
+    b.check(aliases=={tuple(a) for a in qa['shortPaths_scope_pairs']} and len(aliases)==expected_alias_count,'scope aliases')
     hosts={x['候选主机'] for x in proposals}
     b.check(len(hosts)==candidate_count,'duplicate candidate')
     idx=b.index(root,m,{t for h in hosts for t in b.tails(h)})

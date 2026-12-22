@@ -90,3 +90,13 @@ python -m alpha5.delta "$FIXED" alpha5/combined-trial.json /tmp/new-combined-rev
 python -m unittest alpha5.test_sixth
 
 第六批包的完整登记摘要及成员均核验。五端独立计算 B6 的22个候选，以及 B5R 的54份订阅、8份元数据摘要、5个服务的 renderKey/outputKey 和260条样本。元数据用 Fixed 与实际隔离输入重建。manifest仅对报送范围及服务结构做对照，生成时间不同，未复原候选manifest字节。需要固定源码的原始 build/compile.py 字节，不能以文本导出附加换行改变摘要。combined-trial.json 含12项独立候选，从未有可比域名命中的精确主机入手，一次核对90份规范路径、9份兼容路径；未重建该联合候选的元数据和manifest。第七批单列20项，证据返回再固定摘要。所有试验均不可发布。
+
+## Alpha 3 · 第七批完整交叉验收及地区门槛
+
+python -m alpha5.seventh "$FIXED" "$SEVENTH_ZIP" "$UPSTREAM_COMPARE" /tmp/new-b7-review
+python -m alpha5.regional_trial "$FIXED" "$SEVENTH_ZIP" /tmp/new-regional-review
+python -m alpha5.gap_audit "$FIXED" /tmp/new-gap-review
+python -m unittest alpha5.test_seventh
+
+B7 20 项、24候选、22相关别名。B6R候选的99份订阅、12份元数据、440条样本和完整manifest（含报告中实际generated）均可独立重建对账。原版地区门槛仍为大陆4、海外118。五端重现当前108、B5R 118、B6R 119；门槛失败，因此联合候选不能发布。regional_trial 仅在内存按精确主机和现有服务根的区域参考试算，保留来源锁与旧行顺序。单项试算为118、12项合理归属假设为108，大陆聚合缺口3不变。12项仅为待审假设，不是区域归属证明、交易策略或发布授权。禁止为满足阈值把共享/历史/不明确域自动划入某地区。正式区域补强需单独证据/版本/许可/测试，并保持已有源快照可审计。
+原有108个海外对照缺口在大陆独立地区集合也未获完整可比命中（均absent）：63个.cn域名后缀、13个命中共享命名空间排除列表、32个其他；10条精确、98条后缀。标签只负责调查分组。以逐条证据判定应补、合理排除或未决的独立覆盖为目标，不能根据全球聚合和海外地区对照值直接决定域名归属。

@@ -1,7 +1,7 @@
 """Read-only intake for Fixed single-selector batches. Outputs are advisory."""
 import csv, io, json, sys, zipfile
 from collections import defaultdict
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 from .baseline import PIN, check, digest, replay
 from .evidence import CLIENTS, HEADERS, match, index, tails
 FIXED='b2abe38d65c79947e215747bff21b951acb7486c'
@@ -10,12 +10,16 @@ def read_tables(raw):
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         names=z.namelist()
         check(len(set(names))==len(names)<=32 and sum(x.file_size for x in z.infolist())<32000000,'zip inventory')
+        paths={i.filename for i in z.infolist() if not i.is_dir()}
+        check(all(not PurePosixPath(p).is_absolute() and '..' not in PurePosixPath(p).parts and
+                  str(PurePosixPath(p))==p and '\\' not in p for p in paths),'zip paths')
         sums={}
         for line in z.read('SHA256SUMS.txt').decode('utf-8-sig').splitlines():
             sha,name=line.split('  ',1)
+            name=name.removeprefix('./')
             check(name not in sums and digest(z.read(name))==sha,name)
             sums[name]=sha
-        check(set(sums)==set(z.namelist())-{'SHA256SUMS.txt'},'unregistered files')
+        check(set(sums)==paths-{'SHA256SUMS.txt'},'unregistered files')
         tables=[]
         for code,fields in HEADERS.items():
             names=[p for p in z.namelist() if p.startswith(code+'-') and p.endswith('.csv')]
@@ -119,6 +123,8 @@ def run(root,archive,roster,out):
         check(digest(raw)=='1ca8d089c336fd0dba1e9068124ec2087518cdb71bce3b668b330212f286d173','fifth batch changed')
     if set(ids)==set(Path(__file__).with_name('sixth.txt').read_text().splitlines()):
         check(digest(raw)=='3e17c7c051f90cb23f7c0e10e6453fb76e45296207300447de288c75c80ead21','sixth batch changed')
+    if set(ids)==set(Path(__file__).with_name('seventh.txt').read_text().splitlines()):
+        check(digest(raw)=='dbf08f1c6ff89ddcbfcb755fc47d1eac4c16c645e6e4a27ec4f88f91f33429c3','seventh batch changed')
     report=validate(root,replay(root)[0],order,set(ids),tables)
     data=dict(manifest=PIN,archive=digest(raw),counts=list(map(len,tables)),services=report)
     out.mkdir(parents=True)
