@@ -1499,5 +1499,25 @@
   "kth": {
     "role": "官网入口（仅精确主机）",
     "related": []
+  },
+  "government-cn": {
+    "role": "中国政府专属命名空间及经确认的非gov官方举报入口",
+    "related": []
+  },
+  "samsclub-cn": {
+    "role": "山姆中国品牌域（不推测第三方资源）",
+    "related": []
+  },
+  "yonghui": {
+    "role": "永辉官方独立根域",
+    "related": []
+  },
+  "teld": {
+    "role": "特来电官方独立根域",
+    "related": []
+  },
+  "tencent-meeting-cn": {
+    "role": "官方防火墙文档中的会议专用命名空间，保留第三方SDK和国际Voov边界",
+    "related": []
   }
 }

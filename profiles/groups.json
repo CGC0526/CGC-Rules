@@ -521,7 +521,8 @@
     "excalidraw",
     "tldraw",
     "overleaf",
-    "paperpile"
+    "paperpile",
+    "tencent-meeting-cn"
   ],
   "creative": [
     "adobe",
@@ -946,7 +947,9 @@
     "wish",
     "doordash",
     "instacart",
-    "grubhub"
+    "grubhub",
+    "samsclub-cn",
+    "yonghui"
   ],
   "travel": [
     "didi",
@@ -1395,7 +1398,8 @@
     "bridgestone",
     "petrochina",
     "sinopec",
-    "theboringcompany"
+    "theboringcompany",
+    "teld"
   ],
   "work-cn": [
     "51job",

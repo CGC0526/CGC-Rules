@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "owner": "government-cn",
+      "type": "DOMAIN-SUFFIX",
+      "host": "gov.cn",
+      "region": "mainland-regional",
+      "proof": [
+        "https://www.cac.gov.cn/2018-09/06/c_1123388987.htm",
+        "https://www.cac.gov.cn/2024-05/22/c_1718054910848581.htm",
+        "https://gjzwfw.www.gov.cn/col/col486/index.html",
+        "https://www.samr.gov.cn/xw/zj/art/2026/art_1cec66e5a262467b8204601429f874b2.html",
+        "https://www.nhsa.gov.cn/art/2022/3/10/art_140_8553.html"
+      ],
+      "status": "reviewed-dev",
+      "reviewed": "2026-12-27",
+      "kind": "government-reserved-namespace"
+    },
+    {
+      "owner": "samsclub-cn",
+      "type": "DOMAIN-SUFFIX",
+      "host": "samsclub.cn",
+      "region": "mainland-regional",
+      "proof": [
+        "https://www.samsclub.cn/",
+        "https://www.walmart.cn/aboutus-4/"
+      ],
+      "status": "reviewed-dev",
+      "reviewed": "2026-12-27",
+      "kind": "dedicated-domestic-service"
+    },
+    {
+      "owner": "yonghui",
+      "type": "DOMAIN-SUFFIX",
+      "host": "yonghui.com.cn",
+      "region": "mainland-regional",
+      "proof": [
+        "https://www.yonghui.com.cn/",
+        "https://www.yonghui.com.cn/html/web/index.html"
+      ],
+      "status": "reviewed-dev",
+      "reviewed": "2026-12-27",
+      "kind": "dedicated-domestic-service"
+    },
+    {
+      "owner": "teld",
+      "type": "DOMAIN-SUFFIX",
+      "host": "teld.cn",
+      "region": "mainland-regional",
+      "proof": [
+        "https://www.teld.cn/"
+      ],
+      "status": "reviewed-dev",
+      "reviewed": "2026-12-27",
+      "kind": "dedicated-domestic-service"
+    },
+    {
+      "owner": "tencent-meeting-cn",
+      "type": "DOMAIN-SUFFIX",
+      "host": "meeting.tencent.com",
+      "region": "mainland-regional",
+      "proof": [
+        "https://meeting.tencent.com/support/topic/1929/"
+      ],
+      "status": "reviewed-dev",
+      "reviewed": "2026-12-27",
+      "kind": "dedicated-domestic-service"
+    },
+    {
+      "owner": "tencent-meeting-cn",
+      "type": "DOMAIN-SUFFIX",
+      "host": "wemeet.tencent.com",
+      "region": "mainland-regional",
+      "proof": [
+        "https://meeting.tencent.com/support/topic/1929/"
+      ],
+      "status": "reviewed-dev",
+      "reviewed": "2026-12-27",
+      "kind": "dedicated-domestic-service"
+    },
+    {
+      "owner": "tencent-meeting-cn",
+      "type": "DOMAIN-SUFFIX",
+      "host": "tencentmeeting.cn",
+      "region": "mainland-regional",
+      "proof": [
+        "https://meeting.tencent.com/support/topic/1929/"
+      ],
+      "status": "reviewed-dev",
+      "reviewed": "2026-12-27",
+      "kind": "dedicated-domestic-service"
+    }
+  ]
+}

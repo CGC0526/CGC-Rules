@@ -128,6 +128,10 @@
     "dns-bogus-ip": {
       "id": "dns-security-special",
       "label": "DNS 安全专项"
+    },
+    "government-cn": {
+      "id": "government-services",
+      "label": "中国政务服务"
     }
   },
   "reviewOverrides": {
@@ -328,6 +332,12 @@
       "policy-sensitive",
       "network-scope",
       "dns-false-response"
+    ],
+    "government-cn": [
+      "policy-sensitive"
+    ],
+    "tencent-meeting-cn": [
+      "policy-sensitive"
     ]
   },
   "reviewCategories": {
