@@ -1,0 +1,1357 @@
+{
+  "scope": "5.0 beta R3 isolated candidate, not a release; no user profiles",
+  "source": "e100cdf4dcce95643a4deddf84dd9ef6d9d63f12",
+  "parent": "03668e5eb1f1da2c95e896239907fac55102517b",
+  "stable": "b2abe38d65c79947e215747bff21b951acb7486c",
+  "candidateManifestSHA256": "88e4ceacae55b62ace197bd36cb2557b801ee18b922f0a7ee076c2b28ed66899",
+  "reviewPR": "https://github.com/CGC0526/CGC-Rules/pull/50",
+  "canonicalCount": 180,
+  "aliases": 9,
+  "owners": [
+    "audio",
+    "automotive",
+    "bandcamp",
+    "cern",
+    "cn-video",
+    "education",
+    "global-reviewed-expanded",
+    "government-cn",
+    "le",
+    "mainland-regional",
+    "media-cn-expanded",
+    "office-tools",
+    "overseas-regional",
+    "samsclub-cn",
+    "shopping",
+    "snapcraft",
+    "systems",
+    "teld",
+    "tencent-meeting-cn",
+    "yonghui"
+  ],
+  "files": [
+    {
+      "path": "Loon/combined/audio.list",
+      "size": 1417,
+      "sha": "a4e0ceaedb0fb9b18b8c97e6abffc8e57f987524",
+      "sha256": "e26ed6400398e56a4bc0ee40d55b70403c99c1fa57a84b700a5bf447b6010761",
+      "count": 52
+    },
+    {
+      "path": "Loon/combined/automotive.list",
+      "size": 1076,
+      "sha": "a0589d2d7e42a03dfe21f4ae51593558fb2991c3",
+      "sha256": "6585a1b744f31485a52e01839123d2625ec193ef57e87e91930ca71422c0d8c9",
+      "count": 40
+    },
+    {
+      "path": "Loon/combined/bandcamp.list",
+      "size": 52,
+      "sha": "01c69838bc775957f76d6d19fa601ce368441d41",
+      "sha256": "a3de1363af006ae5855eae72ea45d260283b8260448846a9383f92fed4e01a3e",
+      "count": 2
+    },
+    {
+      "path": "Loon/combined/cern.list",
+      "size": 113,
+      "sha": "374bb2dfbc6d4e987d9e894d39099b82dfc53984",
+      "sha256": "bc27dd81fde41f9456acd0dd9ceb48a77ffc5cd4a121f6cab0eb678618578c8f",
+      "count": 5
+    },
+    {
+      "path": "Loon/combined/cn-video.list",
+      "size": 1658,
+      "sha": "95d3bdb19596ca71e2c72842f174c958d4aa9d65",
+      "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb",
+      "count": 67
+    },
+    {
+      "path": "Loon/combined/education.list",
+      "size": 3254,
+      "sha": "a9eb76b30a0cb88b1f0c3ca6039132102a68eb6d",
+      "sha256": "b005688ddd10ee74af6b504d8734c3490a61b6c940c04ec1d7436a4f9da96e99",
+      "count": 123
+    },
+    {
+      "path": "Loon/combined/global-plus.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Loon/combined/global-reviewed-expanded.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Loon/combined/government-cn.list",
+      "size": 82,
+      "sha": "b9f6cb6407d81b5df54cdaefd6936ad1de2a8e2a",
+      "sha256": "2fa05a9ce88030a933384aff119354e0db7619d1c033612b407b0194db4fd74a",
+      "count": 4
+    },
+    {
+      "path": "Loon/combined/le.list",
+      "size": 39,
+      "sha": "f834a28f6a09f5efb920733177ee6e38f986bed9",
+      "sha256": "d724efd12f2069d970420b574a01057d3409125b99d349dfd4241e6837adc944",
+      "count": 2
+    },
+    {
+      "path": "Loon/combined/mainland-regional.list",
+      "size": 2916491,
+      "sha": "81081b759fedcea77af5dbd8088f46f86953160d",
+      "sha256": "b7de558641e9d3025049d80321777e26f9625cd0785886acc61e6529b749a905",
+      "count": 109809
+    },
+    {
+      "path": "Loon/combined/media-cn-expanded.list",
+      "size": 1844,
+      "sha": "d7b73c58b991debcbd339ad464271445499fc2c6",
+      "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2",
+      "count": 74
+    },
+    {
+      "path": "Loon/combined/office-tools.list",
+      "size": 4467,
+      "sha": "e1c1835cc0799f189b2b639ff7f94fbd95c6892c",
+      "sha256": "4d20b34ad1c6d64765100504ae0e82709b2233da892c0bc509c68915cc2fcebb",
+      "count": 164
+    },
+    {
+      "path": "Loon/combined/overseas-regional.list",
+      "size": 669004,
+      "sha": "fe9d2409b85df219e53c2fc378cef90cf463aa13",
+      "sha256": "61f63b6ed02532c3c1332acccde198f52317ae3bcd988535977dc7d843f3ab58",
+      "count": 23372
+    },
+    {
+      "path": "Loon/combined/samsclub-cn.list",
+      "size": 26,
+      "sha": "558171404f7a3e8361c3669786051a4476a85a1f",
+      "sha256": "b21292df6a27b83e717eba6971c1356595c1f33ffa8242801b8474a75a177f91",
+      "count": 1
+    },
+    {
+      "path": "Loon/combined/shopping.list",
+      "size": 5502,
+      "sha": "8db38a181ac5102935ada47ab83098d06d8585a9",
+      "sha256": "57f568db3c4dbfd5699a636fdee72e5c97b1265f1b1ffdbc6091a1c19cbcd0ec",
+      "count": 209
+    },
+    {
+      "path": "Loon/combined/snapcraft.list",
+      "size": 298,
+      "sha": "c4599782f58f57c22828b660fb693c073563052d",
+      "sha256": "2d9b3110d274ad453aa0e05d2b863120669c534c329b64847cdee88501425405",
+      "count": 7
+    },
+    {
+      "path": "Loon/combined/systems.list",
+      "size": 2372,
+      "sha": "1b7025f40f69f00906fc4e92500e1d51550f3c0a",
+      "sha256": "fc492bc9371a0ff2df8127aa66bc4228dfc893c10997d43fdf5726cf1a98685d",
+      "count": 83
+    },
+    {
+      "path": "Loon/combined/teld.list",
+      "size": 22,
+      "sha": "5bf78450f0625d124b1b8034bc8a394d1c009e15",
+      "sha256": "1b7ed6970601d3925c1545cd08ca79616fd5790ed38f987197c8607344b7e345",
+      "count": 1
+    },
+    {
+      "path": "Loon/combined/tencent-meeting-cn.list",
+      "size": 231,
+      "sha": "0af6a91ba492add4b78ac1a7e7bad8c1965309af",
+      "sha256": "f280f15b99a989ca332e6d6f2fb0a349f7bfde61aecdb2f1489a5f76043f9633",
+      "count": 8
+    },
+    {
+      "path": "Loon/combined/yonghui.list",
+      "size": 29,
+      "sha": "68f636a8eb0067ca7dab7d6ca0b4b1ab3faccd11",
+      "sha256": "b8ef273d40d6bc0b654ef14242c450ecc4af7b096afb7b5a8035968da7f4b1a3",
+      "count": 1
+    },
+    {
+      "path": "Shadowrocket/combined/audio.list",
+      "size": 1417,
+      "sha": "a4e0ceaedb0fb9b18b8c97e6abffc8e57f987524",
+      "sha256": "e26ed6400398e56a4bc0ee40d55b70403c99c1fa57a84b700a5bf447b6010761",
+      "count": 52
+    },
+    {
+      "path": "Shadowrocket/combined/automotive.list",
+      "size": 1076,
+      "sha": "a0589d2d7e42a03dfe21f4ae51593558fb2991c3",
+      "sha256": "6585a1b744f31485a52e01839123d2625ec193ef57e87e91930ca71422c0d8c9",
+      "count": 40
+    },
+    {
+      "path": "Shadowrocket/combined/bandcamp.list",
+      "size": 52,
+      "sha": "01c69838bc775957f76d6d19fa601ce368441d41",
+      "sha256": "a3de1363af006ae5855eae72ea45d260283b8260448846a9383f92fed4e01a3e",
+      "count": 2
+    },
+    {
+      "path": "Shadowrocket/combined/cern.list",
+      "size": 113,
+      "sha": "374bb2dfbc6d4e987d9e894d39099b82dfc53984",
+      "sha256": "bc27dd81fde41f9456acd0dd9ceb48a77ffc5cd4a121f6cab0eb678618578c8f",
+      "count": 5
+    },
+    {
+      "path": "Shadowrocket/combined/cn-video.list",
+      "size": 1658,
+      "sha": "95d3bdb19596ca71e2c72842f174c958d4aa9d65",
+      "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb",
+      "count": 67
+    },
+    {
+      "path": "Shadowrocket/combined/education.list",
+      "size": 3254,
+      "sha": "a9eb76b30a0cb88b1f0c3ca6039132102a68eb6d",
+      "sha256": "b005688ddd10ee74af6b504d8734c3490a61b6c940c04ec1d7436a4f9da96e99",
+      "count": 123
+    },
+    {
+      "path": "Shadowrocket/combined/global-plus.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Shadowrocket/combined/global-reviewed-expanded.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Shadowrocket/combined/government-cn.list",
+      "size": 82,
+      "sha": "b9f6cb6407d81b5df54cdaefd6936ad1de2a8e2a",
+      "sha256": "2fa05a9ce88030a933384aff119354e0db7619d1c033612b407b0194db4fd74a",
+      "count": 4
+    },
+    {
+      "path": "Shadowrocket/combined/le.list",
+      "size": 39,
+      "sha": "f834a28f6a09f5efb920733177ee6e38f986bed9",
+      "sha256": "d724efd12f2069d970420b574a01057d3409125b99d349dfd4241e6837adc944",
+      "count": 2
+    },
+    {
+      "path": "Shadowrocket/combined/mainland-regional.list",
+      "size": 2916491,
+      "sha": "81081b759fedcea77af5dbd8088f46f86953160d",
+      "sha256": "b7de558641e9d3025049d80321777e26f9625cd0785886acc61e6529b749a905",
+      "count": 109809
+    },
+    {
+      "path": "Shadowrocket/combined/media-cn-expanded.list",
+      "size": 1844,
+      "sha": "d7b73c58b991debcbd339ad464271445499fc2c6",
+      "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2",
+      "count": 74
+    },
+    {
+      "path": "Shadowrocket/combined/office-tools.list",
+      "size": 4467,
+      "sha": "e1c1835cc0799f189b2b639ff7f94fbd95c6892c",
+      "sha256": "4d20b34ad1c6d64765100504ae0e82709b2233da892c0bc509c68915cc2fcebb",
+      "count": 164
+    },
+    {
+      "path": "Shadowrocket/combined/overseas-regional.list",
+      "size": 669004,
+      "sha": "fe9d2409b85df219e53c2fc378cef90cf463aa13",
+      "sha256": "61f63b6ed02532c3c1332acccde198f52317ae3bcd988535977dc7d843f3ab58",
+      "count": 23372
+    },
+    {
+      "path": "Shadowrocket/combined/samsclub-cn.list",
+      "size": 26,
+      "sha": "558171404f7a3e8361c3669786051a4476a85a1f",
+      "sha256": "b21292df6a27b83e717eba6971c1356595c1f33ffa8242801b8474a75a177f91",
+      "count": 1
+    },
+    {
+      "path": "Shadowrocket/combined/shopping.list",
+      "size": 5502,
+      "sha": "8db38a181ac5102935ada47ab83098d06d8585a9",
+      "sha256": "57f568db3c4dbfd5699a636fdee72e5c97b1265f1b1ffdbc6091a1c19cbcd0ec",
+      "count": 209
+    },
+    {
+      "path": "Shadowrocket/combined/snapcraft.list",
+      "size": 298,
+      "sha": "c4599782f58f57c22828b660fb693c073563052d",
+      "sha256": "2d9b3110d274ad453aa0e05d2b863120669c534c329b64847cdee88501425405",
+      "count": 7
+    },
+    {
+      "path": "Shadowrocket/combined/systems.list",
+      "size": 2372,
+      "sha": "1b7025f40f69f00906fc4e92500e1d51550f3c0a",
+      "sha256": "fc492bc9371a0ff2df8127aa66bc4228dfc893c10997d43fdf5726cf1a98685d",
+      "count": 83
+    },
+    {
+      "path": "Shadowrocket/combined/teld.list",
+      "size": 22,
+      "sha": "5bf78450f0625d124b1b8034bc8a394d1c009e15",
+      "sha256": "1b7ed6970601d3925c1545cd08ca79616fd5790ed38f987197c8607344b7e345",
+      "count": 1
+    },
+    {
+      "path": "Shadowrocket/combined/tencent-meeting-cn.list",
+      "size": 231,
+      "sha": "0af6a91ba492add4b78ac1a7e7bad8c1965309af",
+      "sha256": "f280f15b99a989ca332e6d6f2fb0a349f7bfde61aecdb2f1489a5f76043f9633",
+      "count": 8
+    },
+    {
+      "path": "Shadowrocket/combined/yonghui.list",
+      "size": 29,
+      "sha": "68f636a8eb0067ca7dab7d6ca0b4b1ab3faccd11",
+      "sha256": "b8ef273d40d6bc0b654ef14242c450ecc4af7b096afb7b5a8035968da7f4b1a3",
+      "count": 1
+    },
+    {
+      "path": "Stash/classical/audio.yaml",
+      "size": 1738,
+      "sha": "087e1ac664c2926acdc6fd3a93018b1ef115d3c1",
+      "sha256": "ccc4a39ceba66b27bd25ec62a414c749bfc719010b27e92470e8f025d7d04553",
+      "count": 52
+    },
+    {
+      "path": "Stash/classical/automotive.yaml",
+      "size": 1325,
+      "sha": "9124b7155c0d7e3ab8a83e4d4fdfe251128bc0ef",
+      "sha256": "b95a84c9381bb2e02deb0daa68a25248300461b71e1b60d0c892b5c6541e5a4a",
+      "count": 40
+    },
+    {
+      "path": "Stash/classical/bandcamp.yaml",
+      "size": 73,
+      "sha": "ea3a0efd95ddc8246f0ebee2952fe190307d2946",
+      "sha256": "fc6738845d569c5cfdbceb80b7e698169d52864a0e701ca693d17d9e9ff88f3f",
+      "count": 2
+    },
+    {
+      "path": "Stash/classical/cern.yaml",
+      "size": 152,
+      "sha": "f7ce8a4d6b086354ba3b68a56b340c966f34eaee",
+      "sha256": "f60df4d7afae68674f19bb4f6834255a5fc170cffa83d2cfe331a0a3e3366fd2",
+      "count": 5
+    },
+    {
+      "path": "Stash/classical/cn-video.yaml",
+      "size": 2069,
+      "sha": "584731624661eb349f52fb1376e9cf81a0994a51",
+      "sha256": "346dd575106185d8290ed2ec7352e98b70e89fd22dfb5e97ff3ead0fd6421d6c",
+      "count": 67
+    },
+    {
+      "path": "Stash/classical/education.yaml",
+      "size": 4001,
+      "sha": "5e228f24d652f300562feca4bc628bd4f7536e54",
+      "sha256": "9096e389c09a16a07e813420f3123ae80784f696fb5f41c1e616f22fd19a6359",
+      "count": 123
+    },
+    {
+      "path": "Stash/classical/global-plus.yaml",
+      "size": 50803,
+      "sha": "a4dbf02f1d83b826180f40abeb04158f9dcd6f24",
+      "sha256": "a523ab876c84747cf25eb6424a3cd5e1d6ed58efff17e51128e46f6f506df5ac",
+      "count": 1542
+    },
+    {
+      "path": "Stash/classical/global-reviewed-expanded.yaml",
+      "size": 50803,
+      "sha": "a4dbf02f1d83b826180f40abeb04158f9dcd6f24",
+      "sha256": "a523ab876c84747cf25eb6424a3cd5e1d6ed58efff17e51128e46f6f506df5ac",
+      "count": 1542
+    },
+    {
+      "path": "Stash/classical/government-cn.yaml",
+      "size": 115,
+      "sha": "dde5726ec40bd9ffbe4764f2db4785fbd7dc7d00",
+      "sha256": "d87a49fce82c06fa70d7d215a2aa0d05fc6534b5b9000ef081860f95f2ba136a",
+      "count": 4
+    },
+    {
+      "path": "Stash/classical/le.yaml",
+      "size": 60,
+      "sha": "d4681a59a92cd2e46a8c9f05b4402a7e4709c63c",
+      "sha256": "d3f48624eff0caf2a19a8e4f8662ffc975c08241ed9520cec1670ae1a8a23991",
+      "count": 2
+    },
+    {
+      "path": "Stash/classical/mainland-regional.yaml",
+      "size": 3575354,
+      "sha": "ea5410c59c9e252ef255bfef0e3b51d5be1faa89",
+      "sha256": "ebdf2ad838086af769574bdeee5e83620883cdbaa66067b5c64fabe03394f1bb",
+      "count": 109809
+    },
+    {
+      "path": "Stash/classical/media-cn-expanded.yaml",
+      "size": 2297,
+      "sha": "75482315b406fff66a203dd53c36064acc231562",
+      "sha256": "c9b761e3f6a53b80ad18f8c59df1f32fc38b39bfbfe6172bc130fc4162bb392b",
+      "count": 74
+    },
+    {
+      "path": "Stash/classical/office-tools.yaml",
+      "size": 5460,
+      "sha": "2f2ac86f8f51b62d9907c51d12f125a5720c69a0",
+      "sha256": "29586e8a95f91828164fdc396ad47b0d76720bd000b64840cb7144bf4db68ca8",
+      "count": 164
+    },
+    {
+      "path": "Stash/classical/overseas-regional.yaml",
+      "size": 809245,
+      "sha": "26a0c439926e7f8483ad95d8af2aceed72c06597",
+      "sha256": "327b01d59e399b2b79478d7314461c1043a034633c84e7e611de072cba6e9aae",
+      "count": 23372
+    },
+    {
+      "path": "Stash/classical/samsclub-cn.yaml",
+      "size": 41,
+      "sha": "3a589c5e6b26231ccfbcab00ba6496435b0d643d",
+      "sha256": "fa5eb56f04cdfd7f0494dfd69faeed5e59f3178e56b085f63b9525cd310efa5e",
+      "count": 1
+    },
+    {
+      "path": "Stash/classical/shopping.yaml",
+      "size": 6765,
+      "sha": "1a675c2b3a86fe4fb2380a9b7b8e5e7477e005de",
+      "sha256": "30210a10324d55e44578632f442170433f2f207fc924dace32cbeceb3c7d2976",
+      "count": 209
+    },
+    {
+      "path": "Stash/classical/snapcraft.yaml",
+      "size": 349,
+      "sha": "343ce8861c71120f646c178f3dd4e71f4aab3394",
+      "sha256": "ed007ccf39091ca16d591cb992be0be80b1d6fc5ec11492a370315ca3be40c91",
+      "count": 7
+    },
+    {
+      "path": "Stash/classical/systems.yaml",
+      "size": 2879,
+      "sha": "69747be1dc1dc2dda4a235671466f8bb2cc60aef",
+      "sha256": "e6bf79c369a4058567f761907753fa66af91b4ac8fe79019c4f20ace439e29ec",
+      "count": 83
+    },
+    {
+      "path": "Stash/classical/teld.yaml",
+      "size": 37,
+      "sha": "684f59b78c1c5c3de158a8e807070937bcee7dfc",
+      "sha256": "49e217c8c3b0927d7d9fdceefad7e9cbe541543a10388896e2bf6ca8f17f5e91",
+      "count": 1
+    },
+    {
+      "path": "Stash/classical/tencent-meeting-cn.yaml",
+      "size": 288,
+      "sha": "dad4c2e8f388f74d973531dcbf20244115c58d47",
+      "sha256": "41930762a04f24bb2026b716d6522220a144fcd0b08be5e0198d5bc6023ea852",
+      "count": 8
+    },
+    {
+      "path": "Stash/classical/yonghui.yaml",
+      "size": 44,
+      "sha": "54490b267da416c9ec69fd451631a3ae69203c93",
+      "sha256": "8946656d98c31fd8ca451a2a1162d2bae70255e7bb56e2b091e3cc90aa08d178",
+      "count": 1
+    },
+    {
+      "path": "Stash/domain/audio.yaml",
+      "size": 1149,
+      "sha": "7e5f2889895e5cac1b2de183ca0d1840a724d784",
+      "sha256": "27559ea893e03cde4e1dc37bf274a4fa86d338d47f07f01756b8693e2f4b9e3e",
+      "count": 52
+    },
+    {
+      "path": "Stash/domain/automotive.yaml",
+      "size": 845,
+      "sha": "35ae70042a965c858332c24ca37fa1c54b37a7f6",
+      "sha256": "0161396225fc9f9b6534df02e31278bb2a27e2a218807efcf1bccbd5aa9a31ea",
+      "count": 40
+    },
+    {
+      "path": "Stash/domain/bandcamp.yaml",
+      "size": 54,
+      "sha": "e6e55cac77c3865aa77b81f8af620ca8509b00bb",
+      "sha256": "0b0b4532ac17a3c2bcf133b7fa62b1bb30734dbb5b47db954ef5907ddb4c808c",
+      "count": 2
+    },
+    {
+      "path": "Stash/domain/cern.yaml",
+      "size": 112,
+      "sha": "a2af0cc87450c0a937ba9e89ae2a48ed7893170b",
+      "sha256": "7262d8d2653d54da8d8eb6712447031187d7dd7dee3ac065cfd98c90a8eecbd9",
+      "count": 5
+    },
+    {
+      "path": "Stash/domain/cn-video.yaml",
+      "size": 1295,
+      "sha": "3846f650c73456b584f2e241319e535a4416e8ee",
+      "sha256": "b82c2ba6345fa04da06d9d21aaa9b344b0e62f369adcb13b859855d690cb23f8",
+      "count": 67
+    },
+    {
+      "path": "Stash/domain/education.yaml",
+      "size": 2560,
+      "sha": "44990afaba3d3581dd666b0db842f3abe14f5092",
+      "sha256": "7152138dae540e00d2ae5fdd54b399973c94899a796de10fb84a0b2e0d9bda96",
+      "count": 123
+    },
+    {
+      "path": "Stash/domain/global-plus.yaml",
+      "size": 32504,
+      "sha": "b4b57ebaf82cfa2af15e0a65a1dbb1f7be7d8447",
+      "sha256": "30cead4c5b0f3a44ca29757ab47c269158251016bda55bbae266b013975f1d72",
+      "count": 1542
+    },
+    {
+      "path": "Stash/domain/global-reviewed-expanded.yaml",
+      "size": 32504,
+      "sha": "b4b57ebaf82cfa2af15e0a65a1dbb1f7be7d8447",
+      "sha256": "30cead4c5b0f3a44ca29757ab47c269158251016bda55bbae266b013975f1d72",
+      "count": 1542
+    },
+    {
+      "path": "Stash/domain/government-cn.yaml",
+      "size": 82,
+      "sha": "4954cd442ee3272057277f808661c1ff10b06e32",
+      "sha256": "506d028196e81d7817186b78c054fbdf88ddfbb6ca82f3bd50da8a81fc61baac",
+      "count": 4
+    },
+    {
+      "path": "Stash/domain/le.yaml",
+      "size": 41,
+      "sha": "810ea42d322abb3ba529ed39971d407b09dd433b",
+      "sha256": "163472381c31b55b7b924399d0a5907b48bfcf48221b37f065434155bd87299d",
+      "count": 2
+    },
+    {
+      "path": "Stash/domain/mainland-regional.yaml",
+      "size": 2257701,
+      "sha": "cb9ca287ec098a0ae8e8e8c4613524da8e865f9e",
+      "sha256": "9312a6e89acececb3f4f126adc937f931402dce33c5a7ff1e5965ee459516345",
+      "count": 109809
+    },
+    {
+      "path": "Stash/domain/media-cn-expanded.yaml",
+      "size": 1439,
+      "sha": "7e59cc6bac8430b943e017bed8300a59d35964cb",
+      "sha256": "d4e60e0a4208834c6aff8ad7a8e10685c91c2bce4d2708801e78e3f445601191",
+      "count": 74
+    },
+    {
+      "path": "Stash/domain/office-tools.yaml",
+      "size": 3542,
+      "sha": "af68ade3b190e619122b410ade4fe80021361627",
+      "sha256": "c92e555fbaef16ee9f2c6328134cd13c9d9203777bd4853040f41736d5550e17",
+      "count": 164
+    },
+    {
+      "path": "Stash/domain/overseas-regional.yaml",
+      "size": 529321,
+      "sha": "8f58868f2167c977523e6be2140fb46b56a8fd21",
+      "sha256": "3ded25f54549bcbc100ea680c21c86aef32b60465cae5ffaf0d2df31dfeb5a91",
+      "count": 23372
+    },
+    {
+      "path": "Stash/domain/samsclub-cn.yaml",
+      "size": 29,
+      "sha": "4714b9ab39008d5d485fd7f8fe6a5c4dae753b93",
+      "sha256": "2f64e3083f972c429896d5617024990082222bd0421654aae1a1b02ce7a06991",
+      "count": 1
+    },
+    {
+      "path": "Stash/domain/shopping.yaml",
+      "size": 4257,
+      "sha": "ef54c4f0c427c730467e037e172dae0e8c24931f",
+      "sha256": "117646eecafa584dbbeda4b80c50ff1d55ce35d7a7f20527168efbe3b4aaa060",
+      "count": 209
+    },
+    {
+      "path": "Stash/domain/snapcraft.yaml",
+      "size": 295,
+      "sha": "68e8281451b8401a7e48d2e21279465e47e5f817",
+      "sha256": "dee719fb90757efa861c9bc4a4d3f28570f94623f64900bb73fa44c007635e51",
+      "count": 7
+    },
+    {
+      "path": "Stash/domain/systems.yaml",
+      "size": 1913,
+      "sha": "1ec12d8904d377a94852ccbcdf2b4655b6e7e18a",
+      "sha256": "76f66c4899ae29c0089903285a0a0256b2ac2e3023aa2aa47be7817de463df19",
+      "count": 83
+    },
+    {
+      "path": "Stash/domain/teld.yaml",
+      "size": 25,
+      "sha": "c6125f1e74982c8daa57734fbe02cbe6e6658ee7",
+      "sha256": "47f481d82294a41c445a2b4e8e79e0d4b6c1fdf7ab188e275a451ec6eb7b2470",
+      "count": 1
+    },
+    {
+      "path": "Stash/domain/tencent-meeting-cn.yaml",
+      "size": 207,
+      "sha": "1de409f290601d43455b8bd54f1903e9974fe249",
+      "sha256": "75c680d40c3613f94b3de66b02eaba9ac968b896fb8e04a481e911aa04418b2a",
+      "count": 8
+    },
+    {
+      "path": "Stash/domain/yonghui.yaml",
+      "size": 32,
+      "sha": "e4d1eee7f95764f949f630e118cbc5f5c7de4898",
+      "sha256": "58cdddce973ce0c01e202441dc530984e7b5fa4190d768b5d532b52cae0d3033",
+      "count": 1
+    },
+    {
+      "path": "Surge/combined/audio.list",
+      "size": 1417,
+      "sha": "a4e0ceaedb0fb9b18b8c97e6abffc8e57f987524",
+      "sha256": "e26ed6400398e56a4bc0ee40d55b70403c99c1fa57a84b700a5bf447b6010761",
+      "count": 52
+    },
+    {
+      "path": "Surge/combined/automotive.list",
+      "size": 1076,
+      "sha": "a0589d2d7e42a03dfe21f4ae51593558fb2991c3",
+      "sha256": "6585a1b744f31485a52e01839123d2625ec193ef57e87e91930ca71422c0d8c9",
+      "count": 40
+    },
+    {
+      "path": "Surge/combined/bandcamp.list",
+      "size": 52,
+      "sha": "01c69838bc775957f76d6d19fa601ce368441d41",
+      "sha256": "a3de1363af006ae5855eae72ea45d260283b8260448846a9383f92fed4e01a3e",
+      "count": 2
+    },
+    {
+      "path": "Surge/combined/cern.list",
+      "size": 113,
+      "sha": "374bb2dfbc6d4e987d9e894d39099b82dfc53984",
+      "sha256": "bc27dd81fde41f9456acd0dd9ceb48a77ffc5cd4a121f6cab0eb678618578c8f",
+      "count": 5
+    },
+    {
+      "path": "Surge/combined/cn-video.list",
+      "size": 1658,
+      "sha": "95d3bdb19596ca71e2c72842f174c958d4aa9d65",
+      "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb",
+      "count": 67
+    },
+    {
+      "path": "Surge/combined/education.list",
+      "size": 3254,
+      "sha": "a9eb76b30a0cb88b1f0c3ca6039132102a68eb6d",
+      "sha256": "b005688ddd10ee74af6b504d8734c3490a61b6c940c04ec1d7436a4f9da96e99",
+      "count": 123
+    },
+    {
+      "path": "Surge/combined/global-plus.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Surge/combined/global-reviewed-expanded.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Surge/combined/government-cn.list",
+      "size": 82,
+      "sha": "b9f6cb6407d81b5df54cdaefd6936ad1de2a8e2a",
+      "sha256": "2fa05a9ce88030a933384aff119354e0db7619d1c033612b407b0194db4fd74a",
+      "count": 4
+    },
+    {
+      "path": "Surge/combined/le.list",
+      "size": 39,
+      "sha": "f834a28f6a09f5efb920733177ee6e38f986bed9",
+      "sha256": "d724efd12f2069d970420b574a01057d3409125b99d349dfd4241e6837adc944",
+      "count": 2
+    },
+    {
+      "path": "Surge/combined/mainland-regional.list",
+      "size": 2916491,
+      "sha": "81081b759fedcea77af5dbd8088f46f86953160d",
+      "sha256": "b7de558641e9d3025049d80321777e26f9625cd0785886acc61e6529b749a905",
+      "count": 109809
+    },
+    {
+      "path": "Surge/combined/media-cn-expanded.list",
+      "size": 1844,
+      "sha": "d7b73c58b991debcbd339ad464271445499fc2c6",
+      "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2",
+      "count": 74
+    },
+    {
+      "path": "Surge/combined/office-tools.list",
+      "size": 4467,
+      "sha": "e1c1835cc0799f189b2b639ff7f94fbd95c6892c",
+      "sha256": "4d20b34ad1c6d64765100504ae0e82709b2233da892c0bc509c68915cc2fcebb",
+      "count": 164
+    },
+    {
+      "path": "Surge/combined/overseas-regional.list",
+      "size": 669004,
+      "sha": "fe9d2409b85df219e53c2fc378cef90cf463aa13",
+      "sha256": "61f63b6ed02532c3c1332acccde198f52317ae3bcd988535977dc7d843f3ab58",
+      "count": 23372
+    },
+    {
+      "path": "Surge/combined/samsclub-cn.list",
+      "size": 26,
+      "sha": "558171404f7a3e8361c3669786051a4476a85a1f",
+      "sha256": "b21292df6a27b83e717eba6971c1356595c1f33ffa8242801b8474a75a177f91",
+      "count": 1
+    },
+    {
+      "path": "Surge/combined/shopping.list",
+      "size": 5502,
+      "sha": "8db38a181ac5102935ada47ab83098d06d8585a9",
+      "sha256": "57f568db3c4dbfd5699a636fdee72e5c97b1265f1b1ffdbc6091a1c19cbcd0ec",
+      "count": 209
+    },
+    {
+      "path": "Surge/combined/snapcraft.list",
+      "size": 298,
+      "sha": "c4599782f58f57c22828b660fb693c073563052d",
+      "sha256": "2d9b3110d274ad453aa0e05d2b863120669c534c329b64847cdee88501425405",
+      "count": 7
+    },
+    {
+      "path": "Surge/combined/systems.list",
+      "size": 2372,
+      "sha": "1b7025f40f69f00906fc4e92500e1d51550f3c0a",
+      "sha256": "fc492bc9371a0ff2df8127aa66bc4228dfc893c10997d43fdf5726cf1a98685d",
+      "count": 83
+    },
+    {
+      "path": "Surge/combined/teld.list",
+      "size": 22,
+      "sha": "5bf78450f0625d124b1b8034bc8a394d1c009e15",
+      "sha256": "1b7ed6970601d3925c1545cd08ca79616fd5790ed38f987197c8607344b7e345",
+      "count": 1
+    },
+    {
+      "path": "Surge/combined/tencent-meeting-cn.list",
+      "size": 231,
+      "sha": "0af6a91ba492add4b78ac1a7e7bad8c1965309af",
+      "sha256": "f280f15b99a989ca332e6d6f2fb0a349f7bfde61aecdb2f1489a5f76043f9633",
+      "count": 8
+    },
+    {
+      "path": "Surge/combined/yonghui.list",
+      "size": 29,
+      "sha": "68f636a8eb0067ca7dab7d6ca0b4b1ab3faccd11",
+      "sha256": "b8ef273d40d6bc0b654ef14242c450ecc4af7b096afb7b5a8035968da7f4b1a3",
+      "count": 1
+    },
+    {
+      "path": "Surge/domain/audio.list",
+      "size": 783,
+      "sha": "a4a04a43636d28f7327c450c90ab64b5c0a2b6e8",
+      "sha256": "03195b6503c47661654f5c336e719c84ad0afe85ad5960a057653f87551e8ed7",
+      "count": 52
+    },
+    {
+      "path": "Surge/domain/automotive.list",
+      "size": 556,
+      "sha": "2013b95e9fc97d17f298fb9b3e930597d70366e9",
+      "sha256": "35af6e2a70c2bc8f22e3106db8f37b13779484eec6ad5300cf6ed5adde00451d",
+      "count": 40
+    },
+    {
+      "path": "Surge/domain/bandcamp.list",
+      "size": 32,
+      "sha": "bc6397fc0372de819cfa1c0ea4e113395bce7b93",
+      "sha256": "49051858f927a0bcba784ba6e53e72b98ebd6b07150a5bf93249e8c287ee2213",
+      "count": 2
+    },
+    {
+      "path": "Surge/domain/cern.list",
+      "size": 72,
+      "sha": "e777417f10df241835b05f07e3b5c99dae7c6d7a",
+      "sha256": "0ac90486de2af1c14f78b80ee3ff75f82ae1d2c9a0cfd098e31ed15263f0b12b",
+      "count": 5
+    },
+    {
+      "path": "Surge/domain/cn-video.list",
+      "size": 823,
+      "sha": "42032e92951c3f6d3e07c1c30a8a10977a5913ba",
+      "sha256": "86982c9aeda0fb5a8d2708c733ec06bcd20fad93e9b0bb077fcf792c88aac0d7",
+      "count": 67
+    },
+    {
+      "path": "Surge/domain/education.list",
+      "size": 1697,
+      "sha": "87ae3933085a88cc6935745c5f9283d2731ab744",
+      "sha256": "b846d1aed4a9989525e5261e12f1f1e2a2652c9612ab6dc5562fe8979cfb0e72",
+      "count": 123
+    },
+    {
+      "path": "Surge/domain/global-plus.list",
+      "size": 21742,
+      "sha": "aaf8aebd035ae6e3bdc65bfbd8ffb9fbfcbd131d",
+      "sha256": "7636c082855d075c32218b9f604369888581a051adf3948039619b9ede8e582f",
+      "count": 1542
+    },
+    {
+      "path": "Surge/domain/global-reviewed-expanded.list",
+      "size": 21742,
+      "sha": "aaf8aebd035ae6e3bdc65bfbd8ffb9fbfcbd131d",
+      "sha256": "7636c082855d075c32218b9f604369888581a051adf3948039619b9ede8e582f",
+      "count": 1542
+    },
+    {
+      "path": "Surge/domain/government-cn.list",
+      "size": 48,
+      "sha": "0c39849dd5e89d06884e42977e4dc7ec3c2039f7",
+      "sha256": "cd7e884e0d8bcd7166e73e78eedcfaf4e4d535a68b1827bb345e6220bf46bdde",
+      "count": 4
+    },
+    {
+      "path": "Surge/domain/le.list",
+      "size": 19,
+      "sha": "2d9ae7720029f98aaaa6f81521e51b15a6daf0e9",
+      "sha256": "fa3f156a2fee4ae370d591a4087d2297027682acb5e6dca2cde803c0e915bf2e",
+      "count": 2
+    },
+    {
+      "path": "Surge/domain/mainland-regional.list",
+      "size": 1489040,
+      "sha": "2174e683d6ca7f9f87d90d8ddb7597fc8f609de0",
+      "sha256": "67ba172ddafab111ef3af8bff16db26595b74580713b6ccf64f186d6c7be2613",
+      "count": 109809
+    },
+    {
+      "path": "Surge/domain/media-cn-expanded.list",
+      "size": 918,
+      "sha": "7aa9c786baa8c7774ded64a10057e3fac46f8739",
+      "sha256": "2e9c807fc11f7e4bab50c4f49e43515afea147d736b011762cbf3a646ff1fbd7",
+      "count": 74
+    },
+    {
+      "path": "Surge/domain/office-tools.list",
+      "size": 2395,
+      "sha": "d70329975b10f68823e4d8b586c42c30d70789d1",
+      "sha256": "e1303bab33c4583b951c8c060ff7df5c102d2b45c3e857a78515cffee26eb304",
+      "count": 164
+    },
+    {
+      "path": "Surge/domain/overseas-regional.list",
+      "size": 365816,
+      "sha": "dcfd6dd8158dd43a85a012209fb8d47efef2f827",
+      "sha256": "63884e3c51028805064dfea2af2849537190cb883f8675788bb8168350ac773a",
+      "count": 23372
+    },
+    {
+      "path": "Surge/domain/samsclub-cn.list",
+      "size": 13,
+      "sha": "303eaa960f9532080e7aae586c15cc5d0a3cbe7a",
+      "sha256": "5e5b14b91e3c66f4dd79740120707e2cdbfbe42072d04ec03ea93a1a61e545f3",
+      "count": 1
+    },
+    {
+      "path": "Surge/domain/shopping.list",
+      "size": 2785,
+      "sha": "ac6eaa87c0a6e03ad7de6d7b73e63216822a5c48",
+      "sha256": "7b9121b35908d743ac79022d9f74016f56ca034acee91bea96260828ee4e6b8b",
+      "count": 209
+    },
+    {
+      "path": "Surge/domain/snapcraft.list",
+      "size": 243,
+      "sha": "087f82742b5ce4a9e13d83bbfcf6c04b74853709",
+      "sha256": "15d8712ecff9315597d9b2c49700c124649fdfbeb65e7c2b91a00333bba93669",
+      "count": 7
+    },
+    {
+      "path": "Surge/domain/systems.list",
+      "size": 1329,
+      "sha": "fe48bf6c0442bf9857b9407c01d783a9748c985f",
+      "sha256": "7e3c8435f88941b38f5047bf3155352778699b8df27d0abf433cb1f3507d4ecf",
+      "count": 83
+    },
+    {
+      "path": "Surge/domain/teld.list",
+      "size": 9,
+      "sha": "65ddc0061239e1b6664b2a6890e484a55a27a707",
+      "sha256": "04cdbdf46f4418b6ab14cd51c8e28be0fcc88308115c849763c04f212a8babbd",
+      "count": 1
+    },
+    {
+      "path": "Surge/domain/tencent-meeting-cn.list",
+      "size": 145,
+      "sha": "6126636df19e1ae35cf55ee4054cb0023a0fff3d",
+      "sha256": "6e19948f3d624537058391201d621d97f8371346e5c0bd953557f1a89e93f2af",
+      "count": 8
+    },
+    {
+      "path": "Surge/domain/yonghui.list",
+      "size": 16,
+      "sha": "5f1e83a6800b5c4c15f56daadcbda9b8984cf671",
+      "sha256": "219fc57ca8a3b7362ab14af8bd668cc91f51736e92d621873b96c44289bf2060",
+      "count": 1
+    },
+    {
+      "path": "Surge/non-ip/audio.list",
+      "size": 1417,
+      "sha": "a4e0ceaedb0fb9b18b8c97e6abffc8e57f987524",
+      "sha256": "e26ed6400398e56a4bc0ee40d55b70403c99c1fa57a84b700a5bf447b6010761",
+      "count": 52
+    },
+    {
+      "path": "Surge/non-ip/automotive.list",
+      "size": 1076,
+      "sha": "a0589d2d7e42a03dfe21f4ae51593558fb2991c3",
+      "sha256": "6585a1b744f31485a52e01839123d2625ec193ef57e87e91930ca71422c0d8c9",
+      "count": 40
+    },
+    {
+      "path": "Surge/non-ip/bandcamp.list",
+      "size": 52,
+      "sha": "01c69838bc775957f76d6d19fa601ce368441d41",
+      "sha256": "a3de1363af006ae5855eae72ea45d260283b8260448846a9383f92fed4e01a3e",
+      "count": 2
+    },
+    {
+      "path": "Surge/non-ip/cern.list",
+      "size": 113,
+      "sha": "374bb2dfbc6d4e987d9e894d39099b82dfc53984",
+      "sha256": "bc27dd81fde41f9456acd0dd9ceb48a77ffc5cd4a121f6cab0eb678618578c8f",
+      "count": 5
+    },
+    {
+      "path": "Surge/non-ip/cn-video.list",
+      "size": 1658,
+      "sha": "95d3bdb19596ca71e2c72842f174c958d4aa9d65",
+      "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb",
+      "count": 67
+    },
+    {
+      "path": "Surge/non-ip/education.list",
+      "size": 3254,
+      "sha": "a9eb76b30a0cb88b1f0c3ca6039132102a68eb6d",
+      "sha256": "b005688ddd10ee74af6b504d8734c3490a61b6c940c04ec1d7436a4f9da96e99",
+      "count": 123
+    },
+    {
+      "path": "Surge/non-ip/global-plus.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Surge/non-ip/global-reviewed-expanded.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61",
+      "count": 1542
+    },
+    {
+      "path": "Surge/non-ip/government-cn.list",
+      "size": 82,
+      "sha": "b9f6cb6407d81b5df54cdaefd6936ad1de2a8e2a",
+      "sha256": "2fa05a9ce88030a933384aff119354e0db7619d1c033612b407b0194db4fd74a",
+      "count": 4
+    },
+    {
+      "path": "Surge/non-ip/le.list",
+      "size": 39,
+      "sha": "f834a28f6a09f5efb920733177ee6e38f986bed9",
+      "sha256": "d724efd12f2069d970420b574a01057d3409125b99d349dfd4241e6837adc944",
+      "count": 2
+    },
+    {
+      "path": "Surge/non-ip/mainland-regional.list",
+      "size": 2916491,
+      "sha": "81081b759fedcea77af5dbd8088f46f86953160d",
+      "sha256": "b7de558641e9d3025049d80321777e26f9625cd0785886acc61e6529b749a905",
+      "count": 109809
+    },
+    {
+      "path": "Surge/non-ip/media-cn-expanded.list",
+      "size": 1844,
+      "sha": "d7b73c58b991debcbd339ad464271445499fc2c6",
+      "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2",
+      "count": 74
+    },
+    {
+      "path": "Surge/non-ip/office-tools.list",
+      "size": 4467,
+      "sha": "e1c1835cc0799f189b2b639ff7f94fbd95c6892c",
+      "sha256": "4d20b34ad1c6d64765100504ae0e82709b2233da892c0bc509c68915cc2fcebb",
+      "count": 164
+    },
+    {
+      "path": "Surge/non-ip/overseas-regional.list",
+      "size": 669004,
+      "sha": "fe9d2409b85df219e53c2fc378cef90cf463aa13",
+      "sha256": "61f63b6ed02532c3c1332acccde198f52317ae3bcd988535977dc7d843f3ab58",
+      "count": 23372
+    },
+    {
+      "path": "Surge/non-ip/samsclub-cn.list",
+      "size": 26,
+      "sha": "558171404f7a3e8361c3669786051a4476a85a1f",
+      "sha256": "b21292df6a27b83e717eba6971c1356595c1f33ffa8242801b8474a75a177f91",
+      "count": 1
+    },
+    {
+      "path": "Surge/non-ip/shopping.list",
+      "size": 5502,
+      "sha": "8db38a181ac5102935ada47ab83098d06d8585a9",
+      "sha256": "57f568db3c4dbfd5699a636fdee72e5c97b1265f1b1ffdbc6091a1c19cbcd0ec",
+      "count": 209
+    },
+    {
+      "path": "Surge/non-ip/snapcraft.list",
+      "size": 298,
+      "sha": "c4599782f58f57c22828b660fb693c073563052d",
+      "sha256": "2d9b3110d274ad453aa0e05d2b863120669c534c329b64847cdee88501425405",
+      "count": 7
+    },
+    {
+      "path": "Surge/non-ip/systems.list",
+      "size": 2372,
+      "sha": "1b7025f40f69f00906fc4e92500e1d51550f3c0a",
+      "sha256": "fc492bc9371a0ff2df8127aa66bc4228dfc893c10997d43fdf5726cf1a98685d",
+      "count": 83
+    },
+    {
+      "path": "Surge/non-ip/teld.list",
+      "size": 22,
+      "sha": "5bf78450f0625d124b1b8034bc8a394d1c009e15",
+      "sha256": "1b7ed6970601d3925c1545cd08ca79616fd5790ed38f987197c8607344b7e345",
+      "count": 1
+    },
+    {
+      "path": "Surge/non-ip/tencent-meeting-cn.list",
+      "size": 231,
+      "sha": "0af6a91ba492add4b78ac1a7e7bad8c1965309af",
+      "sha256": "f280f15b99a989ca332e6d6f2fb0a349f7bfde61aecdb2f1489a5f76043f9633",
+      "count": 8
+    },
+    {
+      "path": "Surge/non-ip/yonghui.list",
+      "size": 29,
+      "sha": "68f636a8eb0067ca7dab7d6ca0b4b1ab3faccd11",
+      "sha256": "b8ef273d40d6bc0b654ef14242c450ecc4af7b096afb7b5a8035968da7f4b1a3",
+      "count": 1
+    },
+    {
+      "path": "mihomo/classical/audio.yaml",
+      "size": 1738,
+      "sha": "087e1ac664c2926acdc6fd3a93018b1ef115d3c1",
+      "sha256": "ccc4a39ceba66b27bd25ec62a414c749bfc719010b27e92470e8f025d7d04553",
+      "count": 52
+    },
+    {
+      "path": "mihomo/classical/automotive.yaml",
+      "size": 1325,
+      "sha": "9124b7155c0d7e3ab8a83e4d4fdfe251128bc0ef",
+      "sha256": "b95a84c9381bb2e02deb0daa68a25248300461b71e1b60d0c892b5c6541e5a4a",
+      "count": 40
+    },
+    {
+      "path": "mihomo/classical/bandcamp.yaml",
+      "size": 73,
+      "sha": "ea3a0efd95ddc8246f0ebee2952fe190307d2946",
+      "sha256": "fc6738845d569c5cfdbceb80b7e698169d52864a0e701ca693d17d9e9ff88f3f",
+      "count": 2
+    },
+    {
+      "path": "mihomo/classical/cern.yaml",
+      "size": 152,
+      "sha": "f7ce8a4d6b086354ba3b68a56b340c966f34eaee",
+      "sha256": "f60df4d7afae68674f19bb4f6834255a5fc170cffa83d2cfe331a0a3e3366fd2",
+      "count": 5
+    },
+    {
+      "path": "mihomo/classical/cn-video.yaml",
+      "size": 2069,
+      "sha": "584731624661eb349f52fb1376e9cf81a0994a51",
+      "sha256": "346dd575106185d8290ed2ec7352e98b70e89fd22dfb5e97ff3ead0fd6421d6c",
+      "count": 67
+    },
+    {
+      "path": "mihomo/classical/education.yaml",
+      "size": 4001,
+      "sha": "5e228f24d652f300562feca4bc628bd4f7536e54",
+      "sha256": "9096e389c09a16a07e813420f3123ae80784f696fb5f41c1e616f22fd19a6359",
+      "count": 123
+    },
+    {
+      "path": "mihomo/classical/global-plus.yaml",
+      "size": 50803,
+      "sha": "a4dbf02f1d83b826180f40abeb04158f9dcd6f24",
+      "sha256": "a523ab876c84747cf25eb6424a3cd5e1d6ed58efff17e51128e46f6f506df5ac",
+      "count": 1542
+    },
+    {
+      "path": "mihomo/classical/global-reviewed-expanded.yaml",
+      "size": 50803,
+      "sha": "a4dbf02f1d83b826180f40abeb04158f9dcd6f24",
+      "sha256": "a523ab876c84747cf25eb6424a3cd5e1d6ed58efff17e51128e46f6f506df5ac",
+      "count": 1542
+    },
+    {
+      "path": "mihomo/classical/government-cn.yaml",
+      "size": 115,
+      "sha": "dde5726ec40bd9ffbe4764f2db4785fbd7dc7d00",
+      "sha256": "d87a49fce82c06fa70d7d215a2aa0d05fc6534b5b9000ef081860f95f2ba136a",
+      "count": 4
+    },
+    {
+      "path": "mihomo/classical/le.yaml",
+      "size": 60,
+      "sha": "d4681a59a92cd2e46a8c9f05b4402a7e4709c63c",
+      "sha256": "d3f48624eff0caf2a19a8e4f8662ffc975c08241ed9520cec1670ae1a8a23991",
+      "count": 2
+    },
+    {
+      "path": "mihomo/classical/mainland-regional.yaml",
+      "size": 3575354,
+      "sha": "ea5410c59c9e252ef255bfef0e3b51d5be1faa89",
+      "sha256": "ebdf2ad838086af769574bdeee5e83620883cdbaa66067b5c64fabe03394f1bb",
+      "count": 109809
+    },
+    {
+      "path": "mihomo/classical/media-cn-expanded.yaml",
+      "size": 2297,
+      "sha": "75482315b406fff66a203dd53c36064acc231562",
+      "sha256": "c9b761e3f6a53b80ad18f8c59df1f32fc38b39bfbfe6172bc130fc4162bb392b",
+      "count": 74
+    },
+    {
+      "path": "mihomo/classical/office-tools.yaml",
+      "size": 5460,
+      "sha": "2f2ac86f8f51b62d9907c51d12f125a5720c69a0",
+      "sha256": "29586e8a95f91828164fdc396ad47b0d76720bd000b64840cb7144bf4db68ca8",
+      "count": 164
+    },
+    {
+      "path": "mihomo/classical/overseas-regional.yaml",
+      "size": 809245,
+      "sha": "26a0c439926e7f8483ad95d8af2aceed72c06597",
+      "sha256": "327b01d59e399b2b79478d7314461c1043a034633c84e7e611de072cba6e9aae",
+      "count": 23372
+    },
+    {
+      "path": "mihomo/classical/samsclub-cn.yaml",
+      "size": 41,
+      "sha": "3a589c5e6b26231ccfbcab00ba6496435b0d643d",
+      "sha256": "fa5eb56f04cdfd7f0494dfd69faeed5e59f3178e56b085f63b9525cd310efa5e",
+      "count": 1
+    },
+    {
+      "path": "mihomo/classical/shopping.yaml",
+      "size": 6765,
+      "sha": "1a675c2b3a86fe4fb2380a9b7b8e5e7477e005de",
+      "sha256": "30210a10324d55e44578632f442170433f2f207fc924dace32cbeceb3c7d2976",
+      "count": 209
+    },
+    {
+      "path": "mihomo/classical/snapcraft.yaml",
+      "size": 349,
+      "sha": "343ce8861c71120f646c178f3dd4e71f4aab3394",
+      "sha256": "ed007ccf39091ca16d591cb992be0be80b1d6fc5ec11492a370315ca3be40c91",
+      "count": 7
+    },
+    {
+      "path": "mihomo/classical/systems.yaml",
+      "size": 2879,
+      "sha": "69747be1dc1dc2dda4a235671466f8bb2cc60aef",
+      "sha256": "e6bf79c369a4058567f761907753fa66af91b4ac8fe79019c4f20ace439e29ec",
+      "count": 83
+    },
+    {
+      "path": "mihomo/classical/teld.yaml",
+      "size": 37,
+      "sha": "684f59b78c1c5c3de158a8e807070937bcee7dfc",
+      "sha256": "49e217c8c3b0927d7d9fdceefad7e9cbe541543a10388896e2bf6ca8f17f5e91",
+      "count": 1
+    },
+    {
+      "path": "mihomo/classical/tencent-meeting-cn.yaml",
+      "size": 288,
+      "sha": "dad4c2e8f388f74d973531dcbf20244115c58d47",
+      "sha256": "41930762a04f24bb2026b716d6522220a144fcd0b08be5e0198d5bc6023ea852",
+      "count": 8
+    },
+    {
+      "path": "mihomo/classical/yonghui.yaml",
+      "size": 44,
+      "sha": "54490b267da416c9ec69fd451631a3ae69203c93",
+      "sha256": "8946656d98c31fd8ca451a2a1162d2bae70255e7bb56e2b091e3cc90aa08d178",
+      "count": 1
+    },
+    {
+      "path": "mihomo/domain/audio.yaml",
+      "size": 1149,
+      "sha": "7e5f2889895e5cac1b2de183ca0d1840a724d784",
+      "sha256": "27559ea893e03cde4e1dc37bf274a4fa86d338d47f07f01756b8693e2f4b9e3e",
+      "count": 52
+    },
+    {
+      "path": "mihomo/domain/automotive.yaml",
+      "size": 845,
+      "sha": "35ae70042a965c858332c24ca37fa1c54b37a7f6",
+      "sha256": "0161396225fc9f9b6534df02e31278bb2a27e2a218807efcf1bccbd5aa9a31ea",
+      "count": 40
+    },
+    {
+      "path": "mihomo/domain/bandcamp.yaml",
+      "size": 54,
+      "sha": "e6e55cac77c3865aa77b81f8af620ca8509b00bb",
+      "sha256": "0b0b4532ac17a3c2bcf133b7fa62b1bb30734dbb5b47db954ef5907ddb4c808c",
+      "count": 2
+    },
+    {
+      "path": "mihomo/domain/cern.yaml",
+      "size": 112,
+      "sha": "a2af0cc87450c0a937ba9e89ae2a48ed7893170b",
+      "sha256": "7262d8d2653d54da8d8eb6712447031187d7dd7dee3ac065cfd98c90a8eecbd9",
+      "count": 5
+    },
+    {
+      "path": "mihomo/domain/cn-video.yaml",
+      "size": 1295,
+      "sha": "3846f650c73456b584f2e241319e535a4416e8ee",
+      "sha256": "b82c2ba6345fa04da06d9d21aaa9b344b0e62f369adcb13b859855d690cb23f8",
+      "count": 67
+    },
+    {
+      "path": "mihomo/domain/education.yaml",
+      "size": 2560,
+      "sha": "44990afaba3d3581dd666b0db842f3abe14f5092",
+      "sha256": "7152138dae540e00d2ae5fdd54b399973c94899a796de10fb84a0b2e0d9bda96",
+      "count": 123
+    },
+    {
+      "path": "mihomo/domain/global-plus.yaml",
+      "size": 32504,
+      "sha": "b4b57ebaf82cfa2af15e0a65a1dbb1f7be7d8447",
+      "sha256": "30cead4c5b0f3a44ca29757ab47c269158251016bda55bbae266b013975f1d72",
+      "count": 1542
+    },
+    {
+      "path": "mihomo/domain/global-reviewed-expanded.yaml",
+      "size": 32504,
+      "sha": "b4b57ebaf82cfa2af15e0a65a1dbb1f7be7d8447",
+      "sha256": "30cead4c5b0f3a44ca29757ab47c269158251016bda55bbae266b013975f1d72",
+      "count": 1542
+    },
+    {
+      "path": "mihomo/domain/government-cn.yaml",
+      "size": 82,
+      "sha": "4954cd442ee3272057277f808661c1ff10b06e32",
+      "sha256": "506d028196e81d7817186b78c054fbdf88ddfbb6ca82f3bd50da8a81fc61baac",
+      "count": 4
+    },
+    {
+      "path": "mihomo/domain/le.yaml",
+      "size": 41,
+      "sha": "810ea42d322abb3ba529ed39971d407b09dd433b",
+      "sha256": "163472381c31b55b7b924399d0a5907b48bfcf48221b37f065434155bd87299d",
+      "count": 2
+    },
+    {
+      "path": "mihomo/domain/mainland-regional.yaml",
+      "size": 2257701,
+      "sha": "cb9ca287ec098a0ae8e8e8c4613524da8e865f9e",
+      "sha256": "9312a6e89acececb3f4f126adc937f931402dce33c5a7ff1e5965ee459516345",
+      "count": 109809
+    },
+    {
+      "path": "mihomo/domain/media-cn-expanded.yaml",
+      "size": 1439,
+      "sha": "7e59cc6bac8430b943e017bed8300a59d35964cb",
+      "sha256": "d4e60e0a4208834c6aff8ad7a8e10685c91c2bce4d2708801e78e3f445601191",
+      "count": 74
+    },
+    {
+      "path": "mihomo/domain/office-tools.yaml",
+      "size": 3542,
+      "sha": "af68ade3b190e619122b410ade4fe80021361627",
+      "sha256": "c92e555fbaef16ee9f2c6328134cd13c9d9203777bd4853040f41736d5550e17",
+      "count": 164
+    },
+    {
+      "path": "mihomo/domain/overseas-regional.yaml",
+      "size": 529321,
+      "sha": "8f58868f2167c977523e6be2140fb46b56a8fd21",
+      "sha256": "3ded25f54549bcbc100ea680c21c86aef32b60465cae5ffaf0d2df31dfeb5a91",
+      "count": 23372
+    },
+    {
+      "path": "mihomo/domain/samsclub-cn.yaml",
+      "size": 29,
+      "sha": "4714b9ab39008d5d485fd7f8fe6a5c4dae753b93",
+      "sha256": "2f64e3083f972c429896d5617024990082222bd0421654aae1a1b02ce7a06991",
+      "count": 1
+    },
+    {
+      "path": "mihomo/domain/shopping.yaml",
+      "size": 4257,
+      "sha": "ef54c4f0c427c730467e037e172dae0e8c24931f",
+      "sha256": "117646eecafa584dbbeda4b80c50ff1d55ce35d7a7f20527168efbe3b4aaa060",
+      "count": 209
+    },
+    {
+      "path": "mihomo/domain/snapcraft.yaml",
+      "size": 295,
+      "sha": "68e8281451b8401a7e48d2e21279465e47e5f817",
+      "sha256": "dee719fb90757efa861c9bc4a4d3f28570f94623f64900bb73fa44c007635e51",
+      "count": 7
+    },
+    {
+      "path": "mihomo/domain/systems.yaml",
+      "size": 1913,
+      "sha": "1ec12d8904d377a94852ccbcdf2b4655b6e7e18a",
+      "sha256": "76f66c4899ae29c0089903285a0a0256b2ac2e3023aa2aa47be7817de463df19",
+      "count": 83
+    },
+    {
+      "path": "mihomo/domain/teld.yaml",
+      "size": 25,
+      "sha": "c6125f1e74982c8daa57734fbe02cbe6e6658ee7",
+      "sha256": "47f481d82294a41c445a2b4e8e79e0d4b6c1fdf7ab188e275a451ec6eb7b2470",
+      "count": 1
+    },
+    {
+      "path": "mihomo/domain/tencent-meeting-cn.yaml",
+      "size": 207,
+      "sha": "1de409f290601d43455b8bd54f1903e9974fe249",
+      "sha256": "75c680d40c3613f94b3de66b02eaba9ac968b896fb8e04a481e911aa04418b2a",
+      "count": 8
+    },
+    {
+      "path": "mihomo/domain/yonghui.yaml",
+      "size": 32,
+      "sha": "e4d1eee7f95764f949f630e118cbc5f5c7de4898",
+      "sha256": "58cdddce973ce0c01e202441dc530984e7b5fa4190d768b5d532b52cae0d3033",
+      "count": 1
+    }
+  ]
+}
