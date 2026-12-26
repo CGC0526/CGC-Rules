@@ -16,14 +16,16 @@ class RegionalSupplements(unittest.TestCase):
         cls.core=load_core()[0]
         from unittest.mock import patch
         with patch('build.region_supplements.read_registry',return_value=(None,[])), \
-             patch('build.region_derived.read_registry',return_value=('',[])):
+             patch('build.region_derived.read_registry',return_value=('',[])), \
+             patch('build.region_r3.validate',return_value=[]):
             _,cls.base=load(cls.core)
 
     def test_exact_rows_and_boundaries(self):
         additions=validate(self.core,self.base,self.entries)
         # Direct-mode legacy behavior must remain isolated from future derived entries.
         from unittest.mock import patch
-        with patch('build.region_derived.read_registry',return_value=('',[])):
+        with patch('build.region_derived.read_registry',return_value=('',[])), \
+             patch('build.region_r3.validate',return_value=[]):
             _,actual=load(self.core)
         indexes={}
         bases={}
