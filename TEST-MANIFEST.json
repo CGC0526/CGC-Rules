@@ -1,0 +1,303 @@
+{
+  "scope": "Candidate-only device test; not a release. No user profiles or private information.",
+  "source": "03668e5eb1f1da2c95e896239907fac55102517b",
+  "candidateManifestSHA256": "c4bf3a8f3bb510a12efa146303a2a29644be016b076a65013ed28f76516ee624",
+  "stableBaseline": "b2abe38d65c79947e215747bff21b951acb7486c",
+  "ci": "https://github.com/CGC0526/CGC-Rules/actions/runs/51976513690",
+  "files": [
+    {
+      "path": "Loon/combined/audio.list",
+      "size": 1417,
+      "sha": "a4e0ceaedb0fb9b18b8c97e6abffc8e57f987524",
+      "sha256": "e26ed6400398e56a4bc0ee40d55b70403c99c1fa57a84b700a5bf447b6010761"
+    },
+    {
+      "path": "Loon/combined/bandcamp.list",
+      "size": 52,
+      "sha": "01c69838bc775957f76d6d19fa601ce368441d41",
+      "sha256": "a3de1363af006ae5855eae72ea45d260283b8260448846a9383f92fed4e01a3e"
+    },
+    {
+      "path": "Loon/combined/cern.list",
+      "size": 113,
+      "sha": "374bb2dfbc6d4e987d9e894d39099b82dfc53984",
+      "sha256": "bc27dd81fde41f9456acd0dd9ceb48a77ffc5cd4a121f6cab0eb678618578c8f"
+    },
+    {
+      "path": "Loon/combined/cn-video.list",
+      "size": 1658,
+      "sha": "95d3bdb19596ca71e2c72842f174c958d4aa9d65",
+      "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb"
+    },
+    {
+      "path": "Loon/combined/education.list",
+      "size": 3254,
+      "sha": "a9eb76b30a0cb88b1f0c3ca6039132102a68eb6d",
+      "sha256": "b005688ddd10ee74af6b504d8734c3490a61b6c940c04ec1d7436a4f9da96e99"
+    },
+    {
+      "path": "Loon/combined/global-reviewed-expanded.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61"
+    },
+    {
+      "path": "Loon/combined/le.list",
+      "size": 39,
+      "sha": "f834a28f6a09f5efb920733177ee6e38f986bed9",
+      "sha256": "d724efd12f2069d970420b574a01057d3409125b99d349dfd4241e6837adc944"
+    },
+    {
+      "path": "Loon/combined/mainland-regional.list",
+      "size": 2916294,
+      "sha": "99cbc625a85e2506448e82e3feea87b91b92e88a",
+      "sha256": "99437fe9190af27f21237dcd01296ae9c83a9c15993147476d28b03373855d5c"
+    },
+    {
+      "path": "Loon/combined/media-cn-expanded.list",
+      "size": 1844,
+      "sha": "d7b73c58b991debcbd339ad464271445499fc2c6",
+      "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2"
+    },
+    {
+      "path": "Loon/combined/overseas-regional.list",
+      "size": 669004,
+      "sha": "fe9d2409b85df219e53c2fc378cef90cf463aa13",
+      "sha256": "61f63b6ed02532c3c1332acccde198f52317ae3bcd988535977dc7d843f3ab58"
+    },
+    {
+      "path": "Loon/combined/snapcraft.list",
+      "size": 298,
+      "sha": "c4599782f58f57c22828b660fb693c073563052d",
+      "sha256": "2d9b3110d274ad453aa0e05d2b863120669c534c329b64847cdee88501425405"
+    },
+    {
+      "path": "Loon/combined/systems.list",
+      "size": 2372,
+      "sha": "1b7025f40f69f00906fc4e92500e1d51550f3c0a",
+      "sha256": "fc492bc9371a0ff2df8127aa66bc4228dfc893c10997d43fdf5726cf1a98685d"
+    },
+    {
+      "path": "Surge/combined/audio.list",
+      "size": 1417,
+      "sha": "a4e0ceaedb0fb9b18b8c97e6abffc8e57f987524",
+      "sha256": "e26ed6400398e56a4bc0ee40d55b70403c99c1fa57a84b700a5bf447b6010761"
+    },
+    {
+      "path": "Surge/combined/bandcamp.list",
+      "size": 52,
+      "sha": "01c69838bc775957f76d6d19fa601ce368441d41",
+      "sha256": "a3de1363af006ae5855eae72ea45d260283b8260448846a9383f92fed4e01a3e"
+    },
+    {
+      "path": "Surge/combined/cern.list",
+      "size": 113,
+      "sha": "374bb2dfbc6d4e987d9e894d39099b82dfc53984",
+      "sha256": "bc27dd81fde41f9456acd0dd9ceb48a77ffc5cd4a121f6cab0eb678618578c8f"
+    },
+    {
+      "path": "Surge/combined/cn-video.list",
+      "size": 1658,
+      "sha": "95d3bdb19596ca71e2c72842f174c958d4aa9d65",
+      "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb"
+    },
+    {
+      "path": "Surge/combined/education.list",
+      "size": 3254,
+      "sha": "a9eb76b30a0cb88b1f0c3ca6039132102a68eb6d",
+      "sha256": "b005688ddd10ee74af6b504d8734c3490a61b6c940c04ec1d7436a4f9da96e99"
+    },
+    {
+      "path": "Surge/combined/global-reviewed-expanded.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61"
+    },
+    {
+      "path": "Surge/combined/le.list",
+      "size": 39,
+      "sha": "f834a28f6a09f5efb920733177ee6e38f986bed9",
+      "sha256": "d724efd12f2069d970420b574a01057d3409125b99d349dfd4241e6837adc944"
+    },
+    {
+      "path": "Surge/combined/mainland-regional.list",
+      "size": 2916294,
+      "sha": "99cbc625a85e2506448e82e3feea87b91b92e88a",
+      "sha256": "99437fe9190af27f21237dcd01296ae9c83a9c15993147476d28b03373855d5c"
+    },
+    {
+      "path": "Surge/combined/media-cn-expanded.list",
+      "size": 1844,
+      "sha": "d7b73c58b991debcbd339ad464271445499fc2c6",
+      "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2"
+    },
+    {
+      "path": "Surge/combined/overseas-regional.list",
+      "size": 669004,
+      "sha": "fe9d2409b85df219e53c2fc378cef90cf463aa13",
+      "sha256": "61f63b6ed02532c3c1332acccde198f52317ae3bcd988535977dc7d843f3ab58"
+    },
+    {
+      "path": "Surge/combined/snapcraft.list",
+      "size": 298,
+      "sha": "c4599782f58f57c22828b660fb693c073563052d",
+      "sha256": "2d9b3110d274ad453aa0e05d2b863120669c534c329b64847cdee88501425405"
+    },
+    {
+      "path": "Surge/combined/systems.list",
+      "size": 2372,
+      "sha": "1b7025f40f69f00906fc4e92500e1d51550f3c0a",
+      "sha256": "fc492bc9371a0ff2df8127aa66bc4228dfc893c10997d43fdf5726cf1a98685d"
+    },
+    {
+      "path": "Surge/domain/audio.list",
+      "size": 783,
+      "sha": "a4a04a43636d28f7327c450c90ab64b5c0a2b6e8",
+      "sha256": "03195b6503c47661654f5c336e719c84ad0afe85ad5960a057653f87551e8ed7"
+    },
+    {
+      "path": "Surge/domain/bandcamp.list",
+      "size": 32,
+      "sha": "bc6397fc0372de819cfa1c0ea4e113395bce7b93",
+      "sha256": "49051858f927a0bcba784ba6e53e72b98ebd6b07150a5bf93249e8c287ee2213"
+    },
+    {
+      "path": "Surge/domain/cern.list",
+      "size": 72,
+      "sha": "e777417f10df241835b05f07e3b5c99dae7c6d7a",
+      "sha256": "0ac90486de2af1c14f78b80ee3ff75f82ae1d2c9a0cfd098e31ed15263f0b12b"
+    },
+    {
+      "path": "Surge/domain/cn-video.list",
+      "size": 823,
+      "sha": "42032e92951c3f6d3e07c1c30a8a10977a5913ba",
+      "sha256": "86982c9aeda0fb5a8d2708c733ec06bcd20fad93e9b0bb077fcf792c88aac0d7"
+    },
+    {
+      "path": "Surge/domain/education.list",
+      "size": 1697,
+      "sha": "87ae3933085a88cc6935745c5f9283d2731ab744",
+      "sha256": "b846d1aed4a9989525e5261e12f1f1e2a2652c9612ab6dc5562fe8979cfb0e72"
+    },
+    {
+      "path": "Surge/domain/global-reviewed-expanded.list",
+      "size": 21742,
+      "sha": "aaf8aebd035ae6e3bdc65bfbd8ffb9fbfcbd131d",
+      "sha256": "7636c082855d075c32218b9f604369888581a051adf3948039619b9ede8e582f"
+    },
+    {
+      "path": "Surge/domain/le.list",
+      "size": 19,
+      "sha": "2d9ae7720029f98aaaa6f81521e51b15a6daf0e9",
+      "sha256": "fa3f156a2fee4ae370d591a4087d2297027682acb5e6dca2cde803c0e915bf2e"
+    },
+    {
+      "path": "Surge/domain/mainland-regional.list",
+      "size": 1488934,
+      "sha": "d41351237059b85f2415cc5a01faef2c0a393a0b",
+      "sha256": "e6914aa633bfa8992445f46ed9a6ef817a49ffe60a308cb55f4059947a6c51c9"
+    },
+    {
+      "path": "Surge/domain/media-cn-expanded.list",
+      "size": 918,
+      "sha": "7aa9c786baa8c7774ded64a10057e3fac46f8739",
+      "sha256": "2e9c807fc11f7e4bab50c4f49e43515afea147d736b011762cbf3a646ff1fbd7"
+    },
+    {
+      "path": "Surge/domain/overseas-regional.list",
+      "size": 365816,
+      "sha": "dcfd6dd8158dd43a85a012209fb8d47efef2f827",
+      "sha256": "63884e3c51028805064dfea2af2849537190cb883f8675788bb8168350ac773a"
+    },
+    {
+      "path": "Surge/domain/snapcraft.list",
+      "size": 243,
+      "sha": "087f82742b5ce4a9e13d83bbfcf6c04b74853709",
+      "sha256": "15d8712ecff9315597d9b2c49700c124649fdfbeb65e7c2b91a00333bba93669"
+    },
+    {
+      "path": "Surge/domain/systems.list",
+      "size": 1329,
+      "sha": "fe48bf6c0442bf9857b9407c01d783a9748c985f",
+      "sha256": "7e3c8435f88941b38f5047bf3155352778699b8df27d0abf433cb1f3507d4ecf"
+    },
+    {
+      "path": "Surge/non-ip/audio.list",
+      "size": 1417,
+      "sha": "a4e0ceaedb0fb9b18b8c97e6abffc8e57f987524",
+      "sha256": "e26ed6400398e56a4bc0ee40d55b70403c99c1fa57a84b700a5bf447b6010761"
+    },
+    {
+      "path": "Surge/non-ip/bandcamp.list",
+      "size": 52,
+      "sha": "01c69838bc775957f76d6d19fa601ce368441d41",
+      "sha256": "a3de1363af006ae5855eae72ea45d260283b8260448846a9383f92fed4e01a3e"
+    },
+    {
+      "path": "Surge/non-ip/cern.list",
+      "size": 113,
+      "sha": "374bb2dfbc6d4e987d9e894d39099b82dfc53984",
+      "sha256": "bc27dd81fde41f9456acd0dd9ceb48a77ffc5cd4a121f6cab0eb678618578c8f"
+    },
+    {
+      "path": "Surge/non-ip/cn-video.list",
+      "size": 1658,
+      "sha": "95d3bdb19596ca71e2c72842f174c958d4aa9d65",
+      "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb"
+    },
+    {
+      "path": "Surge/non-ip/education.list",
+      "size": 3254,
+      "sha": "a9eb76b30a0cb88b1f0c3ca6039132102a68eb6d",
+      "sha256": "b005688ddd10ee74af6b504d8734c3490a61b6c940c04ec1d7436a4f9da96e99"
+    },
+    {
+      "path": "Surge/non-ip/global-reviewed-expanded.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61"
+    },
+    {
+      "path": "Surge/non-ip/le.list",
+      "size": 39,
+      "sha": "f834a28f6a09f5efb920733177ee6e38f986bed9",
+      "sha256": "d724efd12f2069d970420b574a01057d3409125b99d349dfd4241e6837adc944"
+    },
+    {
+      "path": "Surge/non-ip/mainland-regional.list",
+      "size": 2916294,
+      "sha": "99cbc625a85e2506448e82e3feea87b91b92e88a",
+      "sha256": "99437fe9190af27f21237dcd01296ae9c83a9c15993147476d28b03373855d5c"
+    },
+    {
+      "path": "Surge/non-ip/media-cn-expanded.list",
+      "size": 1844,
+      "sha": "d7b73c58b991debcbd339ad464271445499fc2c6",
+      "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2"
+    },
+    {
+      "path": "Surge/non-ip/overseas-regional.list",
+      "size": 669004,
+      "sha": "fe9d2409b85df219e53c2fc378cef90cf463aa13",
+      "sha256": "61f63b6ed02532c3c1332acccde198f52317ae3bcd988535977dc7d843f3ab58"
+    },
+    {
+      "path": "Surge/non-ip/snapcraft.list",
+      "size": 298,
+      "sha": "c4599782f58f57c22828b660fb693c073563052d",
+      "sha256": "2d9b3110d274ad453aa0e05d2b863120669c534c329b64847cdee88501425405"
+    },
+    {
+      "path": "Surge/non-ip/systems.list",
+      "size": 2372,
+      "sha": "1b7025f40f69f00906fc4e92500e1d51550f3c0a",
+      "sha256": "fc492bc9371a0ff2df8127aa66bc4228dfc893c10997d43fdf5726cf1a98685d"
+    },
+    {
+      "path": "Loon/combined/global-plus.list",
+      "size": 41542,
+      "sha": "f915eeedc0e2d2531becdf1d301c05d2de09d206",
+      "sha256": "762802345ddd512223132b6a23cf2d5adfca9e5e285f804a3e246b4209703f61"
+    }
+  ]
+}
