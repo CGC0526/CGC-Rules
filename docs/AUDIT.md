@@ -1,5 +1,18 @@
 # 正式验收与历史索引
 
+## v5.0.0 · 2026-12-27
+
+[正式版](https://github.com/CGC0526/CGC-Rules/releases/tag/v5.0.0) · [PR #50](https://github.com/CGC0526/CGC-Rules/pull/50) · [PR #51](https://github.com/CGC0526/CGC-Rules/pull/51) · [main 冻结](https://github.com/CGC0526/CGC-Rules/actions/runs/52050396730)（尝试 1） · [正式推广](https://github.com/CGC0526/CGC-Rules/actions/runs/52073743054)（尝试 1） · [正式 CSV](https://github.com/CGC0526/CGC-Rules/releases/download/v5.0.0/catalog.csv)
+
+- 源码 `6f4da668b33fabf80a06d08e4ebdaa9541e3e1db`；产物 `597b884959225f61055bf8f49bd924db5e27b8f3`；产物树 `ac6641dc372d5ff82e28530a01268c73e41ac618`。发布时 Stable、v5.0.0 标签、Fixed 一致。冻结包 SHA-256 `a10b7b357e62bcfa4e523707e162833e5e6096130fc7428940921beadcb55ccf`，Receipt SHA-256 `15ec203e7b5fb0d0b7a9ec7e28f7aa644e728a0ee7cb23906585b5da02f3b132`，Manifest SHA-256 `37d101ff129308f623809d777a9d7185205a4f148e822ca052ec69a3fd098084`，目录 CSV SHA-256 `1e31da9ca69e4f09eae9c522c0e8a3be142afa66a5f69dfb8b5112523b8ad52b`。
+- 发布流水线三个公开入口各回读 15,450 份文件（包含清单），300 条历史退役入口各返回 404；本次未新增退役。Stable 于 15:33:57（北京时间）切换，15:42:16 完成回读。DOT 独立下载冻结产物，逐一复算 15,449 条大小与 SHA-256，零遗漏、零不符；核对原始推广日志并独立对 14 个 Fixed 与 Stable 样本路径进行 28 次公开回读。正式证据包 SHA-256 `8763f7c202a0107a8a3bd9be10e70ffedbee7e5325e4e91af7d2b8c6a4e8fd39`。
+- 普通服务 1,520、专项 87、组合 83，共 1,690 个 ID；五端规则文件 14,831（不含别名），453 个兼容别名与 300 条历史退役记录保留。15,284 个客户端规则及兼容入口与 E18 验收候选一致。以上数据仅代表 5.0.0 固定发布基线，不应用作之后的日常在库数量。
+- [就绪修订后的真内核运行验收](https://github.com/CGC0526/CGC-Rules/actions/runs/52047763784) 包含 E18 原始、修订及 Translate 共 22 份 provider；十轮真实冷启动就绪后 280/280。此前首次失败、重跑及初始化连接损失证据保留；计数可读与监听端口就绪不证明数据面就绪。所有者已接受该启动风险，不宣称修订测试夹具已修复 Mihomo 内核。
+- 两个 Translate 精确域和四个中国业务精确 DIRECT 意图保持；不扩大父/子域、不减损独立集。仓库策略元数据、参考组合测试与设备实际配置分别记录。Loon 完整配置有限真机覆盖不等同九份独立 provider 隔离验收；截至发布独立隔离 0/9，后续真实实机证据独立补验。其他客户端亦不得将静态或 Mihomo 模拟等同真机。
+- 冻结与推广来源门禁均通过：区域来源通过，六族未改变输入保留已锁定 Stable 版本，不能宣称实时上游全部通过。保留未解除观察和告警，不以失败下载判定删除。
+- 恢复演练恢复 144 个变化旧路径并保留 54 个新增路径，实际目标 15,284/15,284；损坏、缺失注入被拒绝，历史退役不复活。仅非可部署规则级契约；不得直接回指旧 Stable。参见 [恢复](RC-PREFLIGHT.md)。
+- 站点 v19 已部署，正式备用快照与清单一致。生成器后续修订见 [PR #52](https://github.com/CGC0526/CGC-Rules/pull/52)，独立审查及回归单独跟踪；网站快照状态不等同 GitHub Stable 健康状态。首次正式自动调度及设备验收继续跟进。
+
 ## v4.2.0 · 2026-12-22
 
 [正式版](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.2.0) · [冻结 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/50943919519) · [推广验收](https://github.com/CGC0526/CGC-Rules/actions/runs/50946071155) · [构建证明](https://github.com/CGC0526/CGC-Rules/attestations/84914403)

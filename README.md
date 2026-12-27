@@ -4,7 +4,7 @@
 
 **[打开 CGC 规则库](https://cgc-rules.pristinegenet1.chatgpt.site)**　·　[订阅与使用指南](docs/USAGE.md)　·　[完整目录](docs/CATALOG.md)
 
-**正式版本**：[v4.2.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v4.2.0)
+**正式版本**：[v5.0.0](https://github.com/CGC0526/CGC-Rules/releases/tag/v5.0.0)
 
 <a name="规则工作台"></a>
 
@@ -24,12 +24,14 @@
 
 | 规则库 | 数量 | 订阅与使用 |
 | --- | ---: | --- |
-| [独立服务](docs/CATALOG.md) | 1,515 | [在线检索](https://cgc-rules.pristinegenet1.chatgpt.site) · [AI 调用指南](docs/AI.md) |
+| [普通服务单项](docs/CATALOG.md) | 1,520 | [在线检索](https://cgc-rules.pristinegenet1.chatgpt.site) · [AI 调用指南](docs/AI.md) |
 | [聚合规则](docs/USAGE.md) | 83 | [Apple 生态](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/apple-family.list) · [AI 工具](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/ai-tools.list) · [医学影像](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/Surge/combined/medical-imaging.list) |
-| 五端订阅文件 | 14,777 | [全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv) · [AI 机器目录](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/ai/catalog.json) |
-| 独立大名单 / 兼容版本 | 2 / 82 | [HaGeZi Light](docs/HAGEZI-LIGHT.md) · [Sukka IP](docs/SUKKA-IP.md) · [兼容版本](docs/COMPAT-INGEST.md) |
+| 五端订阅文件（不含别名） | 14,831 | [全部链接 CSV](https://raw.githubusercontent.com/CGC0526/CGC-Rules/main/docs/catalog.csv) · [AI 机器目录](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/ai/catalog.json) |
+| 专项规则（含 82 个兼容版本） | 87 | [HaGeZi Light](docs/HAGEZI-LIGHT.md) · [Sukka IP](docs/SUKKA-IP.md) · [兼容版本](docs/COMPAT-INGEST.md) |
 | 简名订阅入口 | 453 | [命名与旧链接](docs/NAMES.md) |
 <!-- overview:end -->
+
+以上为 v5.0.0 固定发布规模：1,690 个 ID；清单及全量回读均为 15,450 份（含清单）。当前订阅状态以正式清单为准。
 
 </details>
 
@@ -39,6 +41,7 @@
 **Stable**：跟随正式发布。 **Fixed**：固定到指定版本，适合复现与回退。
 
 - [Stable 清单](https://raw.githubusercontent.com/CGC0526/CGC-Rules/stable/manifest.json)
+- [5.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/597b884959225f61055bf8f49bd924db5e27b8f3/manifest.json)
 - [4.2.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/b2abe38d65c79947e215747bff21b951acb7486c/manifest.json)
 - [4.1.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/106412606f774c16930a9fe70d18b0f97221a8ab/manifest.json)
 - [4.0.0 Fixed](https://raw.githubusercontent.com/CGC0526/CGC-Rules/263397c128919b31b0d63ec27f3d2bb33d96d79d/manifest.json)
