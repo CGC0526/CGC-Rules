@@ -97207,5 +97207,248 @@
   "source": "@kth",
   "version": "2026-12-20T12:31Z",
   "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gov.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.12315.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "tsgs.12315.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.12377.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "samsclub-cn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "samsclub.cn",
+  "options": [],
+  "source": "@samsclub-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yonghui",
+  "type": "DOMAIN-SUFFIX",
+  "value": "yonghui.com.cn",
+  "options": [],
+  "source": "@yonghui",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "teld",
+  "type": "DOMAIN-SUFFIX",
+  "value": "teld.cn",
+  "options": [],
+  "source": "@teld",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meeting.tencent.com",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wemeet.tencent.com",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "meeting.qq.com",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wemeet.qq.com",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tencentmeeting.cn",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN",
+  "value": "wemeet.ctrl.qq.com",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN",
+  "value": "wemeet.rc.qq.com",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tencent-meeting-cn",
+  "type": "DOMAIN",
+  "value": "wemeet-da2.qq.com",
+  "options": [],
+  "source": "@tencent-meeting-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cern",
+  "type": "DOMAIN",
+  "value": "repository.cern",
+  "options": [],
+  "source": "@exact-cern-repository.cern",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cern",
+  "type": "DOMAIN",
+  "value": "catalogue.library.cern",
+  "options": [],
+  "source": "@exact-cern-catalogue.library.cern",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cern",
+  "type": "DOMAIN",
+  "value": "home.cern",
+  "options": [],
+  "source": "@exact-cern-home.cern",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cern",
+  "type": "DOMAIN",
+  "value": "opendata.cern",
+  "options": [],
+  "source": "@exact-cern-opendata.cern",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snapcraft",
+  "type": "DOMAIN",
+  "value": "storage.snapcraftcontent.com",
+  "options": [],
+  "source": "@exact-snapcraft-storage.snapcraftcontent.com",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snapcraft",
+  "type": "DOMAIN",
+  "value": "canonical-lgw01.cdn.snapcraftcontent.com",
+  "options": [],
+  "source": "@exact-snapcraft-canonical-lgw01.cdn.snapcraftcontent.com",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snapcraft",
+  "type": "DOMAIN",
+  "value": "canonical-lcy01.cdn.snapcraftcontent.com",
+  "options": [],
+  "source": "@exact-snapcraft-canonical-lcy01.cdn.snapcraftcontent.com",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snapcraft",
+  "type": "DOMAIN",
+  "value": "canonical-lcy02.cdn.snapcraftcontent.com",
+  "options": [],
+  "source": "@exact-snapcraft-canonical-lcy02.cdn.snapcraftcontent.com",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snapcraft",
+  "type": "DOMAIN",
+  "value": "canonical-bos01.cdn.snapcraftcontent.com",
+  "options": [],
+  "source": "@exact-snapcraft-canonical-bos01.cdn.snapcraftcontent.com",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snapcraft",
+  "type": "DOMAIN",
+  "value": "cloudfront.cdn.snapcraftcontent.com",
+  "options": [],
+  "source": "@exact-snapcraft-cloudfront.cdn.snapcraftcontent.com",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "le",
+  "type": "DOMAIN",
+  "value": "g3.letv.cn",
+  "options": [],
+  "source": "@exact-le-g3.letv.cn",
+  "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bandcamp",
+  "type": "DOMAIN",
+  "value": "get.bandcamp.help",
+  "options": [],
+  "source": "@exact-bandcamp-get.bandcamp.help",
+  "version": "2026-12-22",
+  "status": "reviewed"
  }
 ]

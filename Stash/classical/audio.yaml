@@ -14,6 +14,7 @@ payload:
   - "DOMAIN-SUFFIX,soundcloud.com"
   - "DOMAIN-SUFFIX,soundcloud.cloud"
   - "DOMAIN-SUFFIX,bandcamp.com"
+  - "DOMAIN,get.bandcamp.help"
   - "DOMAIN,lastfm.freetls.fastly.net"
   - "DOMAIN-SUFFIX,last.fm"
   - "DOMAIN,ws.audioscrobbler.com"

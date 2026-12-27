@@ -1,0 +1,2844 @@
+{
+  "records": [
+    {
+      "id": "GOV-01",
+      "service": "国家政务服务平台",
+      "type": "DOMAIN",
+      "host": "gjzwfw.www.gov.cn",
+      "purpose": "统一政务入口",
+      "proof": "https://gjzwfw.www.gov.cn/",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-02",
+      "service": "个人所得税",
+      "type": "DOMAIN",
+      "host": "etax.chinatax.gov.cn",
+      "purpose": "个税网页版、扫码、申报；APP后端待取证",
+      "proof": "https://shanxi.chinatax.gov.cn/son/detail/ty-11401-522-1819660",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-03",
+      "service": "电子税务局",
+      "type": "DOMAIN",
+      "host": "etax.anhui.chinatax.gov.cn",
+      "purpose": "安徽办税入口；须核新统一版跳转",
+      "proof": "https://www.ahjd.gov.cn/OpennessContent/show/2995125.html",
+      "disposition": "P1 / 省级官方旧入口，核当前跳转",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-04",
+      "service": "12366税费服务",
+      "type": "DOMAIN",
+      "host": "12366.chinatax.gov.cn",
+      "purpose": "咨询与办税指南",
+      "proof": "https://12366.chinatax.gov.cn/index.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-05",
+      "service": "全国发票查验",
+      "type": "DOMAIN",
+      "host": "inv-veri.chinatax.gov.cn",
+      "purpose": "发票验真、版式下载",
+      "proof": "https://zhejiang.chinatax.gov.cn/art/2023/2/8/art_25980_1331.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-06",
+      "service": "税务数字账户资料",
+      "type": "DOMAIN",
+      "host": "static.tpass.chinatax.gov.cn",
+      "purpose": "官方税务业务资料静态下载；不推定认证API",
+      "proof": "https://static.tpass.chinatax.gov.cn/znhd/znzsNsrd/gy/v1/download/upload/material/148/20241125/7B1361A9A2F64120B461A015D530C2F7.pdf",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-07",
+      "service": "交管12123",
+      "type": "DOMAIN",
+      "host": "bj.122.gov.cn",
+      "purpose": "北京平台、扫码登录、单位业务",
+      "proof": "https://jtgl.beijing.gov.cn/jgj/qaknowledge/325750944/325731479/",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-08",
+      "service": "交管12123",
+      "type": "DOMAIN",
+      "host": "ah.122.gov.cn",
+      "purpose": "安徽交管平台、企业通行码",
+      "proof": "https://www.ahjx.gov.cn/OpennessContent/show/2297390.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-09",
+      "service": "交管12123",
+      "type": "DOMAIN",
+      "host": "static.122.gov.cn",
+      "purpose": "官方客户端下载安装入口",
+      "proof": "https://dyssfs.sczwfw.gov.cn/module/download/downfile.jsp?classid=0&filename=3f65e48b69834afd946447c3dcf79b8c.pdf",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-10",
+      "service": "国家医保服务平台",
+      "type": "DOMAIN",
+      "host": "fuwu.nhsa.gov.cn",
+      "purpose": "医保网厅、单位登录、查询",
+      "proof": "https://www.nhsa.gov.cn/art/2022/6/30/art_62_8346.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-11",
+      "service": "掌上12333",
+      "type": "DOMAIN",
+      "host": "www.12333.gov.cn",
+      "purpose": "人社统一入口/账号",
+      "proof": "https://www.12333.gov.cn/cas/siLogin",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-12",
+      "service": "掌上12333",
+      "type": "DOMAIN",
+      "host": "si.12333.gov.cn",
+      "purpose": "社保查询转移与扫码登录",
+      "proof": "https://app.www.gov.cn/govdata/gov/201909/16/448437/article.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-13",
+      "service": "电子社保卡",
+      "type": "DOMAIN",
+      "host": "ssc.mohrss.gov.cn",
+      "purpose": "电子社保卡扫码登录",
+      "proof": "https://ssc.mohrss.gov.cn/pc/code/index.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-14",
+      "service": "掌上12333",
+      "type": "DOMAIN",
+      "host": "zwfw.mohrss.gov.cn",
+      "purpose": "人社网厅、社保卡申领",
+      "proof": "https://www.12333.gov.cn/rsbggfwwt/api/itemLibrary/category/getBasicInfosKstb?basicInfosId=%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E5%8D%A1%E7%94%B3%E9%A2%86&limit=10&page=3",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-15",
+      "service": "移民局",
+      "type": "DOMAIN",
+      "host": "app.nia.gov.cn",
+      "purpose": "官方APP隐私说明所在主机；业务API待核",
+      "proof": "https://app.nia.gov.cn/userManual/secret_ch.html",
+      "disposition": "P1 / 官方H5/协议资源，待确认运行链路",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-16",
+      "service": "电子营业执照",
+      "type": "DOMAIN",
+      "host": "zzapp.gsxt.gov.cn",
+      "purpose": "证照扫码登录/打印入口",
+      "proof": "https://zzapp.gsxt.gov.cn/",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-17",
+      "service": "全国12315",
+      "type": "DOMAIN",
+      "host": "www.12315.cn",
+      "purpose": "投诉举报平台",
+      "proof": "https://www.samr.gov.cn/xw/zj/art/2026/art_1cec66e5a262467b8204601429f874b2.html",
+      "disposition": "P1 / 大陆保留，政务独立集评估纳入",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-18",
+      "service": "全国12315",
+      "type": "DOMAIN",
+      "host": "tsgs.12315.cn",
+      "purpose": "投诉信息公示入口",
+      "proof": "https://www.samr.gov.cn/xw/zj/art/2026/art_1cec66e5a262467b8204601429f874b2.html",
+      "disposition": "P1 / 大陆保留，政务独立集评估纳入",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-19",
+      "service": "中国法律服务网",
+      "type": "DOMAIN",
+      "host": "www.12348.gov.cn",
+      "purpose": "法律服务、法律援助查询",
+      "proof": "https://www.shucheng.gov.cn/public/6618011/30794641.html",
+      "disposition": "P2 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-20",
+      "service": "网络违法和不良信息举报",
+      "type": "DOMAIN",
+      "host": "www.12377.cn",
+      "purpose": "官方举报业务入口",
+      "proof": "https://www.nhsa.gov.cn/art/2022/3/10/art_140_8553.html",
+      "disposition": "P2 / 大陆保留，政务独立集评估纳入",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-21",
+      "service": "皖事通",
+      "type": "DOMAIN",
+      "host": "www.ahzwfw.gov.cn",
+      "purpose": "省政务网、APP协议与统一身份认证关联",
+      "proof": "https://www.ahzwfw.gov.cn/wst-ds/",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-22",
+      "service": "皖事通",
+      "type": "DOMAIN",
+      "host": "hn.ahzwfw.gov.cn",
+      "purpose": "淮南分厅、预约",
+      "proof": "https://sjzyj.huainan.gov.cn/xwdt/tzgg/551870292.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-23",
+      "service": "皖企通",
+      "type": "DOMAIN",
+      "host": "wqt.ahzwfw.gov.cn",
+      "purpose": "官方企业服务H5协议资源；接口待查",
+      "proof": "https://wqt.ahzwfw.gov.cn/wqt-static-resource/wqt-scmp-h5/agreements/detailMessage.html",
+      "disposition": "P1 / 官方H5/协议资源，待确认运行链路",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "GOV-24",
+      "service": "皖游通",
+      "type": "DOMAIN",
+      "host": "app.ah12301.com",
+      "purpose": "旧公告明确Web业务入口；先复核仍在运营",
+      "proof": "https://www.jswx.gov.cn/csj/ah/202007/t20200729_112098.shtml",
+      "disposition": "P2 / 历史入口，待续证，不纳入默认候选",
+      "baselineOwners": [],
+      "decision": "defer-historical-activation-unverified",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [],
+      "mainlandRegionalMatch": false
+    },
+    {
+      "id": "LIFE-01",
+      "service": "铁路12306",
+      "type": "DOMAIN",
+      "host": "www.12306.cn",
+      "purpose": "购票平台、官方客户端关联",
+      "proof": "https://www.moe.gov.cn/srcsite/A15/s7063/202306/t20230605_1062839.html",
+      "disposition": "P1 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional",
+        "railway12306",
+        "travel"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "railway12306",
+        "travel"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-02",
+      "service": "网上国网",
+      "type": "DOMAIN",
+      "host": "www.95598.cn",
+      "purpose": "电费/用电服务及报修入口",
+      "proof": "https://www.xjqmx.gov.cn/xjqmx/ggqsydw/202411/d3b70c727fcb42aebd25b5c20f435e2a.shtml",
+      "disposition": "P1 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-03",
+      "service": "南网在线",
+      "type": "DOMAIN",
+      "host": "95598.csg.cn",
+      "purpose": "电力缴费、报装",
+      "proof": "https://www.szlh.gov.cn/zwfw/lhqyjsfwcjjczq/yycszxyjs/cjwt/content/post_12361636.html",
+      "disposition": "P1 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-04",
+      "service": "国家智慧教育",
+      "type": "DOMAIN-SUFFIX",
+      "host": "smartedu.cn",
+      "purpose": "教育部专属接入制度；需核全网边界与现有教育集",
+      "proof": "https://www.moe.gov.cn/srcsite/A16/s3342/202208/t20220819_653868.html",
+      "disposition": "P2 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-05",
+      "service": "国家大学生就业服务",
+      "type": "DOMAIN",
+      "host": "www.ncss.cn",
+      "purpose": "就业服务平台",
+      "proof": "https://www.moe.gov.cn/srcsite/A08/s5672/202607/t20260731_1445670.html",
+      "disposition": "P2 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-06",
+      "service": "全国大学生创业服务",
+      "type": "DOMAIN",
+      "host": "cy.ncss.cn",
+      "purpose": "创新大赛报名与资料",
+      "proof": "https://www.moe.gov.cn/srcsite/A08/s5672/202607/t20260731_1445670.html",
+      "disposition": "P2 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-07",
+      "service": "大学生职业规划",
+      "type": "DOMAIN",
+      "host": "zgs.chsi.com.cn",
+      "purpose": "教育部业务平台；当前赛事有效性复审",
+      "proof": "https://www.moe.gov.cn/srcsite/A15/s7063/202610/t20261010_1453481.html",
+      "disposition": "P2 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-08",
+      "service": "山姆中国",
+      "type": "DOMAIN-SUFFIX",
+      "host": "samsclub.cn",
+      "purpose": "官网根域、会员APP接口待核",
+      "proof": "https://www.samsclub.cn/",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "new-dedicated-domain",
+      "owner": "samsclub-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "samsclub-cn",
+        "shopping"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-09",
+      "service": "永辉",
+      "type": "DOMAIN-SUFFIX",
+      "host": "yonghui.com.cn",
+      "purpose": "官网根域、订单库存接口待核",
+      "proof": "https://www.yonghui.com.cn/html/web/index.html",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "new-dedicated-domain",
+      "owner": "yonghui",
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "shopping",
+        "yonghui"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-10",
+      "service": "特来电",
+      "type": "DOMAIN-SUFFIX",
+      "host": "teld.cn",
+      "purpose": "品牌官网、充电业务链待核",
+      "proof": "https://www.teld.cn/",
+      "disposition": "P1 / 缺口候选，先对账",
+      "baselineOwners": [],
+      "decision": "new-dedicated-domain",
+      "owner": "teld",
+      "device": "pending",
+      "candidateOwners": [
+        "automotive",
+        "mainland-regional",
+        "teld"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-11",
+      "service": "腾讯会议",
+      "type": "DOMAIN",
+      "host": "meeting.tencent.com",
+      "purpose": "官方会议域，专属策略需核",
+      "proof": "https://meeting.tencent.com/support/topic/1929/",
+      "disposition": "P1 / 会议专属候选，核全库/海外及模式",
+      "baselineOwners": [],
+      "decision": "new-meeting-dedicated-domain",
+      "owner": "tencent-meeting-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "office-tools",
+        "tencent-meeting-cn"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-12",
+      "service": "腾讯会议",
+      "type": "DOMAIN",
+      "host": "conn.wemeet.tencent.com",
+      "purpose": "会议连接官方防火墙表；模式按原文复核",
+      "proof": "https://meeting.tencent.com/support/topic/1929/",
+      "disposition": "P1 / 会议专属候选，核全库/海外及模式",
+      "baselineOwners": [],
+      "decision": "new-meeting-dedicated-domain",
+      "owner": "tencent-meeting-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "office-tools",
+        "tencent-meeting-cn"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-13",
+      "service": "腾讯会议",
+      "type": "DOMAIN-SUFFIX",
+      "host": "tencentmeeting.cn",
+      "purpose": "会议专属根域；最终模式按官方原文核对",
+      "proof": "https://meeting.tencent.com/support/topic/1929/",
+      "disposition": "P1 / 会议专属候选，核全库/海外及模式",
+      "baselineOwners": [],
+      "decision": "new-meeting-dedicated-domain",
+      "owner": "tencent-meeting-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "office-tools",
+        "tencent-meeting-cn"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-14",
+      "service": "腾讯会议",
+      "type": "DOMAIN",
+      "host": "cdn.meeting.tencent.com",
+      "purpose": "专属资源候选；按官方原文核对",
+      "proof": "https://meeting.tencent.com/support/topic/1929/",
+      "disposition": "P1 / 会议专属候选，核全库/海外及模式",
+      "baselineOwners": [],
+      "decision": "new-meeting-dedicated-domain",
+      "owner": "tencent-meeting-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "office-tools",
+        "tencent-meeting-cn"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-15",
+      "service": "腾讯会议",
+      "type": "DOMAIN",
+      "host": "quic.conn.wemeet.qq.com",
+      "purpose": "会议QUIC接入；不泛放行qq.com",
+      "proof": "https://meeting.tencent.com/support/topic/1929/",
+      "disposition": "P1 / 大陆已匹配，专属优先级回归",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "new-meeting-dedicated-domain",
+      "owner": "tencent-meeting-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "office-tools",
+        "tencent-meeting-cn"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "LIFE-16",
+      "service": "铁路12306",
+      "type": "DOMAIN",
+      "host": "kyfw.12306.cn",
+      "purpose": "票务服务、官方下载及移动端隐私协议",
+      "proof": "https://kyfw.12306.cn/otn/appDownload/init",
+      "disposition": "P1 / 已覆盖样本，复核专项归属",
+      "baselineOwners": [
+        "mainland-regional",
+        "railway12306",
+        "travel"
+      ],
+      "decision": "retain-existing-coverage",
+      "owner": null,
+      "device": "pending",
+      "candidateOwners": [
+        "mainland-regional",
+        "railway12306",
+        "travel"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-01",
+      "service": "京通",
+      "type": "DOMAIN",
+      "host": "beijing.gjzwfw.gov.cn",
+      "region": "北京",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-02",
+      "service": "津心办",
+      "type": "DOMAIN",
+      "host": "tj.gjzwfw.gov.cn",
+      "region": "天津",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-03",
+      "service": "冀时办",
+      "type": "DOMAIN",
+      "host": "hbzwfw.gjzwfw.gov.cn",
+      "region": "河北",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-04",
+      "service": "三晋通",
+      "type": "DOMAIN",
+      "host": "sxzwfw.gjzwfw.gov.cn",
+      "region": "山西",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-05",
+      "service": "蒙速办",
+      "type": "DOMAIN",
+      "host": "nmg.gjzwfw.gov.cn",
+      "region": "内蒙古",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-06",
+      "service": "辽事通",
+      "type": "DOMAIN",
+      "host": "lnzwfw.gjzwfw.gov.cn",
+      "region": "辽宁",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-07",
+      "service": "吉事办",
+      "type": "DOMAIN",
+      "host": "jlzwfw.gjzwfw.gov.cn",
+      "region": "吉林",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-08",
+      "service": "龙易办",
+      "type": "DOMAIN",
+      "host": "hljzwzx.gjzwfw.gov.cn",
+      "region": "黑龙江",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-09",
+      "service": "随申办",
+      "type": "DOMAIN",
+      "host": "sh.gjzwfw.gov.cn",
+      "region": "上海",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-10",
+      "service": "苏服办",
+      "type": "DOMAIN",
+      "host": "jszwfw.gjzwfw.gov.cn",
+      "region": "江苏",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-11",
+      "service": "浙里办",
+      "type": "DOMAIN",
+      "host": "zjzwfw.gjzwfw.gov.cn",
+      "region": "浙江",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-12",
+      "service": "皖事通",
+      "type": "DOMAIN",
+      "host": "ahzwfw.gjzwfw.gov.cn",
+      "region": "安徽",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-13",
+      "service": "闽政通",
+      "type": "DOMAIN",
+      "host": "fjbs.gjzwfw.gov.cn",
+      "region": "福建",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-14",
+      "service": "赣服通",
+      "type": "DOMAIN",
+      "host": "jxzwfww.gjzwfw.gov.cn",
+      "region": "江西",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-15",
+      "service": "爱山东",
+      "type": "DOMAIN",
+      "host": "sd.gjzwfw.gov.cn",
+      "region": "山东",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-16",
+      "service": "豫事办",
+      "type": "DOMAIN",
+      "host": "hnzwfw.gjzwfw.gov.cn",
+      "region": "河南",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-17",
+      "service": "鄂汇办",
+      "type": "DOMAIN",
+      "host": "hubei.gjzwfw.gov.cn",
+      "region": "湖北",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-18",
+      "service": "湘易办",
+      "type": "DOMAIN",
+      "host": "hunan.gjzwfw.gov.cn",
+      "region": "湖南",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-19",
+      "service": "粤省事",
+      "type": "DOMAIN",
+      "host": "gdzwfw.gjzwfw.gov.cn",
+      "region": "广东",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-20",
+      "service": "智桂通",
+      "type": "DOMAIN",
+      "host": "gxzf.gjzwfw.gov.cn",
+      "region": "广西",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-21",
+      "service": "海易办",
+      "type": "DOMAIN",
+      "host": "hainan.gjzwfw.gov.cn",
+      "region": "海南",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-22",
+      "service": "渝快办",
+      "type": "DOMAIN",
+      "host": "cq.gjzwfw.gov.cn",
+      "region": "重庆",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-23",
+      "service": "天府通办",
+      "type": "DOMAIN",
+      "host": "sczwfw.gjzwfw.gov.cn",
+      "region": "四川",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-24",
+      "service": "贵人服务／云上贵州多彩宝政务专版",
+      "type": "DOMAIN",
+      "host": "gzegn.gjzwfw.gov.cn",
+      "region": "贵州",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-25",
+      "service": "一部手机办事通",
+      "type": "DOMAIN",
+      "host": "yn.gjzwfw.gov.cn",
+      "region": "云南",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-26",
+      "service": "西藏政务",
+      "type": "DOMAIN",
+      "host": "xzzwfw.gjzwfw.gov.cn",
+      "region": "西藏",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-27",
+      "service": "秦务员",
+      "type": "DOMAIN",
+      "host": "shaanxi.gjzwfw.gov.cn",
+      "region": "陕西",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-28",
+      "service": "甘快办",
+      "type": "DOMAIN",
+      "host": "gszwfw.gjzwfw.gov.cn",
+      "region": "甘肃",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-29",
+      "service": "青松办",
+      "type": "DOMAIN",
+      "host": "qhzwfw.gjzwfw.gov.cn",
+      "region": "青海",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-30",
+      "service": "我的宁夏",
+      "type": "DOMAIN",
+      "host": "nx.gjzwfw.gov.cn",
+      "region": "宁夏",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-31",
+      "service": "新服办",
+      "type": "DOMAIN",
+      "host": "xinjiang.gjzwfw.gov.cn",
+      "region": "新疆",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    },
+    {
+      "id": "PROV-32",
+      "service": "兵政通",
+      "type": "DOMAIN",
+      "host": "xjbt.gjzwfw.gov.cn",
+      "region": "新疆生产建设兵团",
+      "proof": "https://gjzwfw.www.gov.cn/col/col486/index.html",
+      "purpose": "国家官方地方政务入口",
+      "baselineOwners": [],
+      "decision": "government-namespace-or-explicit-host",
+      "owner": "government-cn",
+      "device": "pending",
+      "candidateOwners": [
+        "government-cn",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true
+    }
+  ],
+  "life": [
+    {
+      "service": "大众点评",
+      "host": "dianping.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "大众点评",
+      "host": "dpfile.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "去哪儿",
+      "host": "qunar.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "去哪儿",
+      "host": "qunarzz.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "飞猪",
+      "host": "fliggy.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "飞猪",
+      "host": "alitrip.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "途牛",
+      "host": "tuniu.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "华住会",
+      "host": "hworld.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "华住会",
+      "host": "huazhu.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "亚朵",
+      "host": "atour.com",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "unconfirmed-candidate-not-admitted",
+      "candidateOwners": [],
+      "mainlandRegionalMatch": false,
+      "device": "pending"
+    },
+    {
+      "service": "锦江酒店",
+      "host": "jinjianghotels.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "腾讯地图",
+      "host": "map.qq.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "航旅纵横",
+      "host": "umetrip.com",
+      "prior": "travel, mainland-regional",
+      "baselineOwners": [
+        "mainland-regional",
+        "travel",
+        "umetrip"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional",
+        "travel",
+        "umetrip"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "闲鱼",
+      "host": "goofish.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "闲鱼",
+      "host": "2.taobao.com",
+      "prior": "shopping, taobao, mainland, mainland-regional",
+      "baselineOwners": [
+        "mainland",
+        "mainland-regional",
+        "shopping",
+        "taobao"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland",
+        "mainland-regional",
+        "shopping",
+        "taobao"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "唯品会",
+      "host": "vip.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "唯品会",
+      "host": "vipstatic.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "盒马",
+      "host": "freshhema.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "山姆中国",
+      "host": "samsclub.cn",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional",
+        "samsclub-cn",
+        "shopping"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "山姆中国",
+      "host": "samsclub.com.cn",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "unconfirmed-candidate-not-admitted",
+      "candidateOwners": [],
+      "mainlandRegionalMatch": false,
+      "device": "pending"
+    },
+    {
+      "service": "永辉",
+      "host": "yonghui.com.cn",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional",
+        "shopping",
+        "yonghui"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "大润发",
+      "host": "rt-mart.com.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "瑞幸",
+      "host": "lkcoffee.com",
+      "prior": "shopping, mainland-plus, mainland-regional",
+      "baselineOwners": [
+        "lkcoffee",
+        "mainland-regional",
+        "mainland-reviewed-expanded",
+        "shopping"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "lkcoffee",
+        "mainland-regional",
+        "mainland-reviewed-expanded",
+        "shopping"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "瑞幸",
+      "host": "luckincoffee.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "库迪",
+      "host": "cotticoffee.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "肯德基",
+      "host": "kfc.com.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "喜茶",
+      "host": "heytea.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "猫眼",
+      "host": "maoyan.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "大麦",
+      "host": "damai.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "淘票票",
+      "host": "taopiaopiao.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "番茄小说",
+      "host": "fanqienovel.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "compat-geox-bytedance-rules",
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "compat-geox-bytedance-rules",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "起点读书",
+      "host": "qidian.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "微信读书",
+      "host": "weread.qq.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "夸克",
+      "host": "quark.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "国家电网",
+      "host": "95598.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "国家电网",
+      "host": "sgcc.com.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "南方电网",
+      "host": "95598.csg.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "南方电网",
+      "host": "csg.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "京东健康",
+      "host": "jdhealth.com",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "unconfirmed-candidate-not-admitted",
+      "candidateOwners": [],
+      "mainlandRegionalMatch": false,
+      "device": "pending"
+    },
+    {
+      "service": "阿里健康",
+      "host": "alijk.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "微医",
+      "host": "guahao.com",
+      "prior": "guahao, mainland-regional",
+      "baselineOwners": [
+        "guahao",
+        "mainland-regional",
+        "medicine"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "guahao",
+        "mainland-regional",
+        "medicine"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "好大夫",
+      "host": "haodf.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "haodf",
+        "mainland-regional",
+        "medicine"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "haodf",
+        "mainland-regional",
+        "medicine"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "学信网",
+      "host": "chsi.com.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "学信网",
+      "host": "chsi.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "中国大学MOOC",
+      "host": "icourse163.org",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "学习强国",
+      "host": "xuexi.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "BOSS直聘",
+      "host": "zhipin.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "智联招聘",
+      "host": "zhaopin.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "58同城",
+      "host": "58.com",
+      "prior": "work-cn, 58tongcheng, mainland-plus, mainland-regional",
+      "baselineOwners": [
+        "58tongcheng",
+        "mainland-regional",
+        "mainland-reviewed-expanded",
+        "work-cn"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "58tongcheng",
+        "mainland-regional",
+        "mainland-reviewed-expanded",
+        "work-cn"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "贝壳找房",
+      "host": "ke.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "安居客",
+      "host": "anjuke.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "汽车之家",
+      "host": "autohome.com.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "途虎养车",
+      "host": "tuhu.cn",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "蔚来",
+      "host": "nio.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "小鹏",
+      "host": "xiaopeng.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "小鹏",
+      "host": "xpeng.com",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "unconfirmed-candidate-not-admitted",
+      "candidateOwners": [],
+      "mainlandRegionalMatch": false,
+      "device": "pending"
+    },
+    {
+      "service": "比亚迪",
+      "host": "byd.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "比亚迪",
+      "host": "bydauto.com.cn",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "unconfirmed-candidate-not-admitted",
+      "candidateOwners": [],
+      "mainlandRegionalMatch": false,
+      "device": "pending"
+    },
+    {
+      "service": "理想",
+      "host": "lixiang.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "特来电",
+      "host": "teld.cn",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "automotive",
+        "mainland-regional",
+        "teld"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "星星充电",
+      "host": "starcharge.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "企业微信",
+      "host": "work.weixin.qq.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional",
+        "messaging",
+        "social",
+        "weixin"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional",
+        "messaging",
+        "social",
+        "weixin"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "腾讯会议",
+      "host": "meeting.tencent.com",
+      "prior": "未命中（待归属／全树复核）",
+      "baselineOwners": [],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional",
+        "office-tools",
+        "tencent-meeting-cn"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "Zepp（原初筛“小米运动健康”名称待核，不能视为小米业务）",
+      "host": "zepp.com",
+      "prior": "mainland-regional",
+      "baselineOwners": [
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    },
+    {
+      "service": "华为运动健康",
+      "host": "health.huawei.com",
+      "prior": "mainland, mainland-regional",
+      "baselineOwners": [
+        "hardware",
+        "huawei",
+        "mainland",
+        "mainland-regional"
+      ],
+      "decision": "retained-or-admitted",
+      "candidateOwners": [
+        "hardware",
+        "huawei",
+        "mainland",
+        "mainland-regional"
+      ],
+      "mainlandRegionalMatch": true,
+      "device": "pending"
+    }
+  ],
+  "additional": {
+    "12315.cn": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "12377.cn": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "gov.cn": {
+      "owners": [],
+      "descendants": []
+    },
+    "m.jd.com": {
+      "owners": [
+        "jd",
+        "mainland",
+        "mainland-regional",
+        "shopping"
+      ],
+      "descendants": [
+        "ads-hagezi-light"
+      ]
+    },
+    "meeting.qq.com": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "meeting.tencent.com": {
+      "owners": [],
+      "descendants": []
+    },
+    "samsclub.cn": {
+      "owners": [],
+      "descendants": []
+    },
+    "teld.cn": {
+      "owners": [],
+      "descendants": []
+    },
+    "tencentmeeting.cn": {
+      "owners": [],
+      "descendants": []
+    },
+    "wemeet-da2.qq.com": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "wemeet.ctrl.qq.com": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "wemeet.qq.com": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "wemeet.rc.qq.com": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "wemeet.tencent.com": {
+      "owners": [],
+      "descendants": []
+    },
+    "www.samsclub.cn": {
+      "owners": [],
+      "descendants": []
+    },
+    "www.teld.cn": {
+      "owners": [],
+      "descendants": []
+    },
+    "www.yonghui.com.cn": {
+      "owners": [],
+      "descendants": []
+    },
+    "yaduo.com": {
+      "owners": [
+        "mainland-regional"
+      ],
+      "descendants": []
+    },
+    "yonghui.com.cn": {
+      "owners": [],
+      "descendants": []
+    }
+  },
+  "authority": {
+    "document": "DOT R3 v2",
+    "reviewed": "2026-12-27",
+    "candidateBase": "03668e5eb1f1da2c95e896239907fac55102517b",
+    "sourceSHA256": "5d0dba97a79cacd63cd8c2214b7f7454fa79e08ec7a657b820ecfd0b1416181e",
+    "authorization": "CGC instructed inclusion in 5.0 candidate before formal release; not release authorization"
+  },
+  "cities": [
+    {
+      "region": "安徽淮南",
+      "channel": "皖事通/淮南分厅",
+      "hosts": [
+        "hn.ahzwfw.gov.cn"
+      ],
+      "proof": "https://sjzyj.huainan.gov.cn/xwdt/tzgg/551870292.html",
+      "boundary": "省级端提供市级预约",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "江苏南京",
+      "channel": "我的南京 / 苏服办",
+      "hosts": [
+        "mzj.nanjing.gov.cn"
+      ],
+      "proof": "https://mzj.nanjing.gov.cn/zhmz/",
+      "boundary": "城市实名账号与民政服务；应用域名待证",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "江苏苏州",
+      "channel": "苏周到 / 苏服办",
+      "hosts": [
+        "sz.jszwfw.gov.cn",
+        "szs.jszwfw.gov.cn",
+        "zxyy.xzspj.suzhou.gov.cn",
+        "jms.jszwfw.gov.cn",
+        "pintai3.jszwfw.gov.cn"
+      ],
+      "proof": "https://sz.jszwfw.gov.cn/",
+      "boundary": "门户下载入口及预约/评价链接直接证据",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "广东深圳",
+      "channel": "i深圳 / 粤省事",
+      "hosts": [
+        "isz-web.sz.gov.cn",
+        "wsbs.sz.gov.cn"
+      ],
+      "proof": "https://isz-web.sz.gov.cn/sz/website/web/downloadweb.html",
+      "boundary": "官方下载安装、办理、证照",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "广东广州",
+      "channel": "穗好办",
+      "hosts": [
+        "zsj.gz.gov.cn",
+        "ghzyj.gz.gov.cn"
+      ],
+      "proof": "https://ghzyj.gz.gov.cn/zwgk/xxgkml3/gzdt/content/post_10141494.html",
+      "boundary": "不动产小程序迁入APP",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "广东东莞",
+      "channel": "i莞家",
+      "hosts": [
+        "dgsx.dg.gov.cn"
+      ],
+      "proof": "https://dgsx.dg.gov.cn/sxfw/sxzwqy/content/post_4115092.html",
+      "boundary": "与粤省事对接；实际API未确认",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "广东珠海",
+      "channel": "粤省事珠海专版 / 湾事通珠海专区",
+      "hosts": [
+        "www.zhuhai.gov.cn"
+      ],
+      "proof": "https://www.zhuhai.gov.cn/sjb/xw/yw/content/post_3834141.html",
+      "boundary": "已确认省端和区域服务，不能凭空增加独立市端",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "福建福州",
+      "channel": "e福州 / 闽政通福州旗舰店",
+      "hosts": [
+        "zsbs.sp.fuzhou.gov.cn"
+      ],
+      "proof": "https://zsbs.sp.fuzhou.gov.cn/swbsdt/palmOffice.html",
+      "boundary": "官方掌上入口",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "福建厦门",
+      "channel": "i厦门",
+      "hosts": [
+        "ixm.xm.gov.cn"
+      ],
+      "proof": "https://ixm.xm.gov.cn/common/about/",
+      "boundary": "官方平台含公安、医保等",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "湖北武汉",
+      "channel": "i武汉城市码",
+      "hosts": [
+        "home.wuhan.gov.cn"
+      ],
+      "proof": "https://home.wuhan.gov.cn/sy_1/202404/t20240424_2392918.shtml",
+      "boundary": "市级公共服务入口",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "湖南长沙",
+      "channel": "我的长沙",
+      "hosts": [
+        "zwfw-new.hunan.gov.cn"
+      ],
+      "proof": "https://zwfw-new.hunan.gov.cn/csywtbyhsjweb/cszwdt/pages/mycs/sj-index.html",
+      "boundary": "省级官方移动服务页面",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "河南郑州",
+      "channel": "郑好办",
+      "hosts": [
+        "zzgjj.zhengzhou.gov.cn"
+      ],
+      "proof": "https://zzgjj.zhengzhou.gov.cn/zxindt/7942172.jhtml",
+      "boundary": "公积金预约证据",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "四川成都",
+      "channel": "天府市民云",
+      "hosts": [
+        "cdzfgjj.chengdu.gov.cn"
+      ],
+      "proof": "https://cdzfgjj.chengdu.gov.cn/cdgjj/c1156384/2026-10/09/b7471393045b454eb7b02b4169562b9b/files/2e4f7557726d4aea9fa9bd3ed4fef328.pdf",
+      "boundary": "2026公积金业务使用渠道",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "陕西西安",
+      "channel": "i西安",
+      "hosts": [
+        "xasjj.xa.gov.cn"
+      ],
+      "proof": "https://xaic.xa.gov.cn/zsyz/tzzn/tzzc/1828719799457865729.html",
+      "boundary": "城市综合服务总入口",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "陕西汉中",
+      "channel": "秦务员汉中城市频道",
+      "hosts": [
+        "jhj.hanzhong.gov.cn"
+      ],
+      "proof": "https://jhj.hanzhong.gov.cn/hzjhjwz/zsxw/202511/52f25e9ec8fa480889578f22ad1ed2bc.shtml",
+      "boundary": "省端城市频道",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "山东济南",
+      "channel": "爱山东·泉城办",
+      "hosts": [
+        "bdb.shandong.gov.cn"
+      ],
+      "proof": "https://bdb.shandong.gov.cn/art/2023/8/3/art_79171_10317951.html",
+      "boundary": "爱山东济南分厅",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "山东青岛",
+      "channel": "爱山东青岛分厅",
+      "hosts": [
+        "www.qingdao.gov.cn"
+      ],
+      "proof": "https://www.qingdao.gov.cn/zwgk/xxgk/gyxx/gkml/czcw/202510/P020250415355611849070.pdf#page=100",
+      "boundary": "青e办、青岛人社已关停，服务迁入；不恢复旧APP",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "辽宁沈阳",
+      "channel": "盛事通 / 辽事通",
+      "hosts": [
+        "www.shenyang.gov.cn"
+      ],
+      "proof": "https://www.shenyang.gov.cn/zwxmtjz/khd/",
+      "boundary": "政府新媒体矩阵确认APP",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "辽宁锦州",
+      "channel": "锦州通接入辽事通",
+      "hosts": [
+        "ysj.ln.gov.cn"
+      ],
+      "proof": "https://ysj.ln.gov.cn/ysj/gzdt/2023060709314010391/",
+      "boundary": "官方整合证据；是否仍独立运营待核",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "黑龙江哈尔滨",
+      "channel": "e冰城 / 龙易办哈尔滨站",
+      "hosts": [
+        "hrb.zwfw.hlj.gov.cn"
+      ],
+      "proof": "https://www.hlj.gov.cn/hlj/c107858/202607/c00_31962265.shtml",
+      "boundary": "2026智能政务服务上线",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "内蒙古鄂尔多斯",
+      "channel": "蒙速办/鄂尔多斯服务",
+      "hosts": [
+        "www.ordos.gov.cn"
+      ],
+      "proof": "https://www.ordos.gov.cn/xw_127672/qqdt/202605/t20260521_3898402.html",
+      "boundary": "2026线上视频、材料上传等",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "吉林9市州",
+      "channel": "吉事办城市驿站",
+      "hosts": [
+        "zwfw.jl.gov.cn"
+      ],
+      "proof": "https://www.jl.gov.cn/yaowen/202404/t20240419_3146973.html",
+      "boundary": "9市州全部上线；渠道层面证据",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "西藏昌都/阿里",
+      "channel": "西藏政务",
+      "hosts": [
+        "zrzy.changdu.gov.cn",
+        "xzsp.al.gov.cn"
+      ],
+      "proof": "https://xzsp.al.gov.cn/info/2003/26932.htm",
+      "boundary": "高频业务指南",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "甘肃各市州",
+      "channel": "甘快办",
+      "hosts": [
+        "zwfw.gansu.gov.cn"
+      ],
+      "proof": "https://zwfw.gansu.gov.cn/yongchang/zczx/zxfbx/art/2026/art_9aa12bf1aeec4f468a7bacf0c2afbb77.html",
+      "boundary": "省级整合与市州落实",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "江苏县级",
+      "channel": "苏服办旗舰店",
+      "hosts": [
+        "jszwfw.gov.cn"
+      ],
+      "proof": "https://njsj.nanjing.gov.cn/njszwfwglbgs/202601/t20260130_5783385.html",
+      "boundary": "22个县级以下APP关停或迁移，67融媒体APP服务规范治理",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    },
+    {
+      "region": "安徽芜湖",
+      "channel": "皖事通",
+      "hosts": [
+        "sjzyj.wuhu.gov.cn"
+      ],
+      "proof": "https://sjzyj.wuhu.gov.cn/content/article/8907714",
+      "boundary": "统一认证与数据保护证据",
+      "status": "official-channel-evidence; app-private-api-unverified"
+    }
+  ],
+  "crossRegional": {
+    "hosts": [
+      "banshi.beijing.gov.cn",
+      "csj.sh.gov.cn",
+      "apps.gdzwfw.gov.cn",
+      "qjd.sczwfw.gov.cn",
+      "zwfw.xinjiang.gov.cn",
+      "www.lnzwfw.gov.cn"
+    ],
+    "proof": "https://gjzwfw.www.gov.cn/"
+  },
+  "open": [
+    ".政务/xn--zfr164b single-label domain compatibility across five engines",
+    "all municipal administrative roster and channel status, Anhui 16 cities first",
+    "unpublished app auth/API/payment/upload/CDN/push and private third-party SDK domains",
+    "historical app.ah12301.com active operation; alternative candidate root provenance",
+    "city transport/medical/water/gas app non-gov dedicated domains",
+    "retail checkout/membership/order and charging real device flows",
+    "Tencent Meeting shared authentication, media IP, Voov and third-party SDK; no broad shared cloud rules",
+    "no user real device receipt yet",
+    "unconfirmed dedicated domestic business scope: atour.com",
+    "unconfirmed dedicated domestic business scope: samsclub.com.cn",
+    "unconfirmed dedicated domestic business scope: jdhealth.com",
+    "unconfirmed dedicated domestic business scope: xpeng.com",
+    "unconfirmed dedicated domestic business scope: bydauto.com.cn"
+  ],
+  "newServices": {
+    "government-cn": {
+      "rows": [
+        "gov.cn",
+        "=www.12315.cn",
+        "=tsgs.12315.cn",
+        "=www.12377.cn"
+      ],
+      "refs": [
+        "https://www.cac.gov.cn/2018-09/06/c_1123388987.htm",
+        "https://www.cac.gov.cn/2024-05/22/c_1718054910848581.htm",
+        "https://gjzwfw.www.gov.cn/col/col486/index.html",
+        "https://www.samr.gov.cn/xw/zj/art/2026/art_1cec66e5a262467b8204601429f874b2.html",
+        "https://www.nhsa.gov.cn/art/2022/3/10/art_140_8553.html"
+      ],
+      "scope": "中国政府专属命名空间及经确认的非gov官方举报入口"
+    },
+    "samsclub-cn": {
+      "rows": [
+        "samsclub.cn"
+      ],
+      "refs": [
+        "https://www.samsclub.cn/",
+        "https://www.walmart.cn/aboutus-4/"
+      ],
+      "scope": "山姆中国品牌域（不推测第三方资源）"
+    },
+    "yonghui": {
+      "rows": [
+        "yonghui.com.cn"
+      ],
+      "refs": [
+        "https://www.yonghui.com.cn/",
+        "https://www.yonghui.com.cn/html/web/index.html"
+      ],
+      "scope": "永辉官方独立根域"
+    },
+    "teld": {
+      "rows": [
+        "teld.cn"
+      ],
+      "refs": [
+        "https://www.teld.cn/"
+      ],
+      "scope": "特来电官方独立根域"
+    },
+    "tencent-meeting-cn": {
+      "rows": [
+        "meeting.tencent.com",
+        "wemeet.tencent.com",
+        "meeting.qq.com",
+        "wemeet.qq.com",
+        "tencentmeeting.cn",
+        "=wemeet.ctrl.qq.com",
+        "=wemeet.rc.qq.com",
+        "=wemeet-da2.qq.com"
+      ],
+      "refs": [
+        "https://meeting.tencent.com/support/topic/1929/"
+      ],
+      "scope": "官方防火墙文档中的会议专用命名空间，保留第三方SDK和国际Voov边界"
+    }
+  },
+  "anhuiCityRoster": {
+    "source": "https://fdi.mofcom.gov.cn/resource/pdf/2020/10/21/df8971893b464408a58ab1d068237b6e.pdf",
+    "scope": "municipal roster, not verified API inventory",
+    "cities": [
+      {
+        "city": "合肥",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "芜湖",
+        "status": "official-channel-evidence",
+        "source": "https://sjzyj.wuhu.gov.cn/content/article/8907714",
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "蚌埠",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "淮南",
+        "status": "official-channel-evidence",
+        "source": "https://sjzyj.huainan.gov.cn/xwdt/tzgg/551870292.html",
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "马鞍山",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "淮北",
+        "status": "official-channel-evidence",
+        "source": "https://hbzfgjj.huaibei.gov.cn/bmzx/rdgz/57600189.html",
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "铜陵",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "安庆",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "黄山",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "滁州",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "阜阳",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "宿州",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "六安",
+        "status": "official-channel-evidence",
+        "source": "https://www.luan.gov.cn/content/article/10797829",
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "亳州",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "池州",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      },
+      {
+        "city": "宣城",
+        "status": "municipal-channel-evidence-pending",
+        "source": null,
+        "governmentDomainCoverage": "government-cn reserved namespace; no app/private API claim"
+      }
+    ]
+  },
+  "summary": {
+    "r3Records": 72,
+    "r3ProvincePortalRecords": 32,
+    "r3MatchedBefore": 12,
+    "r3MatchedAfter": 71,
+    "lifeSamples": 65,
+    "lifeMatchedBefore": 56,
+    "lifeMatchedAfter": 60,
+    "municipalEvidenceRecords": 26,
+    "anhuiRoster": 16
+  }
+}

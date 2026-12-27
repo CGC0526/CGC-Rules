@@ -281,6 +281,12 @@ DOMAIN-SUFFIX,nixos.wiki
 DOMAIN-SUFFIX,flatpak.org
 DOMAIN-SUFFIX,flathub.org
 DOMAIN-SUFFIX,snapcraft.io
+DOMAIN,storage.snapcraftcontent.com
+DOMAIN,canonical-lgw01.cdn.snapcraftcontent.com
+DOMAIN,canonical-lcy01.cdn.snapcraftcontent.com
+DOMAIN,canonical-lcy02.cdn.snapcraftcontent.com
+DOMAIN,canonical-bos01.cdn.snapcraftcontent.com
+DOMAIN,cloudfront.cdn.snapcraftcontent.com
 DOMAIN-SUFFIX,f-droid.com
 DOMAIN-SUFFIX,fdroid.org
 DOMAIN-SUFFIX,f-droid.org
@@ -462,6 +468,10 @@ DOMAIN-SUFFIX,polyu.edu.hk
 DOMAIN-SUFFIX,imperial.ac.uk
 DOMAIN-SUFFIX,ic.ac.uk
 DOMAIN-SUFFIX,cern.ch
+DOMAIN,repository.cern
+DOMAIN,catalogue.library.cern
+DOMAIN,home.cern
+DOMAIN,opendata.cern
 DOMAIN-SUFFIX,emblstatic.net
 DOMAIN-SUFFIX,embl.org
 DOMAIN-SUFFIX,embl.de
@@ -500,6 +510,7 @@ DOMAIN-SUFFIX,tidal.com
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,soundcloud.cloud
 DOMAIN-SUFFIX,bandcamp.com
+DOMAIN,get.bandcamp.help
 DOMAIN-SUFFIX,kkbox.com
 DOMAIN-SUFFIX,kkbox.com.tw
 DOMAIN-SUFFIX,musixmatch.com

@@ -41,6 +41,7 @@ payload:
   - "DOMAIN-SUFFIX,hitv.com"
   - "DOMAIN-SUFFIX,sohu.com"
   - "DOMAIN-SUFFIX,le.com"
+  - "DOMAIN,g3.letv.cn"
   - "DOMAIN-SUFFIX,gitv.cn"
   - "DOMAIN-SUFFIX,gitv.tv"
   - "DOMAIN-SUFFIX,bestvcdn.com"
