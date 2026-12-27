@@ -138,6 +138,11 @@ const opts=(key,data)=>$(key).replaceChildren(...data.map(([v,t])=>new Option(t|
 async function get(url){const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(13000)});if(!r.ok)throw Error();return r.text()}
 async function hash(txt){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt))),x=>x.toString(16).padStart(2,'0')).join('')}
 async function verified(url,digest){const t=await get(url);if(await hash(t)!==digest)throw Error();return t}
+function exactOverlayValid(k,v,files){
+ const b=v.bulk,p=b?.matchesPath;
+ if(k!=='cn-business-direct'||p!=='overrides/e18-direct-exact.list'||b.scope!=='policy-exact-overlay'||b.policy!=='DIRECT'||b.type!=='DOMAIN'||!files[p]||files[p].sha256!==b.sha256)return false;
+ return Number.isInteger(v.count)&&v.count>0;
+}
 function validate(raw){
  const obj=JSON.parse(raw),entries=Object.entries(obj.files);
  if(!/^\d+\.\d+\.\d+$/.test(obj.version)||!obj.generated||!obj.services||!entries.length||!obj.files['provenance.json'])throw Error();
@@ -152,7 +157,10 @@ function validate(raw){
    if(hit[1]?(b.client!==hit[1]||b.format!==hit[2]||b.id!==r.replacementId):Boolean(b.client||b.id))throw Error();
   }else if(obj.files[p]||!/-domains\.(list|yaml)$/.test(p)||!a?.client||b?.aliasOf!==r.canonical||obj.shortPaths?.[r.canonical]!==r.replacement||a.sha256!==b.sha256||a.bytes!==b.bytes)throw Error();
  }
- for(const d of Object.values(obj.services))if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
+ for(const [k,d] of Object.entries(obj.services)){
+  if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
+  if((k==='cn-business-direct'||d.bulk?.scope==='policy-exact-overlay'||d.bulk?.matchesPath==='overrides/e18-direct-exact.list')&&!exactOverlayValid(k,d,obj.files))throw Error('invalid policy overlay metadata');
+ }
  for(const c of clients){
   const candidates=entries.filter(([p,d])=>d.client===c&&['combined','classical'].includes(d.format));
   const actual=new Set(candidates.map(([,d])=>d.id));if(actual.size!==candidates.length)throw Error();
@@ -276,7 +284,7 @@ function regionalIndex(lines){
 async function loadBulk(k,v,meta){
  const p=v.bulk.matchesPath,d=m.files[p];
  const regional=v.bulk.scope==='regional-fallback', overlay=v.bulk.scope==='policy-exact-overlay';
- const allowed=overlay?k==='cn-business-direct'&&p==='overrides/e18-direct-exact.list':regional?/^(mainland|overseas)-(regional|fallback)$/.test(k)&&p==='sources/region-fallback/'+k+'.list':p==='sources/bulk/hagezi-light.txt';
+ const allowed=overlay?exactOverlayValid(k,v,m.files):regional?/^(mainland|overseas)-(regional|fallback)$/.test(k)&&p==='sources/region-fallback/'+k+'.list':p==='sources/bulk/hagezi-light.txt';
  if(!allowed||!d||d.sha256!==v.bulk.sha256){bulkFailed.add(k);return}
  try{
   let raw;try{raw=await verified(root+ref+'/'+p,d.sha256)}catch(e){
@@ -312,6 +320,12 @@ function card(p,d){
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
  if(v.members)detail.append(node('div','为成员使用同一策略时选用。请勿与成员重复导入。'));
  if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':v.bulk.scope==='regional-fallback'?(v.bulk.variant==='standalone'?'地区独立版 · 同地区版本择一 · ':'可选派生补充版 · 依赖前置专项 · 不可替代独立版 · '):'精确域名 · ')+ '不自动合并；需单独测试。'))}
+ if(v.bulk?.scope==='policy-exact-overlay'){
+  detail.append(node('div','已批准策略意图：DIRECT · 先于 Global 专项及地区兜底；需在客户端绑定策略。'));
+  const idx=bulkSets.get(k);
+  if(idx)for(const h of idx.exact)detail.append(node('code','DOMAIN,'+h+',DIRECT'));
+  else detail.append(node('div','精确规则尚未完成哈希校验。'));
+ }
  if(!v.members&&!v.bulk)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
