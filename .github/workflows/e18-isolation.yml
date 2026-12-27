@@ -28,6 +28,10 @@ jobs:
         run: |
           curl --fail --silent --show-error --proto '=https' --proto-redir '=https' --location --retry 3 --max-time 120 'https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-v1-v1.19.35.gz' -o "$RUNNER_TEMP/core.gz"
           echo "9380a643f794c115f4ac25ee6a78267e88992290222dea2b3e3523ae5e622ccb  $RUNNER_TEMP/core.gz" | sha256sum -c -
+      - name: Negative tests and ten independent mainland cold starts
+        run: |
+          python tests/test_data_gate.py
+          python tests/cold_matrix.py "$RUNNER_TEMP/core.gz" "$RUNNER_TEMP/original/mihomo/classical/mainland-regional.yaml" "$RUNNER_TEMP/e18-original/matrix"
       - name: Real single-provider original 18 formats
         run: python tests/e18_native_isolation.py --artifact "$RUNNER_TEMP/original" --core-gz "$RUNNER_TEMP/core.gz" --out "$RUNNER_TEMP/e18-original"
       - name: Preserve original native logs and results

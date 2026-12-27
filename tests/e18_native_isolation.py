@@ -42,6 +42,7 @@ class MockUpstream(http.server.BaseHTTPRequestHandler):
         try:
             token=self.rfile.readline(200).decode('ascii').strip()
             if token.startswith('CGC-'):
+                self.server.events.put((token,self.server.marker,self.path))
                 self.wfile.write((self.server.marker+' '+self.path+' '+token+'\n').encode('ascii'))
                 self.wfile.flush()
         except (OSError,UnicodeError):pass
@@ -65,13 +66,13 @@ def state(cport,secret):
         if set(p)!={'target'}:return {'error':'provider inventory not exactly target','providers':list(p)}
         v=p['target'];return {k:v.get(k) for k in ('ruleCount','behavior','vehicleType','updatedAt')}
     except Exception as e:return {'error':type(e).__name__+': '+str(e)}
-def await_count(process,cport,secret,expected,seconds=25):
+def await_count(process,cport,secret,expected,seconds=25,poll=.1):
     begin=time.monotonic();observed={}
     while time.monotonic()-begin<seconds:
         if process.poll() is not None:return False,observed,time.monotonic()-begin
         observed=state(cport,secret)
         if observed.get('ruleCount')==expected:return True,observed,time.monotonic()-begin
-        time.sleep(.1)
+        time.sleep(poll)
     return False,observed,time.monotonic()-begin
 def rss(pid):
     try:return {k.strip():v.strip() for line in pathlib.Path(f'/proc/{pid}/status').read_text().splitlines() if ':' in line for k,v in [line.split(':',1)] if k in ('VmRSS','VmHWM')}
@@ -87,27 +88,81 @@ def start(core,root,cfg,log):
                 p.terminate()
                 try:p.wait(timeout=5)
                 except subprocess.TimeoutExpired:p.kill();p.wait(timeout=5)
-def route(mport,events,host,expected):
+def route(mport,events,host,expected,deadline=None):
+    def limit():
+        if deadline is None:return 4
+        remaining=deadline-time.monotonic()
+        if remaining<=0:raise TimeoutError('readiness deadline')
+        return min(4,remaining)
+    meta={'start':time.monotonic(),'status':None}
     # The core may acknowledge CONNECT before selecting/dialing the upstream.
     # A per-request nonce returned through that actual tunnel is the proof;
-    # no shared queue, sleep, or inferred log order can count as a match.
+    # the mock arrival must also agree with the nonce and authority.
     token='CGC-'+secrets.token_hex(16)
     t0=time.perf_counter()
     try:
-        with socket.create_connection(('127.0.0.1',mport),timeout=4) as s:
-            s.settimeout(4)
+        with socket.create_connection(('127.0.0.1',mport),timeout=limit()) as s:
+            s.settimeout(limit());meta['sourcePort']=s.getsockname()[1]
             with s.makefile('rb') as f:
                 s.sendall(f'CONNECT {host}:443 HTTP/1.1\r\nHost: {host}:443\r\n\r\n'.encode())
                 status=f.readline(1024).decode('ascii',errors='replace').strip()
+                meta['status']=status
                 if ' 200 ' not in status:raise RuntimeError('CONNECT rejected: '+status)
                 while True:
                     line=f.readline(4096)
                     if line in (b'\r\n',b'\n'):break
                     if not line:raise EOFError('incomplete CONNECT headers')
                 s.sendall((token+'\n').encode('ascii'))
-                marker,target,echo=f.readline(2048).decode('ascii').strip().split(' ')
-        return {'host':host,'expected':expected,'actual':marker,'mock_target':target,'nonce_match':echo==token,'elapsed_ms':round((time.perf_counter()-t0)*1000,3),'pass':marker==expected and target.lower()==host.lower()+':443' and echo==token}
-    except Exception as e:return {'host':host,'expected':expected,'error':type(e).__name__+': '+str(e),'pass':False}
+                s.settimeout(limit())
+                raw=f.readline(2048)
+                if not raw:raise EOFError('empty tunnel')
+                marker,target,echo=raw.decode('ascii').strip().split(' ')
+                arrival=events.get_nowait()
+                meta['arrival']=arrival==(token,marker,target)
+                meta['nonceSHA256']=sha(token.encode())
+        return {**meta,'host':host,'expected':expected,'actual':marker,'mock_target':target,'nonce_match':echo==token,'elapsed_ms':round((time.perf_counter()-t0)*1000,3),'pass':meta['arrival'] and marker==expected and target.lower()==host.lower()+':443' and echo==token}
+    except Exception as e:return {**meta,'transient':isinstance(e,(ConnectionResetError,EOFError)) and events.empty(),'host':host,'expected':expected,'error':type(e).__name__+': '+str(e),'pass':False}
+def readiness(probe,deadline,clock=time.monotonic):
+    """Only empty/reset during initialization may remain pending. No business retries."""
+    probes=[]; consecutive=0
+    out={'pass':False,'probes':probes,'deadline':deadline}
+    while clock()<deadline:
+        pair=True
+        for side in (0,1):
+            if clock()>=deadline:return out
+            rec=probe(side)
+            probes.append(rec)
+            if clock()>=deadline:return out
+            if rec['pass']:
+                out.setdefault('firstSuccess',clock())
+            else:
+                if not rec.get('transient'):return out
+                pair=False
+        consecutive=consecutive+1 if pair else 0
+        if consecutive==2:
+            out.update(ready=clock())
+            out['pass']=out['ready']<deadline
+            return out
+    return out
+
+def data_gate(port,events,hosts,cache,digest,log,begin,seconds):
+    now=time.monotonic()
+    def check(side):
+        row=route(port,events,hosts[side][0],('MARK-HIT','MARK-MISS')[side],begin+seconds)
+        if row['pass']:
+            needle="127.0.0.1:%d --> %s:443 "%(row['sourcePort'],row['host'])
+            row['logMatch']=any(needle in line and 'using '+row['expected'] in line for line in log.read_text(errors='replace').splitlines())
+            row['pass']=row['logMatch']
+        return row
+    meta={'started':begin,'countReady':now,'cacheVerified':cache.is_file() and sha(cache.read_bytes())==digest}
+    if not meta['cacheVerified']:return dict(meta,probes=[],**{'pass':False})
+    return meta|readiness(check,begin+seconds)
+
+def post_ready_ok(result):
+    return (all(x['pass'] for group in ('cases','updates','warmOffline','warmRecovered','afterUpdate') for x in result[group])
+            and result['match_benchmark']['passed']==result['match_benchmark']['runs']
+            and result['warm_restart']['pass'])
+
 def cpu(pid):
     try:
         vals=pathlib.Path(f'/proc/{pid}/stat').read_text().split(') ',1)[1].split()
@@ -117,7 +172,7 @@ def update(cport,secret):
     try:code,body=api(cport,secret,'PUT','/providers/rules/target');return {'status':code,'response':body}
     except urllib.error.HTTPError as e:return {'status':e.code,'error':e.read(1024).decode(errors='replace')}
     except Exception as e:return {'error':type(e).__name__+': '+str(e)}
-def one(core,root,blob,name,behavior,expected,log,cases):
+def one(core,root,blob,name,behavior,expected,log,cases,poll=.1):
     events=queue.Queue()
     with server(Fixture,data=blob,mode='503',requests=[]) as fixture,server(MockUpstream,events=events,marker='MARK-HIT') as hit,server(MockUpstream,events=events,marker='MARK-MISS') as miss:
         cport,mport=port(),port()
@@ -132,10 +187,13 @@ def one(core,root,blob,name,behavior,expected,log,cases):
         fixture.mode='ok'
         healthy=root/'healthy';healthy.mkdir()
         cache=healthy/'providers/target.yaml'
+        begin=time.monotonic()
         with start(core,healthy,cfg,log) as p:
-            ok,obs,elapsed=await_count(p,cport,secret,expected)
+            ok,obs,elapsed=await_count(p,cport,secret,expected,seconds=25-(time.monotonic()-begin),poll=poll)
             result={'cold_offline':offline,'cold_recovery':{'pass':ok,'observed':obs,'seconds':elapsed,'rss':rss(p.pid),'cpu_seconds':cpu(p.pid)},'cases':[],'updates':[]}
             if not ok:return result|{'pass':False,'reason':'isolated native provider did not report exact count'}
+            result['coldGate']=data_gate(mport,events,cases,cache,sha(blob),log,begin,25)
+            if not result['coldGate']['pass']:return result|{'pass':False,'reason':'cold readiness'}
             for wanted,hosts in [(True,cases[0]),(False,cases[1])]:
                 for host in hosts:result['cases'].append(route(mport,events,host,'MARK-HIT' if wanted else 'MARK-MISS'))
             # Include a bounded repeated match benchmark for all sets, especially large lists.
@@ -152,17 +210,23 @@ def one(core,root,blob,name,behavior,expected,log,cases):
                 ok2,obs2,seconds=await_count(p,cport,secret,expected,seconds=8)
                 after=sha(cache.read_bytes()) if cache.is_file() else None
                 result['updates'].append({'mode':mode,'response':response,'count':obs2,'seconds':seconds,'cache_before':before,'cache_after':after,'pass':ok2 and after==before and before==sha(blob) and (response.get('status',500)>=400 if mode!='ok' else response.get('status',500)<300)})
+            result['afterUpdate']=[route(mport,events,cases[i][0],marker) for i,marker in enumerate(('MARK-HIT','MARK-MISS'))]
         # True warm restart: same isolated cache, server unavailable; then recover via update.
         fixture.mode='503'
+        begin=time.monotonic()
         with start(core,healthy,cfg,log) as p:
-            ok3,obs3,elapsed3=await_count(p,cport,secret,expected,seconds=15)
+            ok3,obs3,elapsed3=await_count(p,cport,secret,expected,seconds=15-(time.monotonic()-begin),poll=poll)
+            result['warmGate']=data_gate(mport,events,cases,cache,sha(blob),log,begin,15) if ok3 else {'pass':False}
+            if not result['warmGate']['pass']:return result|{'pass':False,'reason':'warm readiness'}
+            result['warmOffline']=[route(mport,events,cases[i][0],marker) for i,marker in enumerate(('MARK-HIT','MARK-MISS'))]
             fixture.mode='ok'
             response=update(cport,secret)
             ok4,obs4,elapsed4=await_count(p,cport,secret,expected,seconds=10)
             after=sha(cache.read_bytes()) if cache.is_file() else None
+            result['warmRecovered']=[route(mport,events,cases[i][0],marker) for i,marker in enumerate(('MARK-HIT','MARK-MISS'))]
             result['warm_restart']={'offline_pass':ok3,'offline_count':obs3,'offline_seconds':elapsed3,'recovered_count':obs4,'recovery_seconds':elapsed4,'update':response,'cache_sha256':after,'pass':ok3 and ok4 and after==sha(blob) and response.get('status',500)<300}
         result['fixture_requests']=fixture.requests
-        result['pass']=not false_ready and offline['fixture_503_requests']>0 and offline['cache_sha256']!=sha(blob) and ok and all(x['pass'] for x in result['cases']+result['updates']) and result['match_benchmark']['passed']==result['match_benchmark']['runs'] and result['warm_restart']['pass']
+        result['pass']=not false_ready and offline['fixture_503_requests']>0 and offline['cache_sha256']!=sha(blob) and ok and post_ready_ok(result)
         return result
 def main(args):
     raw_manifest=(args.artifact/'TEST-MANIFEST.json').read_bytes()
