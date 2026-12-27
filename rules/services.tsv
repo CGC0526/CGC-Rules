@@ -1513,3 +1513,8 @@ leiden 莱顿大学|www.universiteitleiden.nl @leiden =www.universiteitleiden.nl
 uu-nl 乌得勒支大学|www.uu.nl @uu-nl =www.uu.nl
 erasmus 鹿特丹伊拉斯姆斯大学|www.eur.nl @erasmus =www.eur.nl
 kth 瑞典皇家理工学院|www.kth.se @kth =www.kth.se
+government-cn 中国政务|政务服务|皖事通|中国税务|交管12123|国家医保|掌上12333 @government-cn gov.cn =www.12315.cn =tsgs.12315.cn =www.12377.cn
+samsclub-cn 山姆中国|山姆会员商店|SamsClubChina @samsclub-cn samsclub.cn
+yonghui 永辉超市|永辉生活 @yonghui yonghui.com.cn
+teld 特来电|TELD @teld teld.cn
+tencent-meeting-cn 腾讯会议|WeMeet|TencentMeeting @tencent-meeting-cn meeting.tencent.com wemeet.tencent.com meeting.qq.com wemeet.qq.com tencentmeeting.cn =wemeet.ctrl.qq.com =wemeet.rc.qq.com =wemeet-da2.qq.com

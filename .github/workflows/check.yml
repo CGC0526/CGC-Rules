@@ -38,6 +38,8 @@ jobs:
       - if: steps.scope.outputs.mode != 'light'
         run: python build/compile.py && python tests/check.py && python tests/audit.py && python tests/independent.py
       - if: steps.scope.outputs.mode != 'light'
+        run: python -B -m unittest discover -s tests -p 'test_region_*.py'
+      - if: steps.scope.outputs.mode != 'light'
         run: python tests/approval.py && python tests/promotion.py && python tests/retire.py
       - if: steps.scope.outputs.mode != 'light'
         run: python tests/networks.py && python tests/region_membership.py && python tests/bulk.py && python tests/native.py && python tests/compat.py

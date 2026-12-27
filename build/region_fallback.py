@@ -66,10 +66,44 @@ def load(core, existing=()):
         need(not any(any(x in suffix for x in tails(v)[t=='DOMAIN-SUFFIX':]) for t,v in rows),'redundant regional row')
         sets[k]=(path,raw,rows)
     need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'cross-region intersection')
+    # Independent, exact-only region supplements do not alter either upstream snapshot.
+    from build.region_supplements import read_registry,validate
+    _,entries=read_registry()
+    if entries:
+        additions=validate(core,sets,entries)
+        for k,(path,raw,rows) in sets.items():
+            rows.extend(additions[k])
+        need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'supplement crosses regions')
+    # Alpha 4: separate evidence-backed exact derivation, after unchanged direct admission.
+    from build.region_derived import read_registry as read_derived,validate as validate_derived
+    _,derived=read_derived()
+    if derived:
+        additions=validate_derived(core,sets,derived,entries)
+        for k,(path,raw,rows) in sets.items():
+            rows.extend(additions[k])
+        need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'derived crosses regions')
+    # R3: closed, explicit service admission, independent of pinned regional selection.
+    from build.region_r3 import read_registry as read_r3,validate as validate_r3
+    _,r3_entries=read_r3()
+    sets['mainland-regional'][2].extend(validate_r3(core,sets,r3_entries))
+    need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'R3 crosses regions')
     return r,sets
 def add(info,write,index,core,formats,files,out):
     from build.compile import digest
+    from build.region_supplements import REGISTRY,read_registry
     r,sets=load(core)
+    registry,entries=read_registry()
+    from build.region_derived import REGISTRY as DERIVED_REGISTRY,read_registry as read_derived
+    derived_registry,derived_entries=read_derived()
+    # Empty pilot registry is a strict no-op for the published product inventory.
+    if derived_entries:
+        write(str(DERIVED_REGISTRY),derived_registry)
+    if registry is not None:
+        write(str(REGISTRY),registry)
+    from build.region_r3 import REGISTRY as R3_REGISTRY,read_registry as read_r3
+    r3_registry,r3_entries=read_r3()
+    write(str(R3_REGISTRY),r3_registry)
+    write('overrides/r3-coverage.json',P('overrides/r3-coverage.json').read_text())
     cat=index['ai/catalog.json'];primary={'id':'regional-fallback','label':'地区规则与兜底'}
     cat['categories'][primary['id']]=primary['label']
     write(str(LOCK),LOCK.read_text())
@@ -95,6 +129,31 @@ def add(info,write,index,core,formats,files,out):
             bulk['additionalSources']=[dict(license=r['dnsmasq']['license'],licensePath=str(DNS_LICENSE),
                 sourceUrl=dns_src,version=r['dnsmasq']['commit'],rowProvenancePath=str(DNS_PATH),
                 sourceSha256=r['dnsmasq']['sourceSha256'],rows=r['dnsmasq']['rows'])]
+        supplemental=[item for item in entries if item['region']==k]
+        if supplemental:
+            # Cite independently extracted public facts, not a redistributed upstream list.
+            bulk.setdefault('additionalSources',[]).append(dict(
+                license='MIT',licensePath='LICENSE',version=digest(registry.encode()),
+                rowProvenancePath=str(REGISTRY),sourceSha256=digest(registry.encode()),
+                rows=len(supplemental),sourceType='independent-exact-evidence'))
+            bulk['regionalSupplement']=dict(path=str(REGISTRY),rows=len(supplemental),
+                sha256=digest(registry.encode()),status='reviewed-dev',type='DOMAIN')
+        derived=[item for item in derived_entries if item['region']==k]
+        if derived:
+            bulk.setdefault('additionalSources',[]).append(dict(
+                license='MIT',licensePath='LICENSE',version=digest(derived_registry.encode()),
+                rowProvenancePath=str(DERIVED_REGISTRY),sourceSha256=digest(derived_registry.encode()),
+                rows=len(derived),sourceType='derived-exact-evidence'))
+            bulk['regionalDerivedSupplement']=dict(path=str(DERIVED_REGISTRY),rows=len(derived),
+                sha256=digest(derived_registry.encode()),status='reviewed-dev',type='DOMAIN',
+                ownerSelectorType='DOMAIN-SUFFIX')
+        if mainland:
+            bulk.setdefault('additionalSources',[]).append(dict(
+                license='MIT',licensePath='LICENSE',version=digest(r3_registry.encode()),
+                rowProvenancePath=str(R3_REGISTRY),sourceSha256=digest(r3_registry.encode()),
+                rows=len(r3_entries),sourceType='R3-dedicated-domestic-service-evidence'))
+            bulk['regionalR3Supplement']=dict(path=str(R3_REGISTRY),rows=len(r3_entries),
+                sha256=digest(r3_registry.encode()),status='reviewed-dev',type='DOMAIN-SUFFIX')
         aliases=[title, '国内地区' if mainland else '海外地区', 'Mainland Regional' if mainland else 'Overseas Regional']
         info[k]=dict(aliases=aliases,source='@regional-fallback',count=len(rows),bulk=bulk)
         forms={}
@@ -107,6 +166,16 @@ def add(info,write,index,core,formats,files,out):
         detail=dict(kind='special',aliases=aliases,count=len(rows),requiresReview=True,device='unverified',classification=cl,
             coverageBoundary=dict(shape='regional-fallback',business='unverified',device='unverified',depthReviewSuggested=False,evidence='snapshot'),
             recommended=rec,formats=forms,bulk=bulk,sourceReferences={'@regional-fallback':refs},scope='regional-fallback',matchesPath=path)
+        if supplemental:
+            detail['sourceReferences']['@regional-exact-additions']=sorted({u for item in supplemental for u in item['proof']})
+            detail['coverageBoundary']['evidence']='snapshot+reviewed-exact'
+        if derived:
+            detail['sourceReferences']['@regional-derived-exact']=sorted({
+                p['url'] for item in derived for kind in ('hostProof','regionProof') for p in item[kind]})
+            detail['coverageBoundary']['evidence']+= '+reviewed-derived-exact'
+        if mainland:
+            detail['sourceReferences']['@regional-r3-reviewed']=sorted({u for item in r3_entries for u in item['proof']})
+            detail['coverageBoundary']['evidence']+='+reviewed-r3-service'
         index.setdefault(bucket,dict(schema=1,releaseVersion=cat['releaseVersion'],ids={}))['ids'][k]=detail
         cat['ids'][k]=dict(kind='special',aliases=aliases,count=len(rows),detail=bucket,groups=[],requiresReview=True,primaryCategory=primary['id'],reviewReasons=reasons)
         for a in [k,*aliases]:

@@ -1,0 +1,221 @@
+{
+  "EXPECTED": {
+    "global-plus": 1542,
+    "mainland-regional": 109809,
+    "media-cn-expanded": 74,
+    "overseas-regional": 23372,
+    "government-cn": 4,
+    "samsclub-cn": 1,
+    "yonghui": 1,
+    "teld": 1,
+    "tencent-meeting-cn": 8
+  },
+  "CASES": {
+    "global-plus": [
+      [
+        "gmail.com",
+        "www.ikea.cn",
+        "www.acer.com.cn",
+        "consumer.panasonic.cn",
+        "home.cern",
+        "opendata.cern",
+        "get.bandcamp.help"
+      ],
+      [
+        "www.baidu.com",
+        "www.gov.cn",
+        "fakegov.cn",
+        "example.invalid"
+      ]
+    ],
+    "mainland-regional": [
+      [
+        "www.baidu.com",
+        "www.qq.com",
+        "www.gov.cn",
+        "hn.ahzwfw.gov.cn",
+        "www.samsclub.cn",
+        "www.yonghui.com.cn",
+        "www.teld.cn",
+        "www.bilibili.com",
+        "meeting.tencent.com",
+        "voovmeeting.com",
+        "www.ikea.cn"
+      ],
+      [
+        "www.google.com",
+        "www.github.com",
+        "www.youtube.com",
+        "gmail.com",
+        "example.invalid"
+      ]
+    ],
+    "media-cn-expanded": [
+      [
+        "www.bilibili.com",
+        "g3.letv.cn"
+      ],
+      [
+        "www.google.com",
+        "www.gov.cn",
+        "www.samsclub.cn",
+        "www.youtube.com",
+        "example.invalid"
+      ]
+    ],
+    "overseas-regional": [
+      [
+        "www.google.com",
+        "gmail.com",
+        "home.cern",
+        "opendata.cern",
+        "get.bandcamp.help",
+        "www.github.com",
+        "www.youtube.com"
+      ],
+      [
+        "www.baidu.com",
+        "www.gov.cn",
+        "www.samsclub.cn",
+        "www.bilibili.com",
+        "example.invalid"
+      ]
+    ],
+    "government-cn": [
+      [
+        "gov.cn",
+        "www.gov.cn",
+        "hn.ahzwfw.gov.cn",
+        "www.ahzwfw.gov.cn",
+        "etax.chinatax.gov.cn",
+        "etax.anhui.chinatax.gov.cn",
+        "ah.122.gov.cn",
+        "bj.122.gov.cn",
+        "static.122.gov.cn",
+        "fuwu.nhsa.gov.cn",
+        "www.12333.gov.cn",
+        "si.12333.gov.cn",
+        "ssc.mohrss.gov.cn",
+        "www.12315.cn",
+        "tsgs.12315.cn",
+        "www.12377.cn"
+      ],
+      [
+        "fakegov.cn",
+        "gov.cn.invalid",
+        "gov.cn.example.com",
+        "not122.gov.cn.evil.example",
+        "12315.cn",
+        "api.12315.cn",
+        "foo.www.12315.cn",
+        "12377.cn",
+        "foo.www.12377.cn",
+        "app.ah12301.com",
+        "myqcloud.com",
+        "aliyuncs.com",
+        "example.invalid"
+      ]
+    ],
+    "samsclub-cn": [
+      [
+        "samsclub.cn",
+        "www.samsclub.cn",
+        "api.samsclub.cn"
+      ],
+      [
+        "samsclub.com.cn",
+        "fakesamsclub.cn",
+        "samsclub.cn.invalid",
+        "myqcloud.com",
+        "example.invalid"
+      ]
+    ],
+    "yonghui": [
+      [
+        "yonghui.com.cn",
+        "www.yonghui.com.cn",
+        "api.yonghui.com.cn"
+      ],
+      [
+        "yonghui.cn",
+        "fakeyonghui.com.cn",
+        "yonghui.com.cn.invalid",
+        "aliyuncs.com",
+        "example.invalid"
+      ]
+    ],
+    "teld": [
+      [
+        "teld.cn",
+        "www.teld.cn",
+        "api.teld.cn"
+      ],
+      [
+        "faketeld.cn",
+        "teld.cn.invalid",
+        "teld.com.cn",
+        "example.invalid"
+      ]
+    ],
+    "tencent-meeting-cn": [
+      [
+        "meeting.tencent.com",
+        "wemeet.tencent.com",
+        "meeting.qq.com",
+        "wemeet.qq.com",
+        "tencentmeeting.cn",
+        "www.tencentmeeting.cn",
+        "wemeet.ctrl.qq.com",
+        "wemeet.rc.qq.com",
+        "wemeet-da2.qq.com"
+      ],
+      [
+        "qq.com",
+        "tencent.com",
+        "weixin.qq.com",
+        "voovmeeting.com",
+        "normal-voov.rtc.qq.com",
+        "foo.wemeet.ctrl.qq.com",
+        "foo.wemeet.rc.qq.com",
+        "foo.wemeet-da2.qq.com",
+        "notmeeting.tencent.com",
+        "meeting.tencent.com.invalid",
+        "myqcloud.com",
+        "aliyuncs.com",
+        "example.invalid"
+      ]
+    ]
+  },
+  "revision": {
+    "id": "cn-business-direct",
+    "count": 4,
+    "cases": [
+      [
+        "support-cn.samsung.com.cn",
+        "www.acer.com.cn",
+        "www.ikea.cn",
+        "consumer.panasonic.cn"
+      ],
+      [
+        "sub.support-cn.samsung.com.cn",
+        "support-cn.samsung.com.cn.invalid",
+        "fakesupport-cn.samsung.com.cn",
+        "sub.www.acer.com.cn",
+        "www.acer.com.cn.invalid",
+        "fakewww.acer.com.cn",
+        "sub.www.ikea.cn",
+        "www.ikea.cn.invalid",
+        "fakewww.ikea.cn",
+        "sub.consumer.panasonic.cn",
+        "consumer.panasonic.cn.invalid",
+        "fakeconsumer.panasonic.cn",
+        "samsung.com.cn",
+        "acer.com.cn",
+        "ikea.cn",
+        "panasonic.cn",
+        "www.google.com",
+        "www.baidu.com"
+      ]
+    ]
+  }
+}
