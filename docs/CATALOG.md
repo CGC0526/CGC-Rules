@@ -1,4 +1,4 @@
-# 服务目录 · 4.2.0
+# 服务目录 · 5.0.0
 
 每行按单份组合版计数。所有格式和固定地址见 [CSV](catalog.csv)。同一域名可出现在多种格式及组合，不能累加。
 
@@ -152,11 +152,11 @@
 | asus | Asus | 3 | 独立规则 |
 | atlassian | Atlassian | 3 | 独立规则 |
 | att | Att | 4 | 独立规则 |
-| audio | 音乐播客 | 51 | 聚合 · 19 项 |
+| audio | 音乐播客 | 52 | 聚合 · 19 项 |
 | auntminnie | AuntMinnie | 1 | 独立规则 |
 | auth | Auth | 5 | 独立规则 |
 | autodesk | Autodesk | 9 | 独立规则 |
-| automotive | 汽车服务 | 39 | 聚合 · 10 项 |
+| automotive | 汽车服务 | 40 | 聚合 · 11 项 |
 | aviasales | Aviasales | 2 | 独立规则 |
 | avito | Avito | 1 | 独立规则 |
 | aws | Aws | 6 | 独立规则 |
@@ -169,7 +169,7 @@
 | baidu-maps | Baidu Maps | 2 | 独立规则 |
 | baishancloud | Baishancloud | 3 | 独立规则 |
 | bamtech | Bamtech | 1 | 独立规则 |
-| bandcamp | Bandcamp | 1 | 独立规则 |
+| bandcamp | Bandcamp | 2 | 独立规则 |
 | bandwagonhost | BandwagonHost | 7 | 独立规则 |
 | bangumi | Bangumi | 3 | 独立规则 |
 | bankcomm | Bankcomm | 1 | 独立规则 |
@@ -279,7 +279,7 @@
 | cdprojekt | Cdprojekt | 2 | 独立规则 |
 | census | Census | 1 | 独立规则 |
 | cerebras | Cerebras | 1 | 独立规则 |
-| cern | Cern | 1 | 独立规则 |
+| cern | Cern | 5 | 独立规则 |
 | certum | Certum | 2 | 独立规则 |
 | cftc | Cftc | 1 | 独立规则 |
 | cgb | Cgb | 1 | 独立规则 |
@@ -330,8 +330,9 @@
 | cme | Cme | 3 | 独立规则 |
 | cmu | Cmu | 1 | 独立规则 |
 | cn-bgp-ip | CN Bgp IP | 5419 | 独立规则 |
+| cn-business-direct | CN Business Direct | 4 | 独立规则 |
 | cn-social | 中文社区 | 84 | 聚合 · 32 项 |
-| cn-video | 国内影音 | 66 | 聚合 · 22 项 |
+| cn-video | 国内影音 | 67 | 聚合 · 22 项 |
 | cnbc | Cnbc | 1 | 独立规则 |
 | cnbeta | Cnbeta | 3 | 独立规则 |
 | cnblogs | Cnblogs | 2 | 独立规则 |
@@ -540,7 +541,7 @@
 | economist | Economist | 2 | 独立规则 |
 | ecosia | Ecosia | 1 | 独立规则 |
 | ecovacs | Ecovacs | 1 | 独立规则 |
-| education | 教育科研 | 119 | 聚合 · 58 项 |
+| education | 教育科研 | 123 | 聚合 · 58 项 |
 | eduhk | EdUHK | 2 | 独立规则 |
 | edx | Edx | 1 | 独立规则 |
 | ee | EE | 1 | 独立规则 |
@@ -669,7 +670,7 @@
 | gitv | Gitv | 2 | 独立规则 |
 | glasgow | Glasgow | 1 | 独立规则 |
 | global | 海外 | 25 | 聚合 · 3 项 |
-| global-reviewed-expanded | 海外业务 | 1531 | 聚合 · 506 项 |
+| global-reviewed-expanded | 海外业务 | 1542 | 聚合 · 506 项 |
 | globalsign | Globalsign | 9 | 独立规则 |
 | globalvoices | GlobalVoices | 2 | 独立规则 |
 | globo | Globo | 5 | 独立规则 |
@@ -698,6 +699,7 @@
 | google-trust-services | Google Trust Services | 1 | 独立规则 |
 | googlefcm | Googlefcm | 10 | 独立规则 |
 | goproxy | Goproxy | 1 | 独立规则 |
+| government-cn | 中国政务 | 4 | 独立规则 |
 | grafanalabs | Grafanalabs | 2 | 独立规则 |
 | grapheneos | Grapheneos | 9 | 独立规则 |
 | gravatar | Gravatar | 1 | 独立规则 |
@@ -891,7 +893,7 @@
 | lastpass | Lastpass | 2 | 独立规则 |
 | launchpad | Launchpad | 2 | 独立规则 |
 | lbma | Lbma | 2 | 独立规则 |
-| le | Le | 1 | 独立规则 |
+| le | Le | 2 | 独立规则 |
 | leeds | Leeds | 1 | 独立规则 |
 | leiden | Leiden | 1 | 独立规则 |
 | lenovo | Lenovo | 7 | 独立规则 |
@@ -942,7 +944,7 @@
 | mailweb | Mailweb | 5 | 独立规则 |
 | mainichi | Mainichi | 1 | 独立规则 |
 | mainland | 国内 | 23 | 聚合 · 6 项 |
-| mainland-regional | 大陆兜底规则 | 109797 | 独立规则 |
+| mainland-regional | 大陆兜底规则 | 109809 | 独立规则 |
 | mainland-reviewed-expanded | 大陆业务 | 349 | 聚合 · 151 项 |
 | manchester | Manchester | 1 | 独立规则 |
 | manus | Manus | 2 | 独立规则 |
@@ -962,7 +964,7 @@
 | mdn | Mdn | 5 | 独立规则 |
 | med-portals | 医学机构与数据库官网 | 49 | 聚合 · 34 项 |
 | media-cn | 国内媒体 | 10 | 聚合 · 3 项 |
-| media-cn-expanded | 国内影音服务 | 73 | 聚合 · 24 项 |
+| media-cn-expanded | 国内影音服务 | 74 | 聚合 · 24 项 |
 | media-global | 海外媒体 | 74 | 聚合 · 7 项 |
 | medical-imaging | 医学影像与放射学 | 20 | 聚合 · 17 项 |
 | medicine | 医学健康与临床 | 54 | 聚合 · 42 项 |
@@ -1113,7 +1115,7 @@
 | o2 | O2 | 1 | 独立规则 |
 | obsidian | Obsidian | 1 | 独立规则 |
 | oecd | Oecd | 2 | 独立规则 |
-| office-tools | 办公协作 | 156 | 聚合 · 68 项 |
+| office-tools | 办公协作 | 164 | 聚合 · 69 项 |
 | ohif | OHIF | 1 | 独立规则 |
 | ohsu | Ohsu | 1 | 独立规则 |
 | ok | Ok | 5 | 独立规则 |
@@ -1148,7 +1150,7 @@
 | oup | Oup | 1 | 独立规则 |
 | outlook | Outlook | 4 | 独立规则 |
 | overleaf | Overleaf | 1 | 独立规则 |
-| overseas-regional | 海外兜底规则 | 23360 | 独立规则 |
+| overseas-regional | 海外兜底规则 | 23372 | 独立规则 |
 | oxford | Oxford | 2 | 独立规则 |
 | ozon | Ozon | 7 | 独立规则 |
 | pagecdn | Pagecdn | 2 | 独立规则 |
@@ -1283,6 +1285,7 @@
 | rutube | Rutube | 4 | 独立规则 |
 | safepal | SafePal | 2 | 独立规则 |
 | salesforce | Salesforce | 2 | 独立规则 |
+| samsclub-cn | 山姆中国 | 1 | 独立规则 |
 | samsung | Samsung | 3 | 独立规则 |
 | sankei | Sankei | 4 | 独立规则 |
 | scala | Scala | 2 | 独立规则 |
@@ -1312,7 +1315,7 @@
 | shenzhenair | Shenzhenair | 1 | 独立规则 |
 | shopee | Shopee | 9 | 独立规则 |
 | shopify | Shopify | 4 | 独立规则 |
-| shopping | 电商购物 | 207 | 聚合 · 48 项 |
+| shopping | 电商购物 | 209 | 聚合 · 50 项 |
 | shuqi | Shuqi | 2 | 独立规则 |
 | signal | Signal | 8 | 独立规则 |
 | siim | SIIM | 1 | 独立规则 |
@@ -1335,7 +1338,7 @@
 | smithsonian | Smithsonian | 1 | 独立规则 |
 | smzdm | Smzdm | 2 | 独立规则 |
 | snap | Snap | 2 | 独立规则 |
-| snapcraft | Snapcraft | 1 | 独立规则 |
+| snapcraft | Snapcraft | 7 | 独立规则 |
 | snk | Snk | 2 | 独立规则 |
 | snmmi | SNMMI | 1 | 独立规则 |
 | snomed | Snomed | 2 | 独立规则 |
@@ -1396,7 +1399,7 @@
 | symantec | Symantec | 2 | 独立规则 |
 | synology | Synology | 4 | 独立规则 |
 | synthesia | Synthesia | 1 | 独立规则 |
-| systems | 操作系统 | 77 | 聚合 · 30 项 |
+| systems | 操作系统 | 83 | 聚合 · 30 项 |
 | taikang | Taikang | 4 | 独立规则 |
 | tailscale | Tailscale | 2 | 独立规则 |
 | take-two | TakeTwo | 1 | 独立规则 |
@@ -1416,12 +1419,14 @@
 | technogym | Technogym | 1 | 独立规则 |
 | techpowerup | Techpowerup | 1 | 独立规则 |
 | ted | Ted | 1 | 独立规则 |
+| teld | 特来电 | 1 | 独立规则 |
 | telecom | 通信运营商 | 74 | 聚合 · 39 项 |
 | telegram | Telegram | 27 | 独立规则 |
 | telekom | Telekom | 2 | 独立规则 |
 | telstra | Telstra | 1 | 独立规则 |
 | telus | Telus | 1 | 独立规则 |
 | tencent-games | Tencent Games | 5 | 独立规则 |
+| tencent-meeting-cn | 腾讯会议 | 8 | 独立规则 |
 | tencent-tme | Tencent Tme | 5 | 独立规则 |
 | tencent-video | Tencent Video | 4 | 独立规则 |
 | terabox | Terabox | 2 | 独立规则 |
@@ -1655,6 +1660,7 @@
 | yiigle | Yiigle | 1 | 独立规则 |
 | ynet | Ynet | 3 | 独立规则 |
 | yomiuri | Yomiuri | 1 | 独立规则 |
+| yonghui | 永辉超市 | 1 | 独立规则 |
 | yostar | Yostar | 4 | 独立规则 |
 | youcom | You.com | 2 | 独立规则 |
 | youku | Youku | 2 | 独立规则 |

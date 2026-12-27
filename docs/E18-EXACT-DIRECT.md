@@ -1,11 +1,11 @@
-# 5.0 Beta E18 — 精确国内业务优先规则
+# 5.0.0 · E18 精确国内业务优先规则
 
-仅新增独立规则 `cn-business-direct`（4 条 DOMAIN，不含 DOMAIN-SUFFIX）：
+E18 增设的独立规则 `cn-business-direct`（4 条 DOMAIN，不含 DOMAIN-SUFFIX）：
 support-cn.samsung.com.cn、www.acer.com.cn、www.ikea.cn、consumer.panasonic.cn。
 CGC 2026-12-27 批准这四条 DIRECT。原 Global、Mainland 和品牌集合保持独立、原字节不变；
 不得将新集并入聚合、扩展父域或更改其他路由。
 
-使用新候选的固定产物地址，在现行 Global 前插入单条策略订阅；
+v5.0.0 已正式发布。日常订阅使用 Stable，固定复现使用正式产物 `597b884959225f61055bf8f49bd924db5e27b8f3`；不再使用 Beta 分支作为订阅入口。在现行 Global 前插入单条策略订阅；
 原专项相对次序不变。客户端配置不属于此仓库，未经 CGC 同意不修改。
 
 - Surge: `RULE-SET,<固定产物>/Surge/combined/cn-business-direct.list,DIRECT`
@@ -15,5 +15,4 @@ CGC 2026-12-27 批准这四条 DIRECT。原 Global、Mainland 和品牌集合保
   可选 domain 格式只含 4 个精确匹配，无 +. 前缀。
 
 如完整配置本地或插件优先级更早遮挡，由 Cherry 在独立环境核验；不要自动改写用户当前配置。
-原固定 7f37b769189b4950716d42c4ef3dbd4681bb7ad3 仍保留；
-修订源码以及独立产物提交单独固定，未经 CGC 正式批准不得发布。
+原固定 7f37b769189b4950716d42c4ef3dbd4681bb7ad3 与 E18 修订产物 56613e930ed9f8c492a70cb6b3c6f5cfb792f67d 仅作历史证据。正式发布验收见 [AUDIT](AUDIT.md)。未经所有者另行批准，不修改私人配置、发布新版本或退役订阅。

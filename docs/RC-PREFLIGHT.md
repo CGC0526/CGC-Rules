@@ -1,4 +1,6 @@
-# 5.0 RC preflight (PR #50)
+# 5.0 RC preflight (PR #50, historical evidence)
+
+The RC/preflight described below was an isolated pre-release drill. v5.0.0 has since been formally released; see [formal acceptance](AUDIT.md) and [current handoff](../HANDOFF.md). The forward recovery contract remains applicable but is not an independently deployable release. Do not use the archived Beta branch as a subscription endpoint.
  
 ## Approved exact Translate intent
 
