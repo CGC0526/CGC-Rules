@@ -49,7 +49,7 @@ jobs:
           persist-credentials: false
       - name: Build revision and verify exact-only five-client delta
         run: |
-          mkdir -p "$RUNNER_TEMP/original" "$RUNNER_TEMP/e18-revision" "$RUNNER_TEMP/revision-source"
+          mkdir -p "$RUNNER_TEMP/original" "$RUNNER_TEMP/e18-revision" "$RUNNER_TEMP/revision-source" "$RUNNER_TEMP/revision-candidate"
           git fetch --no-tags --depth=1 origin 7f37b769189b4950716d42c4ef3dbd4681bb7ad3
           test "$(git rev-parse FETCH_HEAD)" = 7f37b769189b4950716d42c4ef3dbd4681bb7ad3
           git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/original"
@@ -57,13 +57,18 @@ jobs:
           test "$(git rev-parse FETCH_HEAD)" = f1ead11582b3b76fc6513bac615598bac50d2ca9
           git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/revision-source"
           (cd "$RUNNER_TEMP/revision-source" && python build/compile.py f1ead11582b3b76fc6513bac615598bac50d2ca9)
+          git fetch --no-tags --depth=1 origin 56613e930ed9f8c492a70cb6b3c6f5cfb792f67d
+          test "$(git rev-parse FETCH_HEAD)" = 56613e930ed9f8c492a70cb6b3c6f5cfb792f67d
+          git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/revision-candidate"
+          echo "a88980491b78e5f46cca86c235bc9aef0ab7cd5b6415d30ceffef06020f6a104  $RUNNER_TEMP/revision-candidate/TEST-MANIFEST.json" | sha256sum -c -
+          python -c 'import pathlib,os,hashlib,json; root=pathlib.Path(os.environ["RUNNER_TEMP"]); public=root/"revision-candidate"; rebuilt=root/"revision-source/dist"; m=json.loads((public/"TEST-MANIFEST.json").read_bytes()); paths=[x for x in m["files"] if x["path"].endswith((".list",".yaml",".txt"))]; assert all((public/x["path"]).read_bytes()==(rebuilt/x["path"]).read_bytes() and hashlib.sha256((public/x["path"]).read_bytes()).hexdigest()==x["sha256"] for x in paths); print("Fixed candidate vs independent rebuild rule files:",len(paths))'
           python tests/e18_routing.py --baseline "$RUNNER_TEMP/original" --candidate "$RUNNER_TEMP/revision-source/dist" --out "$RUNNER_TEMP/e18-revision/routing.json"
       - name: Download and verify official fixed core
         run: |
           curl --fail --silent --show-error --proto '=https' --proto-redir '=https' --location --retry 3 --max-time 120 'https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-v1-v1.19.35.gz' -o "$RUNNER_TEMP/core.gz"
           echo "9380a643f794c115f4ac25ee6a78267e88992290222dea2b3e3523ae5e622ccb  $RUNNER_TEMP/core.gz" | sha256sum -c -
       - name: Real independent revision overlay 2 formats
-        run: python tests/e18_native_isolation.py --artifact "$RUNNER_TEMP/revision-source/dist" --core-gz "$RUNNER_TEMP/core.gz" --out "$RUNNER_TEMP/e18-revision" --mode revision --source f1ead11582b3b76fc6513bac615598bac50d2ca9
+        run: python tests/e18_native_isolation.py --artifact "$RUNNER_TEMP/revision-candidate" --core-gz "$RUNNER_TEMP/core.gz" --out "$RUNNER_TEMP/e18-revision" --mode revision --source f1ead11582b3b76fc6513bac615598bac50d2ca9
       - name: Preserve revision evidence
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

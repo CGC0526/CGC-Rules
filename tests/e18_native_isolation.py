@@ -35,11 +35,18 @@ class Fixture(http.server.BaseHTTPRequestHandler):
     def log_message(self,*args):pass
 class MockUpstream(http.server.BaseHTTPRequestHandler):
     def do_CONNECT(self):
-        self.server.events.put((self.server.marker,self.path))
-        self.send_error(502,'controlled mock upstream; no outbound connection')
+        # Complete only the local mock CONNECT; never dial the requested host.
+        # Echo the tunnel nonce plus actual selected proxy and CONNECT authority.
+        self.send_response(200,'Local mock tunnel');self.end_headers();self.wfile.flush()
+        self.connection.settimeout(3)
+        try:
+            token=self.rfile.readline(200).decode('ascii').strip()
+            if token.startswith('CGC-'):
+                self.wfile.write((self.server.marker+' '+self.path+' '+token+'\n').encode('ascii'))
+                self.wfile.flush()
+        except (OSError,UnicodeError):pass
     def do_GET(self):
-        self.server.events.put((self.server.marker,self.path))
-        self.send_error(502,'controlled mock upstream; no outbound connection')
+        self.send_error(405,'CONNECT only')
     def log_message(self,*args):pass
 @contextlib.contextmanager
 def server(handler,**attrs):
@@ -81,19 +88,25 @@ def start(core,root,cfg,log):
                 try:p.wait(timeout=5)
                 except subprocess.TimeoutExpired:p.kill();p.wait(timeout=5)
 def route(mport,events,host,expected):
-    # HTTP CONNECT is sent to local core with a domain label as metadata only.
-    # MARK-HIT/MARK-MISS receive it and answer 502. Neither upstream makes a network request.
-    while True:
-        try:events.get_nowait()
-        except queue.Empty:break
+    # The core may acknowledge CONNECT before selecting/dialing the upstream.
+    # A per-request nonce returned through that actual tunnel is the proof;
+    # no shared queue, sleep, or inferred log order can count as a match.
+    token='CGC-'+secrets.token_hex(16)
+    t0=time.perf_counter()
     try:
-        with socket.create_connection(('127.0.0.1',mport),timeout=3) as s:
-            s.settimeout(3)
-            t0=time.perf_counter();s.sendall(f'CONNECT {host}:443 HTTP/1.1\r\nHost: {host}:443\r\n\r\n'.encode())
-            try:s.recv(1024)
-            except OSError:pass
-        marker,target=events.get(timeout=3)
-        return {'host':host,'expected':expected,'actual':marker,'mock_target':target,'elapsed_ms':round((time.perf_counter()-t0)*1000,3),'pass':marker==expected and target.lower().startswith(host.lower()+':')}
+        with socket.create_connection(('127.0.0.1',mport),timeout=4) as s:
+            s.settimeout(4)
+            with s.makefile('rb') as f:
+                s.sendall(f'CONNECT {host}:443 HTTP/1.1\r\nHost: {host}:443\r\n\r\n'.encode())
+                status=f.readline(1024).decode('ascii',errors='replace').strip()
+                if ' 200 ' not in status:raise RuntimeError('CONNECT rejected: '+status)
+                while True:
+                    line=f.readline(4096)
+                    if line in (b'\r\n',b'\n'):break
+                    if not line:raise EOFError('incomplete CONNECT headers')
+                s.sendall((token+'\n').encode('ascii'))
+                marker,target,echo=f.readline(2048).decode('ascii').strip().split(' ')
+        return {'host':host,'expected':expected,'actual':marker,'mock_target':target,'nonce_match':echo==token,'elapsed_ms':round((time.perf_counter()-t0)*1000,3),'pass':marker==expected and target.lower()==host.lower()+':443' and echo==token}
     except Exception as e:return {'host':host,'expected':expected,'error':type(e).__name__+': '+str(e),'pass':False}
 def cpu(pid):
     try:
@@ -132,7 +145,7 @@ def one(core,root,blob,name,behavior,expected,log,cases):
                 vals.append(route(mport,events,host,'MARK-HIT' if i%2==0 else 'MARK-MISS'))
             c1=cpu(p.pid)
             valid=[v['elapsed_ms'] for v in vals if 'elapsed_ms' in v]
-            result['match_benchmark']={'runs':len(vals),'passed':sum(v['pass'] for v in vals),'min_ms':min(valid) if valid else None,'mean_ms':sum(valid)/len(valid) if valid else None,'max_ms':max(valid) if valid else None,'cpu_seconds':c1-c0 if c0 is not None and c1 is not None else None,'rss':rss(p.pid),'note':'controlled loopback CONNECT routing + mock response, not network performance'}
+            result['match_benchmark']={'cases':vals,'runs':len(vals),'passed':sum(v['pass'] for v in vals),'min_ms':min(valid) if valid else None,'mean_ms':sum(valid)/len(valid) if valid else None,'max_ms':max(valid) if valid else None,'cpu_seconds':c1-c0 if c0 is not None and c1 is not None else None,'rss':rss(p.pid),'note':'controlled loopback CONNECT routing + mock response, not network performance'}
             before=sha(cache.read_bytes()) if cache.is_file() else None
             for mode in ('503','truncated','ok'):
                 fixture.mode=mode;response=update(cport,secret)
@@ -152,7 +165,7 @@ def one(core,root,blob,name,behavior,expected,log,cases):
         result['pass']=not false_ready and offline['fixture_503_requests']>0 and offline['cache_sha256']!=sha(blob) and ok and all(x['pass'] for x in result['cases']+result['updates']) and result['match_benchmark']['passed']==result['match_benchmark']['runs'] and result['warm_restart']['pass']
         return result
 def main(args):
-    raw_manifest=(args.artifact/'TEST-MANIFEST.json').read_bytes() if args.mode=='original' else (args.artifact/'manifest.json').read_bytes()
+    raw_manifest=(args.artifact/'TEST-MANIFEST.json').read_bytes()
     m=json.loads(raw_manifest)
     if args.mode=='original':
         assert sha(raw_manifest)=='3ccad9ef72ae2c5e896675ebf7dfb3786ee54f313bbf5dc5537dfa49eaf0fe76'
@@ -160,9 +173,10 @@ def main(args):
         files={x['path']:x for x in m['files']}
         spec=EXPECTED;cases=CASES;source=SOURCE;candidate=CANDIDATE
     else:
-        source=m['source'];assert source==args.source and source!=SOURCE
-        candidate='revision-built-from-'+source
-        files=m['files'];spec={D['revision']['id']:D['revision']['count']};cases={D['revision']['id']:D['revision']['cases']}
+        source=m['source'];assert source==args.source=='f1ead11582b3b76fc6513bac615598bac50d2ca9'
+        candidate='56613e930ed9f8c492a70cb6b3c6f5cfb792f67d'
+        assert sha(raw_manifest)=='a88980491b78e5f46cca86c235bc9aef0ab7cd5b6415d30ceffef06020f6a104'
+        files={x['path']:x for x in m['files']};spec={D['revision']['id']:D['revision']['count']};cases={D['revision']['id']:D['revision']['cases']}
     for name,count in spec.items():
         for f in ('classical','domain'):
             path=f'mihomo/{f}/{name}.yaml';b=(args.artifact/path).read_bytes();v=files[path]
