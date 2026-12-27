@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "id": "translate",
+  "approvedBy": "CGC",
+  "approvedDate": "2026-12-27",
+  "baselineArtifact": "56613e930ed9f8c492a70cb6b3c6f5cfb792f67d",
+  "policy": "DIRECT",
+  "match": "DOMAIN",
+  "hosts": ["translate.googleapis.com", "translate.google.com"],
+  "before": ["google", "shared-google", "google-family", "google-suite", "global-reviewed-expanded", "mainland-regional", "overseas-regional"],
+  "scope": "CGC configuration intent; neutral existing provider bytes unchanged; no automatic profile or MITM modification"
+}

@@ -1930,5 +1930,26 @@
   ],
   "@exact-bandcamp-get.bandcamp.help": [
     "https://bandcamp.com/"
+  ],
+  "@government-cn": [
+    "https://www.cac.gov.cn/2018-09/06/c_1123388987.htm",
+    "https://www.cac.gov.cn/2024-05/22/c_1718054910848581.htm",
+    "https://gjzwfw.www.gov.cn/col/col486/index.html",
+    "https://www.samr.gov.cn/xw/zj/art/2026/art_1cec66e5a262467b8204601429f874b2.html",
+    "https://www.nhsa.gov.cn/art/2022/3/10/art_140_8553.html"
+  ],
+  "@samsclub-cn": [
+    "https://www.samsclub.cn/",
+    "https://www.walmart.cn/aboutus-4/"
+  ],
+  "@yonghui": [
+    "https://www.yonghui.com.cn/",
+    "https://www.yonghui.com.cn/html/web/index.html"
+  ],
+  "@teld": [
+    "https://www.teld.cn/"
+  ],
+  "@tencent-meeting-cn": [
+    "https://meeting.tencent.com/support/topic/1929/"
   ]
 }

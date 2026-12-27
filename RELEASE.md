@@ -51,3 +51,5 @@ python web/prepare.py /path/to/verified-tree "$GOOD" /path/to/site/dist /path/to
 ## 4.2 来源核验
 
 正式发布和维护统一遵循 [来源门禁](docs/SOURCE-GATE.md)。已锁输入与未来上游候选分离，按上一正式 Stable 对应的源码快照判断范围。仍须完整回归、所有者审批和公开地址验证。
+
+See [RC preflight and compatibility recovery](docs/RC-PREFLIGHT.md) for the 5.0 draft-only drill and forward recovery contract.

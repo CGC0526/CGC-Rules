@@ -1,0 +1,84 @@
+name: RC Preflight
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+concurrency:
+  group: rc-preflight-${{ github.event.pull_request.head.sha }}
+  cancel-in-progress: false
+jobs:
+  candidate-and-recovery:
+    if: github.event.pull_request.number == 50 && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    env:
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Extract fixed baseline trees and build
+        run: |
+          mkdir -p "$RUNNER_TEMP/old" "$RUNNER_TEMP/e18-src" "$RUNNER_TEMP/e18-fixed" "$RUNNER_TEMP/rc"
+          git fetch --no-tags --depth=1 origin refs/heads/stable
+          test "$(git rev-parse FETCH_HEAD)" = b2abe38d65c79947e215747bff21b951acb7486c
+          git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/old"
+          echo "9bea78b4124811fb66585cf41e508877aeca9f8007ad76f9bffee70c2eb06eea  $RUNNER_TEMP/old/manifest.json" | sha256sum -c -
+          git fetch --no-tags --depth=1 origin f1ead11582b3b76fc6513bac615598bac50d2ca9
+          test "$(git rev-parse FETCH_HEAD)" = f1ead11582b3b76fc6513bac615598bac50d2ca9
+          git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/e18-src"
+          (cd "$RUNNER_TEMP/e18-src" && python build/compile.py f1ead11582b3b76fc6513bac615598bac50d2ca9)
+          git fetch --no-tags --depth=1 origin 56613e930ed9f8c492a70cb6b3c6f5cfb792f67d
+          test "$(git rev-parse FETCH_HEAD)" = 56613e930ed9f8c492a70cb6b3c6f5cfb792f67d
+          git archive FETCH_HEAD | tar -x -C "$RUNNER_TEMP/e18-fixed"
+          python build/compile.py "$HEAD_SHA"
+          cp dist/manifest.json "$RUNNER_TEMP/rc/candidate-manifest.json"
+      - name: Full compatibility recovery drill
+        run: |
+          python tests/rc_recovery.py
+          python -m build.recovery_plan --prior "$RUNNER_TEMP/old" --candidate dist --out "$RUNNER_TEMP/rc/recovery-plan.json"
+      - name: Verify pinned official Mihomo core
+        run: |
+          curl --fail --silent --show-error --proto '=https' --proto-redir '=https' --location --retry 3 --max-time 120 'https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-v1-v1.19.35.gz' -o "$RUNNER_TEMP/core.gz"
+          echo "9380a643f794c115f4ac25ee6a78267e88992290222dea2b3e3523ae5e622ccb  $RUNNER_TEMP/core.gz" | sha256sum -c -
+      - name: Full E18 byte comparison and true single-provider Translate test
+        run: python tests/rc_candidate.py --baseline "$RUNNER_TEMP/e18-src/dist" --candidate dist --fixed "$RUNNER_TEMP/e18-fixed" --core-gz "$RUNNER_TEMP/core.gz" --out "$RUNNER_TEMP/rc"
+      - name: Archive exact candidate (not a release receipt)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-preview-${{ github.run_attempt }}
+          path: dist/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Retain proof and logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-preflight-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/rc/
+          if-no-files-found: error
+          retention-days: 14
+  source-gate:
+    if: github.event.pull_request.number == 50 && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Read-only strict scoped source gate
+        env:
+          CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
+        run: python build/upstream.py --prior-stable b2abe38d65c79947e215747bff21b951acb7486c
+      - name: Preserve source gate evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rc-source-gate-${{ github.run_attempt }}
+          path: .audit/upstream/
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 14

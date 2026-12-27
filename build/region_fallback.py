@@ -82,6 +82,11 @@ def load(core, existing=()):
         for k,(path,raw,rows) in sets.items():
             rows.extend(additions[k])
         need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'derived crosses regions')
+    # R3: closed, explicit service admission, independent of pinned regional selection.
+    from build.region_r3 import read_registry as read_r3,validate as validate_r3
+    _,r3_entries=read_r3()
+    sets['mainland-regional'][2].extend(validate_r3(core,sets,r3_entries))
+    need(not intersects(sets['mainland-regional'][2],sets['overseas-regional'][2]),'R3 crosses regions')
     return r,sets
 def add(info,write,index,core,formats,files,out):
     from build.compile import digest
@@ -95,6 +100,10 @@ def add(info,write,index,core,formats,files,out):
         write(str(DERIVED_REGISTRY),derived_registry)
     if registry is not None:
         write(str(REGISTRY),registry)
+    from build.region_r3 import REGISTRY as R3_REGISTRY,read_registry as read_r3
+    r3_registry,r3_entries=read_r3()
+    write(str(R3_REGISTRY),r3_registry)
+    write('overrides/r3-coverage.json',P('overrides/r3-coverage.json').read_text())
     cat=index['ai/catalog.json'];primary={'id':'regional-fallback','label':'地区规则与兜底'}
     cat['categories'][primary['id']]=primary['label']
     write(str(LOCK),LOCK.read_text())
@@ -138,6 +147,13 @@ def add(info,write,index,core,formats,files,out):
             bulk['regionalDerivedSupplement']=dict(path=str(DERIVED_REGISTRY),rows=len(derived),
                 sha256=digest(derived_registry.encode()),status='reviewed-dev',type='DOMAIN',
                 ownerSelectorType='DOMAIN-SUFFIX')
+        if mainland:
+            bulk.setdefault('additionalSources',[]).append(dict(
+                license='MIT',licensePath='LICENSE',version=digest(r3_registry.encode()),
+                rowProvenancePath=str(R3_REGISTRY),sourceSha256=digest(r3_registry.encode()),
+                rows=len(r3_entries),sourceType='R3-dedicated-domestic-service-evidence'))
+            bulk['regionalR3Supplement']=dict(path=str(R3_REGISTRY),rows=len(r3_entries),
+                sha256=digest(r3_registry.encode()),status='reviewed-dev',type='DOMAIN-SUFFIX')
         aliases=[title, '国内地区' if mainland else '海外地区', 'Mainland Regional' if mainland else 'Overseas Regional']
         info[k]=dict(aliases=aliases,source='@regional-fallback',count=len(rows),bulk=bulk)
         forms={}
@@ -157,6 +173,9 @@ def add(info,write,index,core,formats,files,out):
             detail['sourceReferences']['@regional-derived-exact']=sorted({
                 p['url'] for item in derived for kind in ('hostProof','regionProof') for p in item[kind]})
             detail['coverageBoundary']['evidence']+= '+reviewed-derived-exact'
+        if mainland:
+            detail['sourceReferences']['@regional-r3-reviewed']=sorted({u for item in r3_entries for u in item['proof']})
+            detail['coverageBoundary']['evidence']+='+reviewed-r3-service'
         index.setdefault(bucket,dict(schema=1,releaseVersion=cat['releaseVersion'],ids={}))['ids'][k]=detail
         cat['ids'][k]=dict(kind='special',aliases=aliases,count=len(rows),detail=bucket,groups=[],requiresReview=True,primaryCategory=primary['id'],reviewReasons=reasons)
         for a in [k,*aliases]:
