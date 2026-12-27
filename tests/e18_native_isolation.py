@@ -22,11 +22,12 @@ def config(cport,mport,provider_port,hit,miss,behavior,secret):
     return {'port':0,'socks-port':0,'mixed-port':mport,'redir-port':0,'tproxy-port':0,'allow-lan':False,'bind-address':'127.0.0.1',
       'external-controller':f'127.0.0.1:{cport}','secret':secret,'mode':'rule','log-level':'info','ipv6':False,'geodata-auto-update':False,'tun':{'enable':False},'dns':{'enable':False},'profile':{'store-selected':False,'store-fake-ip':False},
       'proxies':[{'name':'MARK-HIT','type':'http','server':'127.0.0.1','port':hit},{'name':'MARK-MISS','type':'http','server':'127.0.0.1','port':miss}],
-      'rule-providers':{'target':{'type':'http','behavior':behavior,'format':'yaml','url':f'http://127.0.0.1:{provider_port}/candidate.yaml','path':'./providers/target.yaml','interval':86400}},
-      'rules':['RULE-SET,target,MARK-HIT','MATCH,MARK-MISS']}
+      'rule-providers':{'target':{'type':'http','behavior':behavior,'format':'yaml','url':f'http://127.0.0.1:{provider_port}/candidate.yaml','path':'./providers/target.yaml','proxy':'DIRECT','interval':86400}},
+      'rules':['IP-CIDR,127.0.0.1/32,DIRECT,no-resolve','RULE-SET,target,MARK-HIT','MATCH,MARK-MISS']}
 class Fixture(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         b=self.server.data;mode=self.server.mode
+        self.server.requests.append(mode)
         if mode=='503':self.send_error(503,'offline fixture');return
         self.send_response(200);self.send_header('Content-Length',str(len(b)));self.end_headers()
         self.wfile.write(b[:len(b)//2] if mode=='truncated' else b)
@@ -105,7 +106,7 @@ def update(cport,secret):
     except Exception as e:return {'error':type(e).__name__+': '+str(e)}
 def one(core,root,blob,name,behavior,expected,log,cases):
     events=queue.Queue()
-    with server(Fixture,data=blob,mode='503') as fixture,server(MockUpstream,events=events,marker='MARK-HIT') as hit,server(MockUpstream,events=events,marker='MARK-MISS') as miss:
+    with server(Fixture,data=blob,mode='503',requests=[]) as fixture,server(MockUpstream,events=events,marker='MARK-HIT') as hit,server(MockUpstream,events=events,marker='MARK-MISS') as miss:
         cport,mport=port(),port()
         while mport==cport:mport=port()
         secret=secrets.token_hex(16)
@@ -114,7 +115,7 @@ def one(core,root,blob,name,behavior,expected,log,cases):
         with start(core,cold,cfg,log) as p:
             false_ready,obs,elapsed=await_count(p,cport,secret,expected,seconds=3)
             path=cold/'providers/target.yaml'
-            offline={'unexpected_ready':false_ready,'observed':obs,'elapsed_s':elapsed,'core_exit':p.poll(),'cache_exists':path.exists(),'cache_sha256':sha(path.read_bytes()) if path.is_file() else None}
+            offline={'unexpected_ready':false_ready,'observed':obs,'elapsed_s':elapsed,'core_exit':p.poll(),'cache_exists':path.exists(),'cache_sha256':sha(path.read_bytes()) if path.is_file() else None,'fixture_503_requests':fixture.requests.count('503')}
         fixture.mode='ok'
         healthy=root/'healthy';healthy.mkdir()
         cache=healthy/'providers/target.yaml'
@@ -147,7 +148,8 @@ def one(core,root,blob,name,behavior,expected,log,cases):
             ok4,obs4,elapsed4=await_count(p,cport,secret,expected,seconds=10)
             after=sha(cache.read_bytes()) if cache.is_file() else None
             result['warm_restart']={'offline_pass':ok3,'offline_count':obs3,'offline_seconds':elapsed3,'recovered_count':obs4,'recovery_seconds':elapsed4,'update':response,'cache_sha256':after,'pass':ok3 and ok4 and after==sha(blob) and response.get('status',500)<300}
-        result['pass']=not false_ready and offline['cache_sha256']!=sha(blob) and ok and all(x['pass'] for x in result['cases']+result['updates']) and result['match_benchmark']['passed']==result['match_benchmark']['runs'] and result['warm_restart']['pass']
+        result['fixture_requests']=fixture.requests
+        result['pass']=not false_ready and offline['fixture_503_requests']>0 and offline['cache_sha256']!=sha(blob) and ok and all(x['pass'] for x in result['cases']+result['updates']) and result['match_benchmark']['passed']==result['match_benchmark']['runs'] and result['warm_restart']['pass']
         return result
 def main(args):
     raw_manifest=(args.artifact/'TEST-MANIFEST.json').read_bytes() if args.mode=='original' else (args.artifact/'manifest.json').read_bytes()
@@ -166,7 +168,7 @@ def main(args):
             path=f'mihomo/{f}/{name}.yaml';b=(args.artifact/path).read_bytes();v=files[path]
             assert (len(b),sha(b),count)==(v.get('size',v.get('bytes')),v['sha256'],v['count']),path
     if args.dry_run:
-        assert config(1234,1235,1236,1237,1238,'domain','dry')['rules']==['RULE-SET,target,MARK-HIT','MATCH,MARK-MISS']
+        assert config(1234,1235,1236,1237,1238,'domain','dry')['rules']==['IP-CIDR,127.0.0.1/32,DIRECT,no-resolve','RULE-SET,target,MARK-HIT','MATCH,MARK-MISS']
         print('DRY RUN: input checks',2*len(spec),'NO NATIVE EXECUTION');return
     if not args.core_gz:raise SystemExit('--core-gz required; no alternative binary substituted')
     raw=args.core_gz.read_bytes();assert sha(raw)==PIN,'pinned official gzip SHA-256 mismatch'
