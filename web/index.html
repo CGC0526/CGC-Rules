@@ -1,7 +1,9 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light dark"><title>CGC Rules · 规则检索</title>
+<meta name="color-scheme" content="light dark"><title>CGC 规则库</title>
+<meta name="theme-color" content="#f2f7f6">
+<script id="cgc-look-init">(()=>{try{const mode=localStorage.getItem('cgc-theme');if(mode==='light'||mode==='dark')document.documentElement.dataset.theme=mode}catch{}})();</script>
 <style>
 *{box-sizing:border-box}body{--a:#006b58;--soft:#def4ea;--panel:white;--line:#dce4e6;--dim:#556978;--ink:#122d38;--bg:#f4f7f7;margin:0;color:var(--ink);background:var(--bg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}main{max-width:1210px;margin:auto;padding:20px 4% 76px}
 nav,.row,header,section,footer,.tabs,.filters,.title{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav,header,.row,footer{justify-content:space-between}
@@ -22,10 +24,87 @@ details{margin-top:13px;font-size:13px;line-height:1.6;color:var(--dim)}details 
 #results{margin:18px 2px 12px}#clear{font-size:13px;padding:4px 10px;background:none}#more{display:block;margin:20px auto}#more[hidden]{display:none}
 footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}#note{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:#153a38;color:white;padding:12px 18px;border-radius:14px;box-shadow:0 8px 28px #0002;z-index:2}#note:empty{display:none}
 @media(max-width:670px){main{padding:15px 14px 48px}header{margin:19px 0}input{flex-basis:100%}section{padding:12px;gap:10px}select{flex:1;padding:10px 6px;font-size:14px}#category{flex:1.3}.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.tabs button{grid-column:span 2;padding:8px 2px;font-size:14px}.tabs button:nth-child(n+4){grid-column:span 3}#grid{gap:10px}article{padding:15px}.row{gap:7px}#note{width:max-content;max-width:90vw}}
-@media(prefers-color-scheme:dark){body{--bg:#0d161b;--panel:#17242b;--ink:#edf6f7;--a:#80e4c4;--line:#304047;--dim:#b1c0c7;--soft:#154139}}
-#batch{padding:14px;margin:12px 0;border:1px solid #8885;border-radius:16px}#batch .row{margin:8px 0;flex-wrap:wrap}#batch strong{flex:1}#warn{color:#b77914}.actions{flex-wrap:wrap}#probe{min-width:0;width:100%}</style></head><body>
-<main><nav><b><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 6h18M5 14h18M5 22h18"/><path d="M10 3v6M19 11v6M13 19v6" stroke-width="4"/></svg>CGC RULES</b><a href="https://github.com/CGC0526/CGC-Rules">GitHub ↗</a></nav>
-<header><div><h1>规则检索<span id="ver"></span></h1><p id="status" role="status">正在核对发布清单…</p></div><a href="https://github.com/CGC0526/CGC-Rules/blob/main/docs/USAGE.md">导入指南与推荐组合 ↗</a></header>
+@media(prefers-color-scheme:dark){:root:not([data-theme]) body{--bg:#0d161b;--panel:#17242b;--ink:#edf6f7;--a:#80e4c4;--line:#304047;--dim:#b1c0c7;--soft:#154139}}
+#batch{padding:14px;margin:12px 0;border:1px solid #8885;border-radius:16px}#batch .row{margin:8px 0;flex-wrap:wrap}#batch strong{flex:1}#warn{color:#b77914}.actions{flex-wrap:wrap}#probe{min-width:0;width:100%}
+/* CGC library visual refresh: rule data and behavior stay separate. */
+body{--bg:#f2f7f6;--panel:#fff;--ink:#132f32;--dim:#4c6467;--line:#d5e3e0;--a:#006557;--soft:#dff1ec;--fill:#096657;--fill-ink:#fff;--hero:#123435;--hero-muted:#c0e8df;--shadow:0 9px 24px #174e440a;font-size:16px}
+main{width:min(100%,76rem);margin-inline:auto;padding:0 max(clamp(.875rem,3vw,2rem),env(safe-area-inset-left)) max(2.5rem,env(safe-area-inset-bottom))}
+main>nav{min-height:4rem;padding:.55rem 0;border:0;gap:.5rem}
+main>nav b{font-size:1rem;letter-spacing:0}
+main>nav svg{background:var(--soft);width:2rem;height:2rem;padding:.36rem;border-radius:.65rem}
+main>nav a,main>header a{min-height:2.75rem;display:inline-flex;align-items:center;padding:.4rem .8rem;border-radius:.7rem;font-size:.875rem}
+main>nav a{border:1px solid var(--line);background:var(--panel)}
+main>header{margin:.25rem 0 1.15rem;padding:clamp(1.15rem,3.1vw,2.35rem);gap:.85rem;border:1px solid #265658;border-radius:1.3rem;color:#f6fffd;background:radial-gradient(ellipse at 90% 0%,#226157,transparent 68%),linear-gradient(125deg,#132e34,var(--hero));box-shadow:var(--shadow)}
+main>header>div{min-width:0}
+.eyebrow-cgc{font-size:.875rem;color:#b5eadc;font-weight:650;margin-bottom:.4rem}
+h1{font-size:clamp(2rem,4.4vw,3.45rem);margin:0 0 .55rem;letter-spacing:-.035em;line-height:1.13}
+h1 span{display:inline-block;vertical-align:middle;margin-left:.55rem;border:1px solid #b3efdf55;border-radius:99px;padding:.18rem .5rem;background:#defff51a;color:#d5fff3;font-size:.875rem;font-weight:650;letter-spacing:0}
+h1 span:empty{display:none}
+main>header #status{color:var(--hero-muted);font-size:.95rem}
+main>header a{color:#e9fff9;border:1px solid #b3efdf55;background:#defff515}
+main>section{gap:.75rem;padding:1rem;border-radius:1.1rem;box-shadow:var(--shadow)}
+main>section>small{line-height:1.55;font-size:.875rem}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.38rem;padding:.32rem;border:1px solid var(--line);border-radius:.92rem;background:var(--bg)}
+.tabs button{display:grid;place-items:center;grid-column:auto;min-width:0;min-height:2.75rem;padding:.4rem .15rem;line-height:1.2;white-space:nowrap;font-size:.875rem;border-radius:.67rem;border-color:transparent;letter-spacing:.01em}
+.tabs button[aria-pressed=true]{background:var(--fill);color:var(--fill-ink);box-shadow:0 1px 3px #174e4428}
+#q,select{min-height:2.85rem;border-radius:.7rem}
+#q::placeholder{color:var(--dim);opacity:1}
+#clear,#more,.actions button,#batch button{min-height:2.75rem}
+.primary{background:var(--fill);border-color:var(--fill);color:var(--fill-ink)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+#results{margin:1rem 0 .65rem}
+#results small,article small,article p,details,footer{font-size:.875rem}
+#batch{background:var(--panel);border-color:var(--line);margin:.6rem 0 1rem;border-radius:1rem}
+#batch>summary{min-height:2.15rem;align-content:center;color:var(--ink);font-weight:650}
+#grid{align-items:stretch;gap:.75rem}
+article{display:flex;flex-direction:column;padding:1rem;border-radius:1rem;box-shadow:var(--shadow)}
+article:hover{border-color:color-mix(in srgb,var(--a) 42%,var(--line))}
+article .actions{margin-top:auto}
+article p{line-height:1.5}
+#note{bottom:max(1.1rem,calc(env(safe-area-inset-bottom) + .5rem))}
+@media(max-width:43rem){
+ main>nav{min-height:3.65rem}
+ main>header{padding:1rem;border-radius:1.05rem;margin-bottom:.8rem;gap:.55rem}
+ main>header a{min-height:2.5rem}
+ main>section{padding:.75rem;gap:.65rem}
+ .tabs{grid-template-columns:repeat(6,minmax(0,1fr));gap:.32rem}
+ .tabs button:nth-child(-n+3){grid-column:span 2}
+ .tabs button:nth-child(n+4){grid-column:span 3}
+ .filters{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:.48rem}
+ #q{grid-column:1/-1;width:100%;min-width:0}
+ .filters select{max-width:100%;width:100%}
+ #grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-color-scheme:dark){
+ :root:not([data-theme]) body{--bg:#101c20;--panel:#18272c;--ink:#edf7f6;--dim:#b5c8c8;--line:#33474b;--a:#8ce7cf;--soft:#23443f;--fill:#9bead7;--fill-ink:#102c29;--shadow:none}
+}
+
+/* Shared appearance control, using the browser's native selection menu. */
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+.cgc-controls{display:flex;align-items:center;gap:.4rem;min-width:0}
+.cgc-look{box-sizing:border-box;display:inline-flex;align-items:center;gap:.3rem;min-height:2.75rem;min-width:0;padding:0 .48rem 0 .59rem;border:1px solid var(--look-line);background:var(--look-panel);color:var(--look-accent);border-radius:.72rem}
+.cgc-look svg{flex:none}
+.cgc-look select{border:0;background:transparent;padding:0 .14rem;max-width:100%;min-height:2.6rem;font-size:.875rem;color:var(--look-ink);font-weight:650;cursor:pointer}
+.cgc-look option{color:var(--look-ink);background:var(--look-panel)}
+.cgc-look:focus-within{outline:2px solid var(--look-accent);outline-offset:2px}
+.cgc-look select:focus-visible{outline:0}
+@media(max-width:25rem){.cgc-controls{gap:.25rem}.cgc-look{padding-inline:.32rem}.cgc-look svg{width:.92rem;height:.92rem}.cgc-look select{font-size:.875rem}}
+
+body{--look-line:var(--line);--look-panel:var(--panel);--look-ink:var(--ink);--look-accent:var(--a);--hero-border:#c1e2d7;--hero-title:#153b37;--hero-note:#335e59;--hero-tag:#21645a;--hero-pill:rgba(255,255,255,.52);--hero-gradient:radial-gradient(ellipse at 83% 0%,#c9ebdf,transparent 74%),linear-gradient(125deg,#eff9f6,#ddf2ea)}
+:root[data-theme=dark] body{--bg:#101c20;--panel:#18272c;--ink:#edf7f6;--dim:#b5c8c8;--line:#33474b;--a:#8ce7cf;--soft:#23443f;--fill:#9bead7;--fill-ink:#102c29;--shadow:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme]) body{--hero-border:#325c58;--hero-title:#f3fffc;--hero-note:#baded6;--hero-tag:#a1e0d1;--hero-pill:rgba(233,255,249,.09);--hero-gradient:radial-gradient(ellipse at 88% 0%,#22564e,transparent 72%),linear-gradient(125deg,#142d33,#17393a)}}
+:root[data-theme=dark] body{--hero-border:#325c58;--hero-title:#f3fffc;--hero-note:#baded6;--hero-tag:#a1e0d1;--hero-pill:rgba(233,255,249,.09);--hero-gradient:radial-gradient(ellipse at 88% 0%,#22564e,transparent 72%),linear-gradient(125deg,#142d33,#17393a)}
+main>header{color:var(--hero-title);border-color:var(--hero-border);background:var(--hero-gradient)}
+main>header h1 span,main>header a{background:var(--hero-pill);border-color:var(--hero-border);color:var(--hero-title)}
+main>header #status{color:var(--hero-note)}
+.eyebrow-cgc{color:var(--hero-tag)}
+main>nav a{min-height:2.75rem}
+#results small{font-variant-numeric:tabular-nums}
+@media(max-width:25rem){main>nav b{font-size:.95rem;gap:.32rem}main>nav svg{width:1.7rem;height:1.7rem}main>nav a{padding-inline:.38rem}}
+</style></head><body>
+<main><nav><b><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 6h18M5 14h18M5 22h18"/><path d="M10 3v6M19 11v6M13 19v6" stroke-width="4"/></svg>CGC 规则库</b><div class="cgc-controls"><a href="https://github.com/CGC0526/CGC-Rules">GitHub</a><label class="cgc-look"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" focusable="false"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.5 1.5m9.8 9.8 1.5 1.5m0-12.8-1.5 1.5m-9.8 9.8-1.5 1.5"/><circle cx="12" cy="12" r="4"/></svg><select id="cgc-look" aria-label="网站外观"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select></label></div></nav>
+<header><div><p class="eyebrow-cgc">CGC RULES</p><h1>规则检索<span id="ver"></span></h1><p id="status" role="status">正在核对发布清单…</p></div><a href="https://github.com/CGC0526/CGC-Rules/blob/main/docs/USAGE.md">导入指南与推荐组合</a></header>
 <section><div class="tabs" id="tabs" aria-label="客户端"></div>
 <div class="filters"><input id="q" type="search" placeholder="搜索应用、域名、IP 或旧订阅地址" aria-label="搜索规则" autocomplete="off" autocorrect="off" autocapitalize="off"><select id="category" aria-label="类别"></select><select id="fmt" aria-label="格式"></select></div>
 <small>Stable 跟随更新，Fixed 锁定当前版本。细分服务优先，聚合包与成员按需选用。</small></section>
@@ -59,6 +138,11 @@ const opts=(key,data)=>$(key).replaceChildren(...data.map(([v,t])=>new Option(t|
 async function get(url){const r=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(13000)});if(!r.ok)throw Error();return r.text()}
 async function hash(txt){return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(txt))),x=>x.toString(16).padStart(2,'0')).join('')}
 async function verified(url,digest){const t=await get(url);if(await hash(t)!==digest)throw Error();return t}
+function exactOverlayValid(k,v,files){
+ const b=v.bulk,p=b?.matchesPath;
+ if(k!=='cn-business-direct'||p!=='overrides/e18-direct-exact.list'||b.scope!=='policy-exact-overlay'||b.policy!=='DIRECT'||b.type!=='DOMAIN'||!files[p]||files[p].sha256!==b.sha256)return false;
+ return Number.isInteger(v.count)&&v.count>0;
+}
 function validate(raw){
  const obj=JSON.parse(raw),entries=Object.entries(obj.files);
  if(!/^\d+\.\d+\.\d+$/.test(obj.version)||!obj.generated||!obj.services||!entries.length||!obj.files['provenance.json'])throw Error();
@@ -73,7 +157,10 @@ function validate(raw){
    if(hit[1]?(b.client!==hit[1]||b.format!==hit[2]||b.id!==r.replacementId):Boolean(b.client||b.id))throw Error();
   }else if(obj.files[p]||!/-domains\.(list|yaml)$/.test(p)||!a?.client||b?.aliasOf!==r.canonical||obj.shortPaths?.[r.canonical]!==r.replacement||a.sha256!==b.sha256||a.bytes!==b.bytes)throw Error();
  }
- for(const d of Object.values(obj.services))if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
+ for(const [k,d] of Object.entries(obj.services)){
+  if(!d.aliases?.length||d.members?.some(x=>!obj.services[x]))throw Error();
+  if((k==='cn-business-direct'||d.bulk?.scope==='policy-exact-overlay'||d.bulk?.matchesPath==='overrides/e18-direct-exact.list')&&!exactOverlayValid(k,d,obj.files))throw Error('invalid policy overlay metadata');
+ }
  for(const c of clients){
   const candidates=entries.filter(([p,d])=>d.client===c&&['combined','classical'].includes(d.format));
   const actual=new Set(candidates.map(([,d])=>d.id));if(actual.size!==candidates.length)throw Error();
@@ -167,15 +254,15 @@ async function init(){
  $('ver').textContent='v'+m.version;
  $('status').textContent=(fallback?'备用快照 · 请优先使用 Fixed · ':'')+Object.keys(rows).length+' 个单项 · '+groups.length+' 个组合 · '+new Date(m.generated).toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
  $('manifest').href=root+ref+'/manifest.json';$('evidence').href=root+ref+'/provenance.json';if(m.files['ai/catalog.json']){$('aiIndex').href=meta?.aiMirror===true&&meta.ref===ref?'./ai/catalog.json':root+ref+'/ai/catalog.json';$('aiIndex').hidden=false}
- for(const [k,v] of Object.entries(m.services))if(['exact','regional-fallback'].includes(v.bulk?.scope))loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
+ for(const [k,v] of Object.entries(m.services))if(['exact','regional-fallback','policy-exact-overlay'].includes(v.bulk?.scope))loadBulk(k,v,meta).then(()=>draw()).catch(()=>draw());
  opts('category',[['all','全部类别'],['single','单项服务'],['groups','聚合规则'],['special','拦截与专项'],...groups.map(k=>[k,pretty(k)])]);
- for(const c of clients){let b=node('button',c);b.onclick=()=>choose(c);$('tabs').append(b)}
+ for(const c of clients){let b=node('button',c==='mihomo'?'Mihomo':c);b.dataset.client=c;b.onclick=()=>choose(c);$('tabs').append(b)}
  $('q').oninput=reset;$('category').onchange=reset;$('fmt').onchange=reset;
  $('clear').onclick=()=>{$('q').value='';$('category').value='all';$('fmt').value='auto';reset()};
  $('more').onclick=()=>{limit+=36;draw()};choose(client);
  try{icons=JSON.parse(await get('./icons.json'));try{iconMeta=JSON.parse(await get('./icon-meta.json'))}catch{}draw()}catch{}
 }
-function choose(c){client=c;for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.textContent===c);
+function choose(c){client=c;for(const b of $('tabs').children)b.setAttribute('aria-pressed',b.dataset.client===c);
  opts('fmt',[['auto','推荐格式'],...Array.from(new Set(paths.filter(([p,d])=>d.client===c).map(([p,d])=>d.format))).map(x=>[x,x])]);reset()}
 function reset(){limit=36;draw()}
 const bulkSets=new Map(),bulkFailed=new Set();
@@ -196,8 +283,8 @@ function regionalIndex(lines){
 }
 async function loadBulk(k,v,meta){
  const p=v.bulk.matchesPath,d=m.files[p];
- const regional=v.bulk.scope==='regional-fallback';
- const allowed=regional?/^(mainland|overseas)-(regional|fallback)$/.test(k)&&p==='sources/region-fallback/'+k+'.list':p==='sources/bulk/hagezi-light.txt';
+ const regional=v.bulk.scope==='regional-fallback', overlay=v.bulk.scope==='policy-exact-overlay';
+ const allowed=overlay?exactOverlayValid(k,v,m.files):regional?/^(mainland|overseas)-(regional|fallback)$/.test(k)&&p==='sources/region-fallback/'+k+'.list':p==='sources/bulk/hagezi-light.txt';
  if(!allowed||!d||d.sha256!==v.bulk.sha256){bulkFailed.add(k);return}
  try{
   let raw;try{raw=await verified(root+ref+'/'+p,d.sha256)}catch(e){
@@ -206,7 +293,8 @@ async function loadBulk(k,v,meta){
   }
   const vals=raw.split(/\r?\n/).filter(x=>x&&!x.startsWith('#'));
   const set=new Set(vals);if(set.size!==v.count||vals.length!==set.size)throw Error('bulk count');
-  bulkSets.set(k,regional?regionalIndex(vals):set);
+  if(overlay&&vals.some(row=>!/^DOMAIN,[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(row)))throw Error('invalid policy overlay');
+  bulkSets.set(k,regional||overlay?regionalIndex(vals):set);
  }catch{bulkFailed.add(k)}
 }
 async function copy(url){try{await navigator.clipboard.writeText(url);$('note').textContent='已复制 '+client+' 链接';clearTimeout(timer);timer=setTimeout(()=>$('note').textContent='',1700)}catch{prompt('复制规则地址',url)}}
@@ -232,6 +320,12 @@ function card(p,d){
  if(risk(k))detail.append(node('div',k==='pcdn'?'仅匹配一个调度主机，不包含视频分发网段。':'专项规则可能影响应用功能，默认不启用。'));
  if(v.members)detail.append(node('div','为成员使用同一策略时选用。请勿与成员重复导入。'));
  if(v.bulk){const a=node('a','查看完整原始规则');a.href=root+ref+'/'+v.bulk.matchesPath;detail.append(a,node('div',(v.bulk.scope==='native-ip-asn'?'IP / ASN / DNS 选项 · 客户端验证待测 · ':upstreamScope(v.bulk.scope)?'上游原生兼容 · 需客户端复验 · ':v.bulk.scope==='regional-fallback'?(v.bulk.variant==='standalone'?'地区独立版 · 同地区版本择一 · ':'可选派生补充版 · 依赖前置专项 · 不可替代独立版 · '):'精确域名 · ')+ '不自动合并；需单独测试。'))}
+ if(v.bulk?.scope==='policy-exact-overlay'){
+  detail.append(node('div','已批准策略意图：DIRECT · 先于 Global 专项及地区兜底；需在客户端绑定策略。'));
+  const idx=bulkSets.get(k);
+  if(idx)for(const h of idx.exact)detail.append(node('code','DOMAIN,'+h+',DIRECT'));
+  else detail.append(node('div','精确规则尚未完成哈希校验。'));
+ }
  if(!v.members&&!v.bulk)for(const r of rows[k]||[]){
  if(['domain','non-ip'].includes(d.format)&&r.type.startsWith('IP')||['ip','ipcidr'].includes(d.format)&&!r.type.startsWith('IP'))continue;
  detail.append(node('code',r.type+','+r.value))}
@@ -292,7 +386,7 @@ function compareRegion(target,ids){
   const v=m.services[id];
   if(v.bulk){
    const index=bulkSets.get(id);
-   if(!index||!['exact','regional-fallback'].includes(v.bulk.scope))return pretty(id)+' 未验证或使用专项语法，无法完整比较。';
+   if(!index||!['exact','regional-fallback','policy-exact-overlay'].includes(v.bulk.scope))return pretty(id)+' 未验证或使用专项语法，无法完整比较。';
    for(const h of index.exact||index)selected.exact.add(h);
    for(const h of index.suffix||[])selected.suffix.add(h);
   }else for(const r of rows[id]||[]){
@@ -311,9 +405,9 @@ function batch(){
  const ids=[...picked],list=$('queue'),seen=new Set(),warn=new Set(),hits=[];
  const invalidPair=ids.some(k=>m.services[k].bulk?.exclusiveWith?.some(x=>picked.has(x)));
  const firstRegion=ids.findIndex(k=>m.services[k].bulk?.scope==='regional-fallback');
- const conflict=ids.find((k,i)=>m.services[k].beforeBundles?.some(g=>ids.slice(0,i).includes(g)));
+ const conflict=ids.find((k,i)=>m.services[k].beforeBundles?.some(g=>ids.slice(0,i).includes(g))||(k==='cn-business-direct'&&ids.slice(0,i).includes('global-reviewed-expanded')));
  const invalidOrder=firstRegion>=0&&ids.slice(firstRegion+1).some(k=>m.services[k].bulk?.scope!=='regional-fallback');
- if(conflict)warn.add('请将'+pretty(conflict)+'移到含该服务的下载组合之前');
+ if(conflict)warn.add(conflict==='cn-business-direct'?'请将中国业务精确直连移到 Global 专项之前，并为其选择 DIRECT':'请将'+pretty(conflict)+'移到含该服务的下载组合之前');
  if(invalidOrder)warn.add('请将明确的专项规则移到地区规则之前，再复制组合');
  const key=JSON.stringify([client,ids,bulkSets.size]);
  if(key!==scopeKey){$('scopeResult').textContent='';scopeKey=key}
@@ -337,7 +431,7 @@ function batch(){
   let found=false;
   for(const id of members){
    if(seen.has(id))warn.add('重复成员 '+pretty(id));
-   if(valid&&!found){if(m.services[id].bulk){if(!['exact','regional-fallback'].includes(m.services[id].bulk.scope))warn.add(pretty(id)+' 需要客户端 ASN/DNS 数据，静态模拟不完整');else if(!bulkSets.has(id))warn.add(pretty(id)+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
+   if(valid&&!found){if(m.services[id].bulk){if(!['exact','regional-fallback','policy-exact-overlay'].includes(m.services[id].bulk.scope))warn.add(pretty(id)+' 需要客户端 ASN/DNS 数据，静态模拟不完整');else if(!bulkSets.has(id))warn.add(pretty(id)+' 完整数据尚未验证，匹配结论不完整');else found=bulkSets.get(id).has(q)}else found=(rows[id]||[]).some(r=>matches(r,q,addr))}
   }
   if(found)hits.push(k);
   for(const id of members){
@@ -391,4 +485,19 @@ function draw(){
  $('total').textContent=hits.length?client+' · '+hits.length+' 项 · '+(fmt==='auto'?'推荐格式':fmt):'没有匹配项，请调整类别或格式';$('more').hidden=hits.length<=limit
 }
 init().catch(()=>$('status').textContent='无法验证清单，请从 GitHub 核对固定版本。')
-</script></body></html>
+</script><script id="cgc-look-control">(()=>{
+ const root=document.documentElement, menu=document.getElementById('cgc-look'), color=document.querySelector('meta[name="theme-color"]');
+ const mq=window.matchMedia('(prefers-color-scheme: dark)');
+ let mode=root.dataset.theme||'auto';
+ const apply=(v,save)=>{
+  if(!['auto','light','dark'].includes(v))return;
+  mode=v;menu.value=v;if(v==='auto')delete root.dataset.theme;else root.dataset.theme=v;
+  color.setAttribute('content',getComputedStyle(document.body).backgroundColor);
+  if(save)try{localStorage.setItem('cgc-theme',v)}catch{}
+ };
+ menu.addEventListener('change',()=>apply(menu.value,true));
+ mq.addEventListener?.('change',()=>{if(mode==='auto')apply('auto',false)});
+ window.addEventListener('storage',e=>{if(e.key==='cgc-theme')apply(e.newValue||'auto',false)});
+ apply(mode,false);
+})();</script>
+</body></html>

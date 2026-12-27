@@ -122,4 +122,6 @@ console.log('five clients, order, suffix boundary, IP and fallback passed');
  `;
  await vm.runInNewContext(source,testCtx);
  console.log('offline release metadata failure, corrupt cache, and verified bundle fallback passed');
+ // Keep the exact-overlay tests in the existing Verify entry point.
+ require('node:child_process').execFileSync(process.execPath,['web/test-overlay.cjs','dist'],{stdio:'inherit'});
 })().catch(e=>{console.error(e);process.exitCode=1});
