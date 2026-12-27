@@ -14,8 +14,19 @@ if ai_paths:
         if not re.fullmatch(r'ai/(catalog|domains|details/[a-z0-9]+)\.json',path):raise ValueError(path)
         if digest(src/path)!=m['files'][path]['sha256']:raise ValueError('AI digest '+path)
 bulk_paths=[v['bulk']['matchesPath'] for v in m['services'].values() if 'bulk' in v]
+# The approved exact policy overlay is the only allowed override mirror.
+if 'overrides/e18-direct-exact.list' in bulk_paths:
+    key='cn-business-direct'
+    item=m['services'].get(key,{})
+    bulk=item.get('bulk',{})
+    p='overrides/e18-direct-exact.list'
+    raw=(src/p).read_text().splitlines()
+    if (bulk.get('matchesPath'),bulk.get('scope'),bulk.get('policy'),bulk.get('type'))!=(p,'policy-exact-overlay','DIRECT','DOMAIN') or bulk.get('sha256')!=m['files'][p]['sha256']:
+        raise ValueError('invalid overlay metadata')
+    if len(raw)!=item.get('count') or len(set(raw))!=len(raw) or not all(re.fullmatch(r'DOMAIN,[a-z0-9-]+(?:\.[a-z0-9-]+)+',x) for x in raw):
+        raise ValueError('invalid exact overlay rows')
 for path in bulk_paths:
-    if (path not in ('sources/bulk/hagezi-light.txt','sources/native/sukka-reject-ip.txt') and not re.fullmatch(r'sources/compat/data/compat-[a-z0-9-]+\.txt',path) and not re.fullmatch(r'sources/region-fallback/(mainland|overseas)-(fallback|regional)\.list',path)) or digest(src/path)!=m['files'][path]['sha256']:raise ValueError('bulk digest '+path)
+    if (path not in ('sources/bulk/hagezi-light.txt','sources/native/sukka-reject-ip.txt','overrides/e18-direct-exact.list') and not re.fullmatch(r'sources/compat/data/compat-[a-z0-9-]+\.txt',path) and not re.fullmatch(r'sources/region-fallback/(mainland|overseas)-(fallback|regional)\.list',path)) or digest(src/path)!=m['files'][path]['sha256']:raise ValueError('bulk digest '+path)
 from icon_map import resolve
 active=json.loads(P(sys.argv[4]).read_text()) if len(sys.argv)>4 else None
 source=json.loads(P(sys.argv[5]).read_text()) if len(sys.argv)>5 else None
