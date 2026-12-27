@@ -497,6 +497,27 @@ class IndependentContract(unittest.TestCase):
                 self.assertFalse(hit(overlay,'sub.'+h))
                 self.assertFalse(hit(overlay,h+'.invalid'))
         self.assertEqual(self.manifest['services'][KEY]['bulk']['policy'],'DIRECT')
+    def test_rc_translate_exact_intent(self):
+        from build.selection import validate_order
+        key='translate'
+        hosts=['translate.googleapis.com','translate.google.com']
+        intent=self.manifest['services'][key]['policyIntent']
+        self.assertEqual(intent['policy'],'DIRECT')
+        self.assertFalse(intent['automatic'])
+        self.assertFalse(intent['mitmChanges'])
+        for client in self.catalog['ids'][key]['selection']['supported']:
+            contract=self.catalog['ids'][key]['selection']
+            self.assertEqual(contract['policyIntent'],intent)
+            self.assertEqual(self.isolated(key,client),[('DOMAIN',h) for h in hosts])
+            for target in intent['before']:
+                validate_order(self.catalog,[key,target],client)
+                self.assertRaisesRegex(ValueError,'precede',validate_order,self.catalog,[target,key],client)
+            for h in hosts:
+                self.assertTrue(hit(self.isolated(key,client),h))
+                for probe in ('sub.'+h,'fake'+h,h+'.invalid'):
+                    self.assertFalse(hit(self.isolated(key,client),probe))
+            for h in ('google.com','googleapis.com','www.google.com','play.googleapis.com','gmail.com'):
+                self.assertFalse(hit(self.isolated(key,client),h))
     def test_download_specialists_precede_regional(self):
         from build.coverage_map import CLIENTS
         from build.selection import validate_order

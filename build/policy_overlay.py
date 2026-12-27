@@ -44,3 +44,23 @@ def add(info,write,index,formats,files,out):
         a=unicodedata.normalize('NFKC',a).casefold().strip()
         cat['aliases'][a]=sorted(set(cat['aliases'].get(a,[]))|{KEY})
     cat['refResolution']['bulkMatches'][KEY]=matches
+
+    # RC: Translate already has a complete two-exact-host provider. Record
+    # CGC's intent without adding a duplicate service or mutating its payload.
+    p=Path('overrides/rc-translate-direct.json')
+    rc=json.loads(p.read_text())
+    expected=['translate.googleapis.com','translate.google.com']
+    targets=['google','shared-google','google-family','google-suite','global-reviewed-expanded','mainland-regional','overseas-regional']
+    need(rc==dict(schema=1,id='translate',approvedBy='CGC',approvedDate='2026-12-27',
+        baselineArtifact='56613e930ed9f8c492a70cb6b3c6f5cfb792f67d',policy='DIRECT',
+        match='DOMAIN',hosts=expected,before=targets,
+        scope='CGC configuration intent; neutral existing provider bytes unchanged; no automatic profile or MITM modification'),
+        'RC Translate approval boundary')
+    item=cat['ids']['translate'];detail=index[item['detail']]['ids']['translate']
+    need([tuple(x) for x in detail['matches']]==[('DOMAIN',h) for h in expected] and all(t in cat['ids'] for t in targets),
+        'RC exact Translate roster / ordering')
+    intent=dict(policy='DIRECT',scope='CGC configuration intent',exactHosts=expected,before=targets,
+        automatic=False,mitmChanges=False,approvalPath=str(p))
+    info['translate']['policyIntent']=intent
+    detail['policyIntent']=intent
+    write(str(p),p.read_text())

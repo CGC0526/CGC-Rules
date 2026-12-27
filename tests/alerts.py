@@ -1,6 +1,7 @@
 """Alert lifecycle, safe artifact restore and isolated candidate boundaries."""
 import copy,datetime,hashlib,io,json,os,subprocess,sys,tempfile,unittest,zipfile
 from pathlib import Path
+from contextlib import redirect_stdout
 from unittest.mock import patch
 sys.path.insert(0,'build')
 import alerts as a,prepare_review as c,review_diff as d,upstream
@@ -127,10 +128,17 @@ class Lifecycle(unittest.TestCase):
             with patch.object(sys,'argv',args):
                 for payload in ('malformed',json.dumps(dict(good,source='d'*40))):
                     refs.write_text(payload)
-                    self.assertEqual(a.main(),1)
+                    # Real P3 annotations remain mandatory in production;
+                    # these synthetic malformed fixtures must not annotate CI.
+                    with redirect_stdout(io.StringIO()) as captured:
+                        self.assertEqual(a.main(),1)
+                    self.assertIn('::error::',captured.getvalue())
+                    self.assertIn('P3',captured.getvalue())
                     self.assertFalse(json.loads(out.read_text())['complete'])
                 refs.write_text(json.dumps(good))
-                self.assertEqual(a.main(),0)
+                with redirect_stdout(io.StringIO()) as captured:
+                    self.assertEqual(a.main(),0)
+                self.assertNotIn('::error::',captured.getvalue())
                 self.assertTrue(json.loads(out.read_text())['complete'])
 
     def test_complete_report_must_bind_to_source_and_stable(self):

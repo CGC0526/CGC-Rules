@@ -49,6 +49,12 @@ def enrich(index, manifest_services, files):
                 raise ValueError('Apple update aggregation changed; review order')
             contract['before']=sorted(set(contract['before']) | targets)
             manifest_services[key]['beforeBundles']=sorted(targets)
+        if key=='translate' and 'policyIntent' in detail:
+            intent=detail['policyIntent']
+            # Selection hint is an explicit owner policy, not an implicit
+            # universal route. Existing neutral rule provider remains intact.
+            contract['policyIntent']=intent
+            contract['before']=sorted(set(contract['before']) | set(intent['before']))
         if 'portalProof' in detail:
             contract['documentedEndpoints']=len(detail['portalProof']['endpoints'])
         if region:
