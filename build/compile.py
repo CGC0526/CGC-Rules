@@ -312,6 +312,8 @@ def compile_all(sha,incremental=False):
     compat.add(info,write,files,index,out)
     from build import region_fallback
     region_fallback.add(info,write,index,services,formats,files,out)
+    from build import policy_overlay
+    policy_overlay.add(info,write,index,formats,files,out)
     from build import names
     from build import retire
     retirement=retire.load()

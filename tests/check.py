@@ -57,6 +57,11 @@ class Test(unittest.TestCase):
             self.assertEqual((len(b),digest(b)),(d['bytes'],d['sha256']))
             if 'client' not in d or d.get('id') in ('ads-hagezi-light','sukka-reject-ip') or d.get('id','').startswith('compat-') or self.m['services'][d['id']].get('bulk',{}).get('scope')=='regional-fallback':continue
             rows=decode(p,b)
+            if d.get('id')=='cn-business-direct':
+                from build.policy_overlay import HOSTS
+                self.assertEqual(rows,[('DOMAIN',h) for h in HOSTS])
+                self.assertEqual(d['count'],4)
+                continue
             self.assertTrue(rows)
             self.assertEqual(len(set(rows)),len(rows))
             self.assertEqual(len(rows),d['count'])
@@ -136,7 +141,7 @@ class Test(unittest.TestCase):
         self.assertEqual(clients,{'Surge','Loon','Stash','Shadowrocket','mihomo'})
     def test_priority(self):
         for client in ('Surge','Loon','Stash','Shadowrocket','mihomo'):
-            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id') not in ('ads-hagezi-light','sukka-reject-ip') and not d.get('id','').startswith('compat-') and self.m['services'][d['id']].get('bulk',{}).get('scope')!='regional-fallback'}
+            sets={d['id']:decode(p,(root/p).read_bytes()) for p,d in self.f.items() if d.get('client')==client and d['format'] in ('combined','classical') and d.get('id') not in ('ads-hagezi-light','sukka-reject-ip','cn-business-direct') and not d.get('id','').startswith('compat-') and self.m['services'][d['id']].get('bulk',{}).get('scope')!='regional-fallback'}
             self.assertEqual(set(sets),set(self.s)|set(self.groups))
             for h,k in read('tests/routes.json').items():
                 self.assertEqual(next((x for x in read('profiles/order.json') if hit(sets[x],h)),None),k,(client,h))
@@ -478,6 +483,20 @@ class IndependentContract(unittest.TestCase):
             self.assertEqual(matching,keys)
             self.assertEqual(matching[0],'apple-cn-cdn')
 
+    def test_e18_exact_policy_overlay(self):
+        from build.policy_overlay import HOSTS,KEY,PARENT
+        from build.selection import validate_order
+        for client in self.catalog['ids'][KEY]['selection']['supported']:
+            overlay=self.isolated(KEY,client)
+            self.assertEqual(overlay,[('DOMAIN',h) for h in HOSTS])
+            validate_order(self.catalog,[KEY,PARENT,'mainland-regional'],client)
+            self.assertRaisesRegex(ValueError,'precede',validate_order,self.catalog,[PARENT,KEY],client)
+            for h in HOSTS:
+                self.assertTrue(hit(self.isolated(PARENT,client),h))
+                self.assertTrue(hit(self.isolated('mainland-regional',client),h))
+                self.assertFalse(hit(overlay,'sub.'+h))
+                self.assertFalse(hit(overlay,h+'.invalid'))
+        self.assertEqual(self.manifest['services'][KEY]['bulk']['policy'],'DIRECT')
     def test_download_specialists_precede_regional(self):
         from build.coverage_map import CLIENTS
         from build.selection import validate_order

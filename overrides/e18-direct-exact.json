@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "cn-business-direct",
+  "approvedBy": "CGC",
+  "approvedDate": "2026-12-27",
+  "baselineSource": "e100cdf4dcce95643a4deddf84dd9ef6d9d63f12",
+  "baselineArtifact": "7f37b769189b4950716d42c4ef3dbd4681bb7ad3",
+  "policy": "DIRECT",
+  "before": "global-plus",
+  "retainExisting": true,
+  "entries": [
+    {
+      "type": "DOMAIN",
+      "host": "support-cn.samsung.com.cn",
+      "policy": "DIRECT",
+      "proof": "https://support-cn.samsung.com.cn"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.acer.com.cn",
+      "policy": "DIRECT",
+      "proof": "https://www.acer.com.cn"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.ikea.cn",
+      "policy": "DIRECT",
+      "proof": "https://www.ikea.cn"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "consumer.panasonic.cn",
+      "policy": "DIRECT",
+      "proof": "https://consumer.panasonic.cn"
+    }
+  ],
+  "scope": "exact hosts only; never add to aggregate groups; no private configuration mutation"
+}

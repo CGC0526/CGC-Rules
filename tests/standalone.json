@@ -444,5 +444,33 @@
       "wemeet.qq.com.invalid",
       "galileotelemetry.tencent.com"
     ]
+  ],
+  "cn-business-direct": [
+    [
+      "support-cn.samsung.com.cn",
+      "www.acer.com.cn",
+      "www.ikea.cn",
+      "consumer.panasonic.cn"
+    ],
+    [
+      "sub.support-cn.samsung.com.cn",
+      "support-cn.samsung.com.cn.invalid",
+      "fakesupport-cn.samsung.com.cn",
+      "sub.www.acer.com.cn",
+      "www.acer.com.cn.invalid",
+      "fakewww.acer.com.cn",
+      "sub.www.ikea.cn",
+      "www.ikea.cn.invalid",
+      "fakewww.ikea.cn",
+      "sub.consumer.panasonic.cn",
+      "consumer.panasonic.cn.invalid",
+      "fakeconsumer.panasonic.cn",
+      "samsung.com.cn",
+      "acer.com.cn",
+      "ikea.cn",
+      "panasonic.cn",
+      "www.google.com",
+      "www.baidu.com"
+    ]
   ]
 }
