@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 65
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12.10'
       - name: Determine verification scope
@@ -64,7 +64,7 @@ jobs:
           python tests/region_source.py --online
       - name: Preserve review evidence
         if: always() && steps.scope.outputs.mode != 'light'
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: review-${{ github.run_attempt }}
           path: |
@@ -74,7 +74,7 @@ jobs:
           retention-days: 14
       - name: Upload bounded Mihomo diagnostics on failure
         if: failure() && steps.runtime_gate.outcome == 'failure'
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: mihomo-diagnostics-${{ github.run_attempt }}
           path: ${{ runner.temp }}/cgc-mihomo-diagnostics
@@ -88,7 +88,7 @@ jobs:
         run: python build/promotion.py prepare
       - name: Upload exact candidate and receipt
         if: steps.freeze.outputs.ready == 'true'
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: release-candidate-${{ github.sha }}-${{ github.run_attempt }}
           path: |
@@ -100,7 +100,7 @@ jobs:
           retention-days: 14
       - name: Preserve freeze source gate
         if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: freeze-sources-${{ github.run_attempt }}
           path: .audit/upstream/checks.json
@@ -114,10 +114,10 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 65
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
         with:
           persist-credentials: false
-      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: '3.12.10'
       - name: Observe all source families
@@ -141,7 +141,7 @@ jobs:
           fi
       - name: Preserve source queue
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         with:
           name: upstream-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
