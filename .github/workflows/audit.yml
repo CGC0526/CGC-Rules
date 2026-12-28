@@ -21,4 +21,7 @@ jobs:
           python-version: '3.12.10'
       - run: python build/health.py --full
   regression:
+    permissions:
+      contents: read
+      actions: read
     uses: ./.github/workflows/check.yml
