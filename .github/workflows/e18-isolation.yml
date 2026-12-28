@@ -1,6 +1,8 @@
 name: E18 Isolation
 on:
   pull_request:
+    # Historical PR #50 targeted dev/5.0; retain that event scope only.
+    branches: [dev/5.0]
     types: [opened, synchronize, reopened]
 permissions:
   contents: read
