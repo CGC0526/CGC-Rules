@@ -90,5 +90,37 @@
       "reviewed": "2026-12-22",
       "ownership": "dedicated"
     }
+  ],
+  "gemini": [
+    {
+      "host": "ai.dev",
+      "purpose": "Google AI Studio official entry",
+      "proof": "https://cloud.google.com/blog/topics/developers-practitioners/getting-started-with-gemini-3-hello-world-with-gemini-3-flash",
+      "reviewed": "2026-12-29",
+      "ownership": "dedicated"
+    }
+  ],
+  "geetest": [
+    {
+      "host": "gcaptcha4.geevisit.com",
+      "purpose": "GeeTest CAPTCHA v4 documented backup endpoint",
+      "proof": "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/",
+      "reviewed": "2026-12-29",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "gcaptcha4.gsensebot.com",
+      "purpose": "GeeTest CAPTCHA v4 documented backup endpoint",
+      "proof": "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/",
+      "reviewed": "2026-12-29",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "static.geevisit.com",
+      "purpose": "GeeTest CAPTCHA v4 documented backup endpoint",
+      "proof": "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/",
+      "reviewed": "2026-12-29",
+      "ownership": "dedicated"
+    }
   ]
 }

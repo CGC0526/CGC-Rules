@@ -472,5 +472,43 @@
       "www.google.com",
       "www.baidu.com"
     ]
+  ],
+  "gemini": [
+    [
+      "ai.dev",
+      "gemini.google.com",
+      "generativelanguage.googleapis.com",
+      "ai.google.dev"
+    ],
+    [
+      "sub.ai.dev",
+      "ai.dev.invalid",
+      "notai.dev",
+      "other.dev"
+    ]
+  ],
+  "geetest": [
+    [
+      "gcaptcha4.geevisit.com",
+      "gcaptcha4.gsensebot.com",
+      "static.geevisit.com",
+      "gcaptcha4.geetest.com",
+      "static.geetest.com"
+    ],
+    [
+      "sub.gcaptcha4.geevisit.com",
+      "gcaptcha4.geevisit.com.invalid",
+      "notgcaptcha4.geevisit.com",
+      "sub.gcaptcha4.gsensebot.com",
+      "gcaptcha4.gsensebot.com.invalid",
+      "notgcaptcha4.gsensebot.com",
+      "sub.static.geevisit.com",
+      "static.geevisit.com.invalid",
+      "notstatic.geevisit.com",
+      "geevisit.com",
+      "gsensebot.com",
+      "random.geevisit.com",
+      "random.gsensebot.com"
+    ]
   ]
 }

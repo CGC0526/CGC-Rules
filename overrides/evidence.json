@@ -1951,5 +1951,17 @@
   ],
   "@tencent-meeting-cn": [
     "https://meeting.tencent.com/support/topic/1929/"
+  ],
+  "@exact-gemini-ai.dev": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/getting-started-with-gemini-3-hello-world-with-gemini-3-flash"
+  ],
+  "@exact-geetest-gcaptcha4.geevisit.com": [
+    "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/"
+  ],
+  "@exact-geetest-gcaptcha4.gsensebot.com": [
+    "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/"
+  ],
+  "@exact-geetest-static.geevisit.com": [
+    "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/"
   ]
 }
