@@ -391,4 +391,6 @@ class Intake(unittest.TestCase):
             plan=c.route(r,dict(review,reused=reused),r['source'])
             self.assertEqual(plan['groups']['v2fly/x']['action'],expected)
 
+from dispositions_tests import Operations
+
 if __name__=='__main__':unittest.main()

@@ -99,7 +99,7 @@ def collect(report,expect_references=False):
         for row in references.get('references',[]):
             if row['status']!='reachable':
                 add('reference',row['url'],'reference',2 if row['status']=='invalid-reference' else 1,
-                    dict(reason=row['status'],code='reference-review',details=dict(httpStatus=row.get('code') or 0,owners=len(row['sources']))))
+                    dict(reason=row['status'],code='reference-review',details=dict(httpStatus=row.get('code') or 0,owners=len(row['sources']),ownersHash=digest(sorted(row['sources'])),targetHash=row.get('targetHash',''))))
         for row in references.get('official',[]):
             if row['status']!='anchors-present':
                 add('reference',row['item'],'reference',2,
@@ -196,6 +196,8 @@ def reconcile(report,previous,now,origin,history,expect_references=False):
         status='new' if not prior else 'reopened' if reopen else 'updated' if prior['fingerprint']!=new['fingerprint'] else 'unchanged'
         row=dict(new,firstSeen=first,firstEver=(prior or {}).get('firstEver',first),lastSeen=now,days=days,priority=level,state='open',transition=status,overdue=overdue,
                  reopenCount=(prior or {}).get('reopenCount',0)+int(reopen))
+        row['signalSince'] = (prior.get('signalSince', first) if active and
+                              prior['fingerprint'] == new['fingerprint'] else now)
         if not active and level>=1:notices.append([key,status,level])
         elif active:
             if level>prior['priority']:notices.append([key,'escalated',level])
