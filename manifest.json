@@ -1682,12 +1682,12 @@
    "sha256": "38bb00c50d5b5c4dea728c515944fe99e4f003da1f672385de6cd5ca413c74b8"
   },
   "Loon/combined/bilibili.list": {
-   "bytes": 48,
+   "bytes": 537,
    "client": "Loon",
-   "count": 2,
+   "count": 21,
    "format": "combined",
    "id": "bilibili",
-   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+   "sha256": "9b784d322ec70f63a3fbca98e55142da2a903d4b762a56ccb231e478ccf99a4e"
   },
   "Loon/combined/binance.list": {
    "bytes": 137,
@@ -2784,12 +2784,12 @@
    "sha256": "cdcb5bb407293f3191294bef59b2abee4162eb849854ed2b20692020a2f5cb3f"
   },
   "Loon/combined/cn-video.list": {
-   "bytes": 1658,
+   "bytes": 1909,
    "client": "Loon",
-   "count": 67,
+   "count": 77,
    "format": "combined",
    "id": "cn-video",
-   "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb"
+   "sha256": "d7a314592695fe12159adfb0ed7e87ad55778ad8d546e98bbee3b5e7641677d3"
   },
   "Loon/combined/cnbc.list": {
    "bytes": 23,
@@ -8080,20 +8080,20 @@
    "sha256": "95fe82528d408c987ba0db748701b245e98ebee92b1d57ccb252b964d85a3f3c"
   },
   "Loon/combined/media-cn-expanded.list": {
-   "bytes": 1844,
+   "bytes": 2095,
    "client": "Loon",
-   "count": 74,
+   "count": 84,
    "format": "combined",
    "id": "media-cn-expanded",
-   "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2"
+   "sha256": "352a9868c027a2b71c49d3294285e8da3b63089207fc6b39cfceb3f2209e35c5"
   },
   "Loon/combined/media-cn.list": {
-   "bytes": 257,
+   "bytes": 746,
    "client": "Loon",
-   "count": 10,
+   "count": 29,
    "format": "combined",
    "id": "media-cn",
-   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+   "sha256": "ae901ff8ed489c5bb67574ce8de2fe6aabb4b63d12c14b4799c6e481e9d3a5aa"
   },
   "Loon/combined/media-global.list": {
    "bytes": 2130,
@@ -16391,12 +16391,12 @@
    "sha256": "38bb00c50d5b5c4dea728c515944fe99e4f003da1f672385de6cd5ca413c74b8"
   },
   "Shadowrocket/combined/bilibili.list": {
-   "bytes": 48,
+   "bytes": 537,
    "client": "Shadowrocket",
-   "count": 2,
+   "count": 21,
    "format": "combined",
    "id": "bilibili",
-   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+   "sha256": "9b784d322ec70f63a3fbca98e55142da2a903d4b762a56ccb231e478ccf99a4e"
   },
   "Shadowrocket/combined/binance.list": {
    "bytes": 137,
@@ -17493,12 +17493,12 @@
    "sha256": "cdcb5bb407293f3191294bef59b2abee4162eb849854ed2b20692020a2f5cb3f"
   },
   "Shadowrocket/combined/cn-video.list": {
-   "bytes": 1658,
+   "bytes": 1909,
    "client": "Shadowrocket",
-   "count": 67,
+   "count": 77,
    "format": "combined",
    "id": "cn-video",
-   "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb"
+   "sha256": "d7a314592695fe12159adfb0ed7e87ad55778ad8d546e98bbee3b5e7641677d3"
   },
   "Shadowrocket/combined/cnbc.list": {
    "bytes": 23,
@@ -22771,20 +22771,20 @@
    "sha256": "95fe82528d408c987ba0db748701b245e98ebee92b1d57ccb252b964d85a3f3c"
   },
   "Shadowrocket/combined/media-cn-expanded.list": {
-   "bytes": 1844,
+   "bytes": 2095,
    "client": "Shadowrocket",
-   "count": 74,
+   "count": 84,
    "format": "combined",
    "id": "media-cn-expanded",
-   "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2"
+   "sha256": "352a9868c027a2b71c49d3294285e8da3b63089207fc6b39cfceb3f2209e35c5"
   },
   "Shadowrocket/combined/media-cn.list": {
-   "bytes": 257,
+   "bytes": 746,
    "client": "Shadowrocket",
-   "count": 10,
+   "count": 29,
    "format": "combined",
    "id": "media-cn",
-   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+   "sha256": "ae901ff8ed489c5bb67574ce8de2fe6aabb4b63d12c14b4799c6e481e9d3a5aa"
   },
   "Shadowrocket/combined/media-global.list": {
    "bytes": 2130,
@@ -30934,12 +30934,12 @@
    "sha256": "f41160b7b6ad9dd661c489b181790efd76b6d9c29d2964f43803a337fd445a47"
   },
   "Stash/classical/bilibili.yaml": {
-   "bytes": 69,
+   "bytes": 672,
    "client": "Stash",
-   "count": 2,
+   "count": 21,
    "format": "classical",
    "id": "bilibili",
-   "sha256": "b1a787758093cbcab018290c046fe4940306df83cb5cc239f2864c8c42e7530a"
+   "sha256": "d04f930e33327458cb369ac860642e7c31023a13533f05f3a951e530a83031cf"
   },
   "Stash/classical/binance.yaml": {
    "bytes": 176,
@@ -32036,12 +32036,12 @@
    "sha256": "6a1f883b46091d6dfa0c3dd15561b983e925751bed9e02dc23f9f2f3d342412f"
   },
   "Stash/classical/cn-video.yaml": {
-   "bytes": 2069,
+   "bytes": 2380,
    "client": "Stash",
-   "count": 67,
+   "count": 77,
    "format": "classical",
    "id": "cn-video",
-   "sha256": "346dd575106185d8290ed2ec7352e98b70e89fd22dfb5e97ff3ead0fd6421d6c"
+   "sha256": "9e8fd7802df1b347c8706c598f22d944d8bf37156150bf348cc99238278c0ca9"
   },
   "Stash/classical/cnbc.yaml": {
    "bytes": 38,
@@ -37314,20 +37314,20 @@
    "sha256": "5cbfcd049eb52c6131d9f93e904fe7e5d2bac75aeb43ac81a29aedb6c474cb68"
   },
   "Stash/classical/media-cn-expanded.yaml": {
-   "bytes": 2297,
+   "bytes": 2608,
    "client": "Stash",
-   "count": 74,
+   "count": 84,
    "format": "classical",
    "id": "media-cn-expanded",
-   "sha256": "c9b761e3f6a53b80ad18f8c59df1f32fc38b39bfbfe6172bc130fc4162bb392b"
+   "sha256": "3cf3e8e21e3eafa8312e3d9fd97a26fe42f36b6baa518e2ad698374f5345e9a3"
   },
   "Stash/classical/media-cn.yaml": {
-   "bytes": 326,
+   "bytes": 929,
    "client": "Stash",
-   "count": 10,
+   "count": 29,
    "format": "classical",
    "id": "media-cn",
-   "sha256": "f119ee29b0e55310b82a9c5166eaf582953a27d83383d4e0da52e3e5cca9d994"
+   "sha256": "8d1063e7cfd68d2ebd75ba811e760518e9c5d950ad368caa6d211ca265e1cdfb"
   },
   "Stash/classical/media-global.yaml": {
    "bytes": 2583,
@@ -45197,12 +45197,12 @@
    "sha256": "3328bb819927d7669fa0d6c53e104632a57c4b917759571e752e70822d5e4010"
   },
   "Stash/domain/bilibili.yaml": {
-   "bytes": 45,
+   "bytes": 420,
    "client": "Stash",
-   "count": 2,
+   "count": 21,
    "format": "domain",
    "id": "bilibili",
-   "sha256": "14bfaee3d93aa249c025a7afd78fd437b31f0de012525446c5939ab51dceadf1"
+   "sha256": "4a8e5f468ba12a455029a5acdcac76dae98928fa45aadb0a37c75948fc4d041d"
   },
   "Stash/domain/binance.yaml": {
    "bytes": 116,
@@ -46278,12 +46278,12 @@
    "sha256": "0ba86b437e019fc1794cdb24ee65f2b98e35138a5368e426f8c18b4a7a2cbd5c"
   },
   "Stash/domain/cn-video.yaml": {
-   "bytes": 1295,
+   "bytes": 1486,
    "client": "Stash",
-   "count": 67,
+   "count": 77,
    "format": "domain",
    "id": "cn-video",
-   "sha256": "b82c2ba6345fa04da06d9d21aaa9b344b0e62f369adcb13b859855d690cb23f8"
+   "sha256": "d3c72b88769c38cd1c91dbb3957ce7539ae03204bf59db6e3289980fbb656d3b"
   },
   "Stash/domain/cnbc.yaml": {
    "bytes": 26,
@@ -50957,20 +50957,20 @@
    "sha256": "8b05afff8f56725de2d3d9a26edb2929262db5d74b60a36046c773290ea618ad"
   },
   "Stash/domain/media-cn-expanded.yaml": {
-   "bytes": 1439,
+   "bytes": 1630,
    "client": "Stash",
-   "count": 74,
+   "count": 84,
    "format": "domain",
    "id": "media-cn-expanded",
-   "sha256": "d4e60e0a4208834c6aff8ad7a8e10685c91c2bce4d2708801e78e3f445601191"
+   "sha256": "a492d62d5ac0af28da69e5ce72875558b1e99d875d65f3356bd371c3af4f81a7"
   },
   "Stash/domain/media-cn.yaml": {
-   "bytes": 206,
+   "bytes": 581,
    "client": "Stash",
-   "count": 10,
+   "count": 29,
    "format": "domain",
    "id": "media-cn",
-   "sha256": "d46211a04670534af544e2f3d4c17d9c2c8d76a1edf79a9414f11c43ce349e24"
+   "sha256": "48d28a591cfad9a9e86fceb8ebf97b118cfafb20957d55a12ecf3c2baa2060fc"
   },
   "Stash/domain/media-global.yaml": {
    "bytes": 1700,
@@ -59192,12 +59192,12 @@
    "sha256": "38bb00c50d5b5c4dea728c515944fe99e4f003da1f672385de6cd5ca413c74b8"
   },
   "Surge/combined/bilibili.list": {
-   "bytes": 48,
+   "bytes": 537,
    "client": "Surge",
-   "count": 2,
+   "count": 21,
    "format": "combined",
    "id": "bilibili",
-   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+   "sha256": "9b784d322ec70f63a3fbca98e55142da2a903d4b762a56ccb231e478ccf99a4e"
   },
   "Surge/combined/binance.list": {
    "bytes": 137,
@@ -60304,12 +60304,12 @@
    "sha256": "cdcb5bb407293f3191294bef59b2abee4162eb849854ed2b20692020a2f5cb3f"
   },
   "Surge/combined/cn-video.list": {
-   "bytes": 1658,
+   "bytes": 1909,
    "client": "Surge",
-   "count": 67,
+   "count": 77,
    "format": "combined",
    "id": "cn-video",
-   "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb"
+   "sha256": "d7a314592695fe12159adfb0ed7e87ad55778ad8d546e98bbee3b5e7641677d3"
   },
   "Surge/combined/cnbc.list": {
    "bytes": 23,
@@ -65761,20 +65761,20 @@
    "sha256": "95fe82528d408c987ba0db748701b245e98ebee92b1d57ccb252b964d85a3f3c"
   },
   "Surge/combined/media-cn-expanded.list": {
-   "bytes": 1844,
+   "bytes": 2095,
    "client": "Surge",
-   "count": 74,
+   "count": 84,
    "format": "combined",
    "id": "media-cn-expanded",
-   "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2"
+   "sha256": "352a9868c027a2b71c49d3294285e8da3b63089207fc6b39cfceb3f2209e35c5"
   },
   "Surge/combined/media-cn.list": {
-   "bytes": 257,
+   "bytes": 746,
    "client": "Surge",
-   "count": 10,
+   "count": 29,
    "format": "combined",
    "id": "media-cn",
-   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+   "sha256": "ae901ff8ed489c5bb67574ce8de2fe6aabb4b63d12c14b4799c6e481e9d3a5aa"
   },
   "Surge/combined/media-global.list": {
    "bytes": 2130,
@@ -73659,12 +73659,12 @@
    "sha256": "ad4dedecdb83800763b458a469fee8a3057b53e08d9c2be58f368ca5e692367f"
   },
   "Surge/domain/bilibili.list": {
-   "bytes": 22,
+   "bytes": 264,
    "client": "Surge",
-   "count": 2,
+   "count": 21,
    "format": "domain",
    "id": "bilibili",
-   "sha256": "163b01088619df35ea60316e65db4c2d86de555075a4b19c62bd9d814c3eadb4"
+   "sha256": "879a277272ba7b087b778440ac2b23297da08543159922f1607232d16560045e"
   },
   "Surge/domain/binance.list": {
    "bytes": 72,
@@ -74740,12 +74740,12 @@
    "sha256": "e7aca5c7c946d51fbef87a1619c43485d27c47f7980bd3d96a28d4b25f6fe5bd"
   },
   "Surge/domain/cn-video.list": {
-   "bytes": 823,
+   "bytes": 944,
    "client": "Surge",
-   "count": 67,
+   "count": 77,
    "format": "domain",
    "id": "cn-video",
-   "sha256": "86982c9aeda0fb5a8d2708c733ec06bcd20fad93e9b0bb077fcf792c88aac0d7"
+   "sha256": "d2dafe29a4d94924922152ad4197321547be52ec0d7a0d105c50b9672e254ac4"
   },
   "Surge/domain/cnbc.list": {
    "bytes": 10,
@@ -79446,20 +79446,20 @@
    "sha256": "8a930cf1b8778599d716bdb4653e52c03ce4e89bbaa2c86102d109c05b24cfaf"
   },
   "Surge/domain/media-cn-expanded.list": {
-   "bytes": 918,
+   "bytes": 1039,
    "client": "Surge",
-   "count": 74,
+   "count": 84,
    "format": "domain",
    "id": "media-cn-expanded",
-   "sha256": "2e9c807fc11f7e4bab50c4f49e43515afea147d736b011762cbf3a646ff1fbd7"
+   "sha256": "cb1c3f9ed0ff9cc883d646e9b9fb22d58ee201d7cbaf0aafe002ee2056b3b5f4"
   },
   "Surge/domain/media-cn.list": {
-   "bytes": 127,
+   "bytes": 369,
    "client": "Surge",
-   "count": 10,
+   "count": 29,
    "format": "domain",
    "id": "media-cn",
-   "sha256": "b57918ac05367908710886e996c0636e6949de049e9a5cf84de83fcee14b5e04"
+   "sha256": "48efa9a4127a71ba43f5faf3ec027c514f60f5bc86dee003cee7034b08c5268d"
   },
   "Surge/domain/media-global.list": {
    "bytes": 1174,
@@ -87395,12 +87395,12 @@
    "sha256": "38bb00c50d5b5c4dea728c515944fe99e4f003da1f672385de6cd5ca413c74b8"
   },
   "Surge/non-ip/bilibili.list": {
-   "bytes": 48,
+   "bytes": 537,
    "client": "Surge",
-   "count": 2,
+   "count": 21,
    "format": "non-ip",
    "id": "bilibili",
-   "sha256": "4f50223a2fc5a0d10ff8da77613cb649d58dd5e665714fa10ecb5ff350e7a070"
+   "sha256": "9b784d322ec70f63a3fbca98e55142da2a903d4b762a56ccb231e478ccf99a4e"
   },
   "Surge/non-ip/binance.list": {
    "bytes": 137,
@@ -88476,12 +88476,12 @@
    "sha256": "cdcb5bb407293f3191294bef59b2abee4162eb849854ed2b20692020a2f5cb3f"
   },
   "Surge/non-ip/cn-video.list": {
-   "bytes": 1658,
+   "bytes": 1909,
    "client": "Surge",
-   "count": 67,
+   "count": 77,
    "format": "non-ip",
    "id": "cn-video",
-   "sha256": "76f32841f6cbc0f71bbba167f7eb637ef7a32be6ff85c3e527ac3dfab35811bb"
+   "sha256": "d7a314592695fe12159adfb0ed7e87ad55778ad8d546e98bbee3b5e7641677d3"
   },
   "Surge/non-ip/cnbc.list": {
    "bytes": 23,
@@ -93155,20 +93155,20 @@
    "sha256": "95fe82528d408c987ba0db748701b245e98ebee92b1d57ccb252b964d85a3f3c"
   },
   "Surge/non-ip/media-cn-expanded.list": {
-   "bytes": 1844,
+   "bytes": 2095,
    "client": "Surge",
-   "count": 74,
+   "count": 84,
    "format": "non-ip",
    "id": "media-cn-expanded",
-   "sha256": "16811a66701e5cde309ce47234dc39b385a0cf94238429e08a2762ec809acde2"
+   "sha256": "352a9868c027a2b71c49d3294285e8da3b63089207fc6b39cfceb3f2209e35c5"
   },
   "Surge/non-ip/media-cn.list": {
-   "bytes": 257,
+   "bytes": 746,
    "client": "Surge",
-   "count": 10,
+   "count": 29,
    "format": "non-ip",
    "id": "media-cn",
-   "sha256": "b72753c122c3dac418a189a8657866d291cffe848fe833ed28283736e50acda4"
+   "sha256": "ae901ff8ed489c5bb67574ce8de2fe6aabb4b63d12c14b4799c6e481e9d3a5aa"
   },
   "Surge/non-ip/media-global.list": {
    "bytes": 2130,
@@ -99616,148 +99616,148 @@
    "sha256": "227a08c667cec2ec1d7d8254bda53ad9bfc47432103d2bb198b04446f3f8dabc"
   },
   "ai/catalog.json": {
-   "bytes": 1552067,
-   "sha256": "254e2ed52b28836e90f73a0cb98b0284b5848c36050283e77f268f078ef86f16"
+   "bytes": 1552103,
+   "sha256": "f5ef387e7ac21bbee5372bcf1f589b519abf6e8cec49951255d535fdef96b969"
   },
   "ai/details/1.json": {
    "bytes": 5096,
-   "sha256": "5879144a97b975deeddb60423703f1e35dcb3c3a256d347a93ce9777f3848ad6"
+   "sha256": "9d5cab36516792bcc5d62951a9aa17c59293abf9d7c98afe6f99c1772d148456"
   },
   "ai/details/2.json": {
    "bytes": 5188,
-   "sha256": "5989369175deba51dce5e7b9e7c3406dc79ee39309dcefae3d04e500dbe94c5b"
+   "sha256": "7445e01c696258915d08a5d020a73d2d347fd51d03b9e8b2376f357744d35c6a"
   },
   "ai/details/3.json": {
    "bytes": 5237,
-   "sha256": "7666d505c188f5e8fb10cf59b028bb2aafdb9dba3f36f2e2499633239f13ae14"
+   "sha256": "58435beac11c44d583a48203f4583025129eb9ddcf43e2ca83f7720ec4b237c1"
   },
   "ai/details/4.json": {
    "bytes": 2696,
-   "sha256": "1b3a4d7a93a7ead3668950a0702d18d62631c13ea54aafec9bf4bccde0691313"
+   "sha256": "a3710818649d8157ac8d23c2444d9eaca28346cdea2a3b865b8163ee9992fca6"
   },
   "ai/details/5.json": {
    "bytes": 5228,
-   "sha256": "6d48cb66be66616c4366acbbc0d54bd78de8e89e64f3448054fec5d4e14a828a"
+   "sha256": "45af8609ce3002dff48c8d9a2de72831a4c49048aeb915ee51e220bb9ee07174"
   },
   "ai/details/7.json": {
    "bytes": 2467,
-   "sha256": "bc1037ba6cf1ddb4255e35eb692b67cd889378d7e59369600f96a482b0c6309b"
+   "sha256": "d7c59c0253f5850014365dc629e5d43f79d09ae54104e19add3060b5507f305a"
   },
   "ai/details/8.json": {
    "bytes": 2827,
-   "sha256": "060891b2fd3b7a7e72cf126bad2694d33a097f44451a1a4facd05102c1a9158f"
+   "sha256": "a91a01951941cdee2201be66cdf5ab2bff3ea1ec3d4ee4d6815de44599961ee4"
   },
   "ai/details/9.json": {
    "bytes": 5288,
-   "sha256": "47c783c4572b483a2d2e6f53ffe3ac9a49b74343e665482d5bdebd0c9559daa4"
+   "sha256": "09d953b647f6c0523db3bf4ed19884000e840db9e507812907ac4cec7edb9f48"
   },
   "ai/details/a.json": {
    "bytes": 416679,
-   "sha256": "030e3982d31e373196b14d040cb2eed297d01e92de0e3cf6dd772f54a0a13212"
+   "sha256": "3bc21cefd1b29907c9721b26d3d5ddf8ac8534ed2f1e7adf4b9e1c57ca476c6f"
   },
   "ai/details/b.json": {
-   "bytes": 239846,
-   "sha256": "f821f3a6cd6aef38985205d76deef398faa21ff0f359ef3390069e146e8dd021"
+   "bytes": 241232,
+   "sha256": "2e95e92746edc23edabd011837b2771f99f6cbfda676c26e0f614117686848f3"
   },
   "ai/details/c.json": {
    "bytes": 784020,
-   "sha256": "2529c703b21e5f5c68aad48afc6fc59201f3ead93bcfbf0955ff36a4e74706d2"
+   "sha256": "629048b82acdcbf0ce4eb174687397dc7f99e45449d71fb4b545e1fa47266855"
   },
   "ai/details/d.json": {
    "bytes": 191799,
-   "sha256": "c02dd246f3ea16fe98d7ace97a443adbd4ad2abbcd60fee23892678122a4f494"
+   "sha256": "79bf262c51b761f99f8d0add7324f8b454524c79f947d3ac96eec5609509cb43"
   },
   "ai/details/e.json": {
    "bytes": 153666,
-   "sha256": "108018b034a66a280ecc3916a6a0c25a34ef41e840e75901dcbfeb0ca2bdbfb3"
+   "sha256": "a0cbe4bac3773c8e2915619b2ac85bfda0897b8c8e97006e3a9699f1b596ccb0"
   },
   "ai/details/f.json": {
    "bytes": 149699,
-   "sha256": "608db72cf88fb54d582508d5f7f445c2c0b5e2aa8d9376deeb5ed55383ea314a"
+   "sha256": "83eeae06d0f52d727df543f9c5a8bc1191a31dcfd5edbc40fd9301d7f056759b"
   },
   "ai/details/g.json": {
    "bytes": 209906,
-   "sha256": "23964d64038d6d26a87152ae6a7d2ba7fc643402c767657c326aea99f850ab56"
+   "sha256": "afae8df0679e25b9fff4b2ad832464d99dd5cac16a8471388b0f260dad9c8035"
   },
   "ai/details/h.json": {
-   "bytes": 169382,
-   "sha256": "ff2874fc906b2438dd404a6829810f6404ae72934bb5aae62a4c42ad356b60e9"
+   "bytes": 169457,
+   "sha256": "05c92b4209b30486811bc50f6a749488e9a5db164e94d60c9c90c4067ffd73fb"
   },
   "ai/details/i.json": {
    "bytes": 145283,
-   "sha256": "465788c6be4e86131c6febe9eb189f4e1fbeff9d0b115978d9a3c87b9600ce20"
+   "sha256": "672a44a48d6e8ad26afe88505fed1e6a0fc7de872e622539b2ad4ceabf5ccc03"
   },
   "ai/details/j.json": {
    "bytes": 59688,
-   "sha256": "a8497fc60c09f7bbcba77d2939f3364e107ddbfba17773a708b27468e732b161"
+   "sha256": "8c5e9ca2bb6b6118ed60918d8a9d3a447a4a1cbc3c8108bf2d2eaf52cf28d587"
   },
   "ai/details/k.json": {
    "bytes": 98913,
-   "sha256": "7a04aeb0782ed1cc976b958853d58a53db5a850c3dd92f47e6850ca9edf1af61"
+   "sha256": "69a61c81d68dd7877edf1cd4b80639b6e0ca662d728daa7e635e08c75dce1fb7"
   },
   "ai/details/l.json": {
    "bytes": 150822,
-   "sha256": "bc25556f5f84a6a4e3d427a133c47e3ad512ba934f865a1df3cfc6cc9b3a6841"
+   "sha256": "13a81e63c8fd6df584c02d6bab5bb2007fb0190adcf42541a0cb37720cf45b92"
   },
   "ai/details/m.json": {
    "bytes": 281614,
-   "sha256": "c391425ba82e98399587425c5e8c26f019925ff3bc87ce0409584d0264302c79"
+   "sha256": "9680fb005f91c51bd558f21a083ffac767344d841cef5ba265bb48870909065e"
   },
   "ai/details/n.json": {
    "bytes": 212279,
-   "sha256": "7cf42c9eaf0de07b46a03f989d4186845a549e64111671d4211a51062999874c"
+   "sha256": "e59457e9c590e9f425e860721b1d52d61913ede4f044ee1ccf55430dbc2ff0e3"
   },
   "ai/details/o.json": {
    "bytes": 114253,
-   "sha256": "c78537426c2b65c675ae83b9d418555a06fac2dd861b54d88c21f652ed58c4fb"
+   "sha256": "17565fce0e71cd3aa8e9f1cfaa5ab5583536ee945771ed8457cb08f8563bfc6a"
   },
   "ai/details/p.json": {
-   "bytes": 151428,
-   "sha256": "43162e74fb01fa0267820cb84e4b74436e407bc77c9c6bf08df4022909229e8d"
+   "bytes": 151493,
+   "sha256": "fda96f2cbc46afc89f56b6123d7db7b421e451c09dd049d4034d94a4c2ab57e0"
   },
   "ai/details/q.json": {
    "bytes": 49079,
-   "sha256": "109e9695ac594c219e1da2203b59c317fd40d60a631f86a343b3feb3db28e9fd"
+   "sha256": "3276d52d39bd2f5b3840639f935d37bf2a5aa07b37c54541b21d937e249b652b"
   },
   "ai/details/r.json": {
    "bytes": 139796,
-   "sha256": "59a372facc377fffe698b6631e9b741708bd27d77c0d139c45a9b16aabe850cd"
+   "sha256": "4e0f4e9ed4ec7ad7fa63123786b20378e5a2da44af37875ef394ed883ee481a9"
   },
   "ai/details/s.json": {
    "bytes": 329666,
-   "sha256": "134b6404db724d8546cf77ecfd2fcf4df6479eea7d66c80ed4f1c6843ceff2b8"
+   "sha256": "1e8da4947eee04f24c1014f22351626c7d68544d11debad77525958a56d411a8"
   },
   "ai/details/t.json": {
    "bytes": 275392,
-   "sha256": "f68ae046710af6331fb1daf397c07f1d0dab1f02448c686bb0ce39e975831fad"
+   "sha256": "9afb45f1dcb9e9708d76174898be28e9324bfead6f8f57de7ec594f9e75d4635"
   },
   "ai/details/u.json": {
    "bytes": 137667,
-   "sha256": "780c76b9ee959dab0856b11e30c501cac2decc8e62764469ab935f797766b802"
+   "sha256": "7e78e2c282be87235f2d67ff9e5a82fca2af0da68cc2cf3dd85f1693b1b561f1"
   },
   "ai/details/v.json": {
    "bytes": 76070,
-   "sha256": "20e4995deeafb592126ce6302a18c47ec64abb61dd9893d77790dd3ace946b3b"
+   "sha256": "d6912e9bc11c26511f9fb4ff2e5d777b6ea07357a4d745cc24d87491f7b57564"
   },
   "ai/details/w.json": {
    "bytes": 154406,
-   "sha256": "2a64504307f746a966b6fc0e14ed77dd3638c6bdd3f5d36f93aa2f86df7ac206"
+   "sha256": "66747d9def501722751151382d3c11df61e6ee9172efe7a980e7513bf4dfc3b5"
   },
   "ai/details/x.json": {
    "bytes": 46015,
-   "sha256": "e8c6b700b6fd23538998b06bb60e7088c4575da0ce0a63cafeca4d99fabff681"
+   "sha256": "998588cd9ea3d3777b9b7274becc28f6e4c3e703c1cb0f6250173f5be572f227"
   },
   "ai/details/y.json": {
    "bytes": 62990,
-   "sha256": "0fde8efc54286df5fd26bcafe2c86b851318eab5111fc3d9311a6aaaa864fb6c"
+   "sha256": "d1618397ed219ad7060fafa087c7baf25e5fda2327c97e24929a66c996d0fb47"
   },
   "ai/details/z.json": {
    "bytes": 51129,
-   "sha256": "4975e92326b1d39afbbed8106da48a104fa48afa270a956cc4d05dd4f5faa045"
+   "sha256": "f1c3bf56e305d55c829ecefa6ef92173039eb14e0e7f395f116f616a47263f39"
   },
   "ai/domains.json": {
-   "bytes": 329013,
-   "sha256": "93d32029401e72bcf861c0a2ca8406382a3400215826773ce46e409029467c6c"
+   "bytes": 329371,
+   "sha256": "941d2aac8f3d3f18d73a4e5035bb39580f453167dc35f05e7fea14daf7217a2f"
   },
   "mihomo/classical/115.yaml": {
    "bytes": 37,
@@ -101427,12 +101427,12 @@
    "sha256": "f41160b7b6ad9dd661c489b181790efd76b6d9c29d2964f43803a337fd445a47"
   },
   "mihomo/classical/bilibili.yaml": {
-   "bytes": 69,
+   "bytes": 672,
    "client": "mihomo",
-   "count": 2,
+   "count": 21,
    "format": "classical",
    "id": "bilibili",
-   "sha256": "b1a787758093cbcab018290c046fe4940306df83cb5cc239f2864c8c42e7530a"
+   "sha256": "d04f930e33327458cb369ac860642e7c31023a13533f05f3a951e530a83031cf"
   },
   "mihomo/classical/binance.yaml": {
    "bytes": 176,
@@ -102529,12 +102529,12 @@
    "sha256": "6a1f883b46091d6dfa0c3dd15561b983e925751bed9e02dc23f9f2f3d342412f"
   },
   "mihomo/classical/cn-video.yaml": {
-   "bytes": 2069,
+   "bytes": 2380,
    "client": "mihomo",
-   "count": 67,
+   "count": 77,
    "format": "classical",
    "id": "cn-video",
-   "sha256": "346dd575106185d8290ed2ec7352e98b70e89fd22dfb5e97ff3ead0fd6421d6c"
+   "sha256": "9e8fd7802df1b347c8706c598f22d944d8bf37156150bf348cc99238278c0ca9"
   },
   "mihomo/classical/cnbc.yaml": {
    "bytes": 38,
@@ -107807,20 +107807,20 @@
    "sha256": "5cbfcd049eb52c6131d9f93e904fe7e5d2bac75aeb43ac81a29aedb6c474cb68"
   },
   "mihomo/classical/media-cn-expanded.yaml": {
-   "bytes": 2297,
+   "bytes": 2608,
    "client": "mihomo",
-   "count": 74,
+   "count": 84,
    "format": "classical",
    "id": "media-cn-expanded",
-   "sha256": "c9b761e3f6a53b80ad18f8c59df1f32fc38b39bfbfe6172bc130fc4162bb392b"
+   "sha256": "3cf3e8e21e3eafa8312e3d9fd97a26fe42f36b6baa518e2ad698374f5345e9a3"
   },
   "mihomo/classical/media-cn.yaml": {
-   "bytes": 326,
+   "bytes": 929,
    "client": "mihomo",
-   "count": 10,
+   "count": 29,
    "format": "classical",
    "id": "media-cn",
-   "sha256": "f119ee29b0e55310b82a9c5166eaf582953a27d83383d4e0da52e3e5cca9d994"
+   "sha256": "8d1063e7cfd68d2ebd75ba811e760518e9c5d950ad368caa6d211ca265e1cdfb"
   },
   "mihomo/classical/media-global.yaml": {
    "bytes": 2583,
@@ -115690,12 +115690,12 @@
    "sha256": "3328bb819927d7669fa0d6c53e104632a57c4b917759571e752e70822d5e4010"
   },
   "mihomo/domain/bilibili.yaml": {
-   "bytes": 45,
+   "bytes": 420,
    "client": "mihomo",
-   "count": 2,
+   "count": 21,
    "format": "domain",
    "id": "bilibili",
-   "sha256": "14bfaee3d93aa249c025a7afd78fd437b31f0de012525446c5939ab51dceadf1"
+   "sha256": "4a8e5f468ba12a455029a5acdcac76dae98928fa45aadb0a37c75948fc4d041d"
   },
   "mihomo/domain/binance.yaml": {
    "bytes": 116,
@@ -116771,12 +116771,12 @@
    "sha256": "0ba86b437e019fc1794cdb24ee65f2b98e35138a5368e426f8c18b4a7a2cbd5c"
   },
   "mihomo/domain/cn-video.yaml": {
-   "bytes": 1295,
+   "bytes": 1486,
    "client": "mihomo",
-   "count": 67,
+   "count": 77,
    "format": "domain",
    "id": "cn-video",
-   "sha256": "b82c2ba6345fa04da06d9d21aaa9b344b0e62f369adcb13b859855d690cb23f8"
+   "sha256": "d3c72b88769c38cd1c91dbb3957ce7539ae03204bf59db6e3289980fbb656d3b"
   },
   "mihomo/domain/cnbc.yaml": {
    "bytes": 26,
@@ -121450,20 +121450,20 @@
    "sha256": "8b05afff8f56725de2d3d9a26edb2929262db5d74b60a36046c773290ea618ad"
   },
   "mihomo/domain/media-cn-expanded.yaml": {
-   "bytes": 1439,
+   "bytes": 1630,
    "client": "mihomo",
-   "count": 74,
+   "count": 84,
    "format": "domain",
    "id": "media-cn-expanded",
-   "sha256": "d4e60e0a4208834c6aff8ad7a8e10685c91c2bce4d2708801e78e3f445601191"
+   "sha256": "a492d62d5ac0af28da69e5ce72875558b1e99d875d65f3356bd371c3af4f81a7"
   },
   "mihomo/domain/media-cn.yaml": {
-   "bytes": 206,
+   "bytes": 581,
    "client": "mihomo",
-   "count": 10,
+   "count": 29,
    "format": "domain",
    "id": "media-cn",
-   "sha256": "d46211a04670534af544e2f3d4c17d9c2c8d76a1edf79a9414f11c43ce349e24"
+   "sha256": "48d28a591cfad9a9e86fceb8ebf97b118cfafb20957d55a12ecf3c2baa2060fc"
   },
   "mihomo/domain/media-global.yaml": {
    "bytes": 1700,
@@ -128006,8 +128006,8 @@
    "sha256": "c11d276fca27aaced5f431d4d7393d8fc9c299c5b825608a49dc268dde3b472d"
   },
   "overrides/evidence.json": {
-   "bytes": 61171,
-   "sha256": "70c319577d53f0d80fb6fac6b8c33f1c98f0b743a5173091280c73ad058beea2"
+   "bytes": 61680,
+   "sha256": "bc0d4932f738c3bd8387a1bba446eaae3d9ec5e73e2254b431b0b26b81d7bdb0"
   },
   "overrides/r3-coverage.json": {
    "bytes": 83620,
@@ -128034,8 +128034,8 @@
    "sha256": "272b4a552fc7f71be2ef091ba32baf58059064aec2db21e70cf0307410bbabef"
   },
   "provenance.json": {
-   "bytes": 2250836,
-   "sha256": "636f17e82c99b89ccfd2e3b176adf5437f1cf82d444e8ae8c7d2765f34dd5494"
+   "bytes": 2254497,
+   "sha256": "8fd131f651e1f21757e952c65bb408033b95ed721799fd6496d8a04fdc9d1fa9"
   },
   "sources/LICENSE.dnsmasq-china-list": {
    "bytes": 736,
@@ -128510,7 +128510,7 @@
    "sha256": "8d7bb283e25332053b9800bb2d22b26de7b1c26fdcda8f5a4192de6237f4fb8c"
   }
  },
- "generated": "2026-12-30T13:57:00.711882+00:00",
+ "generated": "2026-12-30T15:43:41.338396+00:00",
  "regionalRetirementBaseline": "a3d6ab27cdc882068fff2c94e83d7a4dda184a2bcc69bfdd85a8ae85abd6dd32",
  "retiredPaths": {
   "Loon/combined/abema-domains.list": {
@@ -132031,7 +132031,7 @@
    ],
    "bulk": {
     "defaultEnabled": false,
-    "intersectionCount": 3490,
+    "intersectionCount": 3494,
     "license": "GPL-3.0",
     "licensePath": "sources/bulk/LICENSE.hagezi",
     "matchesPath": "sources/bulk/hagezi-light.txt",
@@ -139209,29 +139209,75 @@
     "哔哩哔哩",
     "B站"
    ],
-   "count": 2,
+   "count": 21,
    "displayName": "哔哩哔哩",
-   "outputKey": "4bf0cc3c3ba407428e9388a88f667e54ab487a41354ee76dcf5354683097ff73",
+   "outputKey": "b52743654fc502f68b1d8340ed5874eea1224855153a0e2d77dda8c436f210b6",
    "profile": {
-    "before": [],
+    "before": [
+     [
+      "bilibili-cdn",
+      "bilicdn1.com",
+      "bilicdn1.com"
+     ],
+     [
+      "bilibili-cdn",
+      "bilicdn2.com",
+      "bilicdn2.com"
+     ],
+     [
+      "bilibili-cdn",
+      "bilicdn3.com",
+      "bilicdn3.com"
+     ],
+     [
+      "bilibili-cdn",
+      "biliimg.com",
+      "biliimg.com"
+     ],
+     [
+      "bilibili-cdn",
+      "bilivideo.cn",
+      "bilivideo.cn"
+     ],
+     [
+      "bilibili-cdn",
+      "bilivideo.com",
+      "bilivideo.com"
+     ],
+     [
+      "bilibili-cdn",
+      "bilivideo.net",
+      "bilivideo.net"
+     ],
+     [
+      "bilibili-cdn",
+      "hdslb.com",
+      "hdslb.com"
+     ],
+     [
+      "bilibili-cdn",
+      "hdslb.org",
+      "hdslb.org"
+     ]
+    ],
     "business": "unverified",
     "device": "unverified",
-    "evidence": "snapshot",
+    "evidence": "reference",
     "parents": [
      "media-cn",
      "cn-video",
      "media-cn-expanded"
     ],
     "priority": 44,
-    "referenceCount": 0,
+    "referenceCount": 6,
     "related": [],
     "role": "服务",
     "scope": "suffix",
     "sources": {
-     "bilibili": "091604b5a3d20aa5793bbb8fc92033f9c9f59208"
+     "@bilibili-av-reviewed": "2026-12-20T12:31Z"
     },
     "types": {
-     "DOMAIN-SUFFIX": 2
+     "DOMAIN-SUFFIX": 21
     }
    },
    "recommended": {
@@ -139241,9 +139287,9 @@
     "Surge": "domain",
     "mihomo": "domain"
    },
-   "renderKey": "74a6eb319926f036b5236ce9edde325d3b700060adf898293bb5325c353ac2bd",
+   "renderKey": "18069e027d7bd56c05211757b52df65d0037343a46462b5c4ce8ba76ef30d595",
    "shortStem": "bilibili",
-   "source": "bilibili"
+   "source": "@bilibili-av-reviewed"
   },
   "bilibili-cdn": {
    "aliases": [
@@ -144687,7 +144733,7 @@
    "aliases": [
     "国内影音"
    ],
-   "count": 67,
+   "count": 77,
    "displayName": "国内影音",
    "members": [
     "bilibili",
@@ -144713,7 +144759,7 @@
     "fengxing",
     "polyv"
    ],
-   "outputKey": "6fb1d9da788eed5813e2bfa9934c4b9e056195bc97abb9b333552cf5300914a4",
+   "outputKey": "8db5e12c503db75b28b422d8c291806ab238ff9ece5c544c2558d929fc590fe2",
    "recommended": {
     "Loon": "combined",
     "Shadowrocket": "combined",
@@ -144721,7 +144767,7 @@
     "Surge": "domain",
     "mihomo": "domain"
    },
-   "renderKey": "d329486263fb5630afd864309c2c36d351b34521f3a3726b7bfec79a75d2135b",
+   "renderKey": "ebe103e4640a33cb580fb9bc16bd00b941873fc805d0e0daba08ff6503270389",
    "shortStem": "cn-video"
   },
   "cnbc": {
@@ -164078,6 +164124,11 @@
       "baidu.com"
      ],
      [
+      "bilibili",
+      "httpdns.bilivideo.com",
+      "bilivideo.com"
+     ],
+     [
       "bilibili-cdn",
       "httpdns.bilivideo.com",
       "bilivideo.com"
@@ -173239,14 +173290,14 @@
    "aliases": [
     "国内媒体"
    ],
-   "count": 10,
+   "count": 29,
    "displayName": "国内媒体",
    "members": [
     "bilibili",
     "iqiyi",
     "douyin"
    ],
-   "outputKey": "db736bd3284e800be35d3c4ccef03f261ba3ecbc96234852e132dd881431d152",
+   "outputKey": "70ca2b5be000c033f7394a810d3554c34b30a53c15303c53868d644780a9691f",
    "recommended": {
     "Loon": "combined",
     "Shadowrocket": "combined",
@@ -173254,14 +173305,14 @@
     "Surge": "domain",
     "mihomo": "domain"
    },
-   "renderKey": "096e073db7fdbd6d92e67750a032ebe4668850f54126dee06095ca10817961e9",
+   "renderKey": "2805e132ea9cfb36cc49d5f36470659c782b9bb94d189510c24ed81aa96b149c",
    "shortStem": "media-cn"
   },
   "media-cn-expanded": {
    "aliases": [
     "国内影音服务精选"
    ],
-   "count": 74,
+   "count": 84,
    "displayName": "国内影音服务",
    "members": [
     "bilibili",
@@ -173289,7 +173340,7 @@
     "ixigua",
     "tencent-tme"
    ],
-   "outputKey": "dddde7a4fedeeff4e1908c6e70aec53f85a99a7d74c18a5f31f43385cf17f07a",
+   "outputKey": "7e8c1fbea42b8bd5aa3b0a455be4a8e22c9806266e92e731705b21ec31f44e85",
    "recommended": {
     "Loon": "combined",
     "Shadowrocket": "combined",
@@ -173297,7 +173348,7 @@
     "Surge": "domain",
     "mihomo": "domain"
    },
-   "renderKey": "1267fec512279d1c52d8d365da389ab29c3aae0de13787645a547d7830715e63",
+   "renderKey": "108d2f527282d068d37292580c02639909a6e10d3f3e81566b1bb1fc2aabdd7b",
    "shortStem": "media-cn-expanded"
   },
   "media-global": {
@@ -182019,7 +182070,13 @@
    "displayName": "PCDN",
    "outputKey": "42e0c1e19d806147c22d3882764b7f88e4134f0cc1bfcd8a6f08cc32e4a90500",
    "profile": {
-    "before": [],
+    "before": [
+     [
+      "bilibili",
+      "pcdn.biliapi.net",
+      "biliapi.net"
+     ]
+    ],
     "business": "unverified",
     "device": "unverified",
     "evidence": "reference",
@@ -205141,6 +205198,6 @@
   "mihomo/ipcidr/telegram.yaml": "mihomo/ipcidr/telegram-ip.yaml",
   "mihomo/ipcidr/twitter-ip-selected.yaml": "mihomo/ipcidr/twitter-ip-selected-ip.yaml"
  },
- "source": "4a150ed10de32d5454c5f8ba7fbc7d7ece882d5c",
- "version": "5.0.1"
+ "source": "871702daf96f1c7f527781b6351bea8961aae399",
+ "version": "5.0.2"
 }

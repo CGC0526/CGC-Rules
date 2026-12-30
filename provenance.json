@@ -1669,8 +1669,8 @@
   "type": "DOMAIN-SUFFIX",
   "value": "bilibili.com",
   "options": [],
-  "source": "bilibili",
-  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
   "status": "reviewed"
  },
  {
@@ -1678,8 +1678,179 @@
   "type": "DOMAIN-SUFFIX",
   "value": "b23.tv",
   "options": [],
-  "source": "bilibili",
-  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "biliapi.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "biliapi.net",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "acg.tv",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "acgvideo.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bili22.cn",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bili23.cn",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bili33.cn",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bili2233.cn",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bilibili.tv",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "biliintl.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hdslb.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "hdslb.org",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bilivideo.cn",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bilivideo.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bilivideo.net",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "biliimg.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bilicdn1.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bilicdn2.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bilibili",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bilicdn3.com",
+  "options": [],
+  "source": "@bilibili-av-reviewed",
+  "version": "2026-12-20T12:31Z",
   "status": "reviewed"
  },
  {
