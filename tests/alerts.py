@@ -149,6 +149,90 @@ class Lifecycle(unittest.TestCase):
         wrong=dict(report(confirmed={'v2fly':[['x','data']]}),source='d'*40)
         self.assertEqual(next(r for r in active(recon(wrong,previous,next_day(1))) if r['topic']=='v2fly/x')['state'],'open')
 
+class ReferenceDigest(unittest.TestCase):
+    def ref_report(self, events=None):
+        doc=report(events or {})
+        doc['referenceHealth']=dict(complete=True,references=[
+            dict(url=f'https://example.org/{status}',status=reason,code=status,sources=['service'])
+            for status,reason in [(301,'redirect-review'),(302,'redirect-review'),(403,'blocked-or-limited'),
+                                  (429,'blocked-or-limited'),(401,'blocked-or-limited'),(404,'missing-review'),
+                                  (503,'temporary-error'),(0,'invalid-reference')]],
+            official=[dict(item='official/test',status='missing-anchors',missing=['anchor'])])
+        return doc
+
+    def capture(self,ledger,notify=True):
+        with tempfile.TemporaryDirectory() as tmp,patch.dict(os.environ,{'GITHUB_STEP_SUMMARY':str(Path(tmp)/'summary')}):
+            text=io.StringIO()
+            with redirect_stdout(text):a.summary(ledger,notify=notify)
+            return text.getvalue(),(Path(tmp)/'summary').read_text()
+
+    def test_only_reference_delivery_changes_and_raw_stays_exact(self):
+        doc=self.ref_report({'v2fly':[sig('data')],'bulk':[sig('block','protected')],'native':[sig('stale','stale')]})
+        ledger=recon(doc)
+        pristine=json.dumps(ledger,sort_keys=True)
+        out,summary=self.capture(ledger)
+        self.assertEqual(pristine,json.dumps(ledger,sort_keys=True))
+        self.assertEqual(len(ledger['notices']),12)
+        self.assertIn('"notices": 12',out.splitlines()[0])
+        self.assertIn('New / escalation / recovery notifications: 12',summary)
+        self.assertEqual(out.count('Reference maintenance digest:'),1)
+        self.assertIn('5 routine P1 reference redirect/access observation(s)',out)
+        self.assertIn('evidence review pending, not evidence of a rule fault',out)
+        self.assertIn('::notice::3 source alert(s) new P1; see ledger',out)
+        self.assertIn('::warning::4 source alert(s) new P2; see ledger',out)
+        self.assertTrue(doc['releaseGatePassed'])
+        self.assertTrue(ledger['complete'])
+
+    def test_escalated_reopened_and_recovery_stay_visible(self):
+        doc=self.ref_report();first=recon(doc)
+        later=first
+        for n in (1,4,7):later=recon(doc,later,next_day(n))
+        out,_=self.capture(later)
+        self.assertNotIn('Reference maintenance digest:',out)
+        self.assertIn('::warning::',out)
+        for ref in doc['referenceHealth']['references']:ref['status']='reachable'
+        recovered=recon(doc,later,next_day(8))
+        out,_=self.capture(recovered)
+        self.assertIn('resolved P2',out)
+        doc=self.ref_report()
+        reopened=recon(doc,recovered,next_day(9))
+        out,_=self.capture(reopened)
+        self.assertIn('reopened P1',out)
+        self.assertNotIn('Reference maintenance digest:',out)
+
+    def test_check_failure_and_preview_still_visible(self):
+        broken=report(block=('regional',),bad=('bulk',))
+        broken['referenceHealth']=self.ref_report()['referenceHealth']
+        ledger=recon(broken)
+        ledger['history']=dict(state='history-expired')
+        out,_=self.capture(ledger)
+        self.assertIn('::error::2 source alert(s) new P3; see ledger',out)
+        self.assertIn('::warning::Previous alert ledger expired;',out)
+        self.assertFalse(broken['releaseGatePassed'])
+        preview,_=self.capture(ledger,notify=False)
+        self.assertNotIn('::',preview)
+        self.assertNotIn('Reference maintenance digest:',preview)
+
+    def test_scope_restrictions(self):
+        ledger=recon(self.ref_report())
+        row=next(r for r in ledger['issues'].values() if r['signals'][0]['reason']=='redirect-review')
+        self.assertTrue(a.routine_reference_notice(row,'new',1))
+        for mutation in (dict(scope='stale'),dict(priority=2),dict(basePriority=2),dict(riskCodes=['protected']),
+                         dict(state='resolved'),dict(members=[['reference','http://example.org/','reference']]),
+                         dict(members=[['reference','https://user@example.org/','reference']]),
+                         dict(members=[['reference','https://:example@example.org/','reference']]),
+                         dict(members=[['reference','https://example.org/','reference'],['reference','https://example.net/','reference']])):
+            self.assertFalse(a.routine_reference_notice(dict(row,**mutation),'new',1))
+        self.assertFalse(a.routine_reference_notice(row,'reopened',1))
+        self.assertFalse(a.routine_reference_notice(row,'resolved',1))
+        self.assertFalse(a.routine_reference_notice(row,'new',2))
+        self.assertFalse(a.routine_reference_notice(row,'overdue',1))
+        self.assertFalse(a.routine_reference_notice(row,'escalated',1))
+        self.assertFalse(a.routine_reference_notice(dict(row,members=[['reference']]),'new',1))
+        for invalid in ({'httpStatus':302,'owners':0},{'httpStatus':302,'owners':None},{'httpStatus':'302','owners':1},None):
+            signal=dict(row['signals'][0],details=invalid)
+            self.assertFalse(a.routine_reference_notice(dict(row,signals=[signal]),'new',1))
+
 class Artifacts(unittest.TestCase):
     def blob(self,doc,name='ledger.json'):
         buf=io.BytesIO()
