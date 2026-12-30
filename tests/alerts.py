@@ -219,7 +219,8 @@ class ReferenceDigest(unittest.TestCase):
         self.assertTrue(a.routine_reference_notice(row,'new',1))
         for mutation in (dict(scope='stale'),dict(priority=2),dict(basePriority=2),dict(riskCodes=['protected']),
                          dict(state='resolved'),dict(members=[['reference','http://example.org/','reference']]),
-                         dict(members=[['reference','https://user:pass@example.org/','reference']]),
+                         dict(members=[['reference','https://user@example.org/','reference']]),
+                         dict(members=[['reference','https://:example@example.org/','reference']]),
                          dict(members=[['reference','https://example.org/','reference'],['reference','https://example.net/','reference']])):
             self.assertFalse(a.routine_reference_notice(dict(row,**mutation),'new',1))
         self.assertFalse(a.routine_reference_notice(row,'reopened',1))
