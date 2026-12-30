@@ -2658,5 +2658,38 @@
     "metmuseum",
     "louvre",
     "moma"
+  ],
+  "news": [
+    "bloomberg",
+    "reuters",
+    "wsj",
+    "ft",
+    "economist",
+    "nytimes",
+    "washington-post",
+    "bbc",
+    "cnn",
+    "cnbc",
+    "ap",
+    "theguardian",
+    "nikkei",
+    "scmp"
+  ],
+  "shopping-overseas": [
+    "amazon-retail-overseas",
+    "ebay",
+    "bestbuy-retail-overseas",
+    "target",
+    "costco",
+    "walmart-retail-overseas",
+    "iherb",
+    "newegg",
+    "bh-photo-video",
+    "rakuten-retail-overseas",
+    "mercari",
+    "farfetch-retail-overseas",
+    "ssense",
+    "stockx",
+    "sephora"
   ]
 }

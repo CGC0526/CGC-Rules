@@ -3246,5 +3246,19 @@
   "amp-api-edge.media.apple.com.invalid": null,
   "18.courier2-push-apple.com.akadns.net": "apns",
   "sub.18.courier2-push-apple.com.akadns.net": null,
-  "18.courier2-push-apple.com.akadns.net.invalid": null
+  "18.courier2-push-apple.com.akadns.net.invalid": null,
+  "www.amazon.com": "amazon-retail-overseas",
+  "amazon.com": "amazon-retail-overseas",
+  "m.media-amazon.com": "amazon-retail-overseas",
+  "creatorsapi.amazon": "amazon-retail-overseas",
+  "pay.amazon.com": "amazon",
+  "api.amazon.com": "amazon",
+  "www.amazon.cn": "amazon",
+  "www.washingtonpost.com": "washington-post",
+  "www.iherb.com": "iherb",
+  "www.bhphotovideo.com": "bh-photo-video",
+  "jp.mercari.com": "mercari",
+  "www.ssense.com": "ssense",
+  "stockx.com": "stockx",
+  "www.sephora.com": "sephora"
 }

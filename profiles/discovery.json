@@ -82,7 +82,9 @@
     "med-portals",
     "uni-portals",
     "markets-portals",
-    "public-portals"
+    "public-portals",
+    "news",
+    "shopping-overseas"
   ],
   "categoryOverrides": {
     "auth": {
@@ -380,6 +382,12 @@
       "policy-sensitive"
     ],
     "download-vendor-selected": [
+      "policy-sensitive"
+    ],
+    "news": [
+      "policy-sensitive"
+    ],
+    "shopping-overseas": [
       "policy-sensitive"
     ]
   }

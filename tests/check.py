@@ -483,6 +483,43 @@ class IndependentContract(unittest.TestCase):
             self.assertEqual(matching,keys)
             self.assertEqual(matching[0],'apple-cn-cdn')
 
+    def test_news_overseas_shopping_scope(self):
+        from build.coverage_map import CLIENTS
+        from build.selection import validate_order
+        news = self.manifest['services']['news']
+        shopping = self.manifest['services']['shopping-overseas']
+        self.assertTrue({'bloomberg','reuters','wsj','ft','economist','nytimes',
+                         'washington-post','bbc','cnn','cnbc','ap','theguardian',
+                         'nikkei','scmp'} <= set(news['members']))
+        self.assertTrue({'amazon-retail-overseas','ebay','bestbuy-retail-overseas',
+                         'target','costco','walmart-retail-overseas','iherb',
+                         'newegg','bh-photo-video','rakuten-retail-overseas',
+                         'mercari','farfetch-retail-overseas','ssense','stockx',
+                         'sephora'} <= set(shopping['members']))
+        self.assertTrue({'taobao','jd','pinduoduo','amazon','rakuten'} <=
+                        set(self.manifest['services']['shopping']['members']))
+        self.assertTrue({'bbc','economist','nikkei','bloomberg'} <=
+                        set(self.manifest['services']['news-intl']['members']))
+        # Run each provider independently on every recommended native format,
+        # then use a reference client order to prove overlapping rules need not
+        # be deleted from the original aggregations.
+        for client in CLIENTS:
+            for selected,broad,positive,outside in (
+                    ('news','news-intl','www.economist.com','news.google.com'),
+                    ('shopping-overseas','shopping','www.ebay.com','www.jd.com')):
+                narrow_rows,broad_rows=(self.isolated(k,client) for k in (selected,broad))
+                self.assertTrue(hit(narrow_rows,positive))
+                self.assertTrue(hit(broad_rows,positive))
+                self.assertFalse(hit(narrow_rows,outside))
+                validate_order(self.catalog,[selected,broad,'overseas-regional'],client)
+                self.assertRaisesRegex(ValueError,'precede',validate_order,self.catalog,
+                                       ['overseas-regional',selected],client)
+            for key,host in [('apple-news','news.apple.com'),('google-news','news.google.com'),
+                             ('payment','checkout.paypal.com'),('aws','unrelated.s3.amazonaws.com')]:
+                self.assertTrue(hit(self.isolated(key,client),host))
+                self.assertFalse(hit(self.isolated('news',client),host))
+                self.assertFalse(hit(self.isolated('shopping-overseas',client),host))
+
     def test_e18_exact_policy_overlay(self):
         from build.policy_overlay import HOSTS,KEY,PARENT
         from build.selection import validate_order

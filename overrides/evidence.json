@@ -1963,5 +1963,39 @@
   ],
   "@exact-geetest-static.geevisit.com": [
     "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/"
+  ],
+  "@amazon-retail-overseas": [
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/locale-reference",
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/common-request-headers-and-parameters",
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/api-reference/resources/images",
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/get-started/using-curl"
+  ],
+  "@washington-post": [
+    "https://corporate.washingtonpost.com/about",
+    "https://www.washingtonpost.com/discussions/2021/01/01/about-the-post/"
+  ],
+  "@iherb": [
+    "https://www.iherb.com/info/about/"
+  ],
+  "@bh-photo-video": [
+    "https://www.bhphotovideo.com/explora/about-us",
+    "https://www.bhphotovideo.com/c/find/shared/b2bHub/about.jsp"
+  ],
+  "@mercari": [
+    "https://about.mercari.com/en/about/",
+    "https://www.mercari.com/",
+    "https://static.jp.mercari.com/welcome",
+    "https://help.jp.mercari.com/guide/articles/821/"
+  ],
+  "@ssense": [
+    "https://www.ssense.com/en-us",
+    "https://www.ssense.com/en-gb/customer-service/about-us"
+  ],
+  "@stockx": [
+    "https://stockx.com/about/how-it-works/",
+    "https://stockx.com/about/company/"
+  ],
+  "@sephora": [
+    "https://www.sephora.com/beauty/about-us"
   ]
 }
