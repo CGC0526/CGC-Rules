@@ -473,6 +473,25 @@
       "www.baidu.com"
     ]
   ],
+  "qwen": [
+    [
+      "coding.dashscope.aliyuncs.com",
+      "token-plan.cn-beijing.maas.aliyuncs.com",
+      "dashscope.aliyuncs.com",
+      "trial.cn-beijing.maas.aliyuncs.com"
+    ],
+    [
+      "sub.coding.dashscope.aliyuncs.com",
+      "coding.dashscope.aliyuncs.com.invalid",
+      "fakecoding.dashscope.aliyuncs.com",
+      "sub.token-plan.cn-beijing.maas.aliyuncs.com",
+      "token-plan.cn-beijing.maas.aliyuncs.com.invalid",
+      "faketoken-plan.cn-beijing.maas.aliyuncs.com",
+      "other.cn-beijing.maas.aliyuncs.com",
+      "aliyuncs.com",
+      "other.aliyuncs.com"
+    ]
+  ],
   "gemini": [
     [
       "ai.dev",

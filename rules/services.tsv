@@ -752,7 +752,7 @@ windows-update 系统更新|WindowsUpdate @windows-update =download.windowsupdat
 vscode 代码编辑器|VisualStudioCode @vscode =code.visualstudio.com =update.code.visualstudio.com =marketplace.visualstudio.com
 azure-devops 微软开发 @azure-devops =dev.azure.com =pkgs.dev.azure.com
 kimi 月之暗面|Moonshot @kimi kimi.com moonshot.cn moonshot.ai
-qwen 千问|通义千问|百炼 @qwen =chat.qwen.ai =qwen.ai =www.qianwen.com =bailian.console.aliyun.com =dashscope.aliyuncs.com =dashscope-intl.aliyuncs.com =dashscope-us.aliyuncs.com =cn-hongkong.dashscope.aliyuncs.com =trial.cn-beijing.maas.aliyuncs.com =trial.ap-southeast-1.maas.aliyuncs.com =trial.cn-hongkong.maas.aliyuncs.com =token-plan.ap-southeast-1.maas.aliyuncs.com =coding-intl.dashscope.aliyuncs.com =modelstudio.console.alibabacloud.com
+qwen 千问|通义千问|百炼 @qwen =chat.qwen.ai =qwen.ai =www.qianwen.com =bailian.console.aliyun.com =dashscope.aliyuncs.com =dashscope-intl.aliyuncs.com =dashscope-us.aliyuncs.com =cn-hongkong.dashscope.aliyuncs.com =trial.cn-beijing.maas.aliyuncs.com =trial.ap-southeast-1.maas.aliyuncs.com =trial.cn-hongkong.maas.aliyuncs.com =token-plan.ap-southeast-1.maas.aliyuncs.com =coding-intl.dashscope.aliyuncs.com =modelstudio.console.alibabacloud.com =coding.dashscope.aliyuncs.com =token-plan.cn-beijing.maas.aliyuncs.com
 zhipu 智谱|GLM @zhipu =chatglm.cn =open.bigmodel.cn =z.ai =api.z.ai =chat.z.ai =docs.bigmodel.cn =bigmodel.cn
 minimax 海螺 @minimax =www.minimax.io =api.minimax.io =www.minimaxi.com =hailuoai.video =platform.minimax.io =platform.minimaxi.com =api.minimaxi.com
 mistral 法国大模型 @mistral mistral.ai
