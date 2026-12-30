@@ -546,7 +546,67 @@
       "www.theguardian.com",
       "content.guardianapis.com",
       "asia.nikkei.com",
-      "www.scmp.com"
+      "www.scmp.com",
+      "afp.com",
+      "aljazeera.com",
+      "dw.com",
+      "huffpost.com",
+      "newsmax.com",
+      "globalvoices.org",
+      "forbes.com",
+      "barrons.com",
+      "businessinsider.com",
+      "thetimes.co.uk",
+      "asahi.com",
+      "sankei.com",
+      "kyodonews.net",
+      "mainichi.jp",
+      "yomiuri.co.jp",
+      "zaobao.com",
+      "udn.com",
+      "ltn.com.tw",
+      "setn.com",
+      "singtao.com",
+      "theinitium.com",
+      "thesun.co.uk",
+      "dailymail.com",
+      "c-span.org",
+      "9news.com.au",
+      "nbcnews.com",
+      "abcnews.com",
+      "cbsnews.com",
+      "npr.org",
+      "foxnews.com",
+      "time.com",
+      "axios.com",
+      "politico.com",
+      "theatlantic.com",
+      "fortune.com",
+      "marketwatch.com",
+      "investopedia.com",
+      "foxbusiness.com",
+      "finance.yahoo.com",
+      "independent.co.uk",
+      "www.lemonde.fr",
+      "straitstimes.com",
+      "channelnewsasia.com",
+      "koreaherald.com",
+      "yna.co.kr",
+      "japantimes.co.jp",
+      "news.sky.com",
+      "euronews.com",
+      "handelsblatt.com",
+      "elpais.com",
+      "ansa.it",
+      "koreatimes.co.kr",
+      "economictimes.indiatimes.com",
+      "timesofindia.indiatimes.com",
+      "thestreet.com",
+      "fnlondon.com",
+      "www.usatoday.com",
+      "www.telegraph.co.uk",
+      "france24.com",
+      "rfi.fr"
     ],
     [
       "www.bloomberg.com.invalid",
@@ -559,7 +619,19 @@
       "www.baidu.com",
       "www.amazon.com",
       "checkout.paypal.com",
-      "www.bilibili.com"
+      "www.bilibili.com",
+      "mail.yahoo.com",
+      "www.yahoo.com",
+      "finance.yahoo.com.invalid",
+      "sub.finance.yahoo.com",
+      "www.fox.com",
+      "www.abc.com",
+      "www.nbc.com",
+      "www.cbs.com",
+      "www.nine.com.au",
+      "www.dowjones.com",
+      "trade.tradingview.com",
+      "www.investing.com"
     ]
   ],
   "shopping-overseas": [
@@ -588,7 +660,92 @@
       "www.farfetch.com",
       "www.ssense.com",
       "stockx.com",
-      "www.sephora.com"
+      "www.sephora.com",
+      "homedepot.com",
+      "nordstrom.com",
+      "wholefoodsmarket.com",
+      "coupang.com",
+      "ruten.com.tw",
+      "momoshop.com.tw",
+      "pchome.com.tw",
+      "instacart.com",
+      "shopee.com.co",
+      "ikea.de",
+      "muji.us",
+      "adidas.com.co",
+      "ozon.ru",
+      "www.aliexpress.com",
+      "www.temu.com",
+      "www.shein.com",
+      "www.etsy.com",
+      "www.asos.com",
+      "www.zalando.com",
+      "www.vinted.com",
+      "www.tesco.com",
+      "www.argos.co.uk",
+      "www.otto.de",
+      "www.flipkart.com",
+      "www.macys.com",
+      "www.kohls.com",
+      "www.lowes.com",
+      "www.samsclub.com",
+      "www.johnlewis.com",
+      "www.marksandspencer.com",
+      "www.sainsburys.co.uk",
+      "www.mediamarkt.de",
+      "www.fnac.com",
+      "www.darty.com",
+      "www.decathlon.com",
+      "www.bol.com",
+      "www.kmart.com.au",
+      "www.bigw.com.au",
+      "www.woolworths.com.au",
+      "www.canadiantire.ca",
+      "www.trendyol.com",
+      "www.myntra.com",
+      "www.ajio.com",
+      "shopping.yahoo.co.jp",
+      "www.wildberries.ru",
+      "www.magazineluiza.com.br",
+      "www.liverpool.com.mx",
+      "www.lazada.sg",
+      "www.mercadolibre.com.mx",
+      "temu.com",
+      "shein.com",
+      "etsy.com",
+      "asos.com",
+      "zalando.com",
+      "vinted.com",
+      "tesco.com",
+      "argos.co.uk",
+      "otto.de",
+      "flipkart.com",
+      "macys.com",
+      "kohls.com",
+      "lowes.com",
+      "samsclub.com",
+      "marksandspencer.com",
+      "sainsburys.co.uk",
+      "mediamarkt.de",
+      "fnac.com",
+      "darty.com",
+      "decathlon.com",
+      "bol.com",
+      "kmart.com.au",
+      "woolworths.com.au",
+      "canadiantire.ca",
+      "trendyol.com",
+      "myntra.com",
+      "ajio.com",
+      "wildberries.ru",
+      "magazineluiza.com.br",
+      "liverpool.com.mx",
+      "lazada.sg",
+      "lazada.com.my",
+      "lazada.co.th",
+      "lazada.com.ph",
+      "lazada.co.id",
+      "lazada.vn"
     ],
     [
       "pay.amazon.com",
@@ -628,7 +785,17 @@
       "www.samsclub.cn",
       "www.washingtonpost.com",
       "www.iherb.com.invalid",
-      "notmercari.com"
+      "notmercari.com",
+      "samsclub.cn",
+      "pay.temu.com",
+      "api.aliexpress.com",
+      "www.shopee.cn",
+      "www.ikea.cn",
+      "www.muji.com.cn",
+      "www.adidas.cn",
+      "www.mercadopago.com",
+      "www.paypal.com",
+      "www.etsy.com.invalid"
     ]
   ],
   "amazon-retail-overseas": [
@@ -892,6 +1059,830 @@
     ],
     [
       "sephora.com.invalid"
+    ]
+  ],
+  "shopee-retail-overseas": [
+    [
+      "shopee.com.co",
+      "shopee.fr",
+      "shopee.in",
+      "shopee.tw",
+      "shopee.cl"
+    ],
+    [
+      "shopee.com.co.invalid",
+      "shopee.fr.invalid",
+      "shopee.in.invalid",
+      "shopee.tw.invalid",
+      "shopee.cl.invalid"
+    ]
+  ],
+  "ikea-retail-overseas": [
+    [
+      "ikea.de",
+      "ikea.co.de",
+      "ikea.com.de",
+      "ikea.fr",
+      "ikea.co.uk",
+      "ikea.jp"
+    ],
+    [
+      "ikea.de.invalid",
+      "ikea.co.de.invalid",
+      "ikea.com.de.invalid",
+      "ikea.fr.invalid",
+      "ikea.co.uk.invalid",
+      "ikea.jp.invalid"
+    ]
+  ],
+  "muji-retail-overseas": [
+    [
+      "muji.us",
+      "muji.com.hk",
+      "muji.tw",
+      "muji.eu"
+    ],
+    [
+      "muji.us.invalid",
+      "muji.com.hk.invalid",
+      "muji.tw.invalid",
+      "muji.eu.invalid"
+    ]
+  ],
+  "adidas-retail-overseas": [
+    [
+      "adidas.com.co",
+      "adidas.de",
+      "adidas.fr"
+    ],
+    [
+      "adidas.com.co.invalid",
+      "adidas.de.invalid",
+      "adidas.fr.invalid"
+    ]
+  ],
+  "ozon-retail-overseas": [
+    [
+      "ozon.ru",
+      "ozon.kz",
+      "ozon.by"
+    ],
+    [
+      "ozon.ru.invalid",
+      "ozon.kz.invalid",
+      "ozon.by.invalid"
+    ]
+  ],
+  "nine-news-dedicated": [
+    [
+      "9news.com.au",
+      "www.9news.com.au"
+    ],
+    [
+      "sub.9news.com.au",
+      "9news.com.au.invalid",
+      "sub.www.9news.com.au",
+      "www.9news.com.au.invalid"
+    ]
+  ],
+  "nbc-news": [
+    [
+      "nbcnews.com"
+    ],
+    [
+      "nbcnews.com.invalid"
+    ]
+  ],
+  "abc-news": [
+    [
+      "abcnews.com"
+    ],
+    [
+      "abcnews.com.invalid"
+    ]
+  ],
+  "cbs-news": [
+    [
+      "cbsnews.com"
+    ],
+    [
+      "cbsnews.com.invalid"
+    ]
+  ],
+  "npr": [
+    [
+      "npr.org"
+    ],
+    [
+      "npr.org.invalid"
+    ]
+  ],
+  "fox-news": [
+    [
+      "foxnews.com"
+    ],
+    [
+      "foxnews.com.invalid"
+    ]
+  ],
+  "time-magazine": [
+    [
+      "time.com"
+    ],
+    [
+      "time.com.invalid"
+    ]
+  ],
+  "axios": [
+    [
+      "axios.com"
+    ],
+    [
+      "axios.com.invalid"
+    ]
+  ],
+  "politico": [
+    [
+      "politico.com"
+    ],
+    [
+      "politico.com.invalid"
+    ]
+  ],
+  "the-atlantic": [
+    [
+      "theatlantic.com"
+    ],
+    [
+      "theatlantic.com.invalid"
+    ]
+  ],
+  "fortune": [
+    [
+      "fortune.com"
+    ],
+    [
+      "fortune.com.invalid"
+    ]
+  ],
+  "marketwatch": [
+    [
+      "marketwatch.com"
+    ],
+    [
+      "marketwatch.com.invalid"
+    ]
+  ],
+  "investopedia": [
+    [
+      "investopedia.com"
+    ],
+    [
+      "investopedia.com.invalid"
+    ]
+  ],
+  "fox-business": [
+    [
+      "foxbusiness.com"
+    ],
+    [
+      "foxbusiness.com.invalid"
+    ]
+  ],
+  "yahoo-finance": [
+    [
+      "finance.yahoo.com"
+    ],
+    [
+      "sub.finance.yahoo.com",
+      "finance.yahoo.com.invalid"
+    ]
+  ],
+  "independent-news": [
+    [
+      "independent.co.uk"
+    ],
+    [
+      "independent.co.uk.invalid"
+    ]
+  ],
+  "le-monde": [
+    [
+      "www.lemonde.fr"
+    ],
+    [
+      "sub.www.lemonde.fr",
+      "www.lemonde.fr.invalid"
+    ]
+  ],
+  "straits-times": [
+    [
+      "straitstimes.com"
+    ],
+    [
+      "straitstimes.com.invalid"
+    ]
+  ],
+  "channel-news-asia": [
+    [
+      "channelnewsasia.com"
+    ],
+    [
+      "channelnewsasia.com.invalid"
+    ]
+  ],
+  "korea-herald": [
+    [
+      "koreaherald.com"
+    ],
+    [
+      "koreaherald.com.invalid"
+    ]
+  ],
+  "yonhap-news": [
+    [
+      "yna.co.kr"
+    ],
+    [
+      "yna.co.kr.invalid"
+    ]
+  ],
+  "japan-times": [
+    [
+      "japantimes.co.jp"
+    ],
+    [
+      "japantimes.co.jp.invalid"
+    ]
+  ],
+  "sky-news": [
+    [
+      "news.sky.com"
+    ],
+    [
+      "sub.news.sky.com",
+      "news.sky.com.invalid"
+    ]
+  ],
+  "euronews": [
+    [
+      "euronews.com"
+    ],
+    [
+      "euronews.com.invalid"
+    ]
+  ],
+  "handelsblatt": [
+    [
+      "handelsblatt.com"
+    ],
+    [
+      "handelsblatt.com.invalid"
+    ]
+  ],
+  "el-pais": [
+    [
+      "elpais.com"
+    ],
+    [
+      "elpais.com.invalid"
+    ]
+  ],
+  "ansa-news": [
+    [
+      "ansa.it"
+    ],
+    [
+      "ansa.it.invalid"
+    ]
+  ],
+  "korea-times": [
+    [
+      "koreatimes.co.kr"
+    ],
+    [
+      "koreatimes.co.kr.invalid"
+    ]
+  ],
+  "economic-times-india": [
+    [
+      "economictimes.indiatimes.com"
+    ],
+    [
+      "sub.economictimes.indiatimes.com",
+      "economictimes.indiatimes.com.invalid"
+    ]
+  ],
+  "times-of-india": [
+    [
+      "timesofindia.indiatimes.com"
+    ],
+    [
+      "sub.timesofindia.indiatimes.com",
+      "timesofindia.indiatimes.com.invalid"
+    ]
+  ],
+  "the-street": [
+    [
+      "thestreet.com"
+    ],
+    [
+      "thestreet.com.invalid"
+    ]
+  ],
+  "financial-news-london": [
+    [
+      "fnlondon.com"
+    ],
+    [
+      "fnlondon.com.invalid"
+    ]
+  ],
+  "usa-today": [
+    [
+      "www.usatoday.com"
+    ],
+    [
+      "sub.www.usatoday.com",
+      "www.usatoday.com.invalid"
+    ]
+  ],
+  "telegraph-news": [
+    [
+      "www.telegraph.co.uk"
+    ],
+    [
+      "sub.www.telegraph.co.uk",
+      "www.telegraph.co.uk.invalid"
+    ]
+  ],
+  "france24-news": [
+    [
+      "france24.com"
+    ],
+    [
+      "france24.com.invalid"
+    ]
+  ],
+  "rfi-news": [
+    [
+      "rfi.fr"
+    ],
+    [
+      "rfi.fr.invalid"
+    ]
+  ],
+  "aliexpress": [
+    [
+      "www.aliexpress.com"
+    ],
+    [
+      "sub.www.aliexpress.com",
+      "www.aliexpress.com.invalid"
+    ]
+  ],
+  "temu": [
+    [
+      "www.temu.com",
+      "temu.com"
+    ],
+    [
+      "sub.www.temu.com",
+      "www.temu.com.invalid",
+      "sub.temu.com",
+      "temu.com.invalid"
+    ]
+  ],
+  "shein": [
+    [
+      "www.shein.com",
+      "shein.com"
+    ],
+    [
+      "sub.www.shein.com",
+      "www.shein.com.invalid",
+      "sub.shein.com",
+      "shein.com.invalid"
+    ]
+  ],
+  "etsy": [
+    [
+      "www.etsy.com",
+      "etsy.com"
+    ],
+    [
+      "sub.www.etsy.com",
+      "www.etsy.com.invalid",
+      "sub.etsy.com",
+      "etsy.com.invalid"
+    ]
+  ],
+  "asos": [
+    [
+      "www.asos.com",
+      "asos.com"
+    ],
+    [
+      "sub.www.asos.com",
+      "www.asos.com.invalid",
+      "sub.asos.com",
+      "asos.com.invalid"
+    ]
+  ],
+  "zalando": [
+    [
+      "www.zalando.com",
+      "zalando.com"
+    ],
+    [
+      "sub.www.zalando.com",
+      "www.zalando.com.invalid",
+      "sub.zalando.com",
+      "zalando.com.invalid"
+    ]
+  ],
+  "vinted": [
+    [
+      "www.vinted.com",
+      "vinted.com"
+    ],
+    [
+      "sub.www.vinted.com",
+      "www.vinted.com.invalid",
+      "sub.vinted.com",
+      "vinted.com.invalid"
+    ]
+  ],
+  "tesco": [
+    [
+      "www.tesco.com",
+      "tesco.com"
+    ],
+    [
+      "sub.www.tesco.com",
+      "www.tesco.com.invalid",
+      "sub.tesco.com",
+      "tesco.com.invalid"
+    ]
+  ],
+  "argos": [
+    [
+      "www.argos.co.uk",
+      "argos.co.uk"
+    ],
+    [
+      "sub.www.argos.co.uk",
+      "www.argos.co.uk.invalid",
+      "sub.argos.co.uk",
+      "argos.co.uk.invalid"
+    ]
+  ],
+  "otto-retail": [
+    [
+      "www.otto.de",
+      "otto.de"
+    ],
+    [
+      "sub.www.otto.de",
+      "www.otto.de.invalid",
+      "sub.otto.de",
+      "otto.de.invalid"
+    ]
+  ],
+  "flipkart": [
+    [
+      "www.flipkart.com",
+      "flipkart.com"
+    ],
+    [
+      "sub.www.flipkart.com",
+      "www.flipkart.com.invalid",
+      "sub.flipkart.com",
+      "flipkart.com.invalid"
+    ]
+  ],
+  "macys": [
+    [
+      "www.macys.com",
+      "macys.com"
+    ],
+    [
+      "sub.www.macys.com",
+      "www.macys.com.invalid",
+      "sub.macys.com",
+      "macys.com.invalid"
+    ]
+  ],
+  "kohls": [
+    [
+      "www.kohls.com",
+      "kohls.com"
+    ],
+    [
+      "sub.www.kohls.com",
+      "www.kohls.com.invalid",
+      "sub.kohls.com",
+      "kohls.com.invalid"
+    ]
+  ],
+  "lowes": [
+    [
+      "www.lowes.com",
+      "lowes.com"
+    ],
+    [
+      "sub.www.lowes.com",
+      "www.lowes.com.invalid",
+      "sub.lowes.com",
+      "lowes.com.invalid"
+    ]
+  ],
+  "samsclub-us": [
+    [
+      "www.samsclub.com",
+      "samsclub.com"
+    ],
+    [
+      "sub.www.samsclub.com",
+      "www.samsclub.com.invalid",
+      "sub.samsclub.com",
+      "samsclub.com.invalid"
+    ]
+  ],
+  "john-lewis": [
+    [
+      "www.johnlewis.com"
+    ],
+    [
+      "sub.www.johnlewis.com",
+      "www.johnlewis.com.invalid"
+    ]
+  ],
+  "marks-spencer": [
+    [
+      "www.marksandspencer.com",
+      "marksandspencer.com"
+    ],
+    [
+      "sub.www.marksandspencer.com",
+      "www.marksandspencer.com.invalid",
+      "sub.marksandspencer.com",
+      "marksandspencer.com.invalid"
+    ]
+  ],
+  "sainsburys": [
+    [
+      "www.sainsburys.co.uk",
+      "sainsburys.co.uk"
+    ],
+    [
+      "sub.www.sainsburys.co.uk",
+      "www.sainsburys.co.uk.invalid",
+      "sub.sainsburys.co.uk",
+      "sainsburys.co.uk.invalid"
+    ]
+  ],
+  "mediamarkt-de": [
+    [
+      "www.mediamarkt.de",
+      "mediamarkt.de"
+    ],
+    [
+      "sub.www.mediamarkt.de",
+      "www.mediamarkt.de.invalid",
+      "sub.mediamarkt.de",
+      "mediamarkt.de.invalid"
+    ]
+  ],
+  "fnac": [
+    [
+      "www.fnac.com",
+      "fnac.com"
+    ],
+    [
+      "sub.www.fnac.com",
+      "www.fnac.com.invalid",
+      "sub.fnac.com",
+      "fnac.com.invalid"
+    ]
+  ],
+  "darty": [
+    [
+      "www.darty.com",
+      "darty.com"
+    ],
+    [
+      "sub.www.darty.com",
+      "www.darty.com.invalid",
+      "sub.darty.com",
+      "darty.com.invalid"
+    ]
+  ],
+  "decathlon-us": [
+    [
+      "www.decathlon.com",
+      "decathlon.com"
+    ],
+    [
+      "sub.www.decathlon.com",
+      "www.decathlon.com.invalid",
+      "sub.decathlon.com",
+      "decathlon.com.invalid"
+    ]
+  ],
+  "bol": [
+    [
+      "www.bol.com",
+      "bol.com"
+    ],
+    [
+      "sub.www.bol.com",
+      "www.bol.com.invalid",
+      "sub.bol.com",
+      "bol.com.invalid"
+    ]
+  ],
+  "kmart-au": [
+    [
+      "www.kmart.com.au",
+      "kmart.com.au"
+    ],
+    [
+      "sub.www.kmart.com.au",
+      "www.kmart.com.au.invalid",
+      "sub.kmart.com.au",
+      "kmart.com.au.invalid"
+    ]
+  ],
+  "bigw-au": [
+    [
+      "www.bigw.com.au"
+    ],
+    [
+      "sub.www.bigw.com.au",
+      "www.bigw.com.au.invalid"
+    ]
+  ],
+  "woolworths-au": [
+    [
+      "www.woolworths.com.au",
+      "woolworths.com.au"
+    ],
+    [
+      "sub.www.woolworths.com.au",
+      "www.woolworths.com.au.invalid",
+      "sub.woolworths.com.au",
+      "woolworths.com.au.invalid"
+    ]
+  ],
+  "canadian-tire": [
+    [
+      "www.canadiantire.ca",
+      "canadiantire.ca"
+    ],
+    [
+      "sub.www.canadiantire.ca",
+      "www.canadiantire.ca.invalid",
+      "sub.canadiantire.ca",
+      "canadiantire.ca.invalid"
+    ]
+  ],
+  "trendyol": [
+    [
+      "www.trendyol.com",
+      "trendyol.com"
+    ],
+    [
+      "sub.www.trendyol.com",
+      "www.trendyol.com.invalid",
+      "sub.trendyol.com",
+      "trendyol.com.invalid"
+    ]
+  ],
+  "myntra": [
+    [
+      "www.myntra.com",
+      "myntra.com"
+    ],
+    [
+      "sub.www.myntra.com",
+      "www.myntra.com.invalid",
+      "sub.myntra.com",
+      "myntra.com.invalid"
+    ]
+  ],
+  "ajio": [
+    [
+      "www.ajio.com",
+      "ajio.com"
+    ],
+    [
+      "sub.www.ajio.com",
+      "www.ajio.com.invalid",
+      "sub.ajio.com",
+      "ajio.com.invalid"
+    ]
+  ],
+  "yahoo-shopping-jp": [
+    [
+      "shopping.yahoo.co.jp"
+    ],
+    [
+      "sub.shopping.yahoo.co.jp",
+      "shopping.yahoo.co.jp.invalid"
+    ]
+  ],
+  "wildberries": [
+    [
+      "www.wildberries.ru",
+      "wildberries.ru"
+    ],
+    [
+      "sub.www.wildberries.ru",
+      "www.wildberries.ru.invalid",
+      "sub.wildberries.ru",
+      "wildberries.ru.invalid"
+    ]
+  ],
+  "magazine-luiza": [
+    [
+      "www.magazineluiza.com.br",
+      "magazineluiza.com.br"
+    ],
+    [
+      "sub.www.magazineluiza.com.br",
+      "www.magazineluiza.com.br.invalid",
+      "sub.magazineluiza.com.br",
+      "magazineluiza.com.br.invalid"
+    ]
+  ],
+  "liverpool-mx": [
+    [
+      "www.liverpool.com.mx",
+      "liverpool.com.mx"
+    ],
+    [
+      "sub.www.liverpool.com.mx",
+      "www.liverpool.com.mx.invalid",
+      "sub.liverpool.com.mx",
+      "liverpool.com.mx.invalid"
+    ]
+  ],
+  "lazada": [
+    [
+      "www.lazada.sg",
+      "www.lazada.com.my",
+      "www.lazada.co.th",
+      "www.lazada.com.ph",
+      "www.lazada.co.id",
+      "www.lazada.vn",
+      "lazada.sg",
+      "lazada.com.my",
+      "lazada.co.th",
+      "lazada.com.ph",
+      "lazada.co.id",
+      "lazada.vn"
+    ],
+    [
+      "sub.www.lazada.sg",
+      "www.lazada.sg.invalid",
+      "sub.www.lazada.com.my",
+      "www.lazada.com.my.invalid",
+      "sub.www.lazada.co.th",
+      "www.lazada.co.th.invalid",
+      "sub.www.lazada.com.ph",
+      "www.lazada.com.ph.invalid",
+      "sub.www.lazada.co.id",
+      "www.lazada.co.id.invalid",
+      "sub.www.lazada.vn",
+      "www.lazada.vn.invalid",
+      "sub.lazada.sg",
+      "lazada.sg.invalid",
+      "sub.lazada.com.my",
+      "lazada.com.my.invalid",
+      "sub.lazada.co.th",
+      "lazada.co.th.invalid",
+      "sub.lazada.com.ph",
+      "lazada.com.ph.invalid",
+      "sub.lazada.co.id",
+      "lazada.co.id.invalid",
+      "sub.lazada.vn",
+      "lazada.vn.invalid"
+    ]
+  ],
+  "mercado-libre": [
+    [
+      "www.mercadolibre.com.mx",
+      "www.mercadolibre.com.ar",
+      "www.mercadolivre.com.br"
+    ],
+    [
+      "sub.www.mercadolibre.com.mx",
+      "www.mercadolibre.com.mx.invalid",
+      "sub.www.mercadolibre.com.ar",
+      "www.mercadolibre.com.ar.invalid",
+      "sub.www.mercadolivre.com.br",
+      "www.mercadolivre.com.br.invalid"
     ]
   ]
 }

@@ -1997,5 +1997,266 @@
   ],
   "@sephora": [
     "https://www.sephora.com/beauty/about-us"
+  ],
+  "@nine-news-dedicated": [
+    "https://www.nineforbrands.com.au/media-release/laurie-oakes-set-to-retire/"
+  ],
+  "@nbc-news": [
+    "https://www.nbcnews.com/information/nbc-news-info/about-nbc-news-digital-n1232178"
+  ],
+  "@abc-news": [
+    "https://abcnews.com/"
+  ],
+  "@cbs-news": [
+    "https://www.cbsnews.com/"
+  ],
+  "@npr": [
+    "https://media.npr.org/documents/about/press/NPR_Fact_Sheet.pdf#page=1"
+  ],
+  "@fox-news": [
+    "https://www.foxnews.com/"
+  ],
+  "@time-magazine": [
+    "https://time.com/"
+  ],
+  "@axios": [
+    "https://www.axios.com/"
+  ],
+  "@politico": [
+    "https://www.politico.com/news/2025/02/06/politico-note-to-readers-00202917"
+  ],
+  "@the-atlantic": [
+    "https://www.theatlantic.com/"
+  ],
+  "@fortune": [
+    "https://fortune.com/"
+  ],
+  "@marketwatch": [
+    "https://www.marketwatch.com/"
+  ],
+  "@investopedia": [
+    "https://www.investopedia.com/about-us-5093223"
+  ],
+  "@fox-business": [
+    "https://www.foxbusiness.com/"
+  ],
+  "@yahoo-finance": [
+    "https://finance.yahoo.com/news/"
+  ],
+  "@independent-news": [
+    "https://www.independent.co.uk/us"
+  ],
+  "@le-monde": [
+    "https://www.lemonde.fr/"
+  ],
+  "@straits-times": [
+    "https://www.straitstimes.com/global"
+  ],
+  "@channel-news-asia": [
+    "https://www.channelnewsasia.com/"
+  ],
+  "@korea-herald": [
+    "https://www.koreaherald.com/"
+  ],
+  "@yonhap-news": [
+    "https://en.yna.co.kr/"
+  ],
+  "@japan-times": [
+    "https://www.japantimes.co.jp/about-us/corporate-profile/"
+  ],
+  "@sky-news": [
+    "https://news.sky.com/"
+  ],
+  "@euronews": [
+    "https://www.euronews.com/"
+  ],
+  "@handelsblatt": [
+    "https://www.handelsblatt.com/"
+  ],
+  "@el-pais": [
+    "https://elpais.com/"
+  ],
+  "@ansa-news": [
+    "https://www.ansa.it/"
+  ],
+  "@korea-times": [
+    "https://www.koreatimes.co.kr/"
+  ],
+  "@economic-times-india": [
+    "https://economictimes.indiatimes.com/"
+  ],
+  "@times-of-india": [
+    "https://timesofindia.indiatimes.com/us"
+  ],
+  "@the-street": [
+    "https://www.thestreet.com/"
+  ],
+  "@financial-news-london": [
+    "https://www.fnlondon.com/"
+  ],
+  "@usa-today": [
+    "https://www.usatodayco.com/brands/",
+    "https://www.sec.gov/Archives/edgar/data/1579684/000157968421000009/gci-20201231.htm"
+  ],
+  "@telegraph-news": [
+    "https://telegraphmediagroup.com/what-we-do/"
+  ],
+  "@france24-news": [
+    "https://static.france24.com/infographies/presse/presskit_en.pdf#page=18"
+  ],
+  "@rfi-news": [
+    "https://www.francemm.com/dp/rfi/fr/78-RFI-Les-voix-du-monde.html"
+  ],
+  "@aliexpress": [
+    "https://www.alibabagroup.com/en-US/document-1491214970262650880"
+  ],
+  "@temu": [
+    "https://www.temu.com/",
+    "https://temu.com/"
+  ],
+  "@shein": [
+    "https://www.shein.com/",
+    "https://shein.com/"
+  ],
+  "@etsy": [
+    "https://www.etsy.com/",
+    "https://etsy.com/"
+  ],
+  "@asos": [
+    "https://www.asos.com/",
+    "https://asos.com/"
+  ],
+  "@zalando": [
+    "https://www.zalando.com/",
+    "https://zalando.com/"
+  ],
+  "@vinted": [
+    "https://www.vinted.com/",
+    "https://vinted.com/"
+  ],
+  "@tesco": [
+    "https://www.tesco.com/",
+    "https://tesco.com/"
+  ],
+  "@argos": [
+    "https://www.argos.co.uk/",
+    "https://argos.co.uk/"
+  ],
+  "@otto-retail": [
+    "https://www.otto.de/",
+    "https://otto.de/"
+  ],
+  "@flipkart": [
+    "https://www.flipkart.com/",
+    "https://flipkart.com/"
+  ],
+  "@macys": [
+    "https://www.macys.com/",
+    "https://macys.com/"
+  ],
+  "@kohls": [
+    "https://www.kohls.com/",
+    "https://kohls.com/"
+  ],
+  "@lowes": [
+    "https://www.lowes.com/",
+    "https://lowes.com/"
+  ],
+  "@samsclub-us": [
+    "https://www.samsclub.com/",
+    "https://samsclub.com/"
+  ],
+  "@john-lewis": [
+    "https://www.johnlewis.com/"
+  ],
+  "@marks-spencer": [
+    "https://www.marksandspencer.com/",
+    "https://marksandspencer.com/"
+  ],
+  "@sainsburys": [
+    "https://www.sainsburys.co.uk/",
+    "https://sainsburys.co.uk/"
+  ],
+  "@mediamarkt-de": [
+    "https://www.mediamarkt.de/",
+    "https://mediamarkt.de/"
+  ],
+  "@fnac": [
+    "https://www.fnac.com/",
+    "https://fnac.com/"
+  ],
+  "@darty": [
+    "https://www.darty.com/",
+    "https://darty.com/"
+  ],
+  "@decathlon-us": [
+    "https://www.decathlon.com/",
+    "https://decathlon.com/"
+  ],
+  "@bol": [
+    "https://www.bol.com/nl/nl/",
+    "https://bol.com/"
+  ],
+  "@kmart-au": [
+    "https://www.kmart.com.au/",
+    "https://kmart.com.au/"
+  ],
+  "@bigw-au": [
+    "https://www.bigw.com.au/"
+  ],
+  "@woolworths-au": [
+    "https://www.woolworths.com.au/",
+    "https://woolworths.com.au/"
+  ],
+  "@canadian-tire": [
+    "https://www.canadiantire.ca/en.html",
+    "https://canadiantire.ca/"
+  ],
+  "@trendyol": [
+    "https://www.trendyol.com/",
+    "https://trendyol.com/"
+  ],
+  "@myntra": [
+    "https://www.myntra.com/",
+    "https://myntra.com/"
+  ],
+  "@ajio": [
+    "https://www.ajio.com/",
+    "https://ajio.com/"
+  ],
+  "@yahoo-shopping-jp": [
+    "https://shopping.yahoo.co.jp/"
+  ],
+  "@wildberries": [
+    "https://www.wildberries.ru/",
+    "https://wildberries.ru/"
+  ],
+  "@magazine-luiza": [
+    "https://www.magazineluiza.com.br/",
+    "https://magazineluiza.com.br/"
+  ],
+  "@liverpool-mx": [
+    "https://www.liverpool.com.mx/tienda/home",
+    "https://liverpool.com.mx/"
+  ],
+  "@lazada": [
+    "https://www.lazada.sg/",
+    "https://www.lazada.com.my/",
+    "https://www.lazada.co.th/",
+    "https://www.lazada.com.ph/",
+    "https://www.lazada.co.id/",
+    "https://www.lazada.vn/",
+    "https://lazada.sg/",
+    "https://lazada.com.my/",
+    "https://lazada.co.th/",
+    "https://lazada.com.ph/",
+    "https://lazada.co.id/",
+    "https://lazada.vn/"
+  ],
+  "@mercado-libre": [
+    "https://news.mercadolibre.com/en/what-is-mercado-libre",
+    "https://www.mercadolibre.com.mx/",
+    "https://www.mercadolibre.com.ar/",
+    "https://www.mercadolivre.com.br/l/lojas-oficiais"
   ]
 }
