@@ -2,6 +2,7 @@
 import datetime as dt
 import json
 import sys
+from urllib.parse import urlsplit
 from collections import Counter
 from pathlib import Path
 
@@ -15,6 +16,12 @@ def binding(row):
                      row['members'], row['signals']])
 
 
+def safe_url(url):
+    p = urlsplit(url)
+    return (p.scheme == 'https' and bool(p.hostname) and p.username is None
+            and p.password is None and p.port in (None, 443))
+
+
 def reviewable(row):
     if row['scope'] != 'reference' or row['basePriority'] != 1 or row['riskCodes']:
         return False
@@ -23,7 +30,7 @@ def reviewable(row):
     family, url, scope = row['members'][0]
     signal = row['signals'][0]
     details = signal.get('details', {})
-    if (family != 'reference' or scope != 'reference' or not url.startswith('https://')
+    if (family != 'reference' or scope != 'reference' or not safe_url(url)
             or signal.get('code') != 'reference-review' or not details.get('ownersHash') or not details.get('owners')):
         return False
     code = details.get('httpStatus')
@@ -40,12 +47,21 @@ def evaluate(ledger, events, now):
         raise ValueError('require complete formal ledger')
     last, first, stalled = {}, {}, Counter()
     late = set()
+    earliest = {}
     for e in events:
         k = e['id']
         start = a.timestamp(e['firstSeen'])
         at = a.timestamp(e['at'])
         due = a.timestamp(e['review'])
         token = (k, e['firstSeen'])
+        observed = a.timestamp(e.get('earliestObserved', e['firstSeen']))
+        if observed > start:
+            raise ValueError('cannot postpone first observation')
+        earliest[token] = min(observed, earliest.get(token, start))
+        if e['state'] == 'seen':
+            if not a.HEX.fullmatch(k) or not a.HEX.fullmatch(e['evidence']) or observed > at or at > now:
+                raise ValueError('invalid discovery')
+            continue
         if (not all(a.HEX.fullmatch(e[f]) for f in ('id', 'binding', 'evidence'))
                 or not all(e[f].strip() for f in ('owner', 'reason', 'exit', 'trace'))
                 or e['state'] not in STATES or type(e['progress']) is not bool
@@ -53,7 +69,7 @@ def evaluate(ledger, events, now):
                 or token in last and at <= a.timestamp(last[token]['at'])):
             raise ValueError('invalid or unordered decision')
         first.setdefault(token, at)
-        if first[token] > start + a.DAY:
+        if first[token] > earliest[token] + a.DAY:
             late.add(token)
         stalled[token] = 0 if e['progress'] else stalled[token] + 1
         last[token] = e
@@ -64,7 +80,7 @@ def evaluate(ledger, events, now):
         if r['state'] != 'open':
             continue
         token = (k, r['firstSeen'])
-        deadline = a.timestamp(r['firstSeen']) + a.DAY
+        deadline = earliest.get(token, a.timestamp(r['firstSeen'])) + a.DAY
         e = last.get(token)
         status = 'pending'
         if e:
@@ -77,7 +93,7 @@ def evaluate(ledger, events, now):
                 status = 'unsafe'
             elif status == 'replaced' and (r['scope'] != 'reference' or r['basePriority'] != 1
                     or not a.HEX.fullmatch(e.get('successorEvidence', ''))
-                    or not e.get('successor', '').startswith('https://')
+                    or not safe_url(e.get('successor', ''))
                     or e['successor'] == r['members'][0][1]
                     or a.timestamp(r['lastSeen']) > a.timestamp(e['at'])):
                 status = 'unsafe'
@@ -86,7 +102,8 @@ def evaluate(ledger, events, now):
                        deadline=deadline.isoformat(), priority=r['priority'], topic=r['topic'],
                        pending=pending, overdue=pending and now > deadline,
                        escalate=stalled[token] >= 2 or status in ('changed', 'expired', 'unsafe')
-                       or r['basePriority'] >= 2, review=e['review'] if e else None)
+                       or r['basePriority'] >= 2 or r['priority'] >= 3, review=e['review'] if e else None)
+    late.update(t for t in first if first[t] > earliest[t] + a.DAY)
     return dict(stale=now-a.timestamp(ledger['observedAt']) > a.DAY, open=len(rows), counts=dict(Counter(v['status'] for v in rows.values())),
                 resolvedRetained=len(ledger['issues'])-len(rows),
                 lateDecisions=len(late), pending=sum(v['pending'] for v in rows.values()),

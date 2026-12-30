@@ -89,6 +89,33 @@ class Operations(unittest.TestCase):
         with self.assertRaises(ValueError):
             d.evaluate(reopened, [], now)
 
+    def test_preview_deadline_without_preview_authority(self):
+        seen = dict(self.event, state='seen', earliestObserved=self.at(-0.75))
+        now = self.start + dt.timedelta(hours=7)
+        self.assertEqual(d.evaluate(self.raw, [seen], now)['overdue'], 1)
+        late = dict(self.event, at=now.isoformat())
+        self.assertEqual(d.evaluate(self.raw, [seen, late], now)['lateDecisions'], 1)
+        with self.assertRaises(ValueError):
+            d.evaluate(self.raw, [dict(seen, earliestObserved=self.at(1))], now)
+
+    def test_source_cases_never_silenced_as_links(self):
+        for family, item, code, details in [
+                ('bulk', 'hagezi', 'protected', dict(protectedDigest='a'*64)),
+                ('geox', 'github', 'scope-change', dict(removed=20)),
+                ('native', 'sukka', 'stale', dict(count=780)),
+                ('network', 'cn-bgp-ip', 'scope-change', dict(added=140544, removed=1536)),
+                ('v2fly', 'license', 'authority', {})]:
+            check = next(x for x in self.doc['checks'] if x['source'] == family)
+            check.update(status=1, signals=[dict(item=item, code=code, details=details,
+                reason='case', kind='critical' if code == 'authority' else 'drift')])
+            raw = self.run_day(0)
+            k, row = next((k,r) for k,r in raw['issues'].items() if r['members'][0][0]==family)
+            e = dict(self.event, id=k, binding=d.binding(row))
+            result = d.evaluate(raw, [e], self.start)['rows'][k]
+            self.assertEqual(result['status'], 'unsafe')
+            self.assertTrue(result['escalate'])
+            self.assertEqual(row['basePriority'], 3 if code=='authority' else 2)
+
     def test_unknown_redirect_and_data_not_quiet(self):
         ref = self.doc['referenceHealth']['references'][0]
         ref.update(status='redirect-review', code=301)
