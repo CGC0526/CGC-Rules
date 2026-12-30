@@ -35,7 +35,7 @@
     "https://pubs.rsna.org/",
     "https://www.thelancet.com/",
     "https://www.sciencedirect.com/",
-    "https://doi.org/",
+    "https://www.doi.org/",
     "https://www.ajronline.org/",
     "https://www.cnki.net/"
   ],
@@ -63,8 +63,8 @@
   ],
   "@apple-pay": [
     "https://support.apple.com/en-us/101555",
-    "https://apple-pay-gateway.apple.com/",
-    "https://apple-pay-gateway-cert.apple.com/",
+    "https://developer.apple.com/documentation/applepayontheweb/applepaysession/onvalidatemerchant",
+    "https://developer.apple.com/documentation/applepaywebmerchantregistrationapi/",
     "https://smp-paymentservices.apple.com/"
   ],
   "@app-store": [
@@ -91,7 +91,7 @@
   "@google-maps": [
     "https://maps.google.com/",
     "https://maps.googleapis.com/",
-    "https://maps.gstatic.com/",
+    "https://developers.google.com/maps/domains",
     "https://maps.google.cn/"
   ],
   "@google-drive": [
@@ -103,16 +103,16 @@
   ],
   "@google-photos": [
     "https://photos.google.com/",
-    "https://photoslibrary.googleapis.com/"
+    "https://developers.google.com/photos/library/reference/rest"
   ],
   "@google-docs": [
     "https://docs.google.com/",
     "https://slides.google.com/",
     "https://sheets.google.com/",
     "https://forms.google.com/",
-    "https://docs.googleapis.com/",
-    "https://sheets.googleapis.com/",
-    "https://slides.googleapis.com/",
+    "https://developers.google.com/workspace/docs/api/reference/rest",
+    "https://developers.google.com/workspace/sheets/api/reference/rest?apix=true",
+    "https://developers.google.com/workspace/slides/api/reference/rest",
     "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings"
   ],
   "@google-meet": [
@@ -122,8 +122,8 @@
   "@google-cloud": [
     "https://cloud.google.com/",
     "https://console.cloud.google.com/",
-    "https://storage.googleapis.com/",
-    "https://cloudresourcemanager.googleapis.com/"
+    "https://docs.cloud.google.com/storage/docs/request-endpoints",
+    "https://docs.cloud.google.com/resource-manager/reference/rest"
   ],
   "@google-search": [
     "https://www.google.com/",
@@ -164,7 +164,7 @@
     "https://marketplace.visualstudio.com/"
   ],
   "@azure-devops": [
-    "https://dev.azure.com/",
+    "https://learn.microsoft.com/en-us/azure/devops/organizations/security/allow-list-ip-url?view=azure-devops",
     "https://pkgs.dev.azure.com/"
   ],
   "@kimi": [
@@ -237,7 +237,7 @@
   ],
   "@pypi": [
     "https://pypi.org/",
-    "https://files.pythonhosted.org/"
+    "https://docs.pypi.org/api/index-api/"
   ],
   "@rust-crates": [
     "https://crates.io/"
@@ -339,8 +339,8 @@
     "https://api.map.baidu.com/"
   ],
   "@wechat-pay-api": [
-    "https://api.mch.weixin.qq.com/",
-    "https://api2.mch.weixin.qq.com/"
+    "https://pay.wechatpay.cn/doc/brand/4015596635",
+    "https://pay.wechatpay.cn/doc/v3/merchant/4012525171"
   ],
   "@pcdn": [
     "https://github.com/privacy-protection-tools/anti-AD/issues/1121",
@@ -544,7 +544,7 @@
     "https://www.mintmobile.com/"
   ],
   "@visible": [
-    "https://www.visible.com/"
+    "https://www.visible.com/m/home"
   ],
   "@usmobile": [
     "https://www.usmobile.com/"
@@ -811,7 +811,7 @@
     "https://developer.smartthings.com/"
   ],
   "@medscape": [
-    "https://help.medscape.com/hc/en-us/articles/5019897522061-About-Medscape-Tools-Reference",
+    "https://help.medscape.com/hc/en-us/articles/55756935657620-About-Medscape-Tools-Reference",
     "https://help.medscape.com/hc/en-us/articles/55756969511572-How-do-I-install-and-use-the-Medscape-app"
   ],
   "@trustwave": [
