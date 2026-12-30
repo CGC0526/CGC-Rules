@@ -52,7 +52,6 @@ def evaluate(ledger, events, now):
         k = e['id']
         start = a.timestamp(e['firstSeen'])
         at = a.timestamp(e['at'])
-        due = a.timestamp(e['review'])
         token = (k, e['firstSeen'])
         observed = a.timestamp(e.get('earliestObserved', e['firstSeen']))
         if observed > start:
@@ -62,6 +61,7 @@ def evaluate(ledger, events, now):
             if not a.HEX.fullmatch(k) or not a.HEX.fullmatch(e['evidence']) or observed > at or at > now:
                 raise ValueError('invalid discovery')
             continue
+        due = a.timestamp(e['review'])
         if (not all(a.HEX.fullmatch(e[f]) for f in ('id', 'binding', 'evidence'))
                 or not all(e[f].strip() for f in ('owner', 'reason', 'exit', 'trace'))
                 or e['state'] not in STATES or type(e['progress']) is not bool

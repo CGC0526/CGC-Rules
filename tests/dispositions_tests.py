@@ -90,7 +90,8 @@ class Operations(unittest.TestCase):
             d.evaluate(reopened, [], now)
 
     def test_preview_deadline_without_preview_authority(self):
-        seen = dict(self.event, state='seen', earliestObserved=self.at(-0.75))
+        seen = dict(id=self.key, firstSeen=self.at(0), at=self.at(0), evidence='a'*64,
+                    state='seen', earliestObserved=self.at(-0.75))
         now = self.start + dt.timedelta(hours=7)
         self.assertEqual(d.evaluate(self.raw, [seen], now)['overdue'], 1)
         late = dict(self.event, at=now.isoformat())
