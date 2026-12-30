@@ -1519,5 +1519,35 @@
   "tencent-meeting-cn": {
     "role": "官方防火墙文档中的会议专用命名空间，保留第三方SDK和国际Voov边界",
     "related": []
+  },
+  "amazon-retail-overseas": {
+    "role": "海外零售官网与有第一方文档的图片及商品目录 API 精确主机",
+    "related": [
+      "amazon"
+    ]
+  },
+  "walmart-retail-overseas": {
+    "role": "海外零售锁定选择器（不改变既有服务及购物聚合）",
+    "related": [
+      "walmart"
+    ]
+  },
+  "bestbuy-retail-overseas": {
+    "role": "海外零售锁定选择器（不改变既有服务及购物聚合）",
+    "related": [
+      "bestbuy"
+    ]
+  },
+  "rakuten-retail-overseas": {
+    "role": "海外零售锁定选择器（不改变既有服务及购物聚合）",
+    "related": [
+      "rakuten"
+    ]
+  },
+  "farfetch-retail-overseas": {
+    "role": "海外零售锁定选择器（不改变既有服务及购物聚合）",
+    "related": [
+      "farfetch"
+    ]
   }
 }

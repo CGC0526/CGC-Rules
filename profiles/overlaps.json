@@ -360,6 +360,102 @@
     "baidu.com"
   ],
   [
+    "amazon-retail-overseas",
+    "amazon.ca",
+    "amazon",
+    "amazon.ca"
+  ],
+  [
+    "amazon-retail-overseas",
+    "amazon.co.jp",
+    "amazon",
+    "amazon.co.jp"
+  ],
+  [
+    "amazon-retail-overseas",
+    "amazon.co.uk",
+    "amazon",
+    "amazon.co.uk"
+  ],
+  [
+    "amazon-retail-overseas",
+    "amazon.com",
+    "amazon",
+    "amazon.com"
+  ],
+  [
+    "amazon-retail-overseas",
+    "amazon.com.au",
+    "amazon",
+    "amazon.com.au"
+  ],
+  [
+    "amazon-retail-overseas",
+    "amazon.de",
+    "amazon",
+    "amazon.de"
+  ],
+  [
+    "amazon-retail-overseas",
+    "amazon.fr",
+    "amazon",
+    "amazon.fr"
+  ],
+  [
+    "amazon-retail-overseas",
+    "amazon.in",
+    "amazon",
+    "amazon.in"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.ca",
+    "amazon",
+    "amazon.ca"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.co.jp",
+    "amazon",
+    "amazon.co.jp"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.co.uk",
+    "amazon",
+    "amazon.co.uk"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.com",
+    "amazon",
+    "amazon.com"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.com.au",
+    "amazon",
+    "amazon.com.au"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.de",
+    "amazon",
+    "amazon.de"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.fr",
+    "amazon",
+    "amazon.fr"
+  ],
+  [
+    "amazon-retail-overseas",
+    "www.amazon.in",
+    "amazon",
+    "amazon.in"
+  ],
+  [
     "apns",
     "push.apple.com",
     "apple",
@@ -1084,6 +1180,30 @@
     "map.baidu.com",
     "baidu",
     "baidu.com"
+  ],
+  [
+    "bestbuy",
+    "bestbuy.ca",
+    "bestbuy-retail-overseas",
+    "bestbuy.ca"
+  ],
+  [
+    "bestbuy",
+    "bestbuy.com",
+    "bestbuy-retail-overseas",
+    "bestbuy.com"
+  ],
+  [
+    "bestbuy",
+    "bestbuy.com.mx",
+    "bestbuy-retail-overseas",
+    "bestbuy.com.mx"
+  ],
+  [
+    "bestbuy",
+    "bestbuy.info",
+    "bestbuy-retail-overseas",
+    "bestbuy.info"
   ],
   [
     "copilot",
@@ -1876,6 +1996,18 @@
     "paper-attachments.s3.amazonaws.com",
     "aws",
     "amazonaws.com"
+  ],
+  [
+    "farfetch",
+    "farfetch.com",
+    "farfetch-retail-overseas",
+    "farfetch.com"
+  ],
+  [
+    "farfetch",
+    "farfetch.net",
+    "farfetch-retail-overseas",
+    "farfetch.net"
   ],
   [
     "firebase",
@@ -2880,6 +3012,48 @@
     "alibabacloud.com"
   ],
   [
+    "rakuten",
+    "rakuten-static.com",
+    "rakuten-retail-overseas",
+    "rakuten-static.com"
+  ],
+  [
+    "rakuten",
+    "rakuten.ca",
+    "rakuten-retail-overseas",
+    "rakuten.ca"
+  ],
+  [
+    "rakuten",
+    "rakuten.co.jp",
+    "rakuten-retail-overseas",
+    "rakuten.co.jp"
+  ],
+  [
+    "rakuten",
+    "rakuten.com",
+    "rakuten-retail-overseas",
+    "rakuten.com"
+  ],
+  [
+    "rakuten",
+    "rakuten.com.tw",
+    "rakuten-retail-overseas",
+    "rakuten.com.tw"
+  ],
+  [
+    "rakuten",
+    "rakuten.ne.jp",
+    "rakuten-retail-overseas",
+    "rakuten.ne.jp"
+  ],
+  [
+    "rakuten",
+    "rakuten.tw",
+    "rakuten-retail-overseas",
+    "rakuten.tw"
+  ],
+  [
     "reddit",
     "reddit.map.fastly.net",
     "fastly",
@@ -2980,6 +3154,30 @@
     "update.code.visualstudio.com",
     "microsoft-dev",
     "visualstudio.com"
+  ],
+  [
+    "walmart",
+    "wal-mart.com",
+    "walmart-retail-overseas",
+    "wal-mart.com"
+  ],
+  [
+    "walmart",
+    "walmart-content.com",
+    "walmart-retail-overseas",
+    "walmart-content.com"
+  ],
+  [
+    "walmart",
+    "walmart.com",
+    "walmart-retail-overseas",
+    "walmart.com"
+  ],
+  [
+    "walmart",
+    "walmartimages.com",
+    "walmart-retail-overseas",
+    "walmartimages.com"
   ],
   [
     "wechat-pay-api",

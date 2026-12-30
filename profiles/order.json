@@ -79,6 +79,7 @@
   "ads-xiaomi-endpoints",
   "xiaomi",
   "huawei",
+  "amazon-retail-overseas",
   "amazon",
   "apple-update",
   "app-store",
@@ -1518,5 +1519,16 @@
   "samsclub-cn",
   "yonghui",
   "teld",
-  "tencent-meeting-cn"
+  "tencent-meeting-cn",
+  "walmart-retail-overseas",
+  "bestbuy-retail-overseas",
+  "rakuten-retail-overseas",
+  "farfetch-retail-overseas",
+  "washington-post",
+  "iherb",
+  "bh-photo-video",
+  "mercari",
+  "ssense",
+  "stockx",
+  "sephora"
 ]
