@@ -483,6 +483,44 @@ class IndependentContract(unittest.TestCase):
             self.assertEqual(matching,keys)
             self.assertEqual(matching[0],'apple-cn-cdn')
 
+    def test_bilibili_independent_av_scope(self):
+        from build.coverage_map import CLIENTS
+        from build.selection import validate_order
+        # Explicitly reviewed union from the unchanged V2Fly snapshots and
+        # existing reviewed CDN provider, not a recursive include of games.
+        core = {'bilibili.com','b23.tv','biliapi.com','biliapi.net','acg.tv',
+                'acgvideo.com','bili22.cn','bili23.cn','bili33.cn','bili2233.cn',
+                'bilibili.tv','biliintl.com'}
+        locked = {line.split()[0] for line in P('sources/data/bilibili').read_text().splitlines()
+                  if line.strip() and not line.startswith('#')}
+        self.assertTrue(core <= locked)
+        game = {line.strip() for line in P('sources/data/bilibili-game').read_text().splitlines()
+                if line.strip() and not line.startswith('#')}
+        for client in CLIENTS:
+            av, cdn, risk, dns, media = (self.isolated(k,client) for k in
+                ('bilibili','bilibili-cdn','pcdn','httpdns','media-cn-expanded'))
+            self.assertEqual(set(av),set(cdn)|{('DOMAIN-SUFFIX',v) for v in core})
+            self.assertEqual(len(av),21)
+            self.assertEqual(len(cdn),9)
+            self.assertTrue(set(cdn) <= set(av))
+            for domain in game | {'bilibilipay.cn','bilibilipay.com','maoer.com',
+                                  'missevan.com','bilicomic.com','bilicomics.com'}:
+                self.assertFalse(hit(av,domain),(client,domain))
+            # Model actual group intent: existing security specialists remain
+            # ahead, then the complete Bilibili provider, then media fallback.
+            for host, key in [('pcdn.biliapi.net','pcdn'),
+                              ('httpdns.bilivideo.com','httpdns'),
+                              ('api.biliapi.net','bilibili'),
+                              ('live-comet.mcdn.bilivideo.cn','bilibili'),
+                              ('www.bilibili.tv','bilibili'),
+                              ('www.iqiyi.com','media-cn-expanded')]:
+                chain = zip(('pcdn','httpdns','bilibili','media-cn-expanded'),
+                            (risk,dns,av,media))
+                self.assertEqual(next((k for k,r in chain if hit(r,host)),None),key,(client,host))
+            validate_order(self.catalog,['pcdn','httpdns','bilibili','bilibili-cdn','mainland-regional'],client)
+            self.assertRaisesRegex(ValueError,'precede',validate_order,self.catalog,
+                                   ['bilibili-cdn','bilibili'],client)
+
     def test_news_overseas_shopping_scope(self):
         from build.coverage_map import CLIENTS
         from build.selection import validate_order
