@@ -23499,6 +23499,24 @@
   "status": "reviewed"
  },
  {
+  "owner": "qwen",
+  "type": "DOMAIN",
+  "value": "coding.dashscope.aliyuncs.com",
+  "options": [],
+  "source": "@qwen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "qwen",
+  "type": "DOMAIN",
+  "value": "token-plan.cn-beijing.maas.aliyuncs.com",
+  "options": [],
+  "source": "@qwen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
   "owner": "zhipu",
   "type": "DOMAIN",
   "value": "chatglm.cn",
@@ -97344,6 +97362,1869 @@
   "status": "reviewed"
  },
  {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.com",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.com",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.com.au",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.com.au",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.com.be",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.com.be",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.com.br",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.com.br",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.ca",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.ca",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.eg",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.eg",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.fr",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.fr",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.de",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.de",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.in",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.in",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.ie",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.ie",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.it",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.it",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.co.jp",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.co.jp",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.com.mx",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.com.mx",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.nl",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.nl",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.pl",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.pl",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.sg",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.sg",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.sa",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.sa",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.es",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.es",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.se",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.se",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.com.tr",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.com.tr",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.ae",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.ae",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "amazon.co.uk",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.amazon.co.uk",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "m.media-amazon.com",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazon-retail-overseas",
+  "type": "DOMAIN",
+  "value": "creatorsapi.amazon",
+  "options": [],
+  "source": "@amazon-retail-overseas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "walmart.com",
+  "options": [],
+  "source": "walmart",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wal-mart.com",
+  "options": [],
+  "source": "walmart",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "walmartimages.com",
+  "options": [],
+  "source": "walmart",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "walmart-content.com",
+  "options": [],
+  "source": "walmart",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bestbuy-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bestbuy.com",
+  "options": [],
+  "source": "bestbuy",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bestbuy-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bestbuy.info",
+  "options": [],
+  "source": "bestbuy",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bestbuy-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bestbuy.ca",
+  "options": [],
+  "source": "bestbuy",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bestbuy-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bestbuy.com.mx",
+  "options": [],
+  "source": "bestbuy",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rakuten-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rakuten.com",
+  "options": [],
+  "source": "rakuten",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rakuten-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rakuten-static.com",
+  "options": [],
+  "source": "rakuten",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rakuten-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rakuten.co.jp",
+  "options": [],
+  "source": "rakuten",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rakuten-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rakuten.ne.jp",
+  "options": [],
+  "source": "rakuten",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rakuten-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rakuten.tw",
+  "options": [],
+  "source": "rakuten",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rakuten-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rakuten.com.tw",
+  "options": [],
+  "source": "rakuten",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rakuten-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rakuten.ca",
+  "options": [],
+  "source": "rakuten",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "farfetch-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "farfetch.com",
+  "options": [],
+  "source": "farfetch",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "farfetch-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "farfetch.net",
+  "options": [],
+  "source": "farfetch",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "washington-post",
+  "type": "DOMAIN-SUFFIX",
+  "value": "washingtonpost.com",
+  "options": [],
+  "source": "@washington-post",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iherb",
+  "type": "DOMAIN-SUFFIX",
+  "value": "iherb.com",
+  "options": [],
+  "source": "@iherb",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bh-photo-video",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bhphotovideo.com",
+  "options": [],
+  "source": "@bh-photo-video",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mercari",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mercari.com",
+  "options": [],
+  "source": "@mercari",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ssense",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ssense.com",
+  "options": [],
+  "source": "@ssense",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "stockx",
+  "type": "DOMAIN-SUFFIX",
+  "value": "stockx.com",
+  "options": [],
+  "source": "@stockx",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sephora",
+  "type": "DOMAIN-SUFFIX",
+  "value": "sephora.com",
+  "options": [],
+  "source": "@sephora",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shopee-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "shopee.com.co",
+  "options": [],
+  "source": "shopee",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shopee-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "shopee.fr",
+  "options": [],
+  "source": "shopee",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shopee-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "shopee.in",
+  "options": [],
+  "source": "shopee",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shopee-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "shopee.tw",
+  "options": [],
+  "source": "shopee",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shopee-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "shopee.cl",
+  "options": [],
+  "source": "shopee",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ikea-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ikea.de",
+  "options": [],
+  "source": "ikea",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ikea-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ikea.co.de",
+  "options": [],
+  "source": "ikea",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ikea-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ikea.com.de",
+  "options": [],
+  "source": "ikea",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ikea-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ikea.fr",
+  "options": [],
+  "source": "ikea",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ikea-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ikea.co.uk",
+  "options": [],
+  "source": "ikea",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ikea-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ikea.jp",
+  "options": [],
+  "source": "ikea",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "muji-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "muji.us",
+  "options": [],
+  "source": "muji",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "muji-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "muji.com.hk",
+  "options": [],
+  "source": "muji",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "muji-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "muji.tw",
+  "options": [],
+  "source": "muji",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "muji-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "muji.eu",
+  "options": [],
+  "source": "muji",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adidas-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "adidas.com.co",
+  "options": [],
+  "source": "adidas",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adidas-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "adidas.de",
+  "options": [],
+  "source": "adidas",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adidas-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "adidas.fr",
+  "options": [],
+  "source": "adidas",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.ru",
+  "options": [],
+  "source": "ozon",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.kz",
+  "options": [],
+  "source": "ozon",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ozon-retail-overseas",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ozon.by",
+  "options": [],
+  "source": "ozon",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nine-news-dedicated",
+  "type": "DOMAIN",
+  "value": "9news.com.au",
+  "options": [],
+  "source": "@nine-news-dedicated",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nine-news-dedicated",
+  "type": "DOMAIN",
+  "value": "www.9news.com.au",
+  "options": [],
+  "source": "@nine-news-dedicated",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nbc-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nbcnews.com",
+  "options": [],
+  "source": "@nbc-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "abc-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "abcnews.com",
+  "options": [],
+  "source": "@abc-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cbs-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "cbsnews.com",
+  "options": [],
+  "source": "@cbs-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "npr",
+  "type": "DOMAIN-SUFFIX",
+  "value": "npr.org",
+  "options": [],
+  "source": "@npr",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fox-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "foxnews.com",
+  "options": [],
+  "source": "@fox-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "time-magazine",
+  "type": "DOMAIN-SUFFIX",
+  "value": "time.com",
+  "options": [],
+  "source": "@time-magazine",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "axios",
+  "type": "DOMAIN-SUFFIX",
+  "value": "axios.com",
+  "options": [],
+  "source": "@axios",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "politico",
+  "type": "DOMAIN-SUFFIX",
+  "value": "politico.com",
+  "options": [],
+  "source": "@politico",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "the-atlantic",
+  "type": "DOMAIN-SUFFIX",
+  "value": "theatlantic.com",
+  "options": [],
+  "source": "@the-atlantic",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fortune",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fortune.com",
+  "options": [],
+  "source": "@fortune",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "marketwatch",
+  "type": "DOMAIN-SUFFIX",
+  "value": "marketwatch.com",
+  "options": [],
+  "source": "@marketwatch",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "investopedia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "investopedia.com",
+  "options": [],
+  "source": "@investopedia",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fox-business",
+  "type": "DOMAIN-SUFFIX",
+  "value": "foxbusiness.com",
+  "options": [],
+  "source": "@fox-business",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yahoo-finance",
+  "type": "DOMAIN",
+  "value": "finance.yahoo.com",
+  "options": [],
+  "source": "@yahoo-finance",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "independent-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "independent.co.uk",
+  "options": [],
+  "source": "@independent-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "le-monde",
+  "type": "DOMAIN",
+  "value": "www.lemonde.fr",
+  "options": [],
+  "source": "@le-monde",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "straits-times",
+  "type": "DOMAIN-SUFFIX",
+  "value": "straitstimes.com",
+  "options": [],
+  "source": "@straits-times",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "channel-news-asia",
+  "type": "DOMAIN-SUFFIX",
+  "value": "channelnewsasia.com",
+  "options": [],
+  "source": "@channel-news-asia",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "korea-herald",
+  "type": "DOMAIN-SUFFIX",
+  "value": "koreaherald.com",
+  "options": [],
+  "source": "@korea-herald",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yonhap-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "yna.co.kr",
+  "options": [],
+  "source": "@yonhap-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "japan-times",
+  "type": "DOMAIN-SUFFIX",
+  "value": "japantimes.co.jp",
+  "options": [],
+  "source": "@japan-times",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sky-news",
+  "type": "DOMAIN",
+  "value": "news.sky.com",
+  "options": [],
+  "source": "@sky-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "euronews",
+  "type": "DOMAIN-SUFFIX",
+  "value": "euronews.com",
+  "options": [],
+  "source": "@euronews",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "handelsblatt",
+  "type": "DOMAIN-SUFFIX",
+  "value": "handelsblatt.com",
+  "options": [],
+  "source": "@handelsblatt",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "el-pais",
+  "type": "DOMAIN-SUFFIX",
+  "value": "elpais.com",
+  "options": [],
+  "source": "@el-pais",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ansa-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "ansa.it",
+  "options": [],
+  "source": "@ansa-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "korea-times",
+  "type": "DOMAIN-SUFFIX",
+  "value": "koreatimes.co.kr",
+  "options": [],
+  "source": "@korea-times",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "economic-times-india",
+  "type": "DOMAIN",
+  "value": "economictimes.indiatimes.com",
+  "options": [],
+  "source": "@economic-times-india",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "times-of-india",
+  "type": "DOMAIN",
+  "value": "timesofindia.indiatimes.com",
+  "options": [],
+  "source": "@times-of-india",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "the-street",
+  "type": "DOMAIN-SUFFIX",
+  "value": "thestreet.com",
+  "options": [],
+  "source": "@the-street",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "financial-news-london",
+  "type": "DOMAIN-SUFFIX",
+  "value": "fnlondon.com",
+  "options": [],
+  "source": "@financial-news-london",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "usa-today",
+  "type": "DOMAIN",
+  "value": "www.usatoday.com",
+  "options": [],
+  "source": "@usa-today",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "telegraph-news",
+  "type": "DOMAIN",
+  "value": "www.telegraph.co.uk",
+  "options": [],
+  "source": "@telegraph-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "france24-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "france24.com",
+  "options": [],
+  "source": "@france24-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rfi-news",
+  "type": "DOMAIN-SUFFIX",
+  "value": "rfi.fr",
+  "options": [],
+  "source": "@rfi-news",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aliexpress",
+  "type": "DOMAIN",
+  "value": "www.aliexpress.com",
+  "options": [],
+  "source": "@aliexpress",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "temu",
+  "type": "DOMAIN",
+  "value": "www.temu.com",
+  "options": [],
+  "source": "@temu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "temu",
+  "type": "DOMAIN",
+  "value": "temu.com",
+  "options": [],
+  "source": "@temu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shein",
+  "type": "DOMAIN",
+  "value": "www.shein.com",
+  "options": [],
+  "source": "@shein",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shein",
+  "type": "DOMAIN",
+  "value": "shein.com",
+  "options": [],
+  "source": "@shein",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "etsy",
+  "type": "DOMAIN",
+  "value": "www.etsy.com",
+  "options": [],
+  "source": "@etsy",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "etsy",
+  "type": "DOMAIN",
+  "value": "etsy.com",
+  "options": [],
+  "source": "@etsy",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "asos",
+  "type": "DOMAIN",
+  "value": "www.asos.com",
+  "options": [],
+  "source": "@asos",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "asos",
+  "type": "DOMAIN",
+  "value": "asos.com",
+  "options": [],
+  "source": "@asos",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zalando",
+  "type": "DOMAIN",
+  "value": "www.zalando.com",
+  "options": [],
+  "source": "@zalando",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zalando",
+  "type": "DOMAIN",
+  "value": "zalando.com",
+  "options": [],
+  "source": "@zalando",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vinted",
+  "type": "DOMAIN",
+  "value": "www.vinted.com",
+  "options": [],
+  "source": "@vinted",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vinted",
+  "type": "DOMAIN",
+  "value": "vinted.com",
+  "options": [],
+  "source": "@vinted",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tesco",
+  "type": "DOMAIN",
+  "value": "www.tesco.com",
+  "options": [],
+  "source": "@tesco",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tesco",
+  "type": "DOMAIN",
+  "value": "tesco.com",
+  "options": [],
+  "source": "@tesco",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "argos",
+  "type": "DOMAIN",
+  "value": "www.argos.co.uk",
+  "options": [],
+  "source": "@argos",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "argos",
+  "type": "DOMAIN",
+  "value": "argos.co.uk",
+  "options": [],
+  "source": "@argos",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "otto-retail",
+  "type": "DOMAIN",
+  "value": "www.otto.de",
+  "options": [],
+  "source": "@otto-retail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "otto-retail",
+  "type": "DOMAIN",
+  "value": "otto.de",
+  "options": [],
+  "source": "@otto-retail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "flipkart",
+  "type": "DOMAIN",
+  "value": "www.flipkart.com",
+  "options": [],
+  "source": "@flipkart",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "flipkart",
+  "type": "DOMAIN",
+  "value": "flipkart.com",
+  "options": [],
+  "source": "@flipkart",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "macys",
+  "type": "DOMAIN",
+  "value": "www.macys.com",
+  "options": [],
+  "source": "@macys",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "macys",
+  "type": "DOMAIN",
+  "value": "macys.com",
+  "options": [],
+  "source": "@macys",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kohls",
+  "type": "DOMAIN",
+  "value": "www.kohls.com",
+  "options": [],
+  "source": "@kohls",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kohls",
+  "type": "DOMAIN",
+  "value": "kohls.com",
+  "options": [],
+  "source": "@kohls",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lowes",
+  "type": "DOMAIN",
+  "value": "www.lowes.com",
+  "options": [],
+  "source": "@lowes",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lowes",
+  "type": "DOMAIN",
+  "value": "lowes.com",
+  "options": [],
+  "source": "@lowes",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "samsclub-us",
+  "type": "DOMAIN",
+  "value": "www.samsclub.com",
+  "options": [],
+  "source": "@samsclub-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "samsclub-us",
+  "type": "DOMAIN",
+  "value": "samsclub.com",
+  "options": [],
+  "source": "@samsclub-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "john-lewis",
+  "type": "DOMAIN",
+  "value": "www.johnlewis.com",
+  "options": [],
+  "source": "@john-lewis",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "marks-spencer",
+  "type": "DOMAIN",
+  "value": "www.marksandspencer.com",
+  "options": [],
+  "source": "@marks-spencer",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "marks-spencer",
+  "type": "DOMAIN",
+  "value": "marksandspencer.com",
+  "options": [],
+  "source": "@marks-spencer",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sainsburys",
+  "type": "DOMAIN",
+  "value": "www.sainsburys.co.uk",
+  "options": [],
+  "source": "@sainsburys",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sainsburys",
+  "type": "DOMAIN",
+  "value": "sainsburys.co.uk",
+  "options": [],
+  "source": "@sainsburys",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mediamarkt-de",
+  "type": "DOMAIN",
+  "value": "www.mediamarkt.de",
+  "options": [],
+  "source": "@mediamarkt-de",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mediamarkt-de",
+  "type": "DOMAIN",
+  "value": "mediamarkt.de",
+  "options": [],
+  "source": "@mediamarkt-de",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fnac",
+  "type": "DOMAIN",
+  "value": "www.fnac.com",
+  "options": [],
+  "source": "@fnac",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fnac",
+  "type": "DOMAIN",
+  "value": "fnac.com",
+  "options": [],
+  "source": "@fnac",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "darty",
+  "type": "DOMAIN",
+  "value": "www.darty.com",
+  "options": [],
+  "source": "@darty",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "darty",
+  "type": "DOMAIN",
+  "value": "darty.com",
+  "options": [],
+  "source": "@darty",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "decathlon-us",
+  "type": "DOMAIN",
+  "value": "www.decathlon.com",
+  "options": [],
+  "source": "@decathlon-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "decathlon-us",
+  "type": "DOMAIN",
+  "value": "decathlon.com",
+  "options": [],
+  "source": "@decathlon-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bol",
+  "type": "DOMAIN",
+  "value": "www.bol.com",
+  "options": [],
+  "source": "@bol",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bol",
+  "type": "DOMAIN",
+  "value": "bol.com",
+  "options": [],
+  "source": "@bol",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kmart-au",
+  "type": "DOMAIN",
+  "value": "www.kmart.com.au",
+  "options": [],
+  "source": "@kmart-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kmart-au",
+  "type": "DOMAIN",
+  "value": "kmart.com.au",
+  "options": [],
+  "source": "@kmart-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bigw-au",
+  "type": "DOMAIN",
+  "value": "www.bigw.com.au",
+  "options": [],
+  "source": "@bigw-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "woolworths-au",
+  "type": "DOMAIN",
+  "value": "www.woolworths.com.au",
+  "options": [],
+  "source": "@woolworths-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "woolworths-au",
+  "type": "DOMAIN",
+  "value": "woolworths.com.au",
+  "options": [],
+  "source": "@woolworths-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "canadian-tire",
+  "type": "DOMAIN",
+  "value": "www.canadiantire.ca",
+  "options": [],
+  "source": "@canadian-tire",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "canadian-tire",
+  "type": "DOMAIN",
+  "value": "canadiantire.ca",
+  "options": [],
+  "source": "@canadian-tire",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trendyol",
+  "type": "DOMAIN",
+  "value": "www.trendyol.com",
+  "options": [],
+  "source": "@trendyol",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trendyol",
+  "type": "DOMAIN",
+  "value": "trendyol.com",
+  "options": [],
+  "source": "@trendyol",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myntra",
+  "type": "DOMAIN",
+  "value": "www.myntra.com",
+  "options": [],
+  "source": "@myntra",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myntra",
+  "type": "DOMAIN",
+  "value": "myntra.com",
+  "options": [],
+  "source": "@myntra",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ajio",
+  "type": "DOMAIN",
+  "value": "www.ajio.com",
+  "options": [],
+  "source": "@ajio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ajio",
+  "type": "DOMAIN",
+  "value": "ajio.com",
+  "options": [],
+  "source": "@ajio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yahoo-shopping-jp",
+  "type": "DOMAIN",
+  "value": "shopping.yahoo.co.jp",
+  "options": [],
+  "source": "@yahoo-shopping-jp",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wildberries",
+  "type": "DOMAIN",
+  "value": "www.wildberries.ru",
+  "options": [],
+  "source": "@wildberries",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wildberries",
+  "type": "DOMAIN",
+  "value": "wildberries.ru",
+  "options": [],
+  "source": "@wildberries",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "magazine-luiza",
+  "type": "DOMAIN",
+  "value": "www.magazineluiza.com.br",
+  "options": [],
+  "source": "@magazine-luiza",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "magazine-luiza",
+  "type": "DOMAIN",
+  "value": "magazineluiza.com.br",
+  "options": [],
+  "source": "@magazine-luiza",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "liverpool-mx",
+  "type": "DOMAIN",
+  "value": "www.liverpool.com.mx",
+  "options": [],
+  "source": "@liverpool-mx",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "liverpool-mx",
+  "type": "DOMAIN",
+  "value": "liverpool.com.mx",
+  "options": [],
+  "source": "@liverpool-mx",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "www.lazada.sg",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "www.lazada.com.my",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "www.lazada.co.th",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "www.lazada.com.ph",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "www.lazada.co.id",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "www.lazada.vn",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "lazada.sg",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "lazada.com.my",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "lazada.co.th",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "lazada.com.ph",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "lazada.co.id",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lazada",
+  "type": "DOMAIN",
+  "value": "lazada.vn",
+  "options": [],
+  "source": "@lazada",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mercado-libre",
+  "type": "DOMAIN",
+  "value": "www.mercadolibre.com.mx",
+  "options": [],
+  "source": "@mercado-libre",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mercado-libre",
+  "type": "DOMAIN",
+  "value": "www.mercadolibre.com.ar",
+  "options": [],
+  "source": "@mercado-libre",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mercado-libre",
+  "type": "DOMAIN",
+  "value": "www.mercadolivre.com.br",
+  "options": [],
+  "source": "@mercado-libre",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
   "owner": "cern",
   "type": "DOMAIN",
   "value": "repository.cern",
@@ -97449,6 +99330,42 @@
   "options": [],
   "source": "@exact-bandcamp-get.bandcamp.help",
   "version": "2026-12-22",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gemini",
+  "type": "DOMAIN",
+  "value": "ai.dev",
+  "options": [],
+  "source": "@exact-gemini-ai.dev",
+  "version": "2026-12-29",
+  "status": "reviewed"
+ },
+ {
+  "owner": "geetest",
+  "type": "DOMAIN",
+  "value": "gcaptcha4.geevisit.com",
+  "options": [],
+  "source": "@exact-geetest-gcaptcha4.geevisit.com",
+  "version": "2026-12-29",
+  "status": "reviewed"
+ },
+ {
+  "owner": "geetest",
+  "type": "DOMAIN",
+  "value": "gcaptcha4.gsensebot.com",
+  "options": [],
+  "source": "@exact-geetest-gcaptcha4.gsensebot.com",
+  "version": "2026-12-29",
+  "status": "reviewed"
+ },
+ {
+  "owner": "geetest",
+  "type": "DOMAIN",
+  "value": "static.geevisit.com",
+  "options": [],
+  "source": "@exact-geetest-static.geevisit.com",
+  "version": "2026-12-29",
   "status": "reviewed"
  }
 ]

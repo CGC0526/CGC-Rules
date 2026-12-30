@@ -18,6 +18,7 @@ payload:
   - "DOMAIN-SUFFIX,googleusercontent.com"
   - "DOMAIN,ai.google.dev"
   - "DOMAIN-SUFFIX,deepmind.google"
+  - "DOMAIN,ai.dev"
   - "DOMAIN-SUFFIX,gmail.com"
   - "DOMAIN-SUFFIX,youtube.com"
   - "DOMAIN-SUFFIX,youtube-nocookie.com"

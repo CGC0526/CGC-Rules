@@ -13,3 +13,5 @@ payload:
   - "DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com"
   - "DOMAIN,coding-intl.dashscope.aliyuncs.com"
   - "DOMAIN,modelstudio.console.alibabacloud.com"
+  - "DOMAIN,coding.dashscope.aliyuncs.com"
+  - "DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com"

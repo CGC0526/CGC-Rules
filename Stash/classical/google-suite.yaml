@@ -36,3 +36,4 @@ payload:
   - "DOMAIN-SUFFIX,youtube.com.sg"
   - "DOMAIN,ai.google.dev"
   - "DOMAIN-SUFFIX,deepmind.google"
+  - "DOMAIN,ai.dev"

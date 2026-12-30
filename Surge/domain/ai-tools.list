@@ -25,6 +25,7 @@ cdn.openaimerge.com
 ai.google.dev
 geminiweb-pa.clients.google.com
 .deepmind.google
+ai.dev
 copilot.microsoft.com
 copilot.cloud.microsoft
 .grok.com
@@ -85,6 +86,8 @@ trial.cn-hongkong.maas.aliyuncs.com
 token-plan.ap-southeast-1.maas.aliyuncs.com
 coding-intl.dashscope.aliyuncs.com
 modelstudio.console.alibabacloud.com
+coding.dashscope.aliyuncs.com
+token-plan.cn-beijing.maas.aliyuncs.com
 chatglm.cn
 open.bigmodel.cn
 z.ai

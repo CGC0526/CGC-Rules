@@ -51,6 +51,9 @@ DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,hcaptchastatus.com
 DOMAIN-SUFFIX,geetest.com
 DOMAIN,geetest.datasink.sensorsdata.cn
+DOMAIN,gcaptcha4.geevisit.com
+DOMAIN,gcaptcha4.gsensebot.com
+DOMAIN,static.geevisit.com
 DOMAIN-SUFFIX,eset.com
 DOMAIN-SUFFIX,eset.eu
 DOMAIN-SUFFIX,eset.sk

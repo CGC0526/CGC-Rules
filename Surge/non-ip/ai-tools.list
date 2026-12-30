@@ -25,6 +25,7 @@ DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN,ai.google.dev
 DOMAIN,geminiweb-pa.clients.google.com
 DOMAIN-SUFFIX,deepmind.google
+DOMAIN,ai.dev
 DOMAIN,copilot.microsoft.com
 DOMAIN,copilot.cloud.microsoft
 DOMAIN-SUFFIX,grok.com
@@ -85,6 +86,8 @@ DOMAIN,trial.cn-hongkong.maas.aliyuncs.com
 DOMAIN,token-plan.ap-southeast-1.maas.aliyuncs.com
 DOMAIN,coding-intl.dashscope.aliyuncs.com
 DOMAIN,modelstudio.console.alibabacloud.com
+DOMAIN,coding.dashscope.aliyuncs.com
+DOMAIN,token-plan.cn-beijing.maas.aliyuncs.com
 DOMAIN,chatglm.cn
 DOMAIN,open.bigmodel.cn
 DOMAIN,z.ai

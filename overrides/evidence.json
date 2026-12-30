@@ -35,7 +35,7 @@
     "https://pubs.rsna.org/",
     "https://www.thelancet.com/",
     "https://www.sciencedirect.com/",
-    "https://doi.org/",
+    "https://www.doi.org/",
     "https://www.ajronline.org/",
     "https://www.cnki.net/"
   ],
@@ -63,8 +63,8 @@
   ],
   "@apple-pay": [
     "https://support.apple.com/en-us/101555",
-    "https://apple-pay-gateway.apple.com/",
-    "https://apple-pay-gateway-cert.apple.com/",
+    "https://developer.apple.com/documentation/applepayontheweb/applepaysession/onvalidatemerchant",
+    "https://developer.apple.com/documentation/applepaywebmerchantregistrationapi/",
     "https://smp-paymentservices.apple.com/"
   ],
   "@app-store": [
@@ -91,7 +91,7 @@
   "@google-maps": [
     "https://maps.google.com/",
     "https://maps.googleapis.com/",
-    "https://maps.gstatic.com/",
+    "https://developers.google.com/maps/domains",
     "https://maps.google.cn/"
   ],
   "@google-drive": [
@@ -103,16 +103,16 @@
   ],
   "@google-photos": [
     "https://photos.google.com/",
-    "https://photoslibrary.googleapis.com/"
+    "https://developers.google.com/photos/library/reference/rest"
   ],
   "@google-docs": [
     "https://docs.google.com/",
     "https://slides.google.com/",
     "https://sheets.google.com/",
     "https://forms.google.com/",
-    "https://docs.googleapis.com/",
-    "https://sheets.googleapis.com/",
-    "https://slides.googleapis.com/",
+    "https://developers.google.com/workspace/docs/api/reference/rest",
+    "https://developers.google.com/workspace/sheets/api/reference/rest?apix=true",
+    "https://developers.google.com/workspace/slides/api/reference/rest",
     "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings"
   ],
   "@google-meet": [
@@ -122,8 +122,8 @@
   "@google-cloud": [
     "https://cloud.google.com/",
     "https://console.cloud.google.com/",
-    "https://storage.googleapis.com/",
-    "https://cloudresourcemanager.googleapis.com/"
+    "https://docs.cloud.google.com/storage/docs/request-endpoints",
+    "https://docs.cloud.google.com/resource-manager/reference/rest"
   ],
   "@google-search": [
     "https://www.google.com/",
@@ -164,7 +164,7 @@
     "https://marketplace.visualstudio.com/"
   ],
   "@azure-devops": [
-    "https://dev.azure.com/",
+    "https://learn.microsoft.com/en-us/azure/devops/organizations/security/allow-list-ip-url?view=azure-devops",
     "https://pkgs.dev.azure.com/"
   ],
   "@kimi": [
@@ -177,9 +177,9 @@
     "https://qwen.ai/",
     "https://www.qianwen.com/",
     "https://bailian.console.aliyun.com/",
-    "https://dashscope.aliyuncs.com/",
-    "https://dashscope-intl.aliyuncs.com/",
-    "https://www.alibabacloud.com/help/en/model-studio/base-url"
+    "https://help.aliyun.com/en/model-studio/qwen-api-via-dashscope",
+    "https://www.alibabacloud.com/help/en/model-studio/base-url",
+    "https://help.aliyun.com/zh/model-studio/error-code-start"
   ],
   "@zhipu": [
     "https://chatglm.cn/",
@@ -237,7 +237,7 @@
   ],
   "@pypi": [
     "https://pypi.org/",
-    "https://files.pythonhosted.org/"
+    "https://docs.pypi.org/api/index-api/"
   ],
   "@rust-crates": [
     "https://crates.io/"
@@ -339,8 +339,8 @@
     "https://api.map.baidu.com/"
   ],
   "@wechat-pay-api": [
-    "https://api.mch.weixin.qq.com/",
-    "https://api2.mch.weixin.qq.com/"
+    "https://pay.wechatpay.cn/doc/brand/4015596635",
+    "https://pay.wechatpay.cn/doc/v3/merchant/4012525171"
   ],
   "@pcdn": [
     "https://github.com/privacy-protection-tools/anti-AD/issues/1121",
@@ -544,7 +544,7 @@
     "https://www.mintmobile.com/"
   ],
   "@visible": [
-    "https://www.visible.com/"
+    "https://www.visible.com/m/home"
   ],
   "@usmobile": [
     "https://www.usmobile.com/"
@@ -811,7 +811,7 @@
     "https://developer.smartthings.com/"
   ],
   "@medscape": [
-    "https://help.medscape.com/hc/en-us/articles/5019897522061-About-Medscape-Tools-Reference",
+    "https://help.medscape.com/hc/en-us/articles/55756935657620-About-Medscape-Tools-Reference",
     "https://help.medscape.com/hc/en-us/articles/55756969511572-How-do-I-install-and-use-the-Medscape-app"
   ],
   "@trustwave": [
@@ -1951,5 +1951,312 @@
   ],
   "@tencent-meeting-cn": [
     "https://meeting.tencent.com/support/topic/1929/"
+  ],
+  "@exact-gemini-ai.dev": [
+    "https://cloud.google.com/blog/topics/developers-practitioners/getting-started-with-gemini-3-hello-world-with-gemini-3-flash"
+  ],
+  "@exact-geetest-gcaptcha4.geevisit.com": [
+    "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/"
+  ],
+  "@exact-geetest-gcaptcha4.gsensebot.com": [
+    "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/"
+  ],
+  "@exact-geetest-static.geevisit.com": [
+    "https://docs.geetest.com/BehaviorVerification/BusinessDisasterRecovery/"
+  ],
+  "@amazon-retail-overseas": [
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/locale-reference",
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/concepts/common-request-headers-and-parameters",
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/api-reference/resources/images",
+    "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/get-started/using-curl"
+  ],
+  "@washington-post": [
+    "https://corporate.washingtonpost.com/about",
+    "https://www.washingtonpost.com/discussions/2021/01/01/about-the-post/"
+  ],
+  "@iherb": [
+    "https://www.iherb.com/info/about/"
+  ],
+  "@bh-photo-video": [
+    "https://www.bhphotovideo.com/explora/about-us",
+    "https://www.bhphotovideo.com/c/find/shared/b2bHub/about.jsp"
+  ],
+  "@mercari": [
+    "https://about.mercari.com/en/about/",
+    "https://www.mercari.com/",
+    "https://static.jp.mercari.com/welcome",
+    "https://help.jp.mercari.com/guide/articles/821/"
+  ],
+  "@ssense": [
+    "https://www.ssense.com/en-us",
+    "https://www.ssense.com/en-gb/customer-service/about-us"
+  ],
+  "@stockx": [
+    "https://stockx.com/about/how-it-works/",
+    "https://stockx.com/about/company/"
+  ],
+  "@sephora": [
+    "https://www.sephora.com/beauty/about-us"
+  ],
+  "@nine-news-dedicated": [
+    "https://www.nineforbrands.com.au/media-release/laurie-oakes-set-to-retire/"
+  ],
+  "@nbc-news": [
+    "https://www.nbcnews.com/information/nbc-news-info/about-nbc-news-digital-n1232178"
+  ],
+  "@abc-news": [
+    "https://abcnews.com/"
+  ],
+  "@cbs-news": [
+    "https://www.cbsnews.com/"
+  ],
+  "@npr": [
+    "https://media.npr.org/documents/about/press/NPR_Fact_Sheet.pdf#page=1"
+  ],
+  "@fox-news": [
+    "https://www.foxnews.com/"
+  ],
+  "@time-magazine": [
+    "https://time.com/"
+  ],
+  "@axios": [
+    "https://www.axios.com/"
+  ],
+  "@politico": [
+    "https://www.politico.com/news/2025/02/06/politico-note-to-readers-00202917"
+  ],
+  "@the-atlantic": [
+    "https://www.theatlantic.com/"
+  ],
+  "@fortune": [
+    "https://fortune.com/"
+  ],
+  "@marketwatch": [
+    "https://www.marketwatch.com/"
+  ],
+  "@investopedia": [
+    "https://www.investopedia.com/about-us-5093223"
+  ],
+  "@fox-business": [
+    "https://www.foxbusiness.com/"
+  ],
+  "@yahoo-finance": [
+    "https://finance.yahoo.com/news/"
+  ],
+  "@independent-news": [
+    "https://www.independent.co.uk/us"
+  ],
+  "@le-monde": [
+    "https://www.lemonde.fr/"
+  ],
+  "@straits-times": [
+    "https://www.straitstimes.com/global"
+  ],
+  "@channel-news-asia": [
+    "https://www.channelnewsasia.com/"
+  ],
+  "@korea-herald": [
+    "https://www.koreaherald.com/"
+  ],
+  "@yonhap-news": [
+    "https://en.yna.co.kr/"
+  ],
+  "@japan-times": [
+    "https://www.japantimes.co.jp/about-us/corporate-profile/"
+  ],
+  "@sky-news": [
+    "https://news.sky.com/"
+  ],
+  "@euronews": [
+    "https://www.euronews.com/"
+  ],
+  "@handelsblatt": [
+    "https://www.handelsblatt.com/"
+  ],
+  "@el-pais": [
+    "https://elpais.com/"
+  ],
+  "@ansa-news": [
+    "https://www.ansa.it/"
+  ],
+  "@korea-times": [
+    "https://www.koreatimes.co.kr/"
+  ],
+  "@economic-times-india": [
+    "https://economictimes.indiatimes.com/"
+  ],
+  "@times-of-india": [
+    "https://timesofindia.indiatimes.com/us"
+  ],
+  "@the-street": [
+    "https://www.thestreet.com/"
+  ],
+  "@financial-news-london": [
+    "https://www.fnlondon.com/"
+  ],
+  "@usa-today": [
+    "https://www.usatodayco.com/brands/",
+    "https://www.sec.gov/Archives/edgar/data/1579684/000157968421000009/gci-20201231.htm"
+  ],
+  "@telegraph-news": [
+    "https://telegraphmediagroup.com/what-we-do/"
+  ],
+  "@france24-news": [
+    "https://static.france24.com/infographies/presse/presskit_en.pdf#page=18"
+  ],
+  "@rfi-news": [
+    "https://www.francemm.com/dp/rfi/fr/78-RFI-Les-voix-du-monde.html"
+  ],
+  "@aliexpress": [
+    "https://www.alibabagroup.com/en-US/document-1491214970262650880"
+  ],
+  "@temu": [
+    "https://www.temu.com/",
+    "https://temu.com/"
+  ],
+  "@shein": [
+    "https://www.shein.com/",
+    "https://shein.com/"
+  ],
+  "@etsy": [
+    "https://www.etsy.com/",
+    "https://etsy.com/"
+  ],
+  "@asos": [
+    "https://www.asos.com/",
+    "https://asos.com/"
+  ],
+  "@zalando": [
+    "https://www.zalando.com/",
+    "https://zalando.com/"
+  ],
+  "@vinted": [
+    "https://www.vinted.com/",
+    "https://vinted.com/"
+  ],
+  "@tesco": [
+    "https://www.tesco.com/",
+    "https://tesco.com/"
+  ],
+  "@argos": [
+    "https://www.argos.co.uk/",
+    "https://argos.co.uk/"
+  ],
+  "@otto-retail": [
+    "https://www.otto.de/",
+    "https://otto.de/"
+  ],
+  "@flipkart": [
+    "https://www.flipkart.com/",
+    "https://flipkart.com/"
+  ],
+  "@macys": [
+    "https://www.macys.com/",
+    "https://macys.com/"
+  ],
+  "@kohls": [
+    "https://www.kohls.com/",
+    "https://kohls.com/"
+  ],
+  "@lowes": [
+    "https://www.lowes.com/",
+    "https://lowes.com/"
+  ],
+  "@samsclub-us": [
+    "https://www.samsclub.com/",
+    "https://samsclub.com/"
+  ],
+  "@john-lewis": [
+    "https://www.johnlewis.com/"
+  ],
+  "@marks-spencer": [
+    "https://www.marksandspencer.com/",
+    "https://marksandspencer.com/"
+  ],
+  "@sainsburys": [
+    "https://www.sainsburys.co.uk/",
+    "https://sainsburys.co.uk/"
+  ],
+  "@mediamarkt-de": [
+    "https://www.mediamarkt.de/",
+    "https://mediamarkt.de/"
+  ],
+  "@fnac": [
+    "https://www.fnac.com/",
+    "https://fnac.com/"
+  ],
+  "@darty": [
+    "https://www.darty.com/",
+    "https://darty.com/"
+  ],
+  "@decathlon-us": [
+    "https://www.decathlon.com/",
+    "https://decathlon.com/"
+  ],
+  "@bol": [
+    "https://www.bol.com/nl/nl/",
+    "https://bol.com/"
+  ],
+  "@kmart-au": [
+    "https://www.kmart.com.au/",
+    "https://kmart.com.au/"
+  ],
+  "@bigw-au": [
+    "https://www.bigw.com.au/"
+  ],
+  "@woolworths-au": [
+    "https://www.woolworths.com.au/",
+    "https://woolworths.com.au/"
+  ],
+  "@canadian-tire": [
+    "https://www.canadiantire.ca/en.html",
+    "https://canadiantire.ca/"
+  ],
+  "@trendyol": [
+    "https://www.trendyol.com/",
+    "https://trendyol.com/"
+  ],
+  "@myntra": [
+    "https://www.myntra.com/",
+    "https://myntra.com/"
+  ],
+  "@ajio": [
+    "https://www.ajio.com/",
+    "https://ajio.com/"
+  ],
+  "@yahoo-shopping-jp": [
+    "https://shopping.yahoo.co.jp/"
+  ],
+  "@wildberries": [
+    "https://www.wildberries.ru/",
+    "https://wildberries.ru/"
+  ],
+  "@magazine-luiza": [
+    "https://www.magazineluiza.com.br/",
+    "https://magazineluiza.com.br/"
+  ],
+  "@liverpool-mx": [
+    "https://www.liverpool.com.mx/tienda/home",
+    "https://liverpool.com.mx/"
+  ],
+  "@lazada": [
+    "https://www.lazada.sg/",
+    "https://www.lazada.com.my/",
+    "https://www.lazada.co.th/",
+    "https://www.lazada.com.ph/",
+    "https://www.lazada.co.id/",
+    "https://www.lazada.vn/",
+    "https://lazada.sg/",
+    "https://lazada.com.my/",
+    "https://lazada.co.th/",
+    "https://lazada.com.ph/",
+    "https://lazada.co.id/",
+    "https://lazada.vn/"
+  ],
+  "@mercado-libre": [
+    "https://news.mercadolibre.com/en/what-is-mercado-libre",
+    "https://www.mercadolibre.com.mx/",
+    "https://www.mercadolibre.com.ar/",
+    "https://www.mercadolivre.com.br/l/lojas-oficiais"
   ]
 }
