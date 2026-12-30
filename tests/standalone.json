@@ -1884,5 +1884,54 @@
       "sub.www.mercadolivre.com.br",
       "www.mercadolivre.com.br.invalid"
     ]
+  ],
+  "bilibili": [
+    [
+      "bilibili.com",
+      "b23.tv",
+      "biliapi.com",
+      "biliapi.net",
+      "acg.tv",
+      "acgvideo.com",
+      "bili22.cn",
+      "bili23.cn",
+      "bili33.cn",
+      "bili2233.cn",
+      "bilibili.tv",
+      "biliintl.com",
+      "hdslb.com",
+      "hdslb.org",
+      "bilivideo.cn",
+      "bilivideo.com",
+      "bilivideo.net",
+      "biliimg.com",
+      "bilicdn1.com",
+      "bilicdn2.com",
+      "bilicdn3.com",
+      "api.biliapi.net",
+      "up.bilivideo.com",
+      "i0.hdslb.com",
+      "live-comet.mcdn.bilivideo.cn",
+      "www.bilibili.tv",
+      "api.biliintl.com"
+    ],
+    [
+      "biligame.com",
+      "api.biligame.com",
+      "biligame.net",
+      "bilibiligame.cn",
+      "bilibiligame.net",
+      "bilibiligame.co",
+      "maoer.com",
+      "missevan.com",
+      "bilicomics.com",
+      "bilibilipay.com",
+      "notbilibili.com",
+      "bilibili.com.invalid",
+      "notbilivideo.com",
+      "biliintl.com.invalid",
+      "unrelated.akamaized.net",
+      "iqiyi.com"
+    ]
   ]
 }

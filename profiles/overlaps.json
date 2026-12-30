@@ -1236,6 +1236,60 @@
     "bestbuy.info"
   ],
   [
+    "bilibili",
+    "bilicdn1.com",
+    "bilibili-cdn",
+    "bilicdn1.com"
+  ],
+  [
+    "bilibili",
+    "bilicdn2.com",
+    "bilibili-cdn",
+    "bilicdn2.com"
+  ],
+  [
+    "bilibili",
+    "bilicdn3.com",
+    "bilibili-cdn",
+    "bilicdn3.com"
+  ],
+  [
+    "bilibili",
+    "biliimg.com",
+    "bilibili-cdn",
+    "biliimg.com"
+  ],
+  [
+    "bilibili",
+    "bilivideo.cn",
+    "bilibili-cdn",
+    "bilivideo.cn"
+  ],
+  [
+    "bilibili",
+    "bilivideo.com",
+    "bilibili-cdn",
+    "bilivideo.com"
+  ],
+  [
+    "bilibili",
+    "bilivideo.net",
+    "bilibili-cdn",
+    "bilivideo.net"
+  ],
+  [
+    "bilibili",
+    "hdslb.com",
+    "bilibili-cdn",
+    "hdslb.com"
+  ],
+  [
+    "bilibili",
+    "hdslb.org",
+    "bilibili-cdn",
+    "hdslb.org"
+  ],
+  [
     "copilot",
     "copilot.cloud.microsoft",
     "microsoft",
@@ -2762,6 +2816,12 @@
   [
     "httpdns",
     "httpdns.bilivideo.com",
+    "bilibili",
+    "bilivideo.com"
+  ],
+  [
+    "httpdns",
+    "httpdns.bilivideo.com",
     "bilibili-cdn",
     "bilivideo.com"
   ],
@@ -3094,6 +3154,12 @@
     "ozon.ru",
     "ozon-retail-overseas",
     "ozon.ru"
+  ],
+  [
+    "pcdn",
+    "pcdn.biliapi.net",
+    "bilibili",
+    "biliapi.net"
   ],
   [
     "pinterest",

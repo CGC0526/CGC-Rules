@@ -55,7 +55,7 @@
   "store.steampowered.com": "steam",
   "www.wikipedia.org": "wikimedia",
   "pcdn.biliapi.net": "pcdn",
-  "live-comet.mcdn.bilivideo.cn": "bilibili-cdn",
+  "live-comet.mcdn.bilivideo.cn": "bilibili",
   "www.acr.org": "acr",
   "www.rsna.org": "rsna",
   "www.nccn.org": "nccn",
@@ -3392,5 +3392,12 @@
   "ajio.com": "ajio",
   "asos.com": "asos",
   "wildberries.ru": "wildberries",
-  "lazada.sg": "lazada"
+  "lazada.sg": "lazada",
+  "api.biliapi.net": "bilibili",
+  "i0.hdslb.com": "bilibili",
+  "httpdns.bilivideo.com": "httpdns",
+  "www.bilibili.tv": "bilibili",
+  "biliintl.com": "bilibili",
+  "bilibili.com.invalid": null,
+  "api.bilibiligame.cn": "bilibili-game"
 }
