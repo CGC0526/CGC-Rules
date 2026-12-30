@@ -177,9 +177,9 @@
     "https://qwen.ai/",
     "https://www.qianwen.com/",
     "https://bailian.console.aliyun.com/",
-    "https://dashscope.aliyuncs.com/",
-    "https://dashscope-intl.aliyuncs.com/",
-    "https://www.alibabacloud.com/help/en/model-studio/base-url"
+    "https://help.aliyun.com/en/model-studio/qwen-api-via-dashscope",
+    "https://www.alibabacloud.com/help/en/model-studio/base-url",
+    "https://help.aliyun.com/zh/model-studio/error-code-start"
   ],
   "@zhipu": [
     "https://chatglm.cn/",
