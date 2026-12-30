@@ -1549,5 +1549,337 @@
     "related": [
       "farfetch"
     ]
+  },
+  "shopee-retail-overseas": {
+    "role": "海外消费零售专用站点",
+    "related": [
+      "shopee"
+    ]
+  },
+  "ikea-retail-overseas": {
+    "role": "海外消费零售专用站点",
+    "related": [
+      "ikea"
+    ]
+  },
+  "muji-retail-overseas": {
+    "role": "海外消费零售专用站点",
+    "related": [
+      "muji"
+    ]
+  },
+  "adidas-retail-overseas": {
+    "role": "海外消费零售专用站点",
+    "related": [
+      "adidas"
+    ]
+  },
+  "ozon-retail-overseas": {
+    "role": "海外消费零售专用站点",
+    "related": [
+      "ozon"
+    ]
+  },
+  "nine-news-dedicated": {
+    "role": "海外新闻财经专用站点",
+    "related": [
+      "9news"
+    ]
+  },
+  "nbc-news": {
+    "role": "海外新闻财经专用站点",
+    "related": [
+      "nbcuniversal"
+    ]
+  },
+  "abc-news": {
+    "role": "海外新闻财经专用站点",
+    "related": [
+      "abc"
+    ]
+  },
+  "cbs-news": {
+    "role": "海外新闻财经专用站点",
+    "related": [
+      "cbs"
+    ]
+  },
+  "npr": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "fox-news": {
+    "role": "海外新闻财经专用站点",
+    "related": [
+      "fox"
+    ]
+  },
+  "time-magazine": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "axios": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "politico": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "the-atlantic": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "fortune": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "marketwatch": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "investopedia": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "fox-business": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "yahoo-finance": {
+    "role": "海外新闻财经专用站点",
+    "related": [
+      "yahoo"
+    ]
+  },
+  "independent-news": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "le-monde": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "straits-times": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "channel-news-asia": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "korea-herald": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "yonhap-news": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "japan-times": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "sky-news": {
+    "role": "海外新闻财经专用站点",
+    "related": [
+      "sky"
+    ]
+  },
+  "euronews": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "handelsblatt": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "el-pais": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "ansa-news": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "korea-times": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "economic-times-india": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "times-of-india": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "the-street": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "financial-news-london": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "usa-today": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "telegraph-news": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "france24-news": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "rfi-news": {
+    "role": "海外新闻财经专用站点",
+    "related": []
+  },
+  "aliexpress": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "temu": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "shein": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "etsy": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "asos": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "zalando": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "vinted": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "tesco": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "argos": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "otto-retail": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "flipkart": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "macys": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "kohls": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "lowes": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "samsclub-us": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "john-lewis": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "marks-spencer": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "sainsburys": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "mediamarkt-de": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "fnac": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "darty": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "decathlon-us": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "bol": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "kmart-au": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "bigw-au": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "woolworths-au": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "canadian-tire": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "trendyol": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "myntra": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "ajio": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "yahoo-shopping-jp": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "wildberries": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "magazine-luiza": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "liverpool-mx": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "lazada": {
+    "role": "海外消费零售专用站点",
+    "related": []
+  },
+  "mercado-libre": {
+    "role": "海外消费零售专用站点",
+    "related": []
   }
 }

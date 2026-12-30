@@ -1,5 +1,35 @@
 [
   [
+    "9news",
+    "9news.com.au",
+    "nine-news-dedicated",
+    "9news.com.au"
+  ],
+  [
+    "9news",
+    "www.9news.com.au",
+    "nine-news-dedicated",
+    "www.9news.com.au"
+  ],
+  [
+    "adidas",
+    "adidas.com.co",
+    "adidas-retail-overseas",
+    "adidas.com.co"
+  ],
+  [
+    "adidas",
+    "adidas.de",
+    "adidas-retail-overseas",
+    "adidas.de"
+  ],
+  [
+    "adidas",
+    "adidas.fr",
+    "adidas-retail-overseas",
+    "adidas.fr"
+  ],
+  [
     "ads",
     "pagead.l.google.com",
     "google",
@@ -2766,6 +2796,42 @@
     "icloud.com"
   ],
   [
+    "ikea",
+    "ikea.co.de",
+    "ikea-retail-overseas",
+    "ikea.co.de"
+  ],
+  [
+    "ikea",
+    "ikea.co.uk",
+    "ikea-retail-overseas",
+    "ikea.co.uk"
+  ],
+  [
+    "ikea",
+    "ikea.com.de",
+    "ikea-retail-overseas",
+    "ikea.com.de"
+  ],
+  [
+    "ikea",
+    "ikea.de",
+    "ikea-retail-overseas",
+    "ikea.de"
+  ],
+  [
+    "ikea",
+    "ikea.fr",
+    "ikea-retail-overseas",
+    "ikea.fr"
+  ],
+  [
+    "ikea",
+    "ikea.jp",
+    "ikea-retail-overseas",
+    "ikea.jp"
+  ],
+  [
     "journals",
     "doi.org",
     "doi",
@@ -2952,6 +3018,30 @@
     "microsoft.com"
   ],
   [
+    "muji",
+    "muji.com.hk",
+    "muji-retail-overseas",
+    "muji.com.hk"
+  ],
+  [
+    "muji",
+    "muji.eu",
+    "muji-retail-overseas",
+    "muji.eu"
+  ],
+  [
+    "muji",
+    "muji.tw",
+    "muji-retail-overseas",
+    "muji.tw"
+  ],
+  [
+    "muji",
+    "muji.us",
+    "muji-retail-overseas",
+    "muji.us"
+  ],
+  [
     "notebooklm",
     "notebooklm.google.com",
     "google",
@@ -2986,6 +3076,24 @@
     "outlook.cloud.microsoft",
     "microsoft",
     "cloud.microsoft"
+  ],
+  [
+    "ozon",
+    "ozon.by",
+    "ozon-retail-overseas",
+    "ozon.by"
+  ],
+  [
+    "ozon",
+    "ozon.kz",
+    "ozon-retail-overseas",
+    "ozon.kz"
+  ],
+  [
+    "ozon",
+    "ozon.ru",
+    "ozon-retail-overseas",
+    "ozon.ru"
   ],
   [
     "pinterest",
@@ -3064,6 +3172,42 @@
     "spoprod-a.akamaihd.net",
     "akamai",
     "akamaihd.net"
+  ],
+  [
+    "shopee",
+    "shopee.cl",
+    "shopee-retail-overseas",
+    "shopee.cl"
+  ],
+  [
+    "shopee",
+    "shopee.com.co",
+    "shopee-retail-overseas",
+    "shopee.com.co"
+  ],
+  [
+    "shopee",
+    "shopee.fr",
+    "shopee-retail-overseas",
+    "shopee.fr"
+  ],
+  [
+    "shopee",
+    "shopee.in",
+    "shopee-retail-overseas",
+    "shopee.in"
+  ],
+  [
+    "shopee",
+    "shopee.tw",
+    "shopee-retail-overseas",
+    "shopee.tw"
+  ],
+  [
+    "sky-news",
+    "news.sky.com",
+    "sky",
+    "sky.com"
   ],
   [
     "supercell",
@@ -3232,6 +3376,12 @@
     "ha.api.io.mi.com",
     "xiaomi",
     "mi.com"
+  ],
+  [
+    "yahoo-finance",
+    "finance.yahoo.com",
+    "yahoo",
+    "yahoo.com"
   ],
   [
     "youtube",
