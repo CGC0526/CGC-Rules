@@ -39,7 +39,7 @@ def valid_url(url):
             not p.username and not p.password and port in (None,443) and
             p.hostname not in ('localhost','127.0.0.1') and not p.hostname.endswith(('.local','.internal')))
 
-def probe(url, opener=None):
+def probe(url, opener=None, *, metadata=None):
     if not valid_url(url):return 'invalid-reference',None
     opener=opener or build_opener(NoRedirect)
     for method in ('HEAD','GET'):
@@ -50,6 +50,10 @@ def probe(url, opener=None):
                 status=response.status
         except HTTPError as exc:
             status=exc.code
+            if metadata is not None and 300 <= status < 400 and exc.headers:
+                target = exc.headers.get('Location')
+                if target:
+                    metadata['targetHash'] = hashlib.sha256(target.encode()).hexdigest()
             exc.close()
         except (URLError,TimeoutError,OSError):
             return 'unreachable',None
@@ -97,13 +101,18 @@ def run_watch(path='profiles/official-watch.json'):
                 print(f'- {k}: {status}; {len(missing)} anchors need review',file=out)
     return rows
 
+def inspect_reference(url):
+    metadata = {}
+    return (*probe(url, metadata=metadata), metadata)
+
+
 def run(all_refs=False, day=None, evidence_path='overrides/evidence.json'):
     refs=references(json.loads(Path(evidence_path).read_text()))
     day=day if day is not None else datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).weekday()
     urls=[u for u in refs if all_refs or shard(u)==day]
     with ThreadPoolExecutor(6) as pool:
-        result=list(pool.map(probe,urls))
-    rows=[dict(url=u,sources=refs[u],status=s,code=c) for u,(s,c) in zip(urls,result)]
+        result=list(pool.map(inspect_reference,urls))
+    rows=[dict(url=u,sources=refs[u],status=s,code=c,**extra) for u,(s,c,extra) in zip(urls,result)]
     review=[r for r in rows if r['status']!='reachable']
     totals=Counter(r['status'] for r in rows)
     print('public references',len(refs),'checked',len(rows),'shard','all' if all_refs else day,'results',dict(totals))
