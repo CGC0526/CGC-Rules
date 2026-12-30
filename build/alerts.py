@@ -307,6 +307,39 @@ def load_history(current,attempt=1):
     if expired:return None,dict(expired,skippedRuns=skipped)
     return None,dict(state='bootstrap',reason='no previous main alert ledger found in last 30 completed runs',skippedRuns=skipped)
 
+def routine_reference_notice(row,event,level):
+    """Route routine evidence-link observations to a digest, not a rule fault."""
+    if (event!='new' or level!=1 or
+            row.get('state')!='open' or row.get('scope')!='reference' or
+            row.get('priority')!=1 or row.get('basePriority')!=1 or row.get('riskCodes')):
+        return False
+    members=row.get('members',[])
+    signals=row.get('signals',[])
+    if (not isinstance(members,list) or not isinstance(signals,list) or
+            len(members)!=1 or len(signals)!=1 or
+            not isinstance(members[0],(list,tuple)) or len(members[0])!=3 or
+            not isinstance(signals[0],dict)):
+        return False
+    family,url,scope=members[0]
+    if family!='reference' or scope!='reference':return False
+    try:
+        from urllib.parse import urlsplit
+        p=urlsplit(url)
+        if p.scheme!='https' or not p.hostname or p.username or p.password or p.port not in (None,443):
+            return False
+    except (TypeError,ValueError):
+        return False
+    signal=signals[0]
+    details=signal.get('details',{})
+    if not isinstance(details,dict):return False
+    status=details.get('httpStatus')
+    owners=details.get('owners')
+    if type(status) is not int or type(owners) is not int or owners<1:return False
+    return signal.get('family')=='reference' and signal.get('code')=='reference-review' and (
+        (signal.get('reason')=='redirect-review' and 300<=status<400) or
+        (signal.get('reason')=='blocked-or-limited' and status in (401,403,429)))
+
+
 def summary(ledger,notify=True):
     rows=ledger['issues']
     active=[(k,r) for k,r in rows.items() if r['state']=='open']
@@ -323,11 +356,18 @@ def summary(ledger,notify=True):
     if ledger['history'].get('expiredRuns'):
         lines.append(f"History: {ledger['history']['expiredRuns']} run(s) with expired ledgers; no inferred recovery.")
     if len(active)>60:lines.append(f'Full ledger includes {len(active)} open alerts.')
+    # Keep raw ledger and summary counts intact; only route annotation output.
+    routine=[n for n in ledger['notices'] if routine_reference_notice(rows[n[0]],n[1],n[2])]
+    if routine:
+        digest_line=f"{len(routine)} routine P1 reference redirect/access observation(s); evidence review pending, not evidence of a rule fault."
+        lines.append('- Reference maintenance digest: '+digest_line)
     if output:
         with open(output,'a',encoding='utf-8') as f:print('\n'.join(lines),file=f)
     if notify:
+        if routine:print('Reference maintenance digest: '+digest_line+' See ledger.')
         from collections import Counter
-        for (event,level),count in sorted(Counter((e,l) for _,e,l in ledger['notices']).items()):
+        for (event,level),count in sorted(Counter((e,l) for k,e,l in ledger['notices']
+                                                 if not routine_reference_notice(rows[k],e,l)).items()):
             cmd='notice' if event=='resolved' or level==1 else 'warning' if level==2 else 'error'
             print(f'::{cmd}::{count} source alert(s) {event} P{level}; see ledger')
         if ledger['history']['state']=='history-expired' or ledger['history'].get('expiredRuns'):
