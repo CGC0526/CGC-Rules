@@ -102,9 +102,15 @@ BULK_PATHS = frozenset((BULK_LOCK, BULK_DATA, COMPAT_LOCK))
 def bulk_rotation(old, new, old_compat, new_compat, old_raw, new_raw, protect):
     """Prove a same-source bulk rotation and its sole equivalent-alias record."""
     import hashlib
-    from build.bulk import parse as parse_bulk
-    from build.compat import semantic
+    import sys
+    # The CLI runs as python build/upstream.py, with build/ on sys.path.
+    # bulk.parse also needs the package root for build.compile.
+    root = str(Path(__file__).resolve().parent.parent)
     try:
+        if root not in sys.path:
+            sys.path.insert(0, root)
+        from build.bulk import parse as parse_bulk
+        from build.compat import semantic
         dynamic = {'commit','version','sourceUrl','licenseSourceUrl','count','sha256'}
         alias_dynamic = {'sourceRevision','sourceUrl','sha256','count','selectorSha256','semanticSha256','types'}
         def static(row, fields):

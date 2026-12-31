@@ -127,11 +127,32 @@ class Architecture(unittest.TestCase):
                     Path(directory).mkdir(parents=True,exist_ok=True)
                 Path('overrides/protect.txt').write_text('protected.example\n')
                 Path('overrides/evidence.json').write_text(json.dumps({'@hagezi-light':['https://example.org/'],'@ordinary':['https://example.com/']}))
+                # Exercise the same direct-script entry point used by CI, with
+                # independent offline checker stubs and a real committed source graph.
+                for name in ('upstream.py','source_gate.py','source_signals.py','bulk.py','compat.py','compile.py','verify.py'):
+                    Path('build',name).write_bytes((Path(start)/'build'/name).read_bytes())
+                for name in ('monitor','network_watch','bulk_watch','native_watch','compat_watch','geox_watch'):
+                    Path('build',name+'.py').write_text('print("offline fixture")\n')
+                Path('tests').mkdir()
+                Path('tests/region_source.py').write_text('print("offline fixture")\n')
                 write(old,oc,orr);git('add','.');git('commit','-qm','prior')
                 anchor=git('rev-parse','HEAD')
+                src=Path('build/source_gate.py')
+                src.write_text(src.read_text().replace(gate.BULK_GRAPH,anchor))
+                Path('manifest.json').write_text(json.dumps({'source':anchor}))
+                git('add','build/source_gate.py','manifest.json');git('commit','-qm','fixture published receipt')
+                prior=git('rev-parse','HEAD')
                 with patch.object(gate,'BULK_GRAPH',anchor):
                     write(new,nc,nrr);git('add','sources');git('commit','-qm','rotate');head=git('rev-parse','HEAD')
                     self.assertTrue(gate.independent_bulk(anchor,head,gate.BULK_PATHS))
+                    result=subprocess.run([sys.executable,'-E','build/upstream.py','--prior-stable',prior],
+                                          capture_output=True,text=True,timeout=30)
+                    self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+                    report=json.loads(Path('.audit/upstream/checks.json').read_text())
+                    self.assertEqual(report['baseline']['changedFamilies'],['bulk'])
+                    self.assertEqual(report['baseline']['dependencyProof'],anchor)
+                    self.assertTrue(report['releaseGatePassed'])
+
                     Path('overrides/evidence.json').write_text(json.dumps({'@hagezi-light':['https://example.org/'],'@ordinary':['https://example.net/']}))
                     git('add','overrides');git('commit','-qm','unrelated reference');self.assertTrue(gate.independent_bulk(anchor,git('rev-parse','HEAD'),gate.BULK_PATHS))
                     Path('overrides/evidence.json').write_text(json.dumps({'@hagezi-light':['https://changed.example/'],'@ordinary':['https://example.net/']}))
