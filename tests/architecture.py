@@ -73,6 +73,73 @@ class Architecture(unittest.TestCase):
             self.assertEqual(gate.decide(row,{'network'})[0],'retain')
             self.assertEqual(gate.decide(row,{'network',family})[0],'block')
 
+    def test_bulk_dependency_proof(self):
+        import gzip
+        import source_gate as gate
+        from build.compat import semantic
+        def fixture(commit,domain,version):
+            raw=(f'# Number of entries: 1\n# Version: {version}\n# Syntax: Domains (without subdomains)\n{domain}\n').encode()
+            base='https://raw.githubusercontent.com/hagezi/dns-blocklists/'
+            sha=hashlib.sha256(raw).hexdigest()
+            bulk=dict(id='ads-hagezi-light',project='hagezi/dns-blocklists',license='GPL-3.0',
+                      commit=commit,version=version,count=1,sha256=sha,
+                      sourceUrl=base+commit+'/wildcard/light-onlydomains.txt',
+                      licenseSourceUrl=base+commit+'/LICENSE',licenseSha256='a'*64,
+                      liveUrl=base+'main/wildcard/light-onlydomains.txt',licenseUrl=base+'main/LICENSE')
+            alias=dict(project=bulk['project'],pinnedExact=True,ruleType='DOMAIN-SET',
+                       reusePath='Surge/domain/ads-hagezi-light.list',outputPath='Surge/domain/ads-hagezi-light.list',
+                       count=1,liveUrl=bulk['liveUrl'],sourceUrl=bulk['sourceUrl'],sourceRevision=commit,sha256=sha,
+                       selectorSha256=hashlib.sha256((domain+'\n').encode()).hexdigest(),
+                       semanticSha256=semantic([('DOMAIN',domain,())]),types={'DOMAIN-SET':1})
+            return bulk,{gate.BULK_ALIAS:alias,'other':dict(unchanged=True)},raw
+        old,oc,orr=fixture('a'*40,'old.example','1')
+        new,nc,nrr=fixture('b'*40,'new.example','2')
+        args=[old,new,oc,nc,orr,nrr,set()]
+        self.assertTrue(gate.bulk_rotation(*args))
+        for field in ('sourceUrl','licenseSourceUrl','licenseSha256','commit','version','count','sha256','license'):
+            bad=copy.deepcopy(new);bad[field]='invalid'
+            self.assertFalse(gate.bulk_rotation(old,bad,oc,nc,orr,nrr,set()),field)
+        for field in ('reusePath','outputPath','project','sourceRevision','selectorSha256','semanticSha256','types','pinnedExact'):
+            bad=copy.deepcopy(nc);bad[gate.BULK_ALIAS][field]='invalid'
+            self.assertFalse(gate.bulk_rotation(old,new,oc,bad,orr,nrr,set()),field)
+        bad=copy.deepcopy(nc);bad['other']['unchanged']=False
+        self.assertFalse(gate.bulk_rotation(old,new,oc,bad,orr,nrr,set()))
+        self.assertFalse(gate.bulk_rotation(old,new,oc,nc,orr,nrr,{'new.example'}))
+        self.assertFalse(gate.bulk_rotation(old,new,oc,nc,orr,b'wrong',set()))
+        self.assertFalse(gate.independent_bulk('old','new',[gate.BULK_LOCK]))
+        for family in ('compat','geox'):
+            row=dict(source=family,status=1,evidence=[],signals=[dict(kind='critical')])
+            self.assertEqual(gate.decide(row,{'bulk'})[0],'block')
+            row['signals']=[dict(kind='drift')]
+            self.assertEqual(gate.decide(row,{'bulk'})[0],'retain')
+            self.assertEqual(gate.decide(row,{'bulk',family})[0],'block')
+        self.assertEqual(gate.decide(dict(source='bulk',status=1,evidence=[],signals=[dict(kind='drift')]),{'bulk'})[0],'block')
+        start=os.getcwd()
+        def git(*args):return subprocess.check_output(['git',*args],text=True).strip()
+        def write(b,c,r):
+            Path(gate.BULK_LOCK).write_text(json.dumps(b))
+            Path(gate.COMPAT_LOCK).write_text(json.dumps(c))
+            Path(gate.BULK_DATA).write_bytes(gzip.compress(r,mtime=0))
+        with tempfile.TemporaryDirectory() as tmp:
+            try:
+                os.chdir(tmp);git('init','-q');git('config','user.name','Test');git('config','user.email','test@example.org')
+                for directory in ('sources/bulk','sources/compat','overrides','build'):
+                    Path(directory).mkdir(parents=True,exist_ok=True)
+                Path('overrides/protect.txt').write_text('protected.example\n')
+                Path('overrides/evidence.json').write_text(json.dumps({'@hagezi-light':['https://example.org/'],'@ordinary':['https://example.com/']}))
+                write(old,oc,orr);git('add','.');git('commit','-qm','prior')
+                anchor=git('rev-parse','HEAD')
+                with patch.object(gate,'BULK_GRAPH',anchor):
+                    write(new,nc,nrr);git('add','sources');git('commit','-qm','rotate');head=git('rev-parse','HEAD')
+                    self.assertTrue(gate.independent_bulk(anchor,head,gate.BULK_PATHS))
+                    Path('overrides/evidence.json').write_text(json.dumps({'@hagezi-light':['https://example.org/'],'@ordinary':['https://example.net/']}))
+                    git('add','overrides');git('commit','-qm','unrelated reference');self.assertTrue(gate.independent_bulk(anchor,git('rev-parse','HEAD'),gate.BULK_PATHS))
+                    Path('overrides/evidence.json').write_text(json.dumps({'@hagezi-light':['https://changed.example/'],'@ordinary':['https://example.net/']}))
+                    git('add','overrides');git('commit','-qm','changed proof');self.assertFalse(gate.independent_bulk(anchor,git('rev-parse','HEAD'),gate.BULK_PATHS))
+                    Path('build/new_consumer.py').write_text('# new consumer');git('add','build');git('commit','-qm','new consumer')
+                    self.assertFalse(gate.independent_bulk(anchor,git('rev-parse','HEAD'),gate.BULK_PATHS))
+            finally:os.chdir(start)
+
     def test_source_decisions(self):
         from source_gate import decide
         for kind in ('drift','temporary'):

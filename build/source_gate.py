@@ -89,6 +89,104 @@ def independent_network(old, current, paths):
         return False
 
 
+# The bulk filter has one compatibility entry which reuses its *same* output
+# path. A synchronized selector-lock rotation is not a GeoX data update.
+# This anchor certifies the reviewed producer/consumer edges, not new data.
+BULK_GRAPH = '871702daf96f1c7f527781b6351bea8961aae399'
+BULK_LOCK = 'sources/bulk/lock.json'
+BULK_DATA = 'sources/bulk/hagezi-light.txt.gz'
+COMPAT_LOCK = 'sources/compat/lock.json'
+BULK_ALIAS = 'equivalent-ads-hagezi-light-hagezi'
+BULK_PATHS = frozenset((BULK_LOCK, BULK_DATA, COMPAT_LOCK))
+
+def bulk_rotation(old, new, old_compat, new_compat, old_raw, new_raw, protect):
+    """Prove a same-source bulk rotation and its sole equivalent-alias record."""
+    import hashlib
+    from build.bulk import parse as parse_bulk
+    from build.compat import semantic
+    try:
+        dynamic = {'commit','version','sourceUrl','licenseSourceUrl','count','sha256'}
+        alias_dynamic = {'sourceRevision','sourceUrl','sha256','count','selectorSha256','semanticSha256','types'}
+        def static(row, fields):
+            return {k:v for k,v in row.items() if k not in fields}
+        if set(old) != set(new) or static(old,dynamic) != static(new,dynamic):
+            return False
+        if set(old_compat) != set(new_compat) or BULK_ALIAS not in old_compat:
+            return False
+        if any(old_compat[k] != new_compat[k] for k in old_compat if k != BULK_ALIAS):
+            return False
+        a,b=old_compat[BULK_ALIAS],new_compat[BULK_ALIAS]
+        if set(a)!=set(b) or static(a,alias_dynamic)!=static(b,alias_dynamic):
+            return False
+        if old['id']!='ads-hagezi-light' or old['project']!='hagezi/dns-blocklists' or old['license']!='GPL-3.0':
+            return False
+        if a['reusePath']!='Surge/domain/ads-hagezi-light.list' or a['outputPath']!=a['reusePath'] or a['ruleType']!='DOMAIN-SET' or a['project']!=old['project'] or a['pinnedExact'] is not True:
+            return False
+        if old['commit']==new['commit'] or old['sha256']==new['sha256']:
+            return False
+        for row,alias,raw in ((old,a,old_raw),(new,b,new_raw)):
+            if not SHA.fullmatch(row['commit']):
+                return False
+            base='https://raw.githubusercontent.com/hagezi/dns-blocklists/'
+            if row['sourceUrl'] != base+row['commit']+'/wildcard/light-onlydomains.txt' or row['licenseSourceUrl']!=base+row['commit']+'/LICENSE':
+                return False
+            vals,version=parse_bulk(raw)
+            if hashlib.sha256(raw).hexdigest()!=row['sha256'] or row['count']!=len(vals) or row['version']!=version or set(vals)&protect:
+                return False
+            selectors=hashlib.sha256(('\n'.join(vals)+'\n').encode()).hexdigest()
+            semantics=semantic([('DOMAIN',v,()) for v in vals])
+            if (alias['liveUrl'],alias['sourceUrl'],alias['sourceRevision'],alias['sha256'],alias['count'])!=(row['liveUrl'],row['sourceUrl'],row['commit'],row['sha256'],row['count']):
+                return False
+            if alias['selectorSha256']!=selectors or alias['semanticSha256']!=semantics or alias['types']!={'DOMAIN-SET':len(vals)}:
+                return False
+        return True
+    except (ValueError,KeyError,TypeError,AttributeError,ImportError,UnicodeError):
+        return False
+
+def independent_bulk(old,current,paths):
+    """Fail closed if any producer, consumer, other lock or proof changes."""
+    if set(paths)!=BULK_PATHS:
+        return False
+    try:
+        import gzip,io
+        ensure_commit(BULK_GRAPH)
+        # An independently verified reference-only revision (evidence.json)
+        # may coexist, but it cannot change the bulk/alias evidence itself.
+        allow=set(BULK_PATHS)|{'build/source_gate.py','overrides/evidence.json'}
+        for ref in (old,current):
+            changed=git('diff','--no-renames','--name-only',BULK_GRAPH,ref,'--',
+                        'build','rules','profiles','overrides','sources','LICENSE').splitlines()
+            if set(changed)-allow:
+                return False
+            for path in BULK_PATHS:
+                if not git('ls-tree',ref,'--',path).startswith('100644 blob '):
+                    return False
+        def unique(pairs):
+            if len(dict(pairs))!=len(pairs):raise ValueError('duplicate lock key')
+            return dict(pairs)
+        def raw(ref,path):
+            return subprocess.check_output(['git','show',ref+':'+path])
+        def lock(ref,path):
+            return json.loads(raw(ref,path),object_pairs_hook=unique)
+        def unpack(ref):
+            with gzip.GzipFile(fileobj=io.BytesIO(raw(ref,BULK_DATA))) as f:
+                value=f.read(8_000_001)
+            if len(value)>8_000_000:raise ValueError('bulk size')
+            return value
+        anchor_e=lock(BULK_GRAPH,'overrides/evidence.json')
+        for ref in (old,current):
+            e=lock(ref,'overrides/evidence.json')
+            for k in set(anchor_e)|set(e):
+                if k in ('@hagezi-light','@'+BULK_ALIAS) or k.startswith('@compat-'):
+                    if anchor_e.get(k)!=e.get(k):
+                        return False
+        protect=set(raw(current,'overrides/protect.txt').decode().splitlines())
+        return bulk_rotation(lock(old,BULK_LOCK),lock(current,BULK_LOCK),
+                             lock(old,COMPAT_LOCK),lock(current,COMPAT_LOCK),
+                             unpack(old),unpack(current),protect)
+    except (subprocess.CalledProcessError,ValueError,KeyError,TypeError,OSError,EOFError,UnicodeError):
+        return False
+
 def baseline(prior):
     ensure_commit(prior)
     published=json.loads(git('show',prior+':manifest.json'))
@@ -101,9 +199,12 @@ def baseline(prior):
     paths=git('diff','--name-only','--no-renames',old,current,'--','sources','LICENSE').splitlines()
     changed=set().union(*(families(p) for p in paths))
     independent = independent_network(old,current,paths)
+    bulk_independent = independent_bulk(old,current,paths)
     if independent:
         changed = {'network'}
-    return dict(dependencyProof=GRAPH if independent else None,priorStable=prior,priorSource=old,candidateSource=current,
+    elif bulk_independent:
+        changed = {'bulk'}
+    return dict(dependencyProof=GRAPH if independent else BULK_GRAPH if bulk_independent else None,priorStable=prior,priorSource=old,candidateSource=current,
                 changedPaths=paths,changedFamilies=sorted(changed))
 
 def decide(row, changed):
