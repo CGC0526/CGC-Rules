@@ -1,7 +1,7 @@
 {
   "@translate": [
     "https://translate.google.com/",
-    "https://translate.googleapis.com/"
+    "https://raw.githubusercontent.com/googleapis/googleapis/af2ae7d5b0d84cdfbdb6155d7982b8a0c681c223/google/cloud/translate/v3/translation_service.proto"
   ],
   "@apple": [
     "https://support.apple.com/en-us/101555"
@@ -16,7 +16,7 @@
   "@login": [
     "https://accounts.google.com/",
     "https://login.microsoftonline.com/",
-    "https://login.live.com/",
+    "https://learn.microsoft.com/en-us/advertising/shopping-content/code-example-authentication-oauth",
     "https://account.apple.com/",
     "https://appleid.apple.com/"
   ],
@@ -72,7 +72,6 @@
     "https://apps.apple.com/",
     "https://itunes.apple.com/",
     "https://buy.itunes.apple.com/",
-    "https://apps.mzstatic.com/",
     "https://appstoreconnect.apple.com/"
   ],
   "@testflight": [
@@ -96,8 +95,7 @@
   ],
   "@google-drive": [
     "https://drive.google.com/",
-    "https://drive.usercontent.google.com/",
-    "https://drive.googleapis.com/",
+    "https://developers.google.com/workspace/guides/enable-apis",
     "https://drive.googleusercontent.com/",
     "https://knowledge.workspace.google.com/admin/drive/drive-and-sites-firewall-and-proxy-settings"
   ],
@@ -129,7 +127,6 @@
     "https://www.google.com/",
     "https://www.google.com.hk/",
     "https://www.google.co.jp/",
-    "https://lens.google/",
     "https://search.google/ways-to-search/lens/"
   ],
   "@google-calendar": [
@@ -138,13 +135,13 @@
   ],
   "@google-news": [
     "https://news.google.com/",
-    "https://support.google.com/googlenews/answer/7689843?hl=en"
+    "https://support.google.com/googlenews/answer/7688469?hl=en"
   ],
   "@youtube-music": [
     "https://music.youtube.com/"
   ],
   "@ms-teams": [
-    "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
+    "https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges?view=o365-worldwide",
     "https://teams.microsoft.com/",
     "https://teams.cloud.microsoft/",
     "https://teams.live.com/",
@@ -152,7 +149,7 @@
     "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
   ],
   "@windows-update": [
-    "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
+    "https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges?view=o365-worldwide",
     "https://download.windowsupdate.com/",
     "https://ctldl.windowsupdate.com/",
     "https://update.microsoft.com/",
@@ -161,7 +158,7 @@
   "@vscode": [
     "https://code.visualstudio.com/",
     "https://update.code.visualstudio.com/",
-    "https://marketplace.visualstudio.com/"
+    "https://code.visualstudio.com/docs/setup/network"
   ],
   "@azure-devops": [
     "https://learn.microsoft.com/en-us/azure/devops/organizations/security/allow-list-ip-url?view=azure-devops",
@@ -191,7 +188,7 @@
   ],
   "@minimax": [
     "https://www.minimax.io/",
-    "https://api.minimax.io/",
+    "https://platform.minimax.io/docs/guides/text-generation",
     "https://www.minimaxi.com/",
     "https://hailuoai.video/",
     "https://platform.minimax.io/protocol/terms-of-service",
@@ -201,8 +198,7 @@
     "https://mistral.ai/"
   ],
   "@cohere": [
-    "https://cohere.com/",
-    "https://cohere.ai/"
+    "https://cohere.com/"
   ],
   "@midjourney": [
     "https://midjourney.com/"
@@ -212,19 +208,19 @@
     "https://suno.ai/"
   ],
   "@udio": [
-    "https://udio.com/"
+    "https://www.udio.com/"
   ],
   "@runway": [
-    "https://runwayml.com/"
+    "https://runway.com/"
   ],
   "@kling": [
-    "https://klingai.com/",
+    "https://kling.ai/",
     "https://app.klingai.com/",
     "https://klingai.kuaishou.com/"
   ],
   "@notebooklm": [
-    "https://notebooklm.google.com/",
-    "https://notebooklm.google/"
+    "https://notebook.google.com/",
+    "https://notebook.google/"
   ],
   "@replit": [
     "https://replit.com/"
@@ -240,10 +236,10 @@
     "https://docs.pypi.org/api/index-api/"
   ],
   "@rust-crates": [
-    "https://crates.io/"
+    "https://doc.rust-lang.org/cargo/reference/publishing.html"
   ],
   "@rsna": [
-    "https://rsna.org/"
+    "https://www.rsna.org/"
   ],
   "@ajr": [
     "https://ajronline.org/"
@@ -261,7 +257,7 @@
     "https://radiopaedia.org/"
   ],
   "@acr": [
-    "https://acr.org/"
+    "https://www.acr.org/"
   ],
   "@nccn": [
     "https://nccn.org/"
@@ -271,7 +267,7 @@
   ],
   "@cochrane": [
     "https://cochrane.org/",
-    "https://cochranelibrary.com/"
+    "https://www.cochrane.org/products-and-services/cochrane-library"
   ],
   "@nature": [
     "https://nature.com/"
@@ -405,7 +401,7 @@
     "https://www.hilton.com/"
   ],
   "@marriott": [
-    "https://www.marriott.com/"
+    "https://www.marriott.com/default.mi"
   ],
   "@hyatt": [
     "https://www.hyatt.com/"
@@ -441,7 +437,7 @@
     "https://www.ch.com/"
   ],
   "@shenzhenair": [
-    "https://www.shenzhenair.com/"
+    "https://www.shenzhenair.com/szair_B2C/"
   ],
   "@xiamenair": [
     "https://www.xiamenair.com/"
@@ -523,7 +519,7 @@
     "https://cash.app/"
   ],
   "@zelle": [
-    "https://www.zellepay.com/"
+    "https://www.zelle.com/"
   ],
   "@westernunion": [
     "https://www.westernunion.com/"
@@ -591,7 +587,7 @@
     "https://developer.tuya.com/en/docs/iot/api-request?id=Ka4a8uuo1j4t4"
   ],
   "@aqara": [
-    "https://www.aqara.com/"
+    "https://www.aqara.com/en/"
   ],
   "@ring": [
     "https://ring.com/"
@@ -641,7 +637,7 @@
     "https://www.mimsoftware.com/"
   ],
   "@3dslicer": [
-    "https://www.slicer.org/",
+    "https://slicer.org/",
     "https://www.slicer.org/wiki/Documentation/Nightly/Developers/ReleaseProcess",
     "https://discourse.slicer.org/t/no-extensions-are-being-built-for-linux-stable-5-8/41357"
   ],
@@ -669,7 +665,7 @@
     "https://www.healthline.com/"
   ],
   "@lmarena": [
-    "https://lmarena.ai/"
+    "https://help.arena.ai/articles/2669202654-lmarena-how-to"
   ],
   "@consensus": [
     "https://consensus.app/"
@@ -702,7 +698,7 @@
     "https://render.com/"
   ],
   "@neon": [
-    "https://neon.tech/"
+    "https://neon.com/"
   ],
   "@turso": [
     "https://turso.tech/"
@@ -732,7 +728,7 @@
     "https://www.craft.do/"
   ],
   "@todoist": [
-    "https://todoist.com/"
+    "https://www.todoist.com/"
   ],
   "@ticktick": [
     "https://ticktick.com/"
@@ -908,8 +904,7 @@
     "https://globalgt.ceair.com/global/static/Announcement/AnnouncementMessage/notices/202507/t20250728_28652.html"
   ],
   "@chinasouthern": [
-    "https://www.csair.com/cn/tourguide/faq/mobile-service/mobile_platform.shtml",
-    "https://mobile.csair.com/touch/com.csair.mbp.index/index.html"
+    "https://www.csair.com/cn/tourguide/faq/mobile-service/mobile_platform.shtml"
   ],
   "@bankcomm": [
     "https://www.bankcomm.com/BankCommSite/html/44560/mobile/include/sryh/Apple.html",
@@ -920,7 +915,7 @@
     "https://www.psbc.com/cn/common/lxwm/"
   ],
   "@hxb": [
-    "https://wap.hxb.com.cn/wap/khdxz/ydkhindex.shtml",
+    "https://www.hxb.com.cn/chinese/mbankcert/mobxz/index.html",
     "https://sbank.hxb.com.cn/easybanking/PLoginRegister/PLoginRegisterAction.do?actionType=entry"
   ],
   "@cgb": [
@@ -984,7 +979,7 @@
   "@baseten": [
     "https://www.baseten.co/blog/ci-cd-for-ai-model-deployments/",
     "https://docs.baseten.co/reference/inference-api/chat-completions",
-    "https://docs.baseten.co/status/status"
+    "https://status.baseten.co/"
   ],
   "@replicate": [
     "https://replicate.com/docs/reference/http",
@@ -1010,7 +1005,7 @@
     "https://docs.lovable.dev/features/custom-domain"
   ],
   "@bolt": [
-    "https://support.bolt.new/building/intro-bolt"
+    "https://support.bolt.new/get-started/intro-bolt"
   ],
   "@v0": [
     "https://vercel.com/blog/v0-app",
@@ -1123,7 +1118,7 @@
     "https://plus.excalidraw.com/pricing"
   ],
   "@tldraw": [
-    "https://try.tldraw.com/"
+    "https://tldraw.dev/"
   ],
   "@kagi": [
     "https://help.kagi.com/kagi/api/api-portal.html",
@@ -2111,8 +2106,7 @@
     "https://www.alibabagroup.com/en-US/document-1491214970262650880"
   ],
   "@temu": [
-    "https://www.temu.com/",
-    "https://temu.com/"
+    "https://www.temu.com/"
   ],
   "@shein": [
     "https://www.shein.com/",
