@@ -71,3 +71,7 @@ python build/upstream.py --prior-stable "$prior"
 本候选只针对上述发布基线、批准迁移树和三份证明变更（本文件、source_gate.py、architecture.py）的精确树差异。其他锁、消费者、配置、保护范围、来源、许可证、工作流、路径类型或未知变更均拒绝缩小联合范围；不扩展到其他 GitLab 项目或一般未来镜像迁移。在线证明用既有拒绝重定向的取证函数重新请求实时及固定数据、许可、README 六个严格 SHA-256，以及实时、固定和 #70 较早审核固定提交的 sources.md 三份字节；核对原 GPL 固定许可的仅两处占位变更、独立选择器语义、唯一别名及来源图。只有严格全部成功才能将本次变更族限定为 bulk；证明异常记录 migrationProofError 并阻断 bulk，不能悄悄降级。原始七族检查照常执行。
 
 兼容与 GeoX 仅允许旧锁上有已知 ID、分类、旧哈希和新哈希的独立 drift 进入 retain，不允许迁移 alias、身份、许可、不可达、缺失或未知信号进入 retain；仍须兼容检查确认迁移别名和许可、文档权威。区域固定复现和 critical/异常运行的阻断不变。证据记录在标准 checks.json 的 baseline.migrationProof.hashes；正式发布流程及版本不变。未来其他变化恢复原 strict 联合门禁，不延用此一次性证明。
+
+首次真实 #71 观察工件 18335900107（[Verify 52977904029](https://github.com/CGC0526/CGC-Rules/actions/runs/52977904029)，SHA-256 `d095c51ca32bc3b9b4f788535ee3c98cc51c7ef31de060a3fb7b752b27677e74`，ZIP CRC 通过）独立取得九个端点；实时/固定/较早固定三个 sources.md 的 SHA-256 均为 `6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656`。据此把依赖文档哈希也显式固定；即使三个端点同时返回相同但改变的内容也必须阻断。初次真实 CLI 的原始 compat 14 项、geox 10 项信号与 #70 工件逐项完全一致，均 retain，bulk/regional pass，其余 retain，releaseGatePassed=true。该结果只对应第一次候选，固定新增哈希后再次以最终 HEAD 的真实 CI 为准。
+
+此证明也拒绝额外 VERSION 变更（含未来正式补丁版版本号）：本轮仅核验工程迁移，不自动授权发行。下一次正式发布如需版本号递增，须由 CGC 另行确认并独立复核精确候选树；不得以本证明代替发布审批。bulk 的严格观察仍须产出全部八项实时/固定数据和许可正向证据；缺少其中任何证据即使进程退出 0 也阻断。

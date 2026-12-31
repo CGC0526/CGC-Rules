@@ -202,6 +202,9 @@ MIRROR_PREVIOUS = '7e3ba800ead5391be64aeac3a17f73629301387b'
 MIRROR_ROOT = 'https://gitlab.com/hagezi/mirror/-/raw/'
 MIRROR_DATA = 'dns-blocklists/wildcard/light-onlydomains.txt'
 MIRROR_PROJECT = 'hagezi/dns-blocklists'
+# Independently observed on all three immutable/live endpoints by Verify 52977904029,
+# artifact 18335900107 (SHA-256 d095c51c...); lock the entire dependency document.
+MIRROR_GRAPH_SHA = '6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656'
 MIRROR_PROJECTS = 'sources/compat/source-projects.json'
 MIRROR_COMPAT_LICENSE = 'sources/compat/licenses/hagezi-dns-blocklists.txt'
 MIRROR_BULK_LICENSE = 'sources/bulk/LICENSE.hagezi'
@@ -298,7 +301,8 @@ def mirror_evidence(old, fetch=None):
     requests={fixed+MIRROR_DATA:bulk['sha256'],live+MIRROR_DATA:bulk['sha256'],
               fixed+'LICENSE':bulk['licenseSha256'],live+'LICENSE':bulk['licenseSha256'],
               fixed+'README.md':p['documentationSha256'],live+'README.md':p['documentationSha256'],
-              fixed+'sources.md':None,live+'sources.md':None,MIRROR_ROOT+MIRROR_PREVIOUS+'/sources.md':None}
+              fixed+'sources.md':MIRROR_GRAPH_SHA,live+'sources.md':MIRROR_GRAPH_SHA,
+              MIRROR_ROOT+MIRROR_PREVIOUS+'/sources.md':MIRROR_GRAPH_SHA}
     hashes=mirror_online(requests,fixed,live,fetch)
     return dict(approved=MIRROR_APPROVED,priorSource=old,alias=BULK_ALIAS,project=MIRROR_PROJECT,
                 hashes=hashes,otherCompat=86,projects=8,
@@ -315,7 +319,7 @@ def mirror_online(requests,fixed,live,fetch):
         data=fetch(url)
         require(isinstance(data,bytes) and bool(data),'missing mirror evidence')
         actual=sha(data)
-        require(requests[url] is None or actual==requests[url],'mirror digest mismatch: '+url)
+        require(actual==requests[url],'mirror digest mismatch: '+url)
         return url,data,actual
     with ThreadPoolExecutor(4) as pool:results=list(pool.map(retrieve,requests))
     bytes_by_url={url:data for url,data,_ in results}
@@ -411,6 +415,12 @@ def decisions(queue, context):
                 state,reason='block','unclassified signal during mirror migration'
             if name in ('compat','geox') and state=='retain' and not mirror_retention(row):
                 state,reason='block','unproven unchanged-source drift during mirror migration'
+            if name=='bulk':
+                required={('hagezi','data'),('hagezi','availability')} | {
+                    (item,area) for item in ('hagezi/pin','hagezi/license','hagezi/license-pin')
+                    for area in ('authority','availability')}
+                if not required <= {tuple(x) for x in row.get('confirmed',[])}:
+                    state,reason='block','changed bulk strict observer proof missing'
             if name=='compat':
                 required={(BULK_ALIAS,'data'),(BULK_ALIAS,'availability'),
                           (MIRROR_PROJECT+'/documentation','authority'),(MIRROR_PROJECT+'/license','authority')}

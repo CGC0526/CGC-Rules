@@ -174,7 +174,7 @@ class Architecture(unittest.TestCase):
                     p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text('published '+name)
                 for name in ('overrides/protect.txt','rules/services.tsv','profiles/overlaps.json',
                              'sources/compat/geox-primary.json','sources/compat/geox-selection.json.gz',
-                             'sources/compat/snapshot.json.gz','build/compile.py','LICENSE','.github/workflows/check.yml'):
+                             'sources/compat/snapshot.json.gz','build/compile.py','LICENSE','VERSION','.github/workflows/check.yml'):
                     p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text('protected '+name)
                 old=commit('published source')
                 for name in gate.MIRROR_APPROVED_DIFF:Path(name).write_text('approved '+name)
@@ -186,7 +186,7 @@ class Architecture(unittest.TestCase):
                     self.assertFalse(gate.mirror_tree(old,candidate,'a'*40,gate.MIRROR_PATHS))
                     for path in sorted(gate.MIRROR_PATHS | {'overrides/protect.txt','rules/services.tsv',
                             'profiles/overlaps.json','sources/compat/geox-primary.json','sources/compat/geox-selection.json.gz',
-                            'sources/compat/snapshot.json.gz','build/compile.py','LICENSE','.github/workflows/check.yml',
+                            'sources/compat/snapshot.json.gz','build/compile.py','LICENSE','VERSION','.github/workflows/check.yml',
                             'build/unreviewed.py'}):
                         Path(path).write_text('unexpected change or spoofed URL')
                         bad=commit('invalid graph '+path)
@@ -207,13 +207,16 @@ class Architecture(unittest.TestCase):
                          base+'README.md':b'GitHub suspended; official mirror https://gitlab.com/hagezi/mirror',
                          base+'sources.md':b'reviewed upstream dependency list'})
         data[previous+'sources.md']=data[fixed+'sources.md']
-        requests={url:None if url.endswith('sources.md') else hashlib.sha256(raw).hexdigest() for url,raw in data.items()}
+        requests={url:hashlib.sha256(raw).hexdigest() for url,raw in data.items()}
         self.assertEqual(len(gate.mirror_online(requests,fixed,live,data.__getitem__)),9)
         for url in data:
             bad=dict(data);bad[url]+=b' changed'
             with self.assertRaises(ValueError,msg=url):gate.mirror_online(requests,fixed,live,bad.__getitem__)
             bad=dict(data);del bad[url]
             with self.assertRaises(KeyError,msg=url):gate.mirror_online(requests,fixed,live,bad.__getitem__)
+        # Equal but modified dependency docs cannot redefine the approved graph.
+        bad={url:(b'changed graph' if url.endswith('sources.md') else raw) for url,raw in data.items()}
+        with self.assertRaises(ValueError):gate.mirror_online(requests,fixed,live,bad.__getitem__)
         fake=b'GitHub suspended; https://gitlab.com/hagezi/mirror.evil.example'
         # Even matching bytes need the exact approved digest, never a host-prefix whitelist.
         bad=dict(data);bad[fixed+'README.md']=fake
@@ -233,9 +236,16 @@ class Architecture(unittest.TestCase):
                  [gate.MIRROR_PROJECT+'/documentation','authority'],[gate.MIRROR_PROJECT+'/license','authority']]
         geox=row('geox',g,geo['geosite']['comparison'][g]['selectorSha256'])
         queue=[dict(source=n,status=0,evidence=[],signals=[]) for n in gate.FAMILIES-{'compat','geox'}]+[compat,geox]
+        bulk=next(r for r in queue if r['source']=='bulk')
+        bulk['confirmed']=[['hagezi','data'],['hagezi','availability']]+[
+            [item,area] for item in ('hagezi/pin','hagezi/license','hagezi/license-pin')
+            for area in ('authority','availability')]
         context=dict(changedFamilies=['bulk'],migrationProof={'approved':gate.MIRROR_APPROVED})
         result=gate.decisions(queue,context)
         self.assertEqual(result['compat']['state'],'retain');self.assertEqual(result['geox']['state'],'retain')
+        self.assertEqual(result['bulk']['state'],'pass')
+        bad=copy.deepcopy(queue);next(r for r in bad if r['source']=='bulk')['confirmed']=[]
+        self.assertEqual(gate.decisions(bad,context)['bulk']['state'],'block')
         for name in ('compat','geox'):
             pos=next(i for i,r in enumerate(queue) if r['source']==name)
             for delta in ({'kind':'critical'},{'item':gate.BULK_ALIAS},{'item':'unknown'},
