@@ -141,7 +141,7 @@
     "https://music.youtube.com/"
   ],
   "@ms-teams": [
-    "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
+    "https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges?view=o365-worldwide",
     "https://teams.microsoft.com/",
     "https://teams.cloud.microsoft/",
     "https://teams.live.com/",
@@ -149,7 +149,7 @@
     "https://learn.microsoft.com/en-us/microsoft-365/Enterprise/urls-and-ip-address-ranges?view=o365-worldwide"
   ],
   "@windows-update": [
-    "https://learn.microsoft.com/microsoft-365/enterprise/urls-and-ip-address-ranges",
+    "https://learn.microsoft.com/en-us/microsoft-365/networking/urls-and-ip-address-ranges?view=o365-worldwide",
     "https://download.windowsupdate.com/",
     "https://ctldl.windowsupdate.com/",
     "https://update.microsoft.com/",
@@ -236,7 +236,7 @@
     "https://docs.pypi.org/api/index-api/"
   ],
   "@rust-crates": [
-    "https://crates.io/"
+    "https://doc.rust-lang.org/cargo/reference/publishing.html"
   ],
   "@rsna": [
     "https://www.rsna.org/"
@@ -267,7 +267,7 @@
   ],
   "@cochrane": [
     "https://cochrane.org/",
-    "https://cochranelibrary.com/"
+    "https://www.cochrane.org/products-and-services/cochrane-library"
   ],
   "@nature": [
     "https://nature.com/"
@@ -665,7 +665,7 @@
     "https://www.healthline.com/"
   ],
   "@lmarena": [
-    "https://lmarena.ai/"
+    "https://help.arena.ai/articles/2669202654-lmarena-how-to"
   ],
   "@consensus": [
     "https://consensus.app/"
@@ -904,8 +904,7 @@
     "https://globalgt.ceair.com/global/static/Announcement/AnnouncementMessage/notices/202507/t20250728_28652.html"
   ],
   "@chinasouthern": [
-    "https://www.csair.com/cn/tourguide/faq/mobile-service/mobile_platform.shtml",
-    "https://mobile.csair.com/touch/com.csair.mbp.index/index.html"
+    "https://www.csair.com/cn/tourguide/faq/mobile-service/mobile_platform.shtml"
   ],
   "@bankcomm": [
     "https://www.bankcomm.com/BankCommSite/html/44560/mobile/include/sryh/Apple.html",
