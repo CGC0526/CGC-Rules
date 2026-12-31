@@ -61,3 +61,17 @@ python build/upstream.py --prior-stable "$prior"
 
 16:47 独立补查：作者在最新固定 README（3058e76b882f98f59de30864b0d7be0106aa0d61）明确确认 GitHub 账户暂停，并推荐 GitLab 官方镜像。两次 README 差异包括该公告、镜像图片链接、每次生成统计；GPL-3.0 文件与此前 GitLab 固定原件字节一致。最新固定数据版本 2026.1231.0754.10，102122 条（较已验证 101841 +671/-390），实际保护域交集 0，实时/固定数据 SHA-256 36fa5d7384b476006357b389f792a83980fbb27c1e406256f3c30249c65c4e1c；来源说明 SHA-256 fb6f01e102b98225f5bc2c931a2c0d1b20242315ee69486876b184b744667cd2；来源清单 sources.md 实时/固定与前次一致。第一轮候选与失败的来源 gate 证据保留，最新快照必须独立复验，不以旧快照校验代替。变化仅限可选过滤包。
 全量增删与当前业务核心逐一比对，新增 6 项交叉：`httpdns.baidu.com`（原 HTTPDNS 精确规则已存在）、`includemodal.global.ssl.fastly.net`、`incoming-data-sense360.s3.amazonaws.com`、`mos-howl.api.intl.miui.com`、`telemetry-collector-1200739515.us-west-2.elb.amazonaws.com`、`trck.www4.zellepay.com`；删除项无核心交叉。除现有 HTTPDNS 专项外，其他精确主机业务用途尚不能仅凭域名证实为无害，全部仅处于可选过滤包（默认禁用，需单独评估），不纳入业务规则、不扩大父域、不动配置。正式发布需明确验收与风险判断。 
+
+### #70 合并后的独立联合门禁证明候选
+
+由正式 v5.0.2 产物 `504c8f68ea805eeceef6c71f23dd9d9a3e0d9208` 的 manifest 锁定发布源码 `871702daf96f1c7f527781b6351bea8961aae399`，并绑定 CGC 已批准的 #70 合并树 `e7ab19d5a1f70d86a5dab4af3a42b4da4138b4c3`。独立复算发布基准为 92861 个精确域（不是中间候选 101841）；最新为 102122，实际 +13736/-4475，保护域 0。兼容数据不能靠数量推断：87 条兼容记录仅 `equivalent-ads-hagezi-light-hagezi` 变更，8 项项目元数据仅 `hagezi/dns-blocklists` 变更，82 个独立快照及 4 个其他复用输出保持锁定；GeoSite 55 个比较、GeoIP 2 个条目、选取 gzip、服务表和重叠表保持原 blob。编译器先输出独立 bulk，再由兼容别名验证同一已有输出，不另造 GeoX 或服务规则。正式 review 工件中唯一受影响 ID 是 `ads-hagezi-light`，无 ID 增删及优先级相对变化；包默认禁用且需人工评估，不能将过滤包增长等同于业务覆盖提升。
+
+原始证据：[#70](https://github.com/CGC0526/CGC-Rules/pull/70)，[候选 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/52934297670)，[主线 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/52975323018)。候选 review 工件 18318070289 SHA-256 `2523bc94699ff7687e8e96dbc55bfa0d82c35f3ceda33dc463507a236b2ecae2`；upstream 工件 18316457475 SHA-256 `62702847225a8f0afaaaa298adca430c76656d11f73dfef1048c4ff678591722`；两 ZIP 实际解包 CRC 及 SHA 均通过。原门禁 bulk/regional pass、v2fly/network/native retain、compat/geox block，14/10 个独立漂移，0 critical；不能把观察 job success 解释为来源门禁通过。
+
+本候选只针对上述发布基线、批准迁移树和三份证明变更（本文件、source_gate.py、architecture.py）的精确树差异。其他锁、消费者、配置、保护范围、来源、许可证、工作流、路径类型或未知变更均拒绝缩小联合范围；不扩展到其他 GitLab 项目或一般未来镜像迁移。在线证明用既有拒绝重定向的取证函数重新请求实时及固定数据、许可、README 六个严格 SHA-256，以及实时、固定和 #70 较早审核固定提交的 sources.md 三份字节；核对原 GPL 固定许可的仅两处占位变更、独立选择器语义、唯一别名及来源图。只有严格全部成功才能将本次变更族限定为 bulk；证明异常记录 migrationProofError 并阻断 bulk，不能悄悄降级。原始七族检查照常执行。
+
+兼容与 GeoX 仅允许旧锁上有已知 ID、分类、旧哈希和新哈希的独立 drift 进入 retain，不允许迁移 alias、身份、许可、不可达、缺失或未知信号进入 retain；仍须兼容检查确认迁移别名和许可、文档权威。区域固定复现和 critical/异常运行的阻断不变。证据记录在标准 checks.json 的 baseline.migrationProof.hashes；正式发布流程及版本不变。未来其他变化恢复原 strict 联合门禁，不延用此一次性证明。
+
+首次真实 #71 观察工件 18335900107（[Verify 52977904029](https://github.com/CGC0526/CGC-Rules/actions/runs/52977904029)，SHA-256 `d095c51ca32bc3b9b4f788535ee3c98cc51c7ef31de060a3fb7b752b27677e74`，ZIP CRC 通过）独立取得九个端点；实时/固定/较早固定三个 sources.md 的 SHA-256 均为 `6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656`。据此把依赖文档哈希也显式固定；即使三个端点同时返回相同但改变的内容也必须阻断。初次真实 CLI 的原始 compat 14 项、geox 10 项信号与 #70 工件逐项完全一致，均 retain，bulk/regional pass，其余 retain，releaseGatePassed=true。该结果只对应第一次候选，固定新增哈希后再次以最终 HEAD 的真实 CI 为准。
+
+此证明也拒绝额外 VERSION 变更（含未来正式补丁版版本号）：本轮仅核验工程迁移，不自动授权发行。下一次正式发布如需版本号递增，须由 CGC 另行确认并独立复核精确候选树；不得以本证明代替发布审批。bulk 的严格观察仍须产出全部八项实时/固定数据和许可正向证据；缺少其中任何证据即使进程退出 0 也阻断。
