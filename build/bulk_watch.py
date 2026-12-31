@@ -2,7 +2,7 @@
 import sys,json,gzip,subprocess
 from pathlib import Path as P
 sys.path.insert(0,str(P.cwd()))
-from build.bulk import load,parse,digest,require,ROOT
+from build.bulk import load,parse,digest,require,ROOT,producer_urls
 from build.verify import get
 from build.source_signals import signal,authority,ok
 from build.review_diff import evidence
@@ -30,15 +30,15 @@ def check(stage=False,strict=False,fetch=get):
         status='unchanged' if same else f'candidate {ver}: +{len(b-a)} -{len(a-b)}; license verified={licensed}; protected matches={len(protected)}'
         print('HaGeZi Light:',status)
         if not same and stage:
-            sha=subprocess.check_output(['git','ls-remote','https://github.com/hagezi/dns-blocklists.git','refs/heads/main'],text=True,timeout=30).split()[0]
+            sha=subprocess.check_output(['git','ls-remote',producer_urls(r,'main')[2],'refs/heads/main'],text=True,timeout=30).split()[0]
             require(len(sha)==40,'missing upstream revision')
-            base='https://raw.githubusercontent.com/hagezi/dns-blocklists/'+sha
-            require(fetch(base+'/wildcard/light-onlydomains.txt')==new and fetch(base+'/LICENSE')==lic,'upstream raced; retry')
+            data_url,license_url,_=producer_urls(r,sha)
+            require(fetch(data_url)==new and fetch(license_url)==lic,'upstream raced; retry')
             require(licensed and not protected,'license or protected match requires human review')
             target=P('.audit')/('hagezi-'+sha);target.mkdir(parents=True,exist_ok=False)
             (target/'hagezi-light.txt.gz').write_bytes(gzip.compress(new,compresslevel=9,mtime=0))
             (target/'LICENSE.hagezi').write_bytes(lic)
-            r.update(commit=sha,version=ver,sourceUrl=base+'/wildcard/light-onlydomains.txt',licenseSourceUrl=base+'/LICENSE',count=len(vals),sha256=digest(new))
+            r.update(commit=sha,version=ver,sourceUrl=data_url,licenseSourceUrl=license_url,count=len(vals),sha256=digest(new))
             (target/'lock.json').write_text(json.dumps(r,indent=2)+'\n')
             (target/'changes.json').write_text(json.dumps(dict(added=sorted(b-a),removed=sorted(a-b)),indent=2)+'\n')
             print('isolated candidate only:',target)

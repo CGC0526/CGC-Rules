@@ -246,10 +246,10 @@ def pinned_requests(family):
     """
     def read(name):
         return json.loads(Path(name).read_text())
-    def fixed(url, digest, live=None):
+    def fixed(url, digest, live=None, hagezi_mirror=False):
         if url==live:
             return []
-        if not re.fullmatch(r'https://raw\.githubusercontent\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/[a-f0-9]{40}/[^?#]+', url):
+        if not (re.fullmatch(r'https://raw\.githubusercontent\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/[a-f0-9]{40}/[^?#]+', url) or (hagezi_mirror and re.fullmatch(r'https://gitlab\.com/hagezi/mirror/-/raw/[a-f0-9]{40}/(?:dns-blocklists/wildcard/light-onlydomains\.txt|README\.md|LICENSE)',url))):
             raise ValueError('non-immutable source URL')
         if not re.fullmatch('[a-f0-9]{64}', digest):
             raise ValueError('invalid upstream digest')
@@ -270,12 +270,13 @@ def pinned_requests(family):
             url=row['sourceUrl']
             if not row['pinnedExact'] and row['project']!='SukkaLab/ruleset.skk.moe':
                 raise ValueError('unexpected mutable compatibility input')
-            requests.extend(fixed(url,row['sha256'],None if row['pinnedExact'] else row['liveUrl']))
-        for row in read('sources/compat/source-projects.json').values():
+            requests.extend(fixed(url,row['sha256'],None if row['pinnedExact'] else row['liveUrl'],
+                                  row['project']=='hagezi/dns-blocklists' and row.get('reusePath')=='Surge/domain/ads-hagezi-light.list'))
+        for project,row in read('sources/compat/source-projects.json').items():
             if row.get('documentation'):
-                requests.extend(fixed(row['documentation'],row['documentationSha256']))
+                requests.extend(fixed(row['documentation'],row['documentationSha256'],hagezi_mirror=project=='hagezi/dns-blocklists'))
             if row.get('licenseSourceUrl'):
-                requests.extend(fixed(row['licenseSourceUrl'],row['licenseSha256']))
+                requests.extend(fixed(row['licenseSourceUrl'],row['licenseSha256'],hagezi_mirror=project=='hagezi/dns-blocklists'))
     elif family=='geox':
         lock=read('sources/compat/geox-primary.json')
         base='https://raw.githubusercontent.com/Loyalsoldier/geoip/'+lock['geoip']['revision']+'/'

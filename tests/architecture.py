@@ -249,6 +249,18 @@ class Architecture(unittest.TestCase):
         self.assertEqual(source_documentation(row,lambda u:b'incorrect pinned' if u=='pin' else raw+b'new'),
                          'pinned documentation hash mismatch')
 
+    def test_hagezi_mirror_documentation_counts_only(self):
+        from build.compat_watch import source_documentation
+        raw=b'| 101841 | [Link](https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/wildcard/light-onlydomains.txt) |\nLicense GPL-3.0\n'
+        row=dict(repository='https://gitlab.com/hagezi/mirror',documentationLiveUrl='live',
+                 documentation='pin',documentationSha256=hashlib.sha256(raw).hexdigest())
+        for candidate,expected in [
+            (raw.replace(b'101841',b'101842'),'cosmetic only'),
+            (raw.replace(b'GPL-3.0',b'No redistribution'),'provenance or licensing text changed'),
+            (raw.replace(b'light-onlydomains.txt',b'pro-onlydomains.txt'),'provenance or licensing text changed'),
+            (raw.replace(b'gitlab.com/hagezi/mirror',b'gitlab.com/other/mirror'),'provenance or licensing text changed')]:
+            self.assertEqual(source_documentation(row,lambda u:raw if u=='pin' else candidate),expected)
+
     def test_retry_after(self):
         with patch.object(verify,'_resume',0),patch.object(verify,'_interval',1/32):
             now=verify.time.monotonic()
