@@ -145,18 +145,18 @@
   "hagezi/dns-blocklists": {
     "declaredRepositoryLicense": "GPL-3.0",
     "dependencies": [
-      "https://gitlab.com/hagezi/mirror/-/blob/7e3ba800ead5391be64aeac3a17f73629301387b/sources.md"
+      "https://gitlab.com/hagezi/mirror/-/blob/3058e76b882f98f59de30864b0d7be0106aa0d61/sources.md"
     ],
-    "documentation": "https://gitlab.com/hagezi/mirror/-/raw/7e3ba800ead5391be64aeac3a17f73629301387b/README.md",
+    "documentation": "https://gitlab.com/hagezi/mirror/-/raw/3058e76b882f98f59de30864b0d7be0106aa0d61/README.md",
     "documentationLiveUrl": "https://gitlab.com/hagezi/mirror/-/raw/main/README.md",
-    "documentationSha256": "0bf5c00b8d03b87cd1a40092afbe49a1c7bc89b50a8806eb6fb4ba9a6aac9998",
+    "documentationSha256": "fb6f01e102b98225f5bc2c931a2c0d1b20242315ee69486876b184b744667cd2",
     "licenseLiveUrl": "https://gitlab.com/hagezi/mirror/-/raw/main/LICENSE",
     "licensePath": "sources/compat/licenses/hagezi-dns-blocklists.txt",
     "licenseSha256": "db36d9fe22b7086e1a6a379a0e6be023e58c7dbae82a626fd79b42913bf7a3c6",
-    "licenseSourceUrl": "https://gitlab.com/hagezi/mirror/-/raw/7e3ba800ead5391be64aeac3a17f73629301387b/LICENSE",
+    "licenseSourceUrl": "https://gitlab.com/hagezi/mirror/-/raw/3058e76b882f98f59de30864b0d7be0106aa0d61/LICENSE",
     "notice": "Preserve original notices; repository code license is not necessarily upstream data license.",
     "refs": {
-      "main": "7e3ba800ead5391be64aeac3a17f73629301387b"
+      "main": "3058e76b882f98f59de30864b0d7be0106aa0d61"
     },
     "repository": "https://gitlab.com/hagezi/mirror"
   }
