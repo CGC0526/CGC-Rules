@@ -44,4 +44,25 @@ class Bulk(unittest.TestCase):
                 b=lic if url.endswith('LICENSE') else raw
                 return b+b'\n' if url==pin else b
             self.assertEqual(check(strict=True,fetch=wrong_pin),1)
+    def test_reviewed_mirror_transport(self):
+        from build.bulk import producer_urls
+        from build.compat import load as load_compat
+        from build.compat_watch import primary_url
+        from build.source_gate import pinned_requests
+        row,raw,license,_=load()
+        compat,projects,_=load_compat()
+        alias=compat['equivalent-ads-hagezi-light-hagezi']
+        project=projects[row['project']]
+        self.assertEqual(producer_urls(row,row['commit'])[:2],(row['sourceUrl'],row['licenseSourceUrl']))
+        self.assertEqual(producer_urls(row,'main')[:2],(row['liveUrl'],row['licenseUrl']))
+        self.assertEqual(primary_url(alias),row['liveUrl'])
+        self.assertEqual(primary_url(alias,row['commit']),row['sourceUrl'])
+        urls=dict(pinned_requests('compat'))
+        self.assertEqual(urls[row['sourceUrl']],row['sha256'])
+        self.assertEqual(urls[row['licenseSourceUrl']],row['licenseSha256'])
+        self.assertEqual(urls[project['documentation']],project['documentationSha256'])
+        for change in ({'transport':'arbitrary'},{'project':'other/mirror'}):
+            with self.assertRaises(ValueError):producer_urls(dict(row,**change),'main')
+        with self.assertRaises(ValueError):producer_urls(row,'other-branch')
+        with self.assertRaises(ValueError):primary_url(alias,'bad/ref')
 if __name__=='__main__':unittest.main()

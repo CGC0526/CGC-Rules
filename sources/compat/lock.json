@@ -1827,9 +1827,9 @@
   },
   "equivalent-ads-hagezi-light-hagezi": {
     "count": 101841,
-    "liveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt",
+    "liveUrl": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/wildcard/light-onlydomains.txt",
     "outputPath": "Surge/domain/ads-hagezi-light.list",
-    "path": "wildcard/light-onlydomains.txt",
+    "path": "dns-blocklists/wildcard/light-onlydomains.txt",
     "pinnedExact": true,
     "project": "hagezi/dns-blocklists",
     "ref": "main",
@@ -1844,8 +1844,8 @@
     "selectorSha256": "8403e0cf3339fe4832a150a93dc7bbe0fe7ec6edc528117a44c0ac85ac636270",
     "semanticSha256": "1fa49886e9155093004ea825bb42093a9874032034d7622f1ab90ff13bedb952",
     "sha256": "82c839e0b5dd38e725fd8979a7b17fabc3a9d0b93012ac4b43841a4ac6e3dbbb",
-    "sourceRevision": "76269ce0a7bf958c3919603a8aac8b3a46e6d286",
-    "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/76269ce0a7bf958c3919603a8aac8b3a46e6d286/wildcard/light-onlydomains.txt",
+    "sourceRevision": "7e3ba800ead5391be64aeac3a17f73629301387b",
+    "sourceUrl": "https://gitlab.com/hagezi/mirror/-/raw/7e3ba800ead5391be64aeac3a17f73629301387b/dns-blocklists/wildcard/light-onlydomains.txt",
     "types": {
       "DOMAIN-SET": 101841
     }
