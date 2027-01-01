@@ -37,6 +37,9 @@ def producer_urls(r, ref):
 def load():
     r=json.loads(P(LOCK).read_text())
     require(r['id']==KEY and r['license']=='GPL-3.0' and re.fullmatch('[0-9a-f]{40}',r['commit']),'bulk identity')
+    if 'authority' in r:
+        from build.hagezi import validate_lock
+        validate_lock(r)
     pinned, pinned_license, _=producer_urls(r,r['commit'])
     live, live_license, _=producer_urls(r,'main')
     require((r['sourceUrl'],r['licenseSourceUrl'],r['liveUrl'],r['licenseUrl'])==(pinned,pinned_license,live,live_license),'bulk URL')

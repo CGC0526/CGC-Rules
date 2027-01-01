@@ -8,13 +8,30 @@ from build.source_signals import signal,authority,ok
 from build.review_diff import evidence
 def check(stage=False,strict=False,fetch=get):
     r,raw,license,old=load()
-    licensed=authority(fetch,r['licenseUrl'],r['licenseSha256'],'hagezi/license')
+    dual='authority' in r
     pins=True
-    if strict:
-        pins=all([authority(fetch,r['sourceUrl'],r['sha256'],'hagezi/pin'),
-                  authority(fetch,r['licenseSourceUrl'],r['licenseSha256'],'hagezi/license-pin')])
+    if dual:
+        from build.hagezi import verify,FIXED_ITEMS,LIVE_ITEMS
+        # Fixed and live are independent positive observations. Neither can substitute for the other.
+        for phase,items in (('fixed',FIXED_ITEMS),('live',LIVE_ITEMS)):
+            try:
+                observed=verify(r,raw,license,fetch,phase)
+                for item in items:ok(item,'authority','availability')
+                if phase=='live':new=observed
+            except Exception as exc:
+                signal('critical','hagezi/'+phase,str(exc)[:400] or type(exc).__name__,'authority')
+                pins=False
+        if not pins:
+            return int(strict or stage)
+        licensed=True
+    else:
+        licensed=authority(fetch,r['licenseUrl'],r['licenseSha256'],'hagezi/license')
+        if strict:
+            pins=all([authority(fetch,r['sourceUrl'],r['sha256'],'hagezi/pin'),
+                      authority(fetch,r['licenseSourceUrl'],r['licenseSha256'],'hagezi/license-pin')])
     try:
-        new=fetch(r['liveUrl']); lic=license
+        if not dual:new=fetch(r['liveUrl'])
+        lic=license
         vals,ver=parse(new)
         ok('hagezi','availability')
         if digest(new)==r['sha256']:ok('hagezi','data')
@@ -29,6 +46,9 @@ def check(stage=False,strict=False,fetch=get):
             evidence('bulk','hagezi',r['sha256'],digest(new),a,b,version=ver,protected=sorted(protected))
         status='unchanged' if same else f'candidate {ver}: +{len(b-a)} -{len(a-b)}; license verified={licensed}; protected matches={len(protected)}'
         print('HaGeZi Light:',status)
+        if not same and stage and dual:
+            print('::warning::Dual-source rotation requires a coordinated immutable bulk/alias/project candidate; no partial staging')
+            return 1
         if not same and stage:
             sha=subprocess.check_output(['git','ls-remote',producer_urls(r,'main')[2],'refs/heads/main'],text=True,timeout=30).split()[0]
             require(len(sha)==40,'missing upstream revision')

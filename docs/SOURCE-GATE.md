@@ -75,3 +75,14 @@ python build/upstream.py --prior-stable "$prior"
 首次真实 #71 观察工件 18335900107（[Verify 52977904029](https://github.com/CGC0526/CGC-Rules/actions/runs/52977904029)，SHA-256 `d095c51ca32bc3b9b4f788535ee3c98cc51c7ef31de060a3fb7b752b27677e74`，ZIP CRC 通过）独立取得九个端点；实时/固定/较早固定三个 sources.md 的 SHA-256 均为 `6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656`。据此把依赖文档哈希也显式固定；即使三个端点同时返回相同但改变的内容也必须阻断。初次真实 CLI 的原始 compat 14 项、geox 10 项信号与 #70 工件逐项完全一致，均 retain，bulk/regional pass，其余 retain，releaseGatePassed=true。该结果只对应第一次候选，固定新增哈希后再次以最终 HEAD 的真实 CI 为准。
 
 此证明也拒绝额外 VERSION 变更（含未来正式补丁版版本号）：本轮仅核验工程迁移，不自动授权发行。下一次正式发布如需版本号递增，须由 CGC 另行确认并独立复核精确候选树；不得以本证明代替发布审批。bulk 的严格观察仍须产出全部八项实时/固定数据和许可正向证据；缺少其中任何证据即使进程退出 0 也阻断。
+
+## HaGeZi 主源恢复与双源长期证明（2027-01-01 候选）
+
+本节取代上文 #71 一次性证明的执行逻辑，上文仅作历史审计记录。原 GitHub 恢复，主源回到 hagezi/dns-blocklists，GitLab hagezi/mirror 为固定且独立验证的备用证据，不自动切源。正式发布和 5.0.2 Stable 未动。
+
+- 主源固定 5ac27a8d9f90663d547dd56a9460479d55e4b884，镜像固定 b69bb47573c0fb9b989ddc0ca2f965b97d04af00。两端实时及固定数据完全相同（102131 exact，SHA-256 eed7a43628d78bafd62cdf90b2bc4c87c26703713b8b4bd4b61f61f444a5fb7e）。
+- 主源 GPL 恢复正式旧字节，镜像仅替换两处 GPL 作者/年份占位。固定 README、sources.md、replace.txt 各自 SHA 写入 bulk lock；主源 README 仅经现有精确统计行规范化加外部空白处理后与原正式文档一致（保留徽章文字和链接）。镜像 README 与 sources.md 独立验证为主源文本经过固定的 11 条字节替换所得；禁止执行上游脚本，不把镜像机械改写的第三方地址当作新依赖。
+- canonical sources.md 相对旧正式主源增加三个已在 #70 审批镜像来源图列出的来源（Tekushi、SiberKapan、NetAPI）；本轮两边来源图无新变化。两边完整来源图、转换策略、GPL 文本和 README 非统计内容仍严格固定。真实变化单独审查，不修改这些权威指纹来迁就日常数据更新。
+- build/hagezi.py 独立验证固定证据及实时证据。两端同步的新数据也只进入候选隔离；分歧、不可达、固定哈希不符、文档/依赖/身份/许可变化必须阻断，不能静默切源。GitHub 与 GitLab 项目/所有者 ID 通过真实 API 验证。实时和固定证据的逐端点实际 SHA/大小记录在原始 CI 日志，预期固定 SHA 与结构证明保存在 checks.json。
+- source_gate.dual_structure 仅当已发布源码、#71 已审依赖树、候选精确路径及唯一等价 alias 相符时建立初次独立证明；未来已发布双源基线允许仅数据、bulk lock、alias lock 和该项目记录同步轮换。其他 86 锁、其他项目、GeoX 选择及依赖、保护域、规则/配置/工作流/消费者或非 5.0 同线单次 patch 版本号增量仍走联合严格门禁；证明失败也阻断 bulk。兼容与 GeoX 的已知独立漂移只可 retain，critical、区域固定、未知及运行异常照常阻断。
+- DOT 形成后续候选时，取得双方不可变提交，复核全部固定证据与实时一致性，同步四个数据/锁文件，保护域和五端验收保持不变。bulk_watch --stage 双源漂移时拒绝旧的单源部分 staging，不自动替换锁；不增加调度或新写入任务。正式版本号及发布若需变化须另行批准与复验；结构证明仅允许 VERSION 在同一 5.0 线按一个 patch 递增，不构成批准。
