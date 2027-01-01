@@ -161,7 +161,7 @@ class Architecture(unittest.TestCase):
                     self.assertFalse(gate.independent_bulk(anchor,git('rev-parse','HEAD'),gate.BULK_PATHS))
             finally:os.chdir(start)
 
-    def test_approved_mirror_tree_is_exact(self):
+    def test_dual_tree_initial_and_reusable_rotation(self):
         import source_gate as gate
         start=os.getcwd()
         def git(*args):return subprocess.check_output(['git',*args],text=True).strip()
@@ -170,60 +170,48 @@ class Architecture(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             try:
                 os.chdir(tmp);git('init','-q');git('config','user.name','Test');git('config','user.email','test@example.org')
-                for name in gate.MIRROR_APPROVED_DIFF:
+                for name in gate.DUAL_PREVIOUS_DIFF | {'overrides/protect.txt','rules/services.tsv','profiles/overlaps.json',
+                    'sources/compat/geox-primary.json','sources/compat/geox-selection.json.gz','sources/compat/snapshot.json.gz',
+                    'build/compile.py','LICENSE','VERSION','.github/workflows/check.yml'}:
                     p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text('published '+name)
-                for name in ('overrides/protect.txt','rules/services.tsv','profiles/overlaps.json',
-                             'sources/compat/geox-primary.json','sources/compat/geox-selection.json.gz',
-                             'sources/compat/snapshot.json.gz','build/compile.py','LICENSE','VERSION','.github/workflows/check.yml'):
-                    p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_text('protected '+name)
+                Path('VERSION').write_text('5.0.2\n')
                 old=commit('published source')
-                for name in gate.MIRROR_APPROVED_DIFF:Path(name).write_text('approved '+name)
+                for name in gate.DUAL_PREVIOUS_DIFF:Path(name).write_text('approved '+name)
                 approved=commit('approved migration')
-                for name in gate.MIRROR_PROOF_DIFF:Path(name).write_text('reviewed proof '+name)
-                candidate=commit('proof candidate')
-                with patch.object(gate,'BULK_GRAPH',old),patch.object(gate,'MIRROR_APPROVED',approved):
-                    self.assertTrue(gate.mirror_tree(old,candidate,gate.MIRROR_PRIOR,gate.MIRROR_PATHS))
-                    self.assertFalse(gate.mirror_tree(old,candidate,'a'*40,gate.MIRROR_PATHS))
-                    for path in sorted(gate.MIRROR_PATHS | {'overrides/protect.txt','rules/services.tsv',
-                            'profiles/overlaps.json','sources/compat/geox-primary.json','sources/compat/geox-selection.json.gz',
-                            'sources/compat/snapshot.json.gz','build/compile.py','LICENSE','VERSION','.github/workflows/check.yml',
-                            'build/unreviewed.py'}):
-                        Path(path).write_text('unexpected change or spoofed URL')
+                for name in gate.DUAL_CODE|gate.DUAL_PATHS|gate.DUAL_LICENSES:Path(name).write_text('dual '+name)
+                candidate=commit('dual candidate')
+                with patch.object(gate,'BULK_GRAPH',old),patch.object(gate,'DUAL_GRAPH',approved):
+                    self.assertTrue(gate.dual_tree(old,candidate,gate.DUAL_PRIOR,gate.DUAL_PATHS,True))
+                    self.assertFalse(gate.dual_tree(old,candidate,'a'*40,gate.DUAL_PATHS,True))
+                    for path in sorted({'overrides/protect.txt','rules/services.tsv','profiles/overlaps.json',
+                        'sources/compat/geox-primary.json','sources/compat/geox-selection.json.gz',
+                        'sources/compat/snapshot.json.gz','build/compile.py','LICENSE','VERSION','.github/workflows/check.yml',
+                        'build/unreviewed.py'}):
+                        Path(path).write_text('unexpected change')
                         bad=commit('invalid graph '+path)
-                        self.assertFalse(gate.mirror_tree(old,bad,gate.MIRROR_PRIOR,gate.MIRROR_PATHS),path)
+                        self.assertFalse(gate.dual_tree(old,bad,gate.DUAL_PRIOR,gate.DUAL_PATHS,True),path)
                         git('reset','--hard',candidate)
                     Path(gate.BULK_LOCK).write_text('dirty')
-                    self.assertFalse(gate.mirror_tree(old,candidate,gate.MIRROR_PRIOR,gate.MIRROR_PATHS))
+                    self.assertFalse(gate.dual_tree(old,candidate,gate.DUAL_PRIOR,gate.DUAL_PATHS,True))
+                    git('reset','--hard',candidate)
+                    Path('VERSION').write_text('5.0.3\n')
+                    versioned=commit(' separately authorized patch version')
+                    self.assertTrue(gate.dual_tree(old,versioned,gate.DUAL_PRIOR,gate.DUAL_PATHS,True))
+                    git('reset','--hard',candidate)
+                    for day in ('next','later'):
+                        for path in gate.DUAL_PATHS:Path(path).write_text(day+path)
+                        rotated=commit(day)
+                        self.assertTrue(gate.dual_tree(candidate,rotated,'b'*40,gate.DUAL_PATHS,False))
+                        Path('build/compile.py').write_text('unexpected new consumer')
+                        bad=commit('new consumer')
+                        self.assertFalse(gate.dual_tree(candidate,bad,'b'*40,gate.DUAL_PATHS,False))
+                        git('reset','--hard',rotated)
+                        candidate=rotated
             finally:os.chdir(start)
 
-    def test_approved_mirror_live_fixed_evidence(self):
+    def test_dual_source_only_retains_attributed_drift(self):
         import source_gate as gate
-        fixed=gate.MIRROR_ROOT+gate.MIRROR_REV+'/'
-        live=gate.MIRROR_ROOT+'main/'
-        previous=gate.MIRROR_ROOT+gate.MIRROR_PREVIOUS+'/'
-        data={}
-        for base in (fixed,live):
-            data.update({base+gate.MIRROR_DATA:b'exact domains',base+'LICENSE':b'GPL-3.0',
-                         base+'README.md':b'GitHub suspended; official mirror https://gitlab.com/hagezi/mirror',
-                         base+'sources.md':b'reviewed upstream dependency list'})
-        data[previous+'sources.md']=data[fixed+'sources.md']
-        requests={url:hashlib.sha256(raw).hexdigest() for url,raw in data.items()}
-        self.assertEqual(len(gate.mirror_online(requests,fixed,live,data.__getitem__)),9)
-        for url in data:
-            bad=dict(data);bad[url]+=b' changed'
-            with self.assertRaises(ValueError,msg=url):gate.mirror_online(requests,fixed,live,bad.__getitem__)
-            bad=dict(data);del bad[url]
-            with self.assertRaises(KeyError,msg=url):gate.mirror_online(requests,fixed,live,bad.__getitem__)
-        # Equal but modified dependency docs cannot redefine the approved graph.
-        bad={url:(b'changed graph' if url.endswith('sources.md') else raw) for url,raw in data.items()}
-        with self.assertRaises(ValueError):gate.mirror_online(requests,fixed,live,bad.__getitem__)
-        fake=b'GitHub suspended; https://gitlab.com/hagezi/mirror.evil.example'
-        # Even matching bytes need the exact approved digest, never a host-prefix whitelist.
-        bad=dict(data);bad[fixed+'README.md']=fake
-        with self.assertRaises(ValueError):gate.mirror_online(requests,fixed,live,bad.__getitem__)
-
-    def test_approved_mirror_only_retains_attributed_drift(self):
-        import source_gate as gate
+        from build.hagezi import FIXED_ITEMS,LIVE_ITEMS
         reg=json.loads(Path(gate.COMPAT_LOCK).read_text())
         geo=json.loads(Path('sources/compat/geox-primary.json').read_text())
         k=next(k for k in reg if k!=gate.BULK_ALIAS)
@@ -233,14 +221,14 @@ class Architecture(unittest.TestCase):
                         code='scope-change',details=dict(before=before,after='f'*64))],confirmed=[])
         compat=row('compat',k,reg[k]['sha256'])
         compat['confirmed']=[[gate.BULK_ALIAS,'data'],[gate.BULK_ALIAS,'availability'],
-                 [gate.MIRROR_PROJECT+'/documentation','authority'],[gate.MIRROR_PROJECT+'/license','authority']]
+                 [gate.DUAL_PROJECT+'/documentation','authority'],[gate.DUAL_PROJECT+'/license','authority']]
         geox=row('geox',g,geo['geosite']['comparison'][g]['selectorSha256'])
         queue=[dict(source=n,status=0,evidence=[],signals=[]) for n in gate.FAMILIES-{'compat','geox'}]+[compat,geox]
         bulk=next(r for r in queue if r['source']=='bulk')
         bulk['confirmed']=[['hagezi','data'],['hagezi','availability']]+[
-            [item,area] for item in ('hagezi/pin','hagezi/license','hagezi/license-pin')
+            [item,area] for item in FIXED_ITEMS+LIVE_ITEMS
             for area in ('authority','availability')]
-        context=dict(changedFamilies=['bulk'],migrationProof={'approved':gate.MIRROR_APPROVED})
+        context=dict(changedFamilies=['bulk'],dualSourceProof={'graph':gate.DUAL_GRAPH})
         result=gate.decisions(queue,context)
         self.assertEqual(result['compat']['state'],'retain');self.assertEqual(result['geox']['state'],'retain')
         self.assertEqual(result['bulk']['state'],'pass')
@@ -260,7 +248,7 @@ class Architecture(unittest.TestCase):
         bad=copy.deepcopy(queue);next(r for r in bad if r['source']=='compat')['confirmed']=[]
         self.assertEqual(gate.decisions(bad,context)['compat']['state'],'block')
         self.assertEqual(gate.decisions(queue,dict(changedFamilies=['bulk','compat','geox'],
-                         migrationProofError='digest mismatch'))['bulk']['state'],'block')
+                         dualSourceProofError='digest mismatch'))['bulk']['state'],'block')
         regional=next(r for r in queue if r['source']=='regional')
         regional.update(status=1,signals=[dict(kind='drift',code='change')])
         self.assertEqual(gate.decisions(queue,context)['regional']['state'],'block')

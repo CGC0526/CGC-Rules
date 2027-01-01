@@ -1,15 +1,27 @@
 {
   "id": "ads-hagezi-light",
   "project": "hagezi/dns-blocklists",
-  "commit": "3058e76b882f98f59de30864b0d7be0106aa0d61",
-  "version": "2026.1231.0754.10",
-  "sourceUrl": "https://gitlab.com/hagezi/mirror/-/raw/3058e76b882f98f59de30864b0d7be0106aa0d61/dns-blocklists/wildcard/light-onlydomains.txt",
-  "liveUrl": "https://gitlab.com/hagezi/mirror/-/raw/main/dns-blocklists/wildcard/light-onlydomains.txt",
-  "licenseUrl": "https://gitlab.com/hagezi/mirror/-/raw/main/LICENSE",
-  "licenseSourceUrl": "https://gitlab.com/hagezi/mirror/-/raw/3058e76b882f98f59de30864b0d7be0106aa0d61/LICENSE",
+  "commit": "5ac27a8d9f90663d547dd56a9460479d55e4b884",
+  "version": "2026.1231.2301.09",
+  "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/5ac27a8d9f90663d547dd56a9460479d55e4b884/wildcard/light-onlydomains.txt",
+  "liveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt",
+  "licenseUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/LICENSE",
+  "licenseSourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/5ac27a8d9f90663d547dd56a9460479d55e4b884/LICENSE",
   "license": "GPL-3.0",
-  "count": 102122,
-  "sha256": "36fa5d7384b476006357b389f792a83980fbb27c1e406256f3c30249c65c4e1c",
-  "licenseSha256": "db36d9fe22b7086e1a6a379a0e6be023e58c7dbae82a626fd79b42913bf7a3c6",
-  "transport": "gitlab-official-mirror"
+  "count": 102131,
+  "sha256": "eed7a43628d78bafd62cdf90b2bc4c87c26703713b8b4bd4b61f61f444a5fb7e",
+  "licenseSha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+  "authority": {
+    "primary": {
+      "readmeSha256": "c910f8883775f3fbfe5494cd489676f0acbc08f5c6e1e299677b5ddd36f19dd1",
+      "sourcesSha256": "befde5af5b093ca3c75c19a577c65e862222abfd5cc07b2b00d3cc748a6a3aa2"
+    },
+    "mirror": {
+      "commit": "b69bb47573c0fb9b989ddc0ca2f965b97d04af00",
+      "readmeSha256": "7e2098d0c3ae7e15f45dea200aad8c49774fc896052db60475409137a846ff47",
+      "sourcesSha256": "6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656",
+      "licenseSha256": "db36d9fe22b7086e1a6a379a0e6be023e58c7dbae82a626fd79b42913bf7a3c6",
+      "replaceSha256": "0ac041cd770e35aaa1d9139dc4c382107951b4635a302b60ed6422e262f11495"
+    }
+  }
 }

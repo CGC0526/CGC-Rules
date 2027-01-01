@@ -187,149 +187,117 @@ def independent_bulk(old,current,paths):
                     if anchor_e.get(k)!=e.get(k):
                         return False
         protect=set(raw(current,'overrides/protect.txt').decode().splitlines())
+        if any('authority' in lock(ref,BULK_LOCK) for ref in (old,current)):
+            return False
         return bulk_rotation(lock(old,BULK_LOCK),lock(current,BULK_LOCK),
                              lock(old,COMPAT_LOCK),lock(current,COMPAT_LOCK),
                              unpack(old),unpack(current),protect)
     except (subprocess.CalledProcessError,ValueError,KeyError,TypeError,OSError,EOFError,UnicodeError):
         return False
 
-# One-time, approved transport migration, not a general mirror whitelist.
-# Exact commits bind every producer/consumer, lock, workflow and configuration.
-MIRROR_PRIOR = '504c8f68ea805eeceef6c71f23dd9d9a3e0d9208'
-MIRROR_APPROVED = 'e7ab19d5a1f70d86a5dab4af3a42b4da4138b4c3'
-MIRROR_REV = '3058e76b882f98f59de30864b0d7be0106aa0d61'
-MIRROR_PREVIOUS = '7e3ba800ead5391be64aeac3a17f73629301387b'
-MIRROR_ROOT = 'https://gitlab.com/hagezi/mirror/-/raw/'
-MIRROR_DATA = 'dns-blocklists/wildcard/light-onlydomains.txt'
-MIRROR_PROJECT = 'hagezi/dns-blocklists'
-# Independently observed on all three immutable/live endpoints by Verify 52977904029,
-# artifact 18335900107 (SHA-256 d095c51c...); lock the entire dependency document.
-MIRROR_GRAPH_SHA = '6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656'
-MIRROR_PROJECTS = 'sources/compat/source-projects.json'
-MIRROR_COMPAT_LICENSE = 'sources/compat/licenses/hagezi-dns-blocklists.txt'
-MIRROR_BULK_LICENSE = 'sources/bulk/LICENSE.hagezi'
-MIRROR_PATHS = BULK_PATHS | {MIRROR_PROJECTS, MIRROR_COMPAT_LICENSE, MIRROR_BULK_LICENSE}
-MIRROR_APPROVED_DIFF = MIRROR_PATHS | {
+# Initial restoration is anchored to the reviewed #71 graph; subsequent
+# rotations use the published dual-source lock, never a daily upstream SHA.
+DUAL_GRAPH = 'f3454e87b3a5bebbba5762864f6b38a1220832e9'
+DUAL_PRIOR = '504c8f68ea805eeceef6c71f23dd9d9a3e0d9208'
+DUAL_PROJECTS = 'sources/compat/source-projects.json'
+DUAL_PROJECT = 'hagezi/dns-blocklists'
+DUAL_PATHS = BULK_PATHS | {DUAL_PROJECTS}
+DUAL_LICENSES = {'sources/compat/licenses/hagezi-dns-blocklists.txt','sources/bulk/LICENSE.hagezi'}
+DUAL_CODE = {'build/bulk.py','build/bulk_watch.py','build/compat.py','build/source_gate.py',
+             'build/hagezi.py','tests/architecture.py','tests/bulk.py','docs/SOURCE-GATE.md'}
+DUAL_PREVIOUS_DIFF = DUAL_PATHS | DUAL_LICENSES | {
     'build/bulk.py','build/bulk_watch.py','build/compat.py','build/compat_watch.py',
     'build/source_gate.py','docs/SOURCE-GATE.md','overrides/evidence.json',
     'tests/architecture.py','tests/bulk.py'}
-MIRROR_PROOF_DIFF = {'build/source_gate.py','tests/architecture.py','docs/SOURCE-GATE.md'}
 
-def mirror_tree(old, current, prior, paths):
-    """No other tracked change may piggyback on this exact migration."""
-    if prior != MIRROR_PRIOR or old != BULK_GRAPH or set(paths) != MIRROR_PATHS:
+def dual_tree(old,current,prior,paths,initial):
+    """Only the authorized transition or a data-only rotation of a published dual lock."""
+    if set(paths)!=DUAL_PATHS:
         return False
     try:
-        ensure_commit(MIRROR_APPROVED)
-        def modified_paths(before, after):
-            fields = subprocess.check_output(['git','diff','--name-status','-z','--no-renames',before,after,'--']).decode().split('\0')
-            if fields.pop() != '' or len(fields)%2 or any(v!='M' for v in fields[::2]):
-                raise ValueError('non-modification in reviewed tree')
-            paths=set(fields[1::2])
-            for path in paths:
-                if any(not git('ls-tree',ref,'--',path).startswith('100644 blob ') for ref in (before,after)):
+        ensure_commit(DUAL_GRAPH)
+        def modified(before,after,allow_new=()):
+            fields=subprocess.check_output(['git','diff','--name-status','-z','--no-renames',before,after,'--']).decode().split('\0')
+            if fields.pop()!='' or len(fields)%2:raise ValueError('invalid tree difference')
+            for mode,path in zip(fields[::2],fields[1::2]):
+                if mode=='A' and path in allow_new:
+                    refs=(after,)
+                elif mode=='M':
+                    refs=(before,after)
+                else:raise ValueError('unexpected path operation')
+                if any(not git('ls-tree',ref,'--',path).startswith('100644 blob ') for ref in refs):
                     raise ValueError('unexpected mode or non-blob')
-            return paths
-        if modified_paths(old,MIRROR_APPROVED) != MIRROR_APPROVED_DIFF:
-            return False
-        if modified_paths(MIRROR_APPROVED,current) != MIRROR_PROOF_DIFF:
-            return False
-        # The committed tree, not a mutable working copy, is the proof input.
-        if git('status','--porcelain','--untracked-files=all'):
-            return False
+            return set(fields[1::2])
+        if git('status','--porcelain','--untracked-files=all'):return False
+        # A separately authorized patch release may carry only its VERSION
+        # increment. This is not publication approval and never alters gates.
+        oldver,newver=(git('show',ref+':VERSION') for ref in (old,current))
+        version_paths=set()
+        if oldver!=newver:
+            if not all(re.fullmatch(r'5\.0\.\d+',v) for v in (oldver,newver)) or int(newver.split('.')[-1])!=int(oldver.split('.')[-1])+1:
+                return False
+            version_paths={'VERSION'}
+        if initial:
+            if old!=BULK_GRAPH or prior!=DUAL_PRIOR:return False
+            if modified(old,DUAL_GRAPH)!=DUAL_PREVIOUS_DIFF:return False
+            if modified(DUAL_GRAPH,current,{'build/hagezi.py'})!=DUAL_PATHS|DUAL_LICENSES|DUAL_CODE|version_paths:return False
+        else:
+            # Consumers/configuration still match the reviewed graph. Unrelated
+            # source rotations in *previous* releases do not invalidate it.
+            for ref in (old,current):
+                diff=git('diff','--no-renames','--name-only',DUAL_GRAPH,ref,'--',
+                         'build','rules','profiles','overrides','LICENSE').splitlines()
+                if set(diff)-DUAL_CODE:return False
+            if modified(old,current)!=DUAL_PATHS|version_paths:return False
         return True
     except (subprocess.CalledProcessError,ValueError,OSError,UnicodeError):
         return False
 
-def mirror_evidence(old, fetch=None):
-    """Prove the approved bytes, unique alias, authority and dependency document.
-    Strict get refuses redirects; only constructed official URLs are requested.
-    Failure is never a positive proof and must block the changed bulk family.
-    """
-    import gzip,hashlib,sys
-    from verify import get
+def dual_structure(old,current,prior,paths):
+    """Committed dependency evidence only. Online observations remain strict and separate."""
+    import gzip,hashlib,io,sys
     root=str(Path(__file__).resolve().parent.parent)
     if root not in sys.path:sys.path.insert(0,root)
-    from build.bulk import load as load_bulk, parse as parse_bulk
-    from build.compat import load as load_compat, semantic
-    fetch=fetch or get
-    def require(ok, message):
-        if not ok:raise ValueError(message)
+    from build.hagezi import validate_lock,validate_alias,require
+    def raw(ref,path):return subprocess.check_output(['git','show',ref+':'+path])
+    def unique(pairs):
+        require(len(dict(pairs))==len(pairs),'duplicate lock key')
+        return dict(pairs)
+    def read(ref,path):return json.loads(raw(ref,path),object_pairs_hook=unique)
+    def unpack(ref):
+        with gzip.GzipFile(fileobj=io.BytesIO(raw(ref,BULK_DATA))) as f:val=f.read(8_000_001)
+        require(len(val)<=8_000_000,'bulk size');return val
     def sha(b):return hashlib.sha256(b).hexdigest()
-    def previous(path):return subprocess.check_output(['git','show',old+':'+path])
-    bulk,raw,license,values=load_bulk()
-    reg,projects,_=load_compat()
-    a=reg[BULK_ALIAS];p=projects[MIRROR_PROJECT]
-    oldreg=json.loads(previous(COMPAT_LOCK));oldprojects=json.loads(previous(MIRROR_PROJECTS))
+    previous,row=read(old,BULK_LOCK),read(current,BULK_LOCK)
+    initial='authority' not in previous
+    require(dual_tree(old,current,prior,paths,initial),'unreviewed dual-source dependency tree')
+    validate_lock(row)
+    if not initial:validate_lock(previous)
+    oldreg,reg=read(old,COMPAT_LOCK),read(current,COMPAT_LOCK)
+    oldprojects,projects=read(old,DUAL_PROJECTS),read(current,DUAL_PROJECTS)
     require(len(reg)==len(oldreg)==87 and set(reg)==set(oldreg)
             and [k for k in reg if reg[k]!=oldreg[k]]==[BULK_ALIAS],'other compatibility lock changed')
     require(len(projects)==len(oldprojects)==8 and set(projects)==set(oldprojects)
-            and [k for k in projects if projects[k]!=oldprojects[k]]==[MIRROR_PROJECT],'other project changed')
-    require([k for k,r in reg.items() if r['project']==MIRROR_PROJECT or r['reusePath']=='Surge/domain/ads-hagezi-light.list']==[BULK_ALIAS],
-            'alias is not unique')
-    require(a['reusePath']==a['outputPath']=='Surge/domain/ads-hagezi-light.list'
-            and a['ruleType']=='DOMAIN-SET' and a['pinnedExact'] is True
-            and a['selectorSha256']==sha(('\n'.join(values)+'\n').encode())
-            and a['semanticSha256']==semantic([('DOMAIN',v,()) for v in values])
-            and a['types']=={'DOMAIN-SET':len(values)},'alias semantic mismatch')
-    oldlock=json.loads(previous(BULK_LOCK))
-    oldraw=gzip.decompress(previous(BULK_DATA));oldvalues,oldversion=parse_bulk(oldraw)
-    require(sha(oldraw)==oldlock['sha256'] and len(oldvalues)==oldlock['count']==92861
-            and oldversion==oldlock['version'],'published bulk mismatch')
-    require(bulk['commit']==MIRROR_REV and bulk['count']==102122
-            and bulk['sha256']=='36fa5d7384b476006357b389f792a83980fbb27c1e406256f3c30249c65c4e1c'
-            and bulk['licenseSha256']=='db36d9fe22b7086e1a6a379a0e6be023e58c7dbae82a626fd79b42913bf7a3c6'
-            and p['documentationSha256']=='fb6f01e102b98225f5bc2c931a2c0d1b20242315ee69486876b184b744667cd2',
-            'approved migration bytes changed')
-    oldlicense=previous(MIRROR_BULK_LICENSE)
-    require(sha(oldlicense)==oldlock['licenseSha256'] and oldlicense==previous(MIRROR_COMPAT_LICENSE)
-            and oldlicense.count(b'<year>  <name of author>')==2
-            and oldlicense.replace(b'<year>  <name of author>',b'2026  Gerd')==license
-            and license==Path(MIRROR_COMPAT_LICENSE).read_bytes(),'GPL terms or notice changed')
-    fixed=MIRROR_ROOT+MIRROR_REV+'/'
-    live=MIRROR_ROOT+'main/'
-    require(p['dependencies']==['https://gitlab.com/hagezi/mirror/-/blob/'+MIRROR_REV+'/sources.md']
-            and p['repository']=='https://gitlab.com/hagezi/mirror'
-            and p['documentation']==fixed+'README.md' and p['documentationLiveUrl']==live+'README.md'
-            and (bulk['sourceUrl'],bulk['liveUrl'],bulk['licenseSourceUrl'],bulk['licenseUrl'])==
-                (fixed+MIRROR_DATA,live+MIRROR_DATA,fixed+'LICENSE',live+'LICENSE'),'source graph mismatch')
-    require(not set(values)&set(Path('overrides/protect.txt').read_text().splitlines()),'protected domain')
-    geo=json.loads(Path('sources/compat/geox-primary.json').read_bytes())
-    require(BULK_ALIAS not in geo['geosite']['comparison'] and BULK_ALIAS not in geo['geoip']['entries']
-            and not any(reg[k]['project']==MIRROR_PROJECT for k in set(geo['geosite']['comparison'])|set(geo['geoip']['entries'])),
-            'GeoX consumes migrated input')
-    requests={fixed+MIRROR_DATA:bulk['sha256'],live+MIRROR_DATA:bulk['sha256'],
-              fixed+'LICENSE':bulk['licenseSha256'],live+'LICENSE':bulk['licenseSha256'],
-              fixed+'README.md':p['documentationSha256'],live+'README.md':p['documentationSha256'],
-              fixed+'sources.md':MIRROR_GRAPH_SHA,live+'sources.md':MIRROR_GRAPH_SHA,
-              MIRROR_ROOT+MIRROR_PREVIOUS+'/sources.md':MIRROR_GRAPH_SHA}
-    hashes=mirror_online(requests,fixed,live,fetch)
-    return dict(approved=MIRROR_APPROVED,priorSource=old,alias=BULK_ALIAS,project=MIRROR_PROJECT,
-                hashes=hashes,otherCompat=86,projects=8,
-                geoSite=len(geo['geosite']['comparison']),geoIp=len(geo['geoip']['entries']),
-                added=len(set(values)-set(oldvalues)),removed=len(set(oldvalues)-set(values)))
-
-def mirror_online(requests,fixed,live,fetch):
-    import hashlib
-    from concurrent.futures import ThreadPoolExecutor
-    def require(ok,message):
-        if not ok:raise ValueError(message)
-    def sha(data):return hashlib.sha256(data).hexdigest()
-    def retrieve(url):
-        data=fetch(url)
-        require(isinstance(data,bytes) and bool(data),'missing mirror evidence')
-        actual=sha(data)
-        require(actual==requests[url],'mirror digest mismatch: '+url)
-        return url,data,actual
-    with ThreadPoolExecutor(4) as pool:results=list(pool.map(retrieve,requests))
-    bytes_by_url={url:data for url,data,_ in results}
-    readme=bytes_by_url[fixed+'README.md'].decode('utf-8').casefold()
-    require('github' in readme and 'suspend' in readme and re.search(r'https://gitlab\.com/hagezi/mirror(?=[/\s)\]>)#]|$)',readme),
-            'official migration notice missing')
-    require(bytes_by_url[fixed+'sources.md']==bytes_by_url[live+'sources.md']==bytes_by_url[MIRROR_ROOT+MIRROR_PREVIOUS+'/sources.md'],
-            'source dependency document changed')
-    return {url:actual for url,_,actual in results}
-
+            and [k for k in projects if projects[k]!=oldprojects[k]]==[DUAL_PROJECT],'other project changed')
+    a=reg[BULK_ALIAS]; p=projects[DUAL_PROJECT]
+    validate_alias(row,a,p)
+    if not initial:validate_alias(previous,oldreg[BULK_ALIAS],oldprojects[DUAL_PROJECT])
+    require([k for k,r in reg.items() if r['project']==DUAL_PROJECT or r['reusePath']=='Surge/domain/ads-hagezi-light.list']==[BULK_ALIAS],'non-unique alias')
+    project_fields={'refs','documentation','documentationSha256','licenseSourceUrl','dependencies'}
+    require({k:v for k,v in p.items() if k not in project_fields}==
+            {k:v for k,v in oldprojects[DUAL_PROJECT].items() if k not in project_fields},'project identity or license changed')
+    oldraw,newraw=unpack(old),unpack(current)
+    protect=set(raw(current,'overrides/protect.txt').decode().splitlines())
+    def canonical(r):return {k:v for k,v in r.items() if k not in ('authority','transport')}
+    require(bulk_rotation(canonical(previous),canonical(row),oldreg,reg,oldraw,newraw,protect),'bulk/alias semantic rotation mismatch')
+    for path in DUAL_LICENSES:
+        require(raw(old,path)==raw(current,path) and sha(raw(current,path))==row['licenseSha256'],'canonical GPL bytes changed')
+    geo=read(current,'sources/compat/geox-primary.json')
+    keys=set(geo['geosite']['comparison'])|set(geo['geoip']['entries'])
+    require(BULK_ALIAS not in keys and not any(reg[k]['project']==DUAL_PROJECT for k in keys),'GeoX consumes HaGeZi')
+    return dict(graph=DUAL_GRAPH,priorSource=old,primary=row['commit'],mirror=row['authority']['mirror']['commit'],
+                alias=BULK_ALIAS,otherCompat=86,projects=8,geoSite=len(geo['geosite']['comparison']),
+                geoIp=len(geo['geoip']['entries']),authority=row['authority'],dataSha256=row['sha256'])
 
 def mirror_retention(row):
     """Only classified drift on an unchanged, known lock may be retained."""
@@ -364,24 +332,27 @@ def baseline(prior):
     changed=set().union(*(families(p) for p in paths))
     independent = independent_network(old,current,paths)
     bulk_independent = independent_bulk(old,current,paths)
-    migration=None
-    migration_error=None
-    if mirror_tree(old,current,prior,paths):
+    dual=None
+    dual_error=None
+    # Only attempt isolation for a changed dual-source bulk. A failed proof
+    # leaves the ordinary joint gate in force; it is not authority evidence.
+    if BULK_LOCK in paths:
         try:
-            migration=mirror_evidence(old)
+            if 'authority' in json.loads(git('show',current+':'+BULK_LOCK)):
+                dual=dual_structure(old,current,prior,paths)
         except Exception as exc:
-            migration_error=type(exc).__name__+': '+str(exc)[:240]
-    if migration:
+            dual_error=type(exc).__name__+': '+str(exc)[:240]
+    if dual:
         changed={'bulk'}
     elif independent:
         changed = {'network'}
     elif bulk_independent:
         changed = {'bulk'}
-    context=dict(dependencyProof=MIRROR_APPROVED if migration else GRAPH if independent else BULK_GRAPH if bulk_independent else None,
+    context=dict(dependencyProof=DUAL_GRAPH if dual else GRAPH if independent else BULK_GRAPH if bulk_independent else None,
                  priorStable=prior,priorSource=old,candidateSource=current,
                  changedPaths=paths,changedFamilies=sorted(changed))
-    if migration:context['migrationProof']=migration
-    if migration_error:context['migrationProofError']=migration_error
+    if dual:context['dualSourceProof']=dual
+    if dual_error:context['dualSourceProofError']=dual_error
     return context
 
 def decide(row, changed):
@@ -408,22 +379,23 @@ def decisions(queue, context):
     for row in queue:
         state,reason=decide(row,context['changedFamilies'])
         name=row['source']
-        if context.get('migrationProofError') and name=='bulk':
-            state,reason='block','approved mirror evidence failed'
-        if context.get('migrationProof'):
+        if context.get('dualSourceProofError') and name=='bulk':
+            state,reason='block','dual-source dependency proof failed'
+        if context.get('dualSourceProof'):
             if any(s.get('code','unknown')=='unknown' for s in row.get('signals',[])):
-                state,reason='block','unclassified signal during mirror migration'
+                state,reason='block','unclassified signal during dual-source rotation'
             if name in ('compat','geox') and state=='retain' and not mirror_retention(row):
-                state,reason='block','unproven unchanged-source drift during mirror migration'
+                state,reason='block','unproven unchanged-source drift during dual-source rotation'
             if name=='bulk':
+                from build.hagezi import FIXED_ITEMS,LIVE_ITEMS
                 required={('hagezi','data'),('hagezi','availability')} | {
-                    (item,area) for item in ('hagezi/pin','hagezi/license','hagezi/license-pin')
+                    (item,area) for item in FIXED_ITEMS+LIVE_ITEMS
                     for area in ('authority','availability')}
                 if not required <= {tuple(x) for x in row.get('confirmed',[])}:
                     state,reason='block','changed bulk strict observer proof missing'
             if name=='compat':
                 required={(BULK_ALIAS,'data'),(BULK_ALIAS,'availability'),
-                          (MIRROR_PROJECT+'/documentation','authority'),(MIRROR_PROJECT+'/license','authority')}
+                          (DUAL_PROJECT+'/documentation','authority'),(DUAL_PROJECT+'/license','authority')}
                 if not required <= {tuple(x) for x in row.get('confirmed',[])}:
                     state,reason='block','migrated alias or authority observation missing'
         result[name]=dict(state=state,reason=reason)
