@@ -52,3 +52,37 @@ python build/upstream.py --prior-stable "$prior"
 每天复核 drift 与 temporary，继续调查新增、删除、时效、来源及误匹配。retain 是保留历史已验证数据的发布结论，不能用于批准新数据。对 critical 优先调查实际权利、项目身份及固定证据，修复后重新走完整回归；禁止添加通用忽略关键词或伪造信号。已采用的错误、泄露、许可风险仍应使用发布暂停和经批准的回滚流程处置。
 
 每日调度的持续告警、回溯与独立候选机制见 [ALERTS](ALERTS.md)。它只读取正式门禁结果，不能覆盖任何阻断。
+
+## HaGeZi 官方镜像迁移候选（2026-12-31）
+
+原 GitHub 主仓库、实时数据、固定数据和许可端点同时返回 HTTP 404（PR #69 的独立 CI 与本地严格复查均复现）。作者在其 GitLab 镜像 README 的 Official Mirrors 节明确列出自身 GitLab/Codeberg 仓库镜像与发布周期。本次候选只使用该 GitLab 官方镜像，不扩展至任意主机；固定提交 `7e3ba800ead5391be64aeac3a17f73629301387b`，实时/固定列表与已审 #68 快照字节相同，SHA-256 `82c839e0b5dd38e725fd8979a7b17fabc3a9d0b93012ac4b43841a4ac6e3dbbb`，101841 条，保护域及规则语义不变。许可原件以镜像固定提交和实时文件交叉核验，两者 SHA-256 `db36d9fe22b7086e1a6a379a0e6be023e58c7dbae82a626fd79b42913bf7a3c6`；与原 GitHub GPL-3.0 仅在末尾应用说明两处将作者/年份占位改为 2026 Gerd，条款未改。README SHA-256 `0bf5c00b8d03b87cd1a40092afbe49a1c7bc89b50a8806eb4ba9a6aac9998`，原版及其历史固定来源仍在历史提交中保留。
+
+只改变已知 bulk 与唯一等价别名的来源与许可证据；兼容项目键保留，非本来源项目的所有锁记录保持原样。新增路径限定为作者官方 GitLab 这个仓库的相同格式、固定 SHA、README 和 LICENSE。实时和固定原文/许可严格校验，不允许仅遇到 404 自动降低门禁或静默换源。原 GitHub 证据不可访问不等于删除规则。此候选不改来源族分类或 `decide`；由于来源切换包含许可证据和兼容注册表，现行保守联合门禁仍按原标准执行。若其他来源族连带阻断，应依据独立依赖证据另行审核，严禁把本候选通过等同正式发布。
+
+16:47 独立补查：作者在最新固定 README（3058e76b882f98f59de30864b0d7be0106aa0d61）明确确认 GitHub 账户暂停，并推荐 GitLab 官方镜像。两次 README 差异包括该公告、镜像图片链接、每次生成统计；GPL-3.0 文件与此前 GitLab 固定原件字节一致。最新固定数据版本 2026.1231.0754.10，102122 条（较已验证 101841 +671/-390），实际保护域交集 0，实时/固定数据 SHA-256 36fa5d7384b476006357b389f792a83980fbb27c1e406256f3c30249c65c4e1c；来源说明 SHA-256 fb6f01e102b98225f5bc2c931a2c0d1b20242315ee69486876b184b744667cd2；来源清单 sources.md 实时/固定与前次一致。第一轮候选与失败的来源 gate 证据保留，最新快照必须独立复验，不以旧快照校验代替。变化仅限可选过滤包。
+全量增删与当前业务核心逐一比对，新增 6 项交叉：`httpdns.baidu.com`（原 HTTPDNS 精确规则已存在）、`includemodal.global.ssl.fastly.net`、`incoming-data-sense360.s3.amazonaws.com`、`mos-howl.api.intl.miui.com`、`telemetry-collector-1200739515.us-west-2.elb.amazonaws.com`、`trck.www4.zellepay.com`；删除项无核心交叉。除现有 HTTPDNS 专项外，其他精确主机业务用途尚不能仅凭域名证实为无害，全部仅处于可选过滤包（默认禁用，需单独评估），不纳入业务规则、不扩大父域、不动配置。正式发布需明确验收与风险判断。 
+
+### #70 合并后的独立联合门禁证明候选
+
+由正式 v5.0.2 产物 `504c8f68ea805eeceef6c71f23dd9d9a3e0d9208` 的 manifest 锁定发布源码 `871702daf96f1c7f527781b6351bea8961aae399`，并绑定 CGC 已批准的 #70 合并树 `e7ab19d5a1f70d86a5dab4af3a42b4da4138b4c3`。独立复算发布基准为 92861 个精确域（不是中间候选 101841）；最新为 102122，实际 +13736/-4475，保护域 0。兼容数据不能靠数量推断：87 条兼容记录仅 `equivalent-ads-hagezi-light-hagezi` 变更，8 项项目元数据仅 `hagezi/dns-blocklists` 变更，82 个独立快照及 4 个其他复用输出保持锁定；GeoSite 55 个比较、GeoIP 2 个条目、选取 gzip、服务表和重叠表保持原 blob。编译器先输出独立 bulk，再由兼容别名验证同一已有输出，不另造 GeoX 或服务规则。正式 review 工件中唯一受影响 ID 是 `ads-hagezi-light`，无 ID 增删及优先级相对变化；包默认禁用且需人工评估，不能将过滤包增长等同于业务覆盖提升。
+
+原始证据：[#70](https://github.com/CGC0526/CGC-Rules/pull/70)，[候选 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/52934297670)，[主线 Verify](https://github.com/CGC0526/CGC-Rules/actions/runs/52975323018)。候选 review 工件 18318070289 SHA-256 `2523bc94699ff7687e8e96dbc55bfa0d82c35f3ceda33dc463507a236b2ecae2`；upstream 工件 18316457475 SHA-256 `62702847225a8f0afaaaa298adca430c76656d11f73dfef1048c4ff678591722`；两 ZIP 实际解包 CRC 及 SHA 均通过。原门禁 bulk/regional pass、v2fly/network/native retain、compat/geox block，14/10 个独立漂移，0 critical；不能把观察 job success 解释为来源门禁通过。
+
+本候选只针对上述发布基线、批准迁移树和三份证明变更（本文件、source_gate.py、architecture.py）的精确树差异。其他锁、消费者、配置、保护范围、来源、许可证、工作流、路径类型或未知变更均拒绝缩小联合范围；不扩展到其他 GitLab 项目或一般未来镜像迁移。在线证明用既有拒绝重定向的取证函数重新请求实时及固定数据、许可、README 六个严格 SHA-256，以及实时、固定和 #70 较早审核固定提交的 sources.md 三份字节；核对原 GPL 固定许可的仅两处占位变更、独立选择器语义、唯一别名及来源图。只有严格全部成功才能将本次变更族限定为 bulk；证明异常记录 migrationProofError 并阻断 bulk，不能悄悄降级。原始七族检查照常执行。
+
+兼容与 GeoX 仅允许旧锁上有已知 ID、分类、旧哈希和新哈希的独立 drift 进入 retain，不允许迁移 alias、身份、许可、不可达、缺失或未知信号进入 retain；仍须兼容检查确认迁移别名和许可、文档权威。区域固定复现和 critical/异常运行的阻断不变。证据记录在标准 checks.json 的 baseline.migrationProof.hashes；正式发布流程及版本不变。未来其他变化恢复原 strict 联合门禁，不延用此一次性证明。
+
+首次真实 #71 观察工件 18335900107（[Verify 52977904029](https://github.com/CGC0526/CGC-Rules/actions/runs/52977904029)，SHA-256 `d095c51ca32bc3b9b4f788535ee3c98cc51c7ef31de060a3fb7b752b27677e74`，ZIP CRC 通过）独立取得九个端点；实时/固定/较早固定三个 sources.md 的 SHA-256 均为 `6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656`。据此把依赖文档哈希也显式固定；即使三个端点同时返回相同但改变的内容也必须阻断。初次真实 CLI 的原始 compat 14 项、geox 10 项信号与 #70 工件逐项完全一致，均 retain，bulk/regional pass，其余 retain，releaseGatePassed=true。该结果只对应第一次候选，固定新增哈希后再次以最终 HEAD 的真实 CI 为准。
+
+此证明也拒绝额外 VERSION 变更（含未来正式补丁版版本号）：本轮仅核验工程迁移，不自动授权发行。下一次正式发布如需版本号递增，须由 CGC 另行确认并独立复核精确候选树；不得以本证明代替发布审批。bulk 的严格观察仍须产出全部八项实时/固定数据和许可正向证据；缺少其中任何证据即使进程退出 0 也阻断。
+
+## HaGeZi 主源恢复与双源长期证明（2027-01-01 候选）
+
+本节取代上文 #71 一次性证明的执行逻辑，上文仅作历史审计记录。原 GitHub 恢复，主源回到 hagezi/dns-blocklists，GitLab hagezi/mirror 为固定且独立验证的备用证据，不自动切源。正式发布和 5.0.2 Stable 未动。
+
+- 主源固定 5ac27a8d9f90663d547dd56a9460479d55e4b884，镜像固定 b69bb47573c0fb9b989ddc0ca2f965b97d04af00。两端实时及固定数据完全相同（102131 exact，SHA-256 eed7a43628d78bafd62cdf90b2bc4c87c26703713b8b4bd4b61f61f444a5fb7e）。
+- 主源 GPL 恢复正式旧字节，镜像仅替换两处 GPL 作者/年份占位。固定 README、sources.md、replace.txt 各自 SHA 写入 bulk lock；主源 README 仅经现有精确统计行规范化加外部空白处理后与原正式文档一致（保留徽章文字和链接）。镜像 README 与 sources.md 独立验证为主源文本经过固定的 11 条字节替换所得；禁止执行上游脚本，不把镜像机械改写的第三方地址当作新依赖。
+- canonical sources.md 相对旧正式主源增加三个已在 #70 审批镜像来源图列出的来源（Tekushi、SiberKapan、NetAPI）；本轮两边来源图无新变化。两边完整来源图、转换策略、GPL 文本和 README 非统计内容仍严格固定。真实变化单独审查，不修改这些权威指纹来迁就日常数据更新。
+- build/hagezi.py 独立验证固定证据及实时证据。两端同步的新数据也只进入候选隔离；分歧、不可达、固定哈希不符、文档/依赖/身份/许可变化必须阻断，不能静默切源。GitHub 与 GitLab 项目/所有者 ID 通过真实 API 验证。实时和固定证据的逐端点实际 SHA/大小记录在原始 CI 日志，预期固定 SHA 与结构证明保存在 checks.json。
+- source_gate.dual_structure 仅当已发布源码、#71 已审依赖树、候选精确路径及唯一等价 alias 相符时建立初次独立证明；未来已发布双源基线允许仅数据、bulk lock、alias lock 和该项目记录同步轮换。其他 86 锁、其他项目、GeoX 选择及依赖、保护域、规则/配置/工作流/消费者或非 5.0 同线单次 patch 版本号增量仍走联合严格门禁；证明失败也阻断 bulk。兼容与 GeoX 的已知独立漂移只可 retain，critical、区域固定、未知及运行异常照常阻断。
+- DOT 形成后续候选时，取得双方不可变提交，复核全部固定证据与实时一致性，同步四个数据/锁文件，保护域和五端验收保持不变。bulk_watch --stage 双源漂移时拒绝旧的单源部分 staging，不自动替换锁；不增加调度或新写入任务。正式版本号及发布若需变化须另行批准与复验；结构证明仅允许 VERSION 在同一 5.0 线按一个 patch 递增，不构成批准。

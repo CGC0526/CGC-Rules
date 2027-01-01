@@ -66,6 +66,24 @@ def load():
             bulk=json.loads(P('sources/bulk/lock.json').read_text())
             require((r['liveUrl'],r['sourceUrl'],r['sourceRevision'],r['sha256'],r['count'])==
                     (bulk['liveUrl'],bulk['sourceUrl'],bulk['commit'],bulk['sha256'],bulk['count']),(k,'official bulk lock mismatch'))
+            if 'authority' in bulk:
+                from build.hagezi import validate_alias
+                validate_alias(bulk,r,projects[r['project']])
+            elif bulk.get('transport')=='gitlab-official-mirror':
+                project=projects[r['project']]
+                root='https://gitlab.com/hagezi/mirror/-/raw/'
+                require(r['project']=='hagezi/dns-blocklists' and r['ref']=='main'
+                        and r['path']=='dns-blocklists/wildcard/light-onlydomains.txt'
+                        and r['pinnedExact'] is True and r['reusePath']=='Surge/domain/ads-hagezi-light.list'
+                        and project['repository']=='https://gitlab.com/hagezi/mirror'
+                        and project['refs']=={'main':bulk['commit']}
+                        and project['licenseLiveUrl']==bulk['licenseUrl']
+                        and project['licenseSourceUrl']==bulk['licenseSourceUrl']
+                        and project['licenseSha256']==bulk['licenseSha256']
+                        and project['documentation']==root+bulk['commit']+'/README.md'
+                        and project['documentationLiveUrl']==root+'main/README.md'
+                        and project['declaredRepositoryLicense']=='GPL-3.0',
+                        (k,'official mirror provenance mismatch'))
         else:
             require(r['liveUrl'].startswith(('https://cdn.jsdelivr.net/gh/','https://ruleset.skk.moe/List/')),k)
         native=r.get('nativeClient','Surge')

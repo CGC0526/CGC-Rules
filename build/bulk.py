@@ -23,11 +23,26 @@ def parse(raw):
     require(count and ver and len(values)==len(set(values))==int(count[1]) and len(values)>0,'upstream count/duplicate/version')
     require('# Syntax: Domains (without subdomains)' in lines,'upstream syntax changed')
     return values,ver[1]
+def producer_urls(r, ref):
+    """Only two explicitly reviewed transports for the same upstream producer."""
+    require(r['project']=='hagezi/dns-blocklists', 'bulk producer identity')
+    require(ref=='main' or re.fullmatch('[0-9a-f]{40}',ref), 'bulk source revision')
+    transport=r.get('transport','github')
+    if transport=='github':
+        base='https://raw.githubusercontent.com/hagezi/dns-blocklists/'+ref+'/'
+        return base+'wildcard/light-onlydomains.txt',base+'LICENSE','https://github.com/hagezi/dns-blocklists.git'
+    require(transport=='gitlab-official-mirror','unknown bulk transport')
+    base='https://gitlab.com/hagezi/mirror/-/raw/'+ref+'/'
+    return base+'dns-blocklists/wildcard/light-onlydomains.txt',base+'LICENSE','https://gitlab.com/hagezi/mirror.git'
 def load():
     r=json.loads(P(LOCK).read_text())
     require(r['id']==KEY and r['license']=='GPL-3.0' and re.fullmatch('[0-9a-f]{40}',r['commit']),'bulk identity')
-    base='https://raw.githubusercontent.com/hagezi/dns-blocklists/'
-    require(r['sourceUrl']==base+r['commit']+'/wildcard/light-onlydomains.txt' and r['licenseSourceUrl']==base+r['commit']+'/LICENSE' and r['liveUrl']==base+'main/wildcard/light-onlydomains.txt' and r['licenseUrl']==base+'main/LICENSE','bulk URL')
+    if 'authority' in r:
+        from build.hagezi import validate_lock
+        validate_lock(r)
+    pinned, pinned_license, _=producer_urls(r,r['commit'])
+    live, live_license, _=producer_urls(r,'main')
+    require((r['sourceUrl'],r['licenseSourceUrl'],r['liveUrl'],r['licenseUrl'])==(pinned,pinned_license,live,live_license),'bulk URL')
     with gzip.open(ROOT/'hagezi-light.txt.gz','rb') as f:raw=f.read(8_000_001)
     license=P(GPL).read_bytes()
     require(digest(raw)==r['sha256'] and digest(license)==r['licenseSha256'],'bulk digest')

@@ -7,12 +7,15 @@ from build.compat import load,parse,semantic,digest,types,require
 from build.verify import get
 from build.source_signals import signal,authority,temporary,ok
 from build.review_diff import evidence
-def primary_url(r):
+def primary_url(r, revision=None):
     # If the reviewed artifact was reproduced byte-for-byte from the source repository,
     # check its current official GitHub path, not the CDN copy. Producer-only formats
     # with no proven exact upstream path retain their declared distribution endpoint.
     if not r.get('pinnedExact'):return r['liveUrl']
-    name,ref,path=r['project'],r['ref'],r['path']
+    name,ref,path=r['project'],revision or r['ref'],r['path']
+    if name=='hagezi/dns-blocklists' and path=='dns-blocklists/wildcard/light-onlydomains.txt' and r['reusePath']=='Surge/domain/ads-hagezi-light.list':
+        require(ref=='main' or re.fullmatch('[0-9a-f]{40}',ref),'invalid mirror revision')
+        return 'https://gitlab.com/hagezi/mirror/-/raw/'+ref+'/'+path
     require(re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',name)
         and re.fullmatch(r'[A-Za-z0-9_.-]+',ref)
         and re.fullmatch(r'[A-Za-z0-9_./@!+-]+',path)
@@ -40,7 +43,7 @@ def source_doc_body(raw):
 def hagezi_statistics(body):
     """Ignore only numeric cells of known generated report rows; preserve text/links."""
     rows=[]
-    link=r'\[Link\]\(https://(?:cdn\.jsdelivr\.net/gh/|github\.com/)hagezi/(?:dns-blocklists|nrd)[^ )]*\)'
+    link=r'\[Link\]\(https://(?:(?:cdn\.jsdelivr\.net/gh/|github\.com/)hagezi/(?:dns-blocklists|nrd)|gitlab\.com/hagezi/mirror/-/raw/main/dns-blocklists/)[^ )]*\)'
     def download_cell(field):
         return bool(re.fullmatch(link+'|(?::one: '+link+'<br>:two: '+link+'(?:<br>:three: '+link+')?)',field))
     for line in body:
@@ -72,7 +75,7 @@ def source_documentation(p,fetch=get):
         previous=fetch(p['documentation'])
         if digest(previous)!=p['documentationSha256']:return 'pinned documentation hash mismatch'
         a,b=source_doc_body(current),source_doc_body(previous)
-        if p.get('repository')=='https://github.com/hagezi/dns-blocklists':
+        if p.get('repository') in ('https://github.com/hagezi/dns-blocklists','https://gitlab.com/hagezi/mirror'):
             a,b=hagezi_statistics(a),hagezi_statistics(b)
         return 'cosmetic only' if a==b else 'provenance or licensing text changed'
     except Exception as e:return 'documentation temporarily unavailable' if temporary(e) else 'documentation unavailable or invalid'
@@ -141,6 +144,8 @@ def watch(strict=False,stage=False,fetch=get):
                 result=subprocess.check_output(['git','ls-remote',projects[r['project']]['repository']+'.git','refs/heads/'+r['ref']],text=True,timeout=30).split()
                 ref_cache[refkey]=result[0] if result else None
             rev=ref_cache[refkey];pin=f"https://raw.githubusercontent.com/{r['project']}/{rev}/{r['path']}" if rev else r['liveUrl']
+            if rev and r['project']=='hagezi/dns-blocklists' and r['path']=='dns-blocklists/wildcard/light-onlydomains.txt':
+                pin=primary_url(dict(r,pinnedExact=True),rev)
             try:exact=bool(rev) and fetch(pin)==b
             except Exception:exact=False
             if not exact and r['project']!='SukkaLab/ruleset.skk.moe':raise ValueError('producer/CDN mismatch '+k)
