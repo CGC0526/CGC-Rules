@@ -2070,6 +2070,12 @@
     "61.188.0.0/14"
   ],
   [
+    "docker",
+    "docker-pinata-support.s3.amazonaws.com",
+    "aws",
+    "amazonaws.com"
+  ],
+  [
     "dropbox",
     "dropbox.zendesk.com",
     "zendesk",
@@ -2080,6 +2086,12 @@
     "paper-attachments.s3.amazonaws.com",
     "aws",
     "amazonaws.com"
+  ],
+  [
+    "elsevier",
+    "www.thelancet.com",
+    "lancet",
+    "thelancet.com"
   ],
   [
     "farfetch",
@@ -2370,6 +2382,12 @@
     "googleapis.com"
   ],
   [
+    "github",
+    "github-cloud.s3.amazonaws.com",
+    "aws",
+    "amazonaws.com"
+  ],
+  [
     "github-copilot",
     "copilot-proxy.githubusercontent.com",
     "github",
@@ -2377,7 +2395,55 @@
   ],
   [
     "github-copilot",
+    "copilot-reports.github.com",
+    "github",
+    "github.com"
+  ],
+  [
+    "github-copilot",
+    "origin-tracker.githubusercontent.com",
+    "github",
+    "githubusercontent.com"
+  ],
+  [
+    "github-copilot",
+    "production-copilot-host-austriaeast.webpubsub.azure.com",
+    "azure",
+    "azure.com"
+  ],
+  [
+    "github-copilot",
+    "production-copilot-host-centralus-02.webpubsub.azure.com",
+    "azure",
+    "azure.com"
+  ],
+  [
+    "github-copilot",
+    "production-copilot-host-centralus.webpubsub.azure.com",
+    "azure",
+    "azure.com"
+  ],
+  [
+    "github-copilot",
+    "production-copilot-host-eastasia.webpubsub.azure.com",
+    "azure",
+    "azure.com"
+  ],
+  [
+    "github-copilot",
     "production-copilot-host-westus.webpubsub.azure.com",
+    "azure",
+    "azure.com"
+  ],
+  [
+    "github-copilot",
+    "production-copilot-host-westus3.webpubsub.azure.com",
+    "azure",
+    "azure.com"
+  ],
+  [
+    "github-copilot",
+    "production-copilot-host.webpubsub.azure.com",
     "azure",
     "azure.com"
   ],
@@ -2924,6 +2990,12 @@
   [
     "journals",
     "www.thelancet.com",
+    "elsevier",
+    "www.thelancet.com"
+  ],
+  [
+    "journals",
+    "www.thelancet.com",
     "lancet",
     "thelancet.com"
   ],
@@ -3276,6 +3348,12 @@
     "sky.com"
   ],
   [
+    "steam",
+    "steamcdn-a.akamaihd.net",
+    "akamai",
+    "akamaihd.net"
+  ],
+  [
     "supercell",
     "supercell.zendesk.com",
     "zendesk",
@@ -3367,6 +3445,12 @@
   ],
   [
     "walmart",
+    "i5.walmartimages.ca",
+    "walmart-retail-overseas",
+    "i5.walmartimages.ca"
+  ],
+  [
+    "walmart",
     "wal-mart.com",
     "walmart-retail-overseas",
     "wal-mart.com"
@@ -3379,15 +3463,39 @@
   ],
   [
     "walmart",
+    "walmart.ca",
+    "walmart-retail-overseas",
+    "walmart.ca"
+  ],
+  [
+    "walmart",
     "walmart.com",
     "walmart-retail-overseas",
     "walmart.com"
   ],
   [
     "walmart",
+    "walmart.com.mx",
+    "walmart-retail-overseas",
+    "walmart.com.mx"
+  ],
+  [
+    "walmart",
     "walmartimages.com",
     "walmart-retail-overseas",
     "walmartimages.com"
+  ],
+  [
+    "walmart",
+    "www.walmart.ca",
+    "walmart-retail-overseas",
+    "www.walmart.ca"
+  ],
+  [
+    "walmart",
+    "www.walmart.com.mx",
+    "walmart-retail-overseas",
+    "www.walmart.com.mx"
   ],
   [
     "wechat-pay-api",
@@ -3430,6 +3538,12 @@
     "grok.x.com",
     "twitter",
     "x.com"
+  ],
+  [
+    "xiaomi-iot",
+    "api.io.mi.com",
+    "xiaomi",
+    "mi.com"
   ],
   [
     "xiaomi-iot",

@@ -122,5 +122,631 @@
       "reviewed": "2026-12-29",
       "ownership": "dedicated"
     }
+  ],
+  "github-copilot": [
+    {
+      "host": "origin-tracker.githubusercontent.com",
+      "purpose": "Copilot suggestions and public code detection",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "copilot-reports.github.com",
+      "purpose": "Copilot usage report downloads",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-centralus.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-centralus-02.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-eastasia.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-austriaeast.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-westus3.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "xiaomi-iot": [
+    {
+      "host": "api.io.mi.com",
+      "purpose": "Xiaomi Home application API",
+      "proof": "https://iot.mi.com/new/doc/accesses/direct-access/extension-development/troubleshooting/packet_capture",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "volcengine": [
+    {
+      "host": "ark.cn-beijing.volces.com",
+      "purpose": "Ark model inference API host",
+      "proof": "https://docs.volcengine.com/docs/ark/base-url-and-authentication?lang=zh",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "mcp.ark-doc-resources.cn",
+      "purpose": "Ark official Docs MCP host",
+      "proof": "https://docs.volcengine.com/docs/ark/tutorials-mcp?lang=zh",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "costco": [
+    {
+      "host": "www.costco.ca",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.uk",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.com.mx",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.kr",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.com.tw",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.jp",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.com.au",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.is",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.fr",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.es",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.nz",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.se",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "customerservice.costco.ca",
+      "purpose": "Costco Canada customer support",
+      "proof": "https://www.costco.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "customercare.costco.co.uk",
+      "purpose": "Costco UK customer support",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "atencionalsocio.costco.com.mx",
+      "purpose": "Costco Mexico member support",
+      "proof": "https://www.costco.com.mx/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "reuters": [
+    {
+      "host": "www.reutersconnect.com",
+      "purpose": "Reuters editorial content licensing platform",
+      "proof": "https://www.reutersconnect.com/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.reutersagency.com",
+      "purpose": "Reuters news agency customer and partner site",
+      "proof": "https://www.reutersconnect.com/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "reutersagency.com",
+      "purpose": "Reuters agency canonical destination (www redirects to apex)",
+      "proof": "https://www.reutersagency.com/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "unionpay": [
+    {
+      "host": "partner.95516.com",
+      "purpose": "UnionPay official merchant partner portal",
+      "proof": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo-nosub/7885004da382485e8bde5a0ba000fdd3/20200108172411.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "mall.95516.com",
+      "purpose": "UnionPay official app shopping partner portal",
+      "proof": "https://www.unionpay.com/upowhtml/cn/templates/businessServiceCenter/businessServiceCenter.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "static.95516.com",
+      "purpose": "UnionPay online payment user-service endpoint",
+      "proof": "https://www.unionpay.com/upowhtml/cn/templates/newInfo-nosub/bec34c6e2a884eb4b226f42ac6dd572a/20221228103641.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "open.95516.com",
+      "purpose": "UnionPay app OAuth and token API",
+      "proof": "https://open.unionpay.com/upload/tj/file/1542789481110006278.pdf",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "wallet.95516.com",
+      "purpose": "UnionPay app bank-binding endpoint",
+      "proof": "https://open.unionpay.com/upload/tj/file/1544513708793058649.pdf",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "walmart": [
+    {
+      "host": "walmart.ca",
+      "purpose": "Walmart Canada official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/canada",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.ca",
+      "purpose": "Walmart Canada storefront",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "walmart.com.mx",
+      "purpose": "Walmart Mexico official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/mexico",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.com.mx",
+      "purpose": "Walmart Mexico storefront",
+      "proof": "https://www.walmart.com.mx/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "i5.walmartimages.ca",
+      "purpose": "Walmart Canada storefront image CDN",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "walmart-retail-overseas": [
+    {
+      "host": "walmart.ca",
+      "purpose": "Walmart Canada official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/canada",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.ca",
+      "purpose": "Walmart Canada storefront",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "walmart.com.mx",
+      "purpose": "Walmart Mexico official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/mexico",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.com.mx",
+      "purpose": "Walmart Mexico storefront",
+      "proof": "https://www.walmart.com.mx/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "i5.walmartimages.ca",
+      "purpose": "Walmart Canada storefront image CDN",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "iflytek": [
+    {
+      "host": "hdns.openspeech.cn",
+      "purpose": "official iFLYTEK SDK DNS endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "scs.openspeech.cn",
+      "purpose": "official iFLYTEK speech SDK endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "open.xf-yun.com",
+      "purpose": "official iFLYTEK speech SDK endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "dev.voicecloud.cn",
+      "purpose": "official iFLYTEK speech SDK endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "sdk.openspeech.cn",
+      "purpose": "official iFLYTEK SDK example service",
+      "proof": "https://www.xfyun.cn/doc/voiceservice/ise/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "docker": [
+    {
+      "host": "docker-pinata-support.s3.amazonaws.com",
+      "purpose": "Docker Desktop troubleshooting dedicated bucket",
+      "proof": "https://docs.docker.com/desktop/enterprise/allow-list/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "dhi.io",
+      "purpose": "Docker Hardened Images official registry",
+      "proof": "https://docs.docker.com/desktop/enterprise/allow-list/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "github": [
+    {
+      "host": "github-cloud.s3.amazonaws.com",
+      "purpose": "GitHub Large File Storage dedicated bucket",
+      "proof": "https://docs.github.com/en/actions/reference/runners/github-hosted-runners",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "cnn": [
+    {
+      "host": "cnnarabic.com",
+      "purpose": "CNN Arabic official newsroom",
+      "proof": "https://cnnpressroom.blogs.cnn.com/cnn-fact-sheet/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "steam": [
+    {
+      "host": "steamcdn-a.akamaihd.net",
+      "purpose": "Valve dedicated Steam support/CDN",
+      "proof": "https://help.steampowered.com/en/?text=download",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "cmb": [
+    {
+      "host": "www.8008205555.com",
+      "purpose": "official credit card site legacy redirect",
+      "proof": "https://cc.cmbchina.com/notice/gz.htm",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "boc": [
+    {
+      "host": "www.bank-of-china.com",
+      "purpose": "BOC explicitly designated global portal",
+      "proof": "https://www.boc.cn/custserv/cs1/200812/t20081212_257687.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "springer": [
+    {
+      "host": "apress.com",
+      "purpose": "Springer Nature brand migration entry",
+      "proof": "https://support.springernature.com/en/support/solutions/articles/6000281876-springer-nature-brand-websites-are-moving-to-springer-nature-link",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "elsevier": [
+    {
+      "host": "www.cell.com",
+      "purpose": "Cell Press journal branded full-text access",
+      "proof": "https://www.elsevier.com/librarian/usage-reports",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.thelancet.com",
+      "purpose": "The Lancet journal branded full-text access",
+      "proof": "https://www.elsevier.com/librarian/usage-reports",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.scival.com",
+      "purpose": "Elsevier SciVal metrics portal",
+      "proof": "https://dev.elsevier.com/tecdoc_attribution_scival.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.reaxys.com",
+      "purpose": "Reaxys research database and institutional login",
+      "proof": "https://supportcontent.elsevier.com/RightNow%20Next%20Gen/Reaxys/Reaxys%20Link-In%20User%20Guide.pdf",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "adobe": [
+    {
+      "host": "ims-na1.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ims-prod06.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ims-prod07.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "static.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "delegated.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ad.adobe-identity.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "adobelogin.prod.ims.adobejanus.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "services.prod.ims.adobejanus.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www-prod.adobesunbreak.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "api-cna01.adobe-services.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "acc.adobeoobe.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "prod.adobeccstatic.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "public.adobecc.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "scss.adobesc.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ss-prod-ue1-notif-16.aws.adobess.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "cdn-sharing.adobecc.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "design-assets.adobeprojectm.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ccext.adobecces.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "slp-statics.astockcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "t3.ftcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "t4.ftcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "v.ftcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "protonmail": [
+    {
+      "host": "mail.proton.me",
+      "purpose": "Proton Mail current web mailbox entry",
+      "proof": "https://proton.me/support/mail",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
   ]
 }

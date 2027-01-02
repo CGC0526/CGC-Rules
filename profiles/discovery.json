@@ -45,6 +45,7 @@
     "iot",
     "network",
     "automotive",
+    "utilities-cn",
     "work-cn",
     "search",
     "mail-more",
@@ -134,6 +135,30 @@
     "government-cn": {
       "id": "government-services",
       "label": "中国政务服务"
+    },
+    "canon-medical": {
+      "id": "medical-imaging",
+      "label": "医学影像与放射学"
+    },
+    "ge-healthcare": {
+      "id": "medical-imaging",
+      "label": "医学影像与放射学"
+    },
+    "osirix": {
+      "id": "medical-imaging",
+      "label": "医学影像与放射学"
+    },
+    "party12371": {
+      "id": "government-services",
+      "label": "中国政务服务"
+    },
+    "radiant-viewer": {
+      "id": "medical-imaging",
+      "label": "医学影像与放射学"
+    },
+    "siemens-healthineers": {
+      "id": "medical-imaging",
+      "label": "医学影像与放射学"
     }
   },
   "reviewOverrides": {
@@ -340,6 +365,783 @@
     ],
     "tencent-meeting-cn": [
       "policy-sensitive"
+    ],
+    "strava": [
+      "website-entry-only"
+    ],
+    "garmin": [
+      "website-entry-only"
+    ],
+    "withings": [
+      "website-entry-only"
+    ],
+    "polar": [
+      "website-entry-only"
+    ],
+    "suunto": [
+      "website-entry-only"
+    ],
+    "coros": [
+      "website-entry-only"
+    ],
+    "komoot": [
+      "website-entry-only"
+    ],
+    "alltrails": [
+      "website-entry-only"
+    ],
+    "amazfit-zepp": [
+      "website-entry-only"
+    ],
+    "runkeeper": [
+      "website-entry-only"
+    ],
+    "trainingpeaks": [
+      "website-entry-only"
+    ],
+    "myfitnesspal": [
+      "website-entry-only"
+    ],
+    "fitbit": [
+      "website-entry-only"
+    ],
+    "wahoo-fitness": [
+      "website-entry-only"
+    ],
+    "byd": [
+      "website-entry-only"
+    ],
+    "nio": [
+      "website-entry-only"
+    ],
+    "xpeng": [
+      "website-entry-only"
+    ],
+    "li-auto": [
+      "website-entry-only"
+    ],
+    "geely": [
+      "website-entry-only"
+    ],
+    "saic-motor": [
+      "website-entry-only"
+    ],
+    "guazi": [
+      "website-entry-only"
+    ],
+    "tuhu": [
+      "website-entry-only"
+    ],
+    "gwm": [
+      "website-entry-only"
+    ],
+    "waze": [
+      "website-entry-only"
+    ],
+    "tomtom": [
+      "website-entry-only"
+    ],
+    "state-grid-cn": [
+      "website-entry-only"
+    ],
+    "china-southern-power-grid": [
+      "website-entry-only"
+    ],
+    "adyen": [
+      "documented-endpoints"
+    ],
+    "ahmu": [
+      "website-entry-only"
+    ],
+    "ahnu": [
+      "website-entry-only"
+    ],
+    "aldi-us": [
+      "documented-endpoints"
+    ],
+    "alihealth": [
+      "website-entry-only"
+    ],
+    "apache-foundation": [
+      "documented-endpoints"
+    ],
+    "audi": [
+      "website-entry-only"
+    ],
+    "audible": [
+      "website-entry-only"
+    ],
+    "avis": [
+      "website-entry-only"
+    ],
+    "bjsubway": [
+      "website-entry-only"
+    ],
+    "bookwalker": [
+      "documented-endpoints"
+    ],
+    "bose": [
+      "documented-endpoints"
+    ],
+    "britbox": [
+      "documented-endpoints"
+    ],
+    "bucm": [
+      "website-entry-only"
+    ],
+    "bun": [
+      "website-entry-only"
+    ],
+    "caddy": [
+      "website-entry-only"
+    ],
+    "caixin": [
+      "documented-endpoints"
+    ],
+    "changan": [
+      "website-entry-only"
+    ],
+    "chargepoint": [
+      "documented-endpoints"
+    ],
+    "china-cdc": [
+      "documented-endpoints"
+    ],
+    "chinaclear": [
+      "website-entry-only"
+    ],
+    "chinadaily": [
+      "website-entry-only"
+    ],
+    "chinamoney": [
+      "website-entry-only"
+    ],
+    "citymapper": [
+      "website-entry-only"
+    ],
+    "clickhouse": [
+      "website-entry-only"
+    ],
+    "cms-us": [
+      "website-entry-only"
+    ],
+    "cninfo": [
+      "website-entry-only"
+    ],
+    "confluent": [
+      "documented-endpoints"
+    ],
+    "controld": [
+      "documented-endpoints"
+    ],
+    "cosco-shipping": [
+      "website-entry-only"
+    ],
+    "coze-global": [
+      "website-entry-only"
+    ],
+    "crcgas": [
+      "website-entry-only"
+    ],
+    "crunchyroll": [
+      "website-entry-only"
+    ],
+    "curiositystream": [
+      "documented-endpoints"
+    ],
+    "dashlane": [
+      "documented-endpoints"
+    ],
+    "datadog": [
+      "documented-endpoints"
+    ],
+    "dbs": [
+      "website-entry-only"
+    ],
+    "deepinfra": [
+      "documented-endpoints"
+    ],
+    "deliveroo": [
+      "website-entry-only"
+    ],
+    "deno": [
+      "documented-endpoints"
+    ],
+    "dexcom": [
+      "documented-endpoints"
+    ],
+    "dify": [
+      "documented-endpoints"
+    ],
+    "drugs-com": [
+      "website-entry-only"
+    ],
+    "eeo": [
+      "website-entry-only"
+    ],
+    "eightsleep": [
+      "website-entry-only"
+    ],
+    "elastic": [
+      "documented-endpoints"
+    ],
+    "enterprise-rentacar": [
+      "website-entry-only"
+    ],
+    "eurogamer": [
+      "website-entry-only"
+    ],
+    "ezviz": [
+      "documented-endpoints"
+    ],
+    "fastmail": [
+      "documented-endpoints"
+    ],
+    "flixbus": [
+      "documented-endpoints"
+    ],
+    "fortinet": [
+      "documented-endpoints"
+    ],
+    "fudan": [
+      "website-entry-only"
+    ],
+    "gamespot": [
+      "website-entry-only"
+    ],
+    "gmw": [
+      "website-entry-only"
+    ],
+    "godot": [
+      "documented-endpoints"
+    ],
+    "gojek": [
+      "website-entry-only"
+    ],
+    "goodrx": [
+      "documented-endpoints"
+    ],
+    "grab": [
+      "documented-endpoints"
+    ],
+    "gradle": [
+      "documented-endpoints"
+    ],
+    "hangseng": [
+      "website-entry-only"
+    ],
+    "healthcare-gov": [
+      "documented-endpoints"
+    ],
+    "hertz": [
+      "website-entry-only"
+    ],
+    "hfut": [
+      "website-entry-only"
+    ],
+    "huanqiu": [
+      "website-entry-only"
+    ],
+    "huolala": [
+      "website-entry-only"
+    ],
+    "iheart": [
+      "documented-endpoints"
+    ],
+    "imou": [
+      "documented-endpoints"
+    ],
+    "jcb": [
+      "website-entry-only"
+    ],
+    "jr-east": [
+      "website-entry-only"
+    ],
+    "jsr": [
+      "website-entry-only"
+    ],
+    "justeat": [
+      "website-entry-only"
+    ],
+    "kasa": [
+      "website-entry-only"
+    ],
+    "keeper": [
+      "website-entry-only"
+    ],
+    "kia": [
+      "documented-endpoints"
+    ],
+    "klook": [
+      "website-entry-only"
+    ],
+    "kobo": [
+      "documented-endpoints"
+    ],
+    "kroger": [
+      "website-entry-only"
+    ],
+    "lalamove": [
+      "website-entry-only"
+    ],
+    "lexus": [
+      "website-entry-only"
+    ],
+    "libby": [
+      "website-entry-only"
+    ],
+    "lidl": [
+      "documented-endpoints"
+    ],
+    "lmstudio": [
+      "website-entry-only"
+    ],
+    "lucid-motors": [
+      "documented-endpoints"
+    ],
+    "mailfence": [
+      "documented-endpoints"
+    ],
+    "malwarebytes": [
+      "documented-endpoints"
+    ],
+    "mariadb": [
+      "website-entry-only"
+    ],
+    "medicare": [
+      "website-entry-only"
+    ],
+    "mercedes-benz": [
+      "website-entry-only"
+    ],
+    "mizuhobank": [
+      "website-entry-only"
+    ],
+    "modelscope": [
+      "documented-endpoints"
+    ],
+    "mufg": [
+      "website-entry-only"
+    ],
+    "nanoleaf": [
+      "documented-endpoints"
+    ],
+    "nationalrail": [
+      "website-entry-only"
+    ],
+    "newrelic": [
+      "documented-endpoints"
+    ],
+    "nextdns": [
+      "documented-endpoints"
+    ],
+    "nextjs": [
+      "website-entry-only"
+    ],
+    "nhsbt": [
+      "website-entry-only"
+    ],
+    "nju": [
+      "website-entry-only"
+    ],
+    "nothing": [
+      "website-entry-only"
+    ],
+    "nuxt": [
+      "website-entry-only"
+    ],
+    "ocbc": [
+      "website-entry-only"
+    ],
+    "octopus-hk": [
+      "documented-endpoints"
+    ],
+    "okta": [
+      "documented-endpoints"
+    ],
+    "omio": [
+      "website-entry-only"
+    ],
+    "oura": [
+      "website-entry-only"
+    ],
+    "overdrive": [
+      "documented-endpoints"
+    ],
+    "paloalto": [
+      "documented-endpoints"
+    ],
+    "pandora": [
+      "website-entry-only"
+    ],
+    "paramountplus": [
+      "documented-endpoints"
+    ],
+    "paypay-jp": [
+      "documented-endpoints"
+    ],
+    "peacock": [
+      "website-entry-only"
+    ],
+    "people-cn": [
+      "website-entry-only"
+    ],
+    "philips-hue": [
+      "website-entry-only"
+    ],
+    "pku": [
+      "website-entry-only"
+    ],
+    "plaid": [
+      "documented-endpoints"
+    ],
+    "pnpm": [
+      "website-entry-only"
+    ],
+    "polestar": [
+      "website-entry-only"
+    ],
+    "postgresql": [
+      "documented-endpoints"
+    ],
+    "postman": [
+      "documented-endpoints"
+    ],
+    "quad9": [
+      "documented-endpoints"
+    ],
+    "react": [
+      "website-entry-only"
+    ],
+    "realme": [
+      "website-entry-only"
+    ],
+    "rivian": [
+      "website-entry-only"
+    ],
+    "rottentomatoes": [
+      "website-entry-only"
+    ],
+    "seagate": [
+      "website-entry-only"
+    ],
+    "semgrep": [
+      "documented-endpoints"
+    ],
+    "sennheiser": [
+      "documented-endpoints"
+    ],
+    "shell": [
+      "website-entry-only"
+    ],
+    "shfe": [
+      "website-entry-only"
+    ],
+    "shodan": [
+      "documented-endpoints"
+    ],
+    "shudder": [
+      "documented-endpoints"
+    ],
+    "siliconflow": [
+      "documented-endpoints"
+    ],
+    "siriusxm": [
+      "documented-endpoints"
+    ],
+    "sjtu": [
+      "website-entry-only"
+    ],
+    "sleepcycle": [
+      "documented-endpoints"
+    ],
+    "snyk": [
+      "documented-endpoints"
+    ],
+    "sonarsource": [
+      "documented-endpoints"
+    ],
+    "sonos": [
+      "documented-endpoints"
+    ],
+    "sqlite": [
+      "website-entry-only"
+    ],
+    "sse": [
+      "website-entry-only"
+    ],
+    "stability-ai": [
+      "documented-endpoints"
+    ],
+    "stcn": [
+      "website-entry-only"
+    ],
+    "stepfun": [
+      "website-entry-only"
+    ],
+    "svelte": [
+      "website-entry-only"
+    ],
+    "szse": [
+      "website-entry-only"
+    ],
+    "tapo": [
+      "website-entry-only"
+    ],
+    "teladoc-health": [
+      "website-entry-only"
+    ],
+    "thunderbird": [
+      "website-entry-only"
+    ],
+    "tonghuashun": [
+      "documented-endpoints"
+    ],
+    "toyota": [
+      "website-entry-only"
+    ],
+    "tplink": [
+      "website-entry-only"
+    ],
+    "tsinghua": [
+      "website-entry-only"
+    ],
+    "uob": [
+      "website-entry-only"
+    ],
+    "urlscan": [
+      "documented-endpoints"
+    ],
+    "ustc": [
+      "website-entry-only"
+    ],
+    "virustotal": [
+      "documented-endpoints"
+    ],
+    "vite": [
+      "website-entry-only"
+    ],
+    "volkswagen": [
+      "documented-endpoints"
+    ],
+    "vuejs": [
+      "documented-endpoints"
+    ],
+    "walgreens": [
+      "website-entry-only"
+    ],
+    "whu": [
+      "website-entry-only"
+    ],
+    "wolt": [
+      "documented-endpoints"
+    ],
+    "xinhuanet": [
+      "website-entry-only"
+    ],
+    "yarn": [
+      "documented-endpoints"
+    ],
+    "yicai": [
+      "website-entry-only"
+    ],
+    "yubico": [
+      "documented-endpoints"
+    ],
+    "yunmanman": [
+      "documented-endpoints"
+    ],
+    "zed": [
+      "website-entry-only"
+    ],
+    "zju": [
+      "website-entry-only"
+    ],
+    "zocdoc": [
+      "documented-endpoints"
+    ],
+    "abc-au": [
+      "website-entry-only"
+    ],
+    "airalo": [
+      "website-entry-only"
+    ],
+    "amboss": [
+      "documented-endpoints"
+    ],
+    "backblaze": [
+      "documented-endpoints"
+    ],
+    "biorender": [
+      "documented-endpoints"
+    ],
+    "box-cloud": [
+      "documented-endpoints"
+    ],
+    "bunny-net": [
+      "documented-endpoints"
+    ],
+    "canon-medical": [
+      "documented-endpoints"
+    ],
+    "exoscale": [
+      "documented-endpoints"
+    ],
+    "fido-ca": [
+      "website-entry-only"
+    ],
+    "filen": [
+      "documented-endpoints"
+    ],
+    "frontiers": [
+      "website-entry-only"
+    ],
+    "ge-healthcare": [
+      "documented-endpoints"
+    ],
+    "gumroad": [
+      "website-entry-only"
+    ],
+    "holafly": [
+      "website-entry-only"
+    ],
+    "idrive": [
+      "website-entry-only"
+    ],
+    "indiegogo": [
+      "website-entry-only"
+    ],
+    "joinmastodon": [
+      "documented-endpoints"
+    ],
+    "kenhub": [
+      "website-entry-only"
+    ],
+    "keycdn": [
+      "documented-endpoints"
+    ],
+    "kickstarter": [
+      "website-entry-only"
+    ],
+    "koodo": [
+      "website-entry-only"
+    ],
+    "lebara": [
+      "website-entry-only"
+    ],
+    "lecturio": [
+      "documented-endpoints"
+    ],
+    "mattermost": [
+      "documented-endpoints"
+    ],
+    "mdpi": [
+      "website-entry-only"
+    ],
+    "medicalnewstoday": [
+      "website-entry-only"
+    ],
+    "meetup": [
+      "documented-endpoints"
+    ],
+    "mewe": [
+      "website-entry-only"
+    ],
+    "newscientist": [
+      "documented-endpoints"
+    ],
+    "nextdoor": [
+      "website-entry-only"
+    ],
+    "nomad-esim": [
+      "documented-endpoints"
+    ],
+    "onlyoffice": [
+      "documented-endpoints"
+    ],
+    "osirix": [
+      "website-entry-only"
+    ],
+    "osmosis": [
+      "website-entry-only"
+    ],
+    "ovhcloud": [
+      "documented-endpoints"
+    ],
+    "party12371": [
+      "website-entry-only"
+    ],
+    "pcloud": [
+      "documented-endpoints"
+    ],
+    "propublica": [
+      "website-entry-only"
+    ],
+    "radiant-viewer": [
+      "website-entry-only"
+    ],
+    "rclone": [
+      "website-entry-only"
+    ],
+    "researchsquare": [
+      "documented-endpoints"
+    ],
+    "resilio": [
+      "documented-endpoints"
+    ],
+    "rocket-chat": [
+      "documented-endpoints"
+    ],
+    "sbs-au": [
+      "documented-endpoints"
+    ],
+    "scientificamerican": [
+      "website-entry-only"
+    ],
+    "siemens-healthineers": [
+      "website-entry-only"
+    ],
+    "statnews": [
+      "website-entry-only"
+    ],
+    "sync-com": [
+      "documented-endpoints"
+    ],
+    "syncthing": [
+      "documented-endpoints"
+    ],
+    "upcloud": [
+      "documented-endpoints"
+    ],
+    "wetransfer": [
+      "website-entry-only"
+    ],
+    "wormhole": [
+      "website-entry-only"
+    ],
+    "zulip": [
+      "website-entry-only"
+    ],
+    "ahrcu": [
+      "documented-endpoints"
+    ],
+    "bank-qingdao": [
+      "documented-endpoints"
+    ],
+    "bank-tianjin": [
+      "documented-endpoints"
+    ],
+    "citizens-bank": [
+      "website-entry-only"
+    ],
+    "mybank": [
+      "website-entry-only"
+    ],
+    "qilu-bank": [
+      "documented-endpoints"
+    ],
+    "webank": [
+      "website-entry-only"
     ]
   },
   "reviewCategories": {
