@@ -3399,5 +3399,17 @@
   "www.bilibili.tv": "bilibili",
   "biliintl.com": "bilibili",
   "bilibili.com.invalid": null,
-  "api.bilibiligame.cn": "bilibili-game"
+  "api.bilibiligame.cn": "bilibili-game",
+  "sub.api.io.mi.com": "xiaomi",
+  "api.io.mi.com.invalid": null,
+  "notapi.io.mi.com": "xiaomi",
+  "api.io.mi.com": "xiaomi-iot",
+  "sub.ark.cn-beijing.volces.com": null,
+  "ark.cn-beijing.volces.com.invalid": null,
+  "notark.cn-beijing.volces.com": null,
+  "ark.cn-beijing.volces.com": "volcengine",
+  "sub.mcp.ark-doc-resources.cn": null,
+  "mcp.ark-doc-resources.cn.invalid": null,
+  "notmcp.ark-doc-resources.cn": null,
+  "mcp.ark-doc-resources.cn": "volcengine"
 }

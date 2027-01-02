@@ -1933,5 +1933,41 @@
       "unrelated.akamaized.net",
       "iqiyi.com"
     ]
+  ],
+  "xiaomi-iot": [
+    [
+      "ha.api.io.mi.com",
+      "cn-ha.mqtt.io.mi.com",
+      "miot-spec.org",
+      "api.io.mi.com"
+    ],
+    [
+      "account.xiaomi.com",
+      "cn.api.io.mi.com",
+      "unrelated.mi.com",
+      "sub.api.io.mi.com",
+      "api.io.mi.com.invalid",
+      "notapi.io.mi.com"
+    ]
+  ],
+  "volcengine": [
+    [
+      "ark.cn-beijing.volcengineapi.com",
+      "ark.volcengine.com",
+      "www.volcengine.com",
+      "ark.cn-beijing.volces.com",
+      "mcp.ark-doc-resources.cn"
+    ],
+    [
+      "other.volces.com",
+      "unrelated.ark-doc-resources.cn",
+      "doubao.com",
+      "sub.ark.cn-beijing.volces.com",
+      "ark.cn-beijing.volces.com.invalid",
+      "notark.cn-beijing.volces.com",
+      "sub.mcp.ark-doc-resources.cn",
+      "mcp.ark-doc-resources.cn.invalid",
+      "notmcp.ark-doc-resources.cn"
+    ]
   ]
 }

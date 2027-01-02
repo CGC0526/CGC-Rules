@@ -122,5 +122,30 @@
       "reviewed": "2026-12-29",
       "ownership": "dedicated"
     }
+  ],
+  "xiaomi-iot": [
+    {
+      "host": "api.io.mi.com",
+      "purpose": "Xiaomi Home application API, official device request endpoint",
+      "proof": "https://iot.mi.com/new/doc/accesses/direct-access/extension-development/troubleshooting/packet_capture",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "volcengine": [
+    {
+      "host": "ark.cn-beijing.volces.com",
+      "purpose": "Volcengine Ark model invocation API and Coding Plan host",
+      "proof": "https://docs.volcengine.com/docs/ark/base-url-and-authentication?lang=zh",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "mcp.ark-doc-resources.cn",
+      "purpose": "Volcengine Ark official Docs MCP dedicated host",
+      "proof": "https://docs.volcengine.com/docs/ark/tutorials-mcp?lang=zh",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
   ]
 }
