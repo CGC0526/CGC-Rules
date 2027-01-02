@@ -9,14 +9,13 @@ import promotion
 
 def run(case):
     head=g.git('rev-parse','HEAD')
-    if a.graph(head,g.DUAL_PATHS)!=a.GRAPH_HASH:
-        return  # a different graph is not this release's rotation fixture
+    g.ensure_commit(a.CONTROL)
     for obj in (a.SEED,a.PRODUCT,g.JOINT_ROTATION):
         g.ensure_commit(obj)
     start=os.getcwd()
     with tempfile.TemporaryDirectory() as tmp:
         root=Path(tmp)/'work'
-        g.git('worktree','add','--quiet','--detach',str(root),head)
+        g.git('worktree','add','--quiet','--detach',str(root),a.CONTROL)
         try:
             os.chdir(root)
             def commit():
@@ -25,6 +24,7 @@ def run(case):
                 return g.git('rev-parse','HEAD')
             g.git('checkout',g.JOINT_ROTATION,'--',*sorted(g.DUAL_PATHS))
             replay=commit()
+            case.assertNotEqual(a.graph(head,g.DUAL_PATHS),a.graph(a.CONTROL,g.DUAL_PATHS))
             refs={k:a.PRODUCT for k in ('refs/heads/stable','refs/tags/v5.0.3',
                    'refs/heads/verified-5.0.3','refs/heads/candidate-5.0.3')}
             # Replay historical references even after later releases.

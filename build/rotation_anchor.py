@@ -10,7 +10,7 @@ import tempfile
 SEED = '0275f7935272c4461bceb63073bc3cf608b96d50'
 PRODUCT = 'f627e64fe6c576cecb75e1fb03ad3e58585b74b3'
 RECEIPT = 'b0e474de1bda1f895469dfb559181eb24898c1af652dfe7776da18385fa2955f'
-GRAPH_HASH = '3751e6428fee73c03054a886a9e32bed2f3284872624b2e839312751a19b305d'
+CONTROL = '4952bde67a74c948f1dff392d07bd5ea96847977'
 REPO = 'CGC0526/CGC-Rules'
 
 
@@ -38,11 +38,6 @@ def graph(ref, paths):
             require(meta.startswith(b'100644 blob '))
             seen.add(path)
             continue
-        if path == 'build/rotation_anchor.py':
-            require(meta.startswith(b'100644 blob '))
-            data, count = re.subn(rb"(?m)^GRAPH_HASH = '[0-9a-f]{64}'$", b'GRAPH_HASH', raw('show',ref+':'+path))
-            require(count == 1)
-            row = name+b' '+digest(data).encode()
         h.update(row+b'\0')
     require(seen == paths | {'VERSION'})
     return h.hexdigest()
@@ -84,10 +79,12 @@ def authenticate(old, prior, version, manifest):
 
 def check(old, current, prior, paths):
     require(not raw('replace','-l').strip())
+    require(raw('cat-file','-t',prior)==b'commit\n')
     require(raw('rev-parse','HEAD').decode().strip() == current)
-    require(graph(current,paths) == GRAPH_HASH)
-    if prior != PRODUCT:
-        require(graph(old,paths) == GRAPH_HASH)
+    # The legacy transition can only describe the exact #78 control.
+    # A different graph must first have its own signed published baseline.
+    reference = CONTROL if prior == PRODUCT else old
+    require(graph(current,paths) == graph(reference,paths))
     manifest = raw('show',prior+':manifest.json')
     doc = json.loads(manifest)
     version = doc['version']

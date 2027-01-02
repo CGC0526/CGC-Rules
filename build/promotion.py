@@ -350,11 +350,18 @@ def release_assets(tag, expected, product, create):
 
 
     # Preserve the approved, attested receipt beyond Actions artifact expiry.
+    local = PACKAGE/'receipt.json'
+    require(sha(local) == os.environ['REVIEWED_RECEIPT'].strip().lower(), 'receipt changed before attachment')
+    run('gh','attestation','verify',str(local),'--repo',REPO,
+        '--signer-workflow',REPO+'/.github/workflows/release.yml',
+        '--source-ref','refs/heads/main','--source-digest',os.environ['GITHUB_SHA'])
     receipts = [a for a in lookup()['assets'] if a['name'] == 'receipt.json']
     require(len(receipts) <= 1, 'ambiguous release receipt')
     if not receipts:
         require(create, 'missing release receipt')
         run('gh','release','upload',tag,str(PACKAGE/'receipt.json'),'--repo',REPO)
+    poll(lambda: [a for a in lookup()['assets'] if a['name']=='receipt.json'],
+         lambda rows: len(rows)==1 and rows[0]['state']=='uploaded', 'receipt upload incomplete')
     with tempfile.TemporaryDirectory() as tmp:
         run('gh','release','download',tag,'--repo',REPO,'--pattern','receipt.json','--dir',tmp)
         require(sha(Path(tmp)/'receipt.json') == sha(PACKAGE/'receipt.json'), 'release receipt mismatch')
