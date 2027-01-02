@@ -349,6 +349,16 @@ def release_assets(tag, expected, product, create):
         require(sha(Path(tmp) / 'catalog.csv') == expected, 'downloaded catalog digest mismatch')
 
 
+    # Preserve the approved, attested receipt beyond Actions artifact expiry.
+    receipts = [a for a in lookup()['assets'] if a['name'] == 'receipt.json']
+    require(len(receipts) <= 1, 'ambiguous release receipt')
+    if not receipts:
+        require(create, 'missing release receipt')
+        run('gh','release','upload',tag,str(PACKAGE/'receipt.json'),'--repo',REPO)
+    with tempfile.TemporaryDirectory() as tmp:
+        run('gh','release','download',tag,'--repo',REPO,'--pattern','receipt.json','--dir',tmp)
+        require(sha(Path(tmp)/'receipt.json') == sha(PACKAGE/'receipt.json'), 'release receipt mismatch')
+
 def promote():
     r = parse_receipt(PACKAGE / 'receipt.json')
     require(sha(PACKAGE / 'receipt.json') == os.environ['REVIEWED_RECEIPT'].strip().lower()

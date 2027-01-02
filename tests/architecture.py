@@ -201,13 +201,18 @@ class Architecture(unittest.TestCase):
                     for day in ('next','later'):
                         for path in gate.DUAL_PATHS:Path(path).write_text(day+path)
                         rotated=commit(day)
-                        self.assertTrue(gate.dual_tree(candidate,rotated,'b'*40,gate.DUAL_PATHS,False))
+                        # Arbitrary unpublished commits no longer constitute a trust anchor.
+                        self.assertFalse(gate.dual_tree(candidate,rotated,'b'*40,gate.DUAL_PATHS,False))
                         Path('build/compile.py').write_text('unexpected new consumer')
                         bad=commit('new consumer')
                         self.assertFalse(gate.dual_tree(candidate,bad,'b'*40,gate.DUAL_PATHS,False))
                         git('reset','--hard',rotated)
                         candidate=rotated
             finally:os.chdir(start)
+
+    def test_published_rotation(self):
+        import rotation_test
+        rotation_test.run(self)
 
     def test_joint_v503_exact_tree_rebuild(self):
         import source_gate as gate

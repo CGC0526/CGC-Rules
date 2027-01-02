@@ -59,7 +59,9 @@ jobs:
         run: bash build/release.sh restore
       - uses: actions/attest-build-provenance@977bb373ede98d70efdf65b84cb5f73e068dcc2a
         with:
-          subject-path: dist/manifest.json
+          subject-path: |
+            dist/manifest.json
+            .audit/candidate/receipt.json
       - name: Promote the verified artifact (Stable last)
         env:
           CGC_UPSTREAM_API_TOKEN: ${{ github.token }}
