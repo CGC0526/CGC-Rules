@@ -3399,5 +3399,11 @@
   "www.bilibili.tv": "bilibili",
   "biliintl.com": "bilibili",
   "bilibili.com.invalid": null,
-  "api.bilibiligame.cn": "bilibili-game"
+  "api.bilibiligame.cn": "bilibili-game",
+  "account.apple.com": "auth",
+  "gsa.apple.com": "apple-account",
+  "sub.account.apple.com": "apple",
+  "sub.gsa.apple.com": "apple",
+  "account.apple.com.invalid": null,
+  "gsa.apple.com.invalid": null
 }

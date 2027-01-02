@@ -1933,5 +1933,21 @@
       "unrelated.akamaized.net",
       "iqiyi.com"
     ]
+  ],
+  "apple-account": [
+    [
+      "appleid.cdn-apple.com",
+      "idmsa.apple.com",
+      "account.apple.com",
+      "gsa.apple.com"
+    ],
+    [
+      "sub.account.apple.com",
+      "account.apple.com.invalid",
+      "sub.gsa.apple.com",
+      "gsa.apple.com.invalid",
+      "api.push.apple.com",
+      "music.apple.com"
+    ]
   ]
 }
