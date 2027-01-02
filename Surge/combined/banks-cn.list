@@ -1,5 +1,6 @@
 DOMAIN-SUFFIX,boc.cn
 DOMAIN-SUFFIX,bankofchina.com
+DOMAIN,www.bank-of-china.com
 DOMAIN-SUFFIX,icbc.com.cn
 DOMAIN-SUFFIX,icbc.de
 DOMAIN-SUFFIX,icbc.co.jp
@@ -15,6 +16,7 @@ DOMAIN-SUFFIX,ccb.com.cn
 DOMAIN-SUFFIX,cmbchina.com
 DOMAIN-SUFFIX,cmbchina.cn
 DOMAIN-SUFFIX,cmbimg.com
+DOMAIN,www.8008205555.com
 DOMAIN-SUFFIX,citicbank.com
 DOMAIN-SUFFIX,ecitic.com
 DOMAIN-SUFFIX,cebbank.com
@@ -39,3 +41,16 @@ DOMAIN-SUFFIX,bocd.com.cn
 DOMAIN-SUFFIX,cqcbank.com
 DOMAIN-SUFFIX,hsbank.com.cn
 DOMAIN-SUFFIX,czbank.com
+DOMAIN,www.ahrcu.com
+DOMAIN,ebr.ahrcu.com
+DOMAIN,www.qdccb.com
+DOMAIN,life.qdccb.com
+DOMAIN,inetpublic.qdccb.com
+DOMAIN,corporbank.qdccb.com
+DOMAIN,tms.qdccb.com
+DOMAIN,www.bankoftianjin.com
+DOMAIN,jyyh.bankoftianjin.com
+DOMAIN,www.mybank.cn
+DOMAIN,www.qlbchina.com
+DOMAIN,ebank.qlbchina.com
+DOMAIN,www.webank.com

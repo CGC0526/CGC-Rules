@@ -18,6 +18,7 @@ payload:
   - "+.githubapp.com"
   - "+.githubstatus.com"
   - "+.gh.io"
+  - "github-cloud.s3.amazonaws.com"
   - "+.zoom.us"
   - "+.zoom.com"
   - "+.zoom.com.cn"

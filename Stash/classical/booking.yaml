@@ -1,3 +1,4 @@
 payload:
   - "DOMAIN-SUFFIX,booking.com"
   - "DOMAIN-SUFFIX,booking.cn"
+  - "DOMAIN-SUFFIX,bstatic.com"

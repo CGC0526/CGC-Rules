@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,www.confluent.io"
+  - "DOMAIN,support.confluent.io"
+  - "DOMAIN,developer.confluent.io"
+  - "DOMAIN,docs.confluent.io"

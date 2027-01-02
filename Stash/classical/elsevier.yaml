@@ -4,3 +4,7 @@ payload:
   - "DOMAIN-SUFFIX,scopus.com"
   - "DOMAIN-SUFFIX,mendeley.com"
   - "DOMAIN-SUFFIX,els-cdn.com"
+  - "DOMAIN,www.cell.com"
+  - "DOMAIN,www.thelancet.com"
+  - "DOMAIN,www.scival.com"
+  - "DOMAIN,www.reaxys.com"

@@ -48,3 +48,7 @@ payload:
   - "DOMAIN,browser.ihtsdotools.org"
   - "DOMAIN,www.asnr.org"
   - "DOMAIN,www.ajnr.org"
+  - "DOMAIN,www.cms.gov"
+  - "DOMAIN,assisters.cms.gov"
+  - "DOMAIN,developer.cms.gov"
+  - "DOMAIN,www.nhsbt.nhs.uk"

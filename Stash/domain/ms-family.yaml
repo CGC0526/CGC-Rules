@@ -37,6 +37,7 @@ payload:
   - "+.githubapp.com"
   - "+.githubstatus.com"
   - "+.gh.io"
+  - "github-cloud.s3.amazonaws.com"
   - "+.githubcopilot.com"
   - "copilot-workspace.githubnext.com"
   - "copilotprodattachments.blob.core.windows.net"

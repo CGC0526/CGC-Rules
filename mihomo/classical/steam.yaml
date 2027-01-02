@@ -13,3 +13,4 @@ payload:
   - "DOMAIN-SUFFIX,valvesoftware.com"
   - "DOMAIN-SUFFIX,valve.net"
   - "DOMAIN-SUFFIX,steam-api.com"
+  - "DOMAIN,steamcdn-a.akamaihd.net"

@@ -58,3 +58,12 @@ DOMAIN-SUFFIX,harperapps.com
 DOMAIN-SUFFIX,marvel.com
 DOMAIN-SUFFIX,readwise.io
 DOMAIN-SUFFIX,wallabag.org
+DOMAIN,bookwalker.jp
+DOMAIN,member.bookwalker.jp
+DOMAIN,help.bookwalker.jp
+DOMAIN,www.kobo.com
+DOMAIN,authorize.kobo.com
+DOMAIN,kobo.com
+DOMAIN,libbyapp.com
+DOMAIN,www.overdrive.com
+DOMAIN,help.overdrive.com

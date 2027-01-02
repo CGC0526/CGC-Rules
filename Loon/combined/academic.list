@@ -9,8 +9,12 @@ DOMAIN,www.cnki.net
 DOMAIN-SUFFIX,springer.com
 DOMAIN-SUFFIX,springerlink.com
 DOMAIN-SUFFIX,springernature.com
+DOMAIN,apress.com
 DOMAIN-SUFFIX,clinicalkey.com
 DOMAIN-SUFFIX,elsevier.com
 DOMAIN-SUFFIX,scopus.com
 DOMAIN-SUFFIX,mendeley.com
 DOMAIN-SUFFIX,els-cdn.com
+DOMAIN,www.cell.com
+DOMAIN,www.scival.com
+DOMAIN,www.reaxys.com

@@ -1,0 +1,8 @@
+payload:
+  - "DOMAIN,www.fastmail.com"
+  - "DOMAIN,app.fastmail.com"
+  - "DOMAIN,imap.fastmail.com"
+  - "DOMAIN,smtp.fastmail.com"
+  - "DOMAIN,pop.fastmail.com"
+  - "DOMAIN,caldav.fastmail.com"
+  - "DOMAIN,carddav.fastmail.com"

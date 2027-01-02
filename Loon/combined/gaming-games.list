@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,steamdeck.com
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,steam-api.com
+DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
 DOMAIN-SUFFIX,epicgamescdn.com
@@ -197,3 +198,7 @@ DOMAIN-SUFFIX,vatsim.com.br
 DOMAIN-SUFFIX,visual-arts.jp
 DOMAIN-SUFFIX,visualarts.gr.jp
 DOMAIN-SUFFIX,heaven-burns-red.com
+DOMAIN,www.eurogamer.net
+DOMAIN,www.gamespot.com
+DOMAIN,godotengine.org
+DOMAIN,docs.godotengine.org

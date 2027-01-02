@@ -8,3 +8,4 @@ DOMAIN-SUFFIX,github.community
 DOMAIN-SUFFIX,githubapp.com
 DOMAIN-SUFFIX,githubstatus.com
 DOMAIN-SUFFIX,gh.io
+DOMAIN,github-cloud.s3.amazonaws.com

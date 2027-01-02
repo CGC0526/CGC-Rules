@@ -37,3 +37,4 @@ payload:
   - "DOMAIN-SUFFIX,miraheze.org"
   - "DOMAIN-SUFFIX,wikidot.com"
   - "DOMAIN-SUFFIX,wdfiles.com"
+  - "DOMAIN,www.rottentomatoes.com"

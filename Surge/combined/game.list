@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,steamdeck.com
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,steam-api.com
+DOMAIN,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
 DOMAIN-SUFFIX,epicgamescdn.com

@@ -1,3 +1,4 @@
 payload:
   - "DOMAIN-SUFFIX,boc.cn"
   - "DOMAIN-SUFFIX,bankofchina.com"
+  - "DOMAIN,www.bank-of-china.com"

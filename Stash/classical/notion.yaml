@@ -4,3 +4,5 @@ payload:
   - "DOMAIN-SUFFIX,notion.so"
   - "DOMAIN-SUFFIX,notion.new"
   - "DOMAIN-SUFFIX,notion.site"
+  - "DOMAIN-SUFFIX,notionusercontent.com"
+  - "DOMAIN-SUFFIX,notion-status.com"

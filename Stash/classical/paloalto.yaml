@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,www.paloaltonetworks.com"
+  - "DOMAIN,docs.paloaltonetworks.com"
+  - "DOMAIN,support.paloaltonetworks.com"

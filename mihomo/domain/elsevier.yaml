@@ -4,3 +4,7 @@ payload:
   - "+.scopus.com"
   - "+.mendeley.com"
   - "+.els-cdn.com"
+  - "www.cell.com"
+  - "www.thelancet.com"
+  - "www.scival.com"
+  - "www.reaxys.com"

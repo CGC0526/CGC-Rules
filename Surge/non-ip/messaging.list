@@ -144,3 +144,9 @@ DOMAIN-SUFFIX,fluxerusercontent.com
 DOMAIN-SUFFIX,fluxer.media
 DOMAIN-SUFFIX,nicegram.app
 DOMAIN-SUFFIX,nicegram.cloud
+DOMAIN,joinmastodon.org
+DOMAIN,docs.joinmastodon.org
+DOMAIN,www.meetup.com
+DOMAIN,help.meetup.com
+DOMAIN,mewe.com
+DOMAIN,nextdoor.com

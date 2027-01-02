@@ -18,6 +18,7 @@ payload:
   - "DOMAIN-SUFFIX,githubapp.com"
   - "DOMAIN-SUFFIX,githubstatus.com"
   - "DOMAIN-SUFFIX,gh.io"
+  - "DOMAIN,github-cloud.s3.amazonaws.com"
   - "DOMAIN-SUFFIX,zoom.us"
   - "DOMAIN-SUFFIX,zoom.com"
   - "DOMAIN-SUFFIX,zoom.com.cn"

@@ -109796,6 +109796,9 @@ DOMAIN-SUFFIX,zzzyyy.com
 DOMAIN-SUFFIX,zzzzaaaa.com
 DOMAIN-SUFFIX,zzzzzz.me
 DOMAIN,g3.letv.cn
+DOMAIN,hdns.openspeech.cn
+DOMAIN,scs.openspeech.cn
+DOMAIN,sdk.openspeech.cn
 DOMAIN,consumer.panasonic.cn
 DOMAIN,support-cn.samsung.com.cn
 DOMAIN,www.acer.com.cn

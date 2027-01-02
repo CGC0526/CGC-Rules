@@ -8,3 +8,4 @@ payload:
   - "DOMAIN-SUFFIX,pnc.com"
   - "DOMAIN-SUFFIX,discover.com"
   - "DOMAIN-SUFFIX,americanexpress.com"
+  - "DOMAIN,www.citizensbank.com"

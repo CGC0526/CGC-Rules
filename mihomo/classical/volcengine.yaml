@@ -6,3 +6,5 @@ payload:
   - "DOMAIN-SUFFIX,volcengineapi.cn"
   - "DOMAIN-SUFFIX,volcengine-api.cn"
   - "DOMAIN-SUFFIX,volcengine.net"
+  - "DOMAIN,ark.cn-beijing.volces.com"
+  - "DOMAIN,mcp.ark-doc-resources.cn"

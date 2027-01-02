@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,www.backblaze.com"
+  - "DOMAIN,secure.backblaze.com"
+  - "DOMAIN,help.backblaze.com"

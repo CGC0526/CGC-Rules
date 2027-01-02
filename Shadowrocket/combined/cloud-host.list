@@ -76,6 +76,8 @@ DOMAIN-SUFFIX,volcengine.cn
 DOMAIN-SUFFIX,volcengineapi.cn
 DOMAIN-SUFFIX,volcengine-api.cn
 DOMAIN-SUFFIX,volcengine.net
+DOMAIN,ark.cn-beijing.volces.com
+DOMAIN,mcp.ark-doc-resources.cn
 DOMAIN-SUFFIX,cloudcone.com
 DOMAIN-SUFFIX,cloudcone.net
 DOMAIN-SUFFIX,netcup.com
@@ -123,3 +125,13 @@ DOMAIN,api.baseten.co
 DOMAIN,inference.baseten.co
 DOMAIN,app.baseten.co
 DOMAIN-SUFFIX,modal.com
+DOMAIN,www.exoscale.com
+DOMAIN,portal.exoscale.com
+DOMAIN,www.ovhcloud.com
+DOMAIN,us.ovhcloud.com
+DOMAIN,console.us.ovhcloud.com
+DOMAIN,docs.us.ovhcloud.com
+DOMAIN,developers.us.ovhcloud.com
+DOMAIN,upcloud.com
+DOMAIN,hub.upcloud.com
+DOMAIN,developers.upcloud.com

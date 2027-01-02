@@ -12,6 +12,12 @@
 .wechatpay.cn
 .unionpay.com
 .unionpay.net
+.unionpayintl.com
+partner.95516.com
+mall.95516.com
+static.95516.com
+open.95516.com
+wallet.95516.com
 .visa.com
 .visaplus.com
 .visa.cn
@@ -54,6 +60,7 @@
 .hsbcinsurance.com.cn
 .boc.cn
 .bankofchina.com
+www.bank-of-china.com
 .icbc.com.cn
 .icbc.de
 .icbc.co.jp
@@ -69,6 +76,7 @@
 .cmbchina.com
 .cmbchina.cn
 .cmbimg.com
+www.8008205555.com
 .pingan.com
 .pingan.cn
 .pingan.com.cn
@@ -185,3 +193,17 @@ smp-paymentservices.apple.com
 .clpc.com.cn
 .geico.com
 .gofundme.com
+www.adyen.com
+ca-live.adyen.com
+docs.adyen.com
+www.global.jcb
+www.octopus.com.hk
+app.octopus.com.hk
+paypay.ne.jp
+developer.paypay.ne.jp
+dashboard.paypay.ne.jp
+plaid.com
+dashboard.plaid.com
+my.plaid.com
+www.10jqka.com.cn
+download.10jqka.com.cn

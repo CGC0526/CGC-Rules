@@ -3,3 +3,8 @@ payload:
   - "DOMAIN-SUFFIX,wal-mart.com"
   - "DOMAIN-SUFFIX,walmartimages.com"
   - "DOMAIN-SUFFIX,walmart-content.com"
+  - "DOMAIN,walmart.ca"
+  - "DOMAIN,www.walmart.ca"
+  - "DOMAIN,walmart.com.mx"
+  - "DOMAIN,www.walmart.com.mx"
+  - "DOMAIN,i5.walmartimages.ca"

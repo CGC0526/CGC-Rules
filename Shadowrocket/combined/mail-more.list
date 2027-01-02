@@ -1,5 +1,6 @@
 DOMAIN-SUFFIX,protonmail.com
 DOMAIN-SUFFIX,protonmail.ch
+DOMAIN,mail.proton.me
 DOMAIN-SUFFIX,tutanota.com
 DOMAIN-SUFFIX,tutanota.de
 DOMAIN-SUFFIX,zoho.com
@@ -33,3 +34,13 @@ DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,outlook.cn
 DOMAIN,outlook.cloud.microsoft
 DOMAIN-SUFFIX,spacemail.com
+DOMAIN,www.fastmail.com
+DOMAIN,app.fastmail.com
+DOMAIN,imap.fastmail.com
+DOMAIN,smtp.fastmail.com
+DOMAIN,pop.fastmail.com
+DOMAIN,caldav.fastmail.com
+DOMAIN,carddav.fastmail.com
+DOMAIN,mailfence.com
+DOMAIN,kb.mailfence.com
+DOMAIN,www.thunderbird.net

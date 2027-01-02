@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,bbcmedia.co.uk
 DOMAIN-SUFFIX,cnn.com
 DOMAIN-SUFFIX,cnn.io
 DOMAIN-SUFFIX,cnn.it
+DOMAIN,cnnarabic.com
 DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,wsj.com
 DOMAIN-SUFFIX,wsj.net
@@ -17,6 +18,9 @@ DOMAIN,content.guardianapis.com
 DOMAIN-SUFFIX,reuters.com
 DOMAIN-SUFFIX,reutersmedia.net
 DOMAIN-SUFFIX,reuters.tv
+DOMAIN,www.reutersconnect.com
+DOMAIN,www.reutersagency.com
+DOMAIN,reutersagency.com
 DOMAIN-SUFFIX,ap.org
 DOMAIN-SUFFIX,apnews.com
 DOMAIN-SUFFIX,afp.com
@@ -115,3 +119,7 @@ DOMAIN-SUFFIX,singtaonewscorp.com
 DOMAIN-SUFFIX,stheadline.com
 DOMAIN-SUFFIX,thestandard.com.hk
 DOMAIN-SUFFIX,theinitium.com
+DOMAIN,www.abc.net.au
+DOMAIN,www.propublica.org
+DOMAIN,www.sbs.com.au
+DOMAIN,myaccount.sbs.com.au

@@ -9,3 +9,4 @@ payload:
   - "+.githubapp.com"
   - "+.githubstatus.com"
   - "+.gh.io"
+  - "github-cloud.s3.amazonaws.com"

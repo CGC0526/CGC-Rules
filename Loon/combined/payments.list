@@ -12,6 +12,12 @@ DOMAIN-SUFFIX,paypal.com.hk
 DOMAIN-SUFFIX,wechatpay.cn
 DOMAIN-SUFFIX,unionpay.com
 DOMAIN-SUFFIX,unionpay.net
+DOMAIN-SUFFIX,unionpayintl.com
+DOMAIN,partner.95516.com
+DOMAIN,mall.95516.com
+DOMAIN,static.95516.com
+DOMAIN,open.95516.com
+DOMAIN,wallet.95516.com
 DOMAIN-SUFFIX,visa.com
 DOMAIN-SUFFIX,visaplus.com
 DOMAIN-SUFFIX,visa.cn
@@ -54,6 +60,7 @@ DOMAIN-SUFFIX,hsbcqh.com.cn
 DOMAIN-SUFFIX,hsbcinsurance.com.cn
 DOMAIN-SUFFIX,boc.cn
 DOMAIN-SUFFIX,bankofchina.com
+DOMAIN,www.bank-of-china.com
 DOMAIN-SUFFIX,icbc.com.cn
 DOMAIN-SUFFIX,icbc.de
 DOMAIN-SUFFIX,icbc.co.jp
@@ -69,6 +76,7 @@ DOMAIN-SUFFIX,ccb.com.cn
 DOMAIN-SUFFIX,cmbchina.com
 DOMAIN-SUFFIX,cmbchina.cn
 DOMAIN-SUFFIX,cmbimg.com
+DOMAIN,www.8008205555.com
 DOMAIN-SUFFIX,pingan.com
 DOMAIN-SUFFIX,pingan.cn
 DOMAIN-SUFFIX,pingan.com.cn
@@ -185,3 +193,17 @@ DOMAIN-SUFFIX,chinalife-p.com.cn
 DOMAIN-SUFFIX,clpc.com.cn
 DOMAIN-SUFFIX,geico.com
 DOMAIN-SUFFIX,gofundme.com
+DOMAIN,www.adyen.com
+DOMAIN,ca-live.adyen.com
+DOMAIN,docs.adyen.com
+DOMAIN,www.global.jcb
+DOMAIN,www.octopus.com.hk
+DOMAIN,app.octopus.com.hk
+DOMAIN,paypay.ne.jp
+DOMAIN,developer.paypay.ne.jp
+DOMAIN,dashboard.paypay.ne.jp
+DOMAIN,plaid.com
+DOMAIN,dashboard.plaid.com
+DOMAIN,my.plaid.com
+DOMAIN,www.10jqka.com.cn
+DOMAIN,download.10jqka.com.cn

@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,deno.com"
+  - "DOMAIN,docs.deno.com"
+  - "DOMAIN,console.deno.com"
+  - "DOMAIN,deno.land"

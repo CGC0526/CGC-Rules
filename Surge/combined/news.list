@@ -10,6 +10,9 @@ DOMAIN-SUFFIX,bloomberg.co.kr
 DOMAIN-SUFFIX,reuters.com
 DOMAIN-SUFFIX,reutersmedia.net
 DOMAIN-SUFFIX,reuters.tv
+DOMAIN,www.reutersconnect.com
+DOMAIN,www.reutersagency.com
+DOMAIN,reutersagency.com
 DOMAIN-SUFFIX,wsj.com
 DOMAIN-SUFFIX,wsj.net
 DOMAIN-SUFFIX,wsj.jobs
@@ -28,6 +31,7 @@ DOMAIN-SUFFIX,bbcmedia.co.uk
 DOMAIN-SUFFIX,cnn.com
 DOMAIN-SUFFIX,cnn.io
 DOMAIN-SUFFIX,cnn.it
+DOMAIN,cnnarabic.com
 DOMAIN-SUFFIX,cnbc.com
 DOMAIN-SUFFIX,ap.org
 DOMAIN-SUFFIX,apnews.com
@@ -130,3 +134,7 @@ DOMAIN,www.usatoday.com
 DOMAIN,www.telegraph.co.uk
 DOMAIN-SUFFIX,france24.com
 DOMAIN-SUFFIX,rfi.fr
+DOMAIN,www.abc.net.au
+DOMAIN,www.propublica.org
+DOMAIN,www.sbs.com.au
+DOMAIN,myaccount.sbs.com.au

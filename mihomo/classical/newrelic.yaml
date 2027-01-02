@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,newrelic.com"
+  - "DOMAIN,one.newrelic.com"
+  - "DOMAIN,docs.newrelic.com"

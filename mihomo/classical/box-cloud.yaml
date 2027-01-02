@@ -1,0 +1,7 @@
+payload:
+  - "DOMAIN,www.box.com"
+  - "DOMAIN,developer.box.com"
+  - "DOMAIN,cloud.app.box.com"
+  - "DOMAIN,account.box.com"
+  - "DOMAIN,support.box.com"
+  - "DOMAIN,docs.box.com"

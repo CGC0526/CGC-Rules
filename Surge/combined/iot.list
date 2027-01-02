@@ -1,6 +1,7 @@
 DOMAIN-SUFFIX,miot-spec.org
 DOMAIN-SUFFIX,ha.api.io.mi.com
 DOMAIN-SUFFIX,cn-ha.mqtt.io.mi.com
+DOMAIN,api.io.mi.com
 DOMAIN-SUFFIX,midea.com
 DOMAIN-SUFFIX,midea.cn
 DOMAIN-SUFFIX,midea.com.cn
@@ -40,3 +41,15 @@ DOMAIN-SUFFIX,ecovacs.com
 DOMAIN-SUFFIX,reolink.com
 DOMAIN-SUFFIX,smartthings.com
 DOMAIN-SUFFIX,roborock.com
+DOMAIN,www.ezviz.com
+DOMAIN,support.ezviz.com
+DOMAIN,www.imoulife.com
+DOMAIN,www.imou.com
+DOMAIN,www.kasasmart.com
+DOMAIN,nanoleaf.me
+DOMAIN,support.nanoleaf.me
+DOMAIN,www.philips-hue.com
+DOMAIN,www.sonos.com
+DOMAIN,support.sonos.com
+DOMAIN,developer.sonos.com
+DOMAIN,www.tapo.com

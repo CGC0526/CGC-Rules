@@ -1,0 +1,6 @@
+payload:
+  - "DOMAIN,www.ovhcloud.com"
+  - "DOMAIN,us.ovhcloud.com"
+  - "DOMAIN,console.us.ovhcloud.com"
+  - "DOMAIN,docs.us.ovhcloud.com"
+  - "DOMAIN,developers.us.ovhcloud.com"

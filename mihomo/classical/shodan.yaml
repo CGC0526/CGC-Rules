@@ -1,0 +1,5 @@
+payload:
+  - "DOMAIN,www.shodan.io"
+  - "DOMAIN,developer.shodan.io"
+  - "DOMAIN,account.shodan.io"
+  - "DOMAIN,help.shodan.io"

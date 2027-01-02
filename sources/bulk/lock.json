@@ -1,14 +1,27 @@
 {
   "id": "ads-hagezi-light",
   "project": "hagezi/dns-blocklists",
-  "commit": "50329e4e4e22b58a90d83defd973c8206d1464e4",
-  "version": "2026.1220.0746.35",
-  "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/50329e4e4e22b58a90d83defd973c8206d1464e4/wildcard/light-onlydomains.txt",
+  "commit": "22d13df35cf650f947a26eeb7ffd62a26185a2d1",
+  "version": "2027.0102.0751.57",
+  "sourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/22d13df35cf650f947a26eeb7ffd62a26185a2d1/wildcard/light-onlydomains.txt",
   "liveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light-onlydomains.txt",
   "licenseUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/LICENSE",
-  "licenseSourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/50329e4e4e22b58a90d83defd973c8206d1464e4/LICENSE",
+  "licenseSourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/22d13df35cf650f947a26eeb7ffd62a26185a2d1/LICENSE",
   "license": "GPL-3.0",
-  "count": 92861,
-  "sha256": "732a775908bbd57998c5a0b79d9ecc34d5920ce7c09540298eaa2fdc12849c6f",
-  "licenseSha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  "count": 102330,
+  "sha256": "0e89f0fec88b6e0a34922261082df2f1dc09d9a52b76f2d78933392e6f77cd3d",
+  "licenseSha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+  "authority": {
+    "primary": {
+      "readmeSha256": "dde526e74d7c5be3d91d973e65c902140971b982c369fad744d6dfa24261a74d",
+      "sourcesSha256": "befde5af5b093ca3c75c19a577c65e862222abfd5cc07b2b00d3cc748a6a3aa2"
+    },
+    "mirror": {
+      "commit": "daf416dead027bb77ae8a6a00e335a9eef149ec0",
+      "readmeSha256": "e1ba53fc3e082505a6944ef409ae35ce51aa30a947be91627ba66e9cb60af7c7",
+      "sourcesSha256": "6ceec9debfb4319a703ffd2c9466517d20925f28d47cd3c6e8c62bfd7cff8656",
+      "licenseSha256": "db36d9fe22b7086e1a6a379a0e6be023e58c7dbae82a626fd79b42913bf7a3c6",
+      "replaceSha256": "0ac041cd770e35aaa1d9139dc4c382107951b4635a302b60ed6422e262f11495"
+    }
+  }
 }

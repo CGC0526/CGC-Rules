@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,www.yubico.com"
+  - "DOMAIN,support.yubico.com"
+  - "DOMAIN,docs.yubico.com"

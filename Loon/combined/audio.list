@@ -50,3 +50,9 @@ DOMAIN-SUFFIX,musicbrainz.org
 DOMAIN-SUFFIX,bookbrainz.org
 DOMAIN-SUFFIX,coverartarchive.org
 DOMAIN-SUFFIX,listenbrainz.org
+DOMAIN,www.audible.com
+DOMAIN,www.iheart.com
+DOMAIN,account.iheart.com
+DOMAIN,www.pandora.com
+DOMAIN,www.siriusxm.com
+DOMAIN,care.siriusxm.com

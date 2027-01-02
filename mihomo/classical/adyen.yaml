@@ -1,0 +1,4 @@
+payload:
+  - "DOMAIN,www.adyen.com"
+  - "DOMAIN,ca-live.adyen.com"
+  - "DOMAIN,docs.adyen.com"

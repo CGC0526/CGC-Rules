@@ -9009,6 +9009,24 @@
   "status": "reviewed"
  },
  {
+  "owner": "notion",
+  "type": "DOMAIN-SUFFIX",
+  "value": "notionusercontent.com",
+  "options": [],
+  "source": "notion",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "notion",
+  "type": "DOMAIN-SUFFIX",
+  "value": "notion-status.com",
+  "options": [],
+  "source": "notion",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
   "owner": "evernote",
   "type": "DOMAIN-SUFFIX",
   "value": "evernote.com",
@@ -9030,6 +9048,15 @@
   "owner": "slack",
   "type": "DOMAIN-SUFFIX",
   "value": "slack-files.com",
+  "options": [],
+  "source": "slack",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "slack",
+  "type": "DOMAIN-SUFFIX",
+  "value": "slack-edge.com",
   "options": [],
   "source": "slack",
   "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
@@ -9975,6 +10002,15 @@
   "owner": "unionpay",
   "type": "DOMAIN-SUFFIX",
   "value": "unionpay.net",
+  "options": [],
+  "source": "unionpay",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unionpay",
+  "type": "DOMAIN-SUFFIX",
+  "value": "unionpayintl.com",
   "options": [],
   "source": "unionpay",
   "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
@@ -14715,6 +14751,15 @@
   "status": "reviewed"
  },
  {
+  "owner": "costco",
+  "type": "DOMAIN-SUFFIX",
+  "value": "costcobusinessdelivery.com",
+  "options": [],
+  "source": "costco",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
   "owner": "homedepot",
   "type": "DOMAIN-SUFFIX",
   "value": "homedepot.com",
@@ -16023,6 +16068,15 @@
   "owner": "booking",
   "type": "DOMAIN-SUFFIX",
   "value": "booking.cn",
+  "options": [],
+  "source": "booking",
+  "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
+  "status": "reviewed"
+ },
+ {
+  "owner": "booking",
+  "type": "DOMAIN-SUFFIX",
+  "value": "bstatic.com",
   "options": [],
   "source": "booking",
   "version": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
@@ -32322,6 +32376,42 @@
   "owner": "miro",
   "type": "DOMAIN-SUFFIX",
   "value": "miro.com",
+  "options": [],
+  "source": "@miro",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "miro",
+  "type": "DOMAIN-SUFFIX",
+  "value": "mirostatic.com",
+  "options": [],
+  "source": "@miro",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "miro",
+  "type": "DOMAIN-SUFFIX",
+  "value": "realtimeboard.com",
+  "options": [],
+  "source": "@miro",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "miro",
+  "type": "DOMAIN",
+  "value": "onlinewhiteboard.com",
+  "options": [],
+  "source": "@miro",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "miro",
+  "type": "DOMAIN",
+  "value": "webwhiteboard.com",
   "options": [],
   "source": "@miro",
   "version": "2026-12-20T12:31Z",
@@ -97434,6 +97524,150 @@
   "status": "reviewed"
  },
  {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.21wecan.com",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.nmec.org.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.tcmtest.org.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.chsi.com.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "my.chsi.com.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "gaokao.chsi.com.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "zgs.chsi.com.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "cy.ncss.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.ncss.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "ntce.neea.edu.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "t1.hbwsrc.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.bjwsrc.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "yz.chsi.com.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.bjeea.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "www.ahzsks.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "government-cn",
+  "type": "DOMAIN",
+  "value": "zk.ahzsks.cn",
+  "options": [],
+  "source": "@government-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
   "owner": "samsclub-cn",
   "type": "DOMAIN-SUFFIX",
   "value": "samsclub.cn",
@@ -99396,6 +99630,4254 @@
   "status": "reviewed"
  },
  {
+  "owner": "strava",
+  "type": "DOMAIN-SUFFIX",
+  "value": "strava.com",
+  "options": [],
+  "source": "@strava",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "garmin",
+  "type": "DOMAIN-SUFFIX",
+  "value": "garmin.com",
+  "options": [],
+  "source": "@garmin",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "withings",
+  "type": "DOMAIN-SUFFIX",
+  "value": "withings.com",
+  "options": [],
+  "source": "@withings",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "polar",
+  "type": "DOMAIN-SUFFIX",
+  "value": "polar.com",
+  "options": [],
+  "source": "@polar",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "suunto",
+  "type": "DOMAIN-SUFFIX",
+  "value": "suunto.com",
+  "options": [],
+  "source": "@suunto",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "coros",
+  "type": "DOMAIN-SUFFIX",
+  "value": "coros.com",
+  "options": [],
+  "source": "@coros",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "komoot",
+  "type": "DOMAIN-SUFFIX",
+  "value": "komoot.com",
+  "options": [],
+  "source": "@komoot",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "alltrails",
+  "type": "DOMAIN-SUFFIX",
+  "value": "alltrails.com",
+  "options": [],
+  "source": "@alltrails",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazfit-zepp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "amazfit.com",
+  "options": [],
+  "source": "@amazfit-zepp",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amazfit-zepp",
+  "type": "DOMAIN-SUFFIX",
+  "value": "zepp.com",
+  "options": [],
+  "source": "@amazfit-zepp",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "runkeeper",
+  "type": "DOMAIN-SUFFIX",
+  "value": "runkeeper.com",
+  "options": [],
+  "source": "@runkeeper",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "trainingpeaks",
+  "type": "DOMAIN-SUFFIX",
+  "value": "trainingpeaks.com",
+  "options": [],
+  "source": "@trainingpeaks",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "myfitnesspal",
+  "type": "DOMAIN-SUFFIX",
+  "value": "myfitnesspal.com",
+  "options": [],
+  "source": "@myfitnesspal",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fitbit",
+  "type": "DOMAIN",
+  "value": "www.fitbit.com",
+  "options": [],
+  "source": "@fitbit",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fitbit",
+  "type": "DOMAIN",
+  "value": "api.fitbit.com",
+  "options": [],
+  "source": "@fitbit",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fitbit",
+  "type": "DOMAIN",
+  "value": "dev.fitbit.com",
+  "options": [],
+  "source": "@fitbit",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wahoo-fitness",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wahoofitness.com",
+  "options": [],
+  "source": "@wahoo-fitness",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "byd",
+  "type": "DOMAIN-SUFFIX",
+  "value": "byd.com",
+  "options": [],
+  "source": "@byd",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nio",
+  "type": "DOMAIN-SUFFIX",
+  "value": "nio.com",
+  "options": [],
+  "source": "@nio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xpeng",
+  "type": "DOMAIN-SUFFIX",
+  "value": "xiaopeng.com",
+  "options": [],
+  "source": "@xpeng",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "li-auto",
+  "type": "DOMAIN-SUFFIX",
+  "value": "lixiang.com",
+  "options": [],
+  "source": "@li-auto",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "geely",
+  "type": "DOMAIN-SUFFIX",
+  "value": "geely.com",
+  "options": [],
+  "source": "@geely",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "saic-motor",
+  "type": "DOMAIN-SUFFIX",
+  "value": "saicmotor.com",
+  "options": [],
+  "source": "@saic-motor",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "guazi",
+  "type": "DOMAIN-SUFFIX",
+  "value": "guazi.com",
+  "options": [],
+  "source": "@guazi",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "guazi",
+  "type": "DOMAIN",
+  "value": "image-pub.guazistatic.com",
+  "options": [],
+  "source": "@guazi",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tuhu",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tuhu.cn",
+  "options": [],
+  "source": "@tuhu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gwm",
+  "type": "DOMAIN-SUFFIX",
+  "value": "gwm.com.cn",
+  "options": [],
+  "source": "@gwm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gwm",
+  "type": "DOMAIN-SUFFIX",
+  "value": "haval.com.cn",
+  "options": [],
+  "source": "@gwm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gwm",
+  "type": "DOMAIN-SUFFIX",
+  "value": "wey.com",
+  "options": [],
+  "source": "@gwm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gwm",
+  "type": "DOMAIN-SUFFIX",
+  "value": "oraev.com",
+  "options": [],
+  "source": "@gwm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "waze",
+  "type": "DOMAIN-SUFFIX",
+  "value": "waze.com",
+  "options": [],
+  "source": "@waze",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tomtom",
+  "type": "DOMAIN-SUFFIX",
+  "value": "tomtom.com",
+  "options": [],
+  "source": "@tomtom",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "state-grid-cn",
+  "type": "DOMAIN",
+  "value": "www.95598.cn",
+  "options": [],
+  "source": "@state-grid-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "state-grid-cn",
+  "type": "DOMAIN",
+  "value": "95598.cn",
+  "options": [],
+  "source": "@state-grid-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "state-grid-cn",
+  "type": "DOMAIN",
+  "value": "sgnec.sgcc.com.cn",
+  "options": [],
+  "source": "@state-grid-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "china-southern-power-grid",
+  "type": "DOMAIN-SUFFIX",
+  "value": "csg.cn",
+  "options": [],
+  "source": "@china-southern-power-grid",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adyen",
+  "type": "DOMAIN",
+  "value": "www.adyen.com",
+  "options": [],
+  "source": "@adyen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adyen",
+  "type": "DOMAIN",
+  "value": "ca-live.adyen.com",
+  "options": [],
+  "source": "@adyen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adyen",
+  "type": "DOMAIN",
+  "value": "docs.adyen.com",
+  "options": [],
+  "source": "@adyen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahmu",
+  "type": "DOMAIN",
+  "value": "www.ahmu.edu.cn",
+  "options": [],
+  "source": "@ahmu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahmu",
+  "type": "DOMAIN",
+  "value": "gjs.ahmu.edu.cn",
+  "options": [],
+  "source": "@ahmu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahmu",
+  "type": "DOMAIN",
+  "value": "rwyx.ahmu.edu.cn",
+  "options": [],
+  "source": "@ahmu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahnu",
+  "type": "DOMAIN",
+  "value": "www.ahnu.edu.cn",
+  "options": [],
+  "source": "@ahnu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahnu",
+  "type": "DOMAIN",
+  "value": "gs.ahnu.edu.cn",
+  "options": [],
+  "source": "@ahnu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aldi-us",
+  "type": "DOMAIN",
+  "value": "www.aldi.us",
+  "options": [],
+  "source": "@aldi-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aldi-us",
+  "type": "DOMAIN",
+  "value": "account.aldi.us",
+  "options": [],
+  "source": "@aldi-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "aldi-us",
+  "type": "DOMAIN",
+  "value": "help.aldi.us",
+  "options": [],
+  "source": "@aldi-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "alihealth",
+  "type": "DOMAIN",
+  "value": "www.alihealth.cn",
+  "options": [],
+  "source": "@alihealth",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apache-foundation",
+  "type": "DOMAIN",
+  "value": "www.apache.org",
+  "options": [],
+  "source": "@apache-foundation",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "apache-foundation",
+  "type": "DOMAIN",
+  "value": "selfserve.apache.org",
+  "options": [],
+  "source": "@apache-foundation",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "audi",
+  "type": "DOMAIN",
+  "value": "www.audi.com",
+  "options": [],
+  "source": "@audi",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "audible",
+  "type": "DOMAIN",
+  "value": "www.audible.com",
+  "options": [],
+  "source": "@audible",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "avis",
+  "type": "DOMAIN",
+  "value": "www.avis.com",
+  "options": [],
+  "source": "@avis",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bjsubway",
+  "type": "DOMAIN",
+  "value": "www.bjsubway.com",
+  "options": [],
+  "source": "@bjsubway",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bookwalker",
+  "type": "DOMAIN",
+  "value": "bookwalker.jp",
+  "options": [],
+  "source": "@bookwalker",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bookwalker",
+  "type": "DOMAIN",
+  "value": "member.bookwalker.jp",
+  "options": [],
+  "source": "@bookwalker",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bookwalker",
+  "type": "DOMAIN",
+  "value": "help.bookwalker.jp",
+  "options": [],
+  "source": "@bookwalker",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bose",
+  "type": "DOMAIN",
+  "value": "www.bose.com",
+  "options": [],
+  "source": "@bose",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bose",
+  "type": "DOMAIN",
+  "value": "support.bose.com",
+  "options": [],
+  "source": "@bose",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "britbox",
+  "type": "DOMAIN",
+  "value": "www.britbox.com",
+  "options": [],
+  "source": "@britbox",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "britbox",
+  "type": "DOMAIN",
+  "value": "help.britbox.com",
+  "options": [],
+  "source": "@britbox",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bucm",
+  "type": "DOMAIN",
+  "value": "www.bucm.edu.cn",
+  "options": [],
+  "source": "@bucm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bucm",
+  "type": "DOMAIN",
+  "value": "slib.bucm.edu.cn",
+  "options": [],
+  "source": "@bucm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bun",
+  "type": "DOMAIN",
+  "value": "bun.sh",
+  "options": [],
+  "source": "@bun",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "caddy",
+  "type": "DOMAIN",
+  "value": "caddyserver.com",
+  "options": [],
+  "source": "@caddy",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "caixin",
+  "type": "DOMAIN",
+  "value": "www.caixin.com",
+  "options": [],
+  "source": "@caixin",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "caixin",
+  "type": "DOMAIN",
+  "value": "mobile.caixin.com",
+  "options": [],
+  "source": "@caixin",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "caixin",
+  "type": "DOMAIN",
+  "value": "mall.caixin.com",
+  "options": [],
+  "source": "@caixin",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "caixin",
+  "type": "DOMAIN",
+  "value": "download.caixin.com",
+  "options": [],
+  "source": "@caixin",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "changan",
+  "type": "DOMAIN",
+  "value": "www.changan.com.cn",
+  "options": [],
+  "source": "@changan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chargepoint",
+  "type": "DOMAIN",
+  "value": "www.chargepoint.com",
+  "options": [],
+  "source": "@chargepoint",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chargepoint",
+  "type": "DOMAIN",
+  "value": "docs.chargepoint.com",
+  "options": [],
+  "source": "@chargepoint",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chargepoint",
+  "type": "DOMAIN",
+  "value": "driver.chargepoint.com",
+  "options": [],
+  "source": "@chargepoint",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chargepoint",
+  "type": "DOMAIN",
+  "value": "sso.chargepoint.com",
+  "options": [],
+  "source": "@chargepoint",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chargepoint",
+  "type": "DOMAIN",
+  "value": "signup.chargepoint.com",
+  "options": [],
+  "source": "@chargepoint",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "china-cdc",
+  "type": "DOMAIN",
+  "value": "www.chinacdc.cn",
+  "options": [],
+  "source": "@china-cdc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "china-cdc",
+  "type": "DOMAIN",
+  "value": "literature.chinacdc.cn",
+  "options": [],
+  "source": "@china-cdc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinaclear",
+  "type": "DOMAIN",
+  "value": "www.chinaclear.cn",
+  "options": [],
+  "source": "@chinaclear",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinaclear",
+  "type": "DOMAIN",
+  "value": "uums.chinaclear.cn",
+  "options": [],
+  "source": "@chinaclear",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinaclear",
+  "type": "DOMAIN",
+  "value": "custodian.chinaclear.cn",
+  "options": [],
+  "source": "@chinaclear",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinadaily",
+  "type": "DOMAIN",
+  "value": "www.chinadaily.com.cn",
+  "options": [],
+  "source": "@chinadaily",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "chinamoney",
+  "type": "DOMAIN",
+  "value": "www.chinamoney.com.cn",
+  "options": [],
+  "source": "@chinamoney",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "citymapper",
+  "type": "DOMAIN",
+  "value": "citymapper.com",
+  "options": [],
+  "source": "@citymapper",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "clickhouse",
+  "type": "DOMAIN",
+  "value": "clickhouse.com",
+  "options": [],
+  "source": "@clickhouse",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cms-us",
+  "type": "DOMAIN",
+  "value": "www.cms.gov",
+  "options": [],
+  "source": "@cms-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cms-us",
+  "type": "DOMAIN",
+  "value": "assisters.cms.gov",
+  "options": [],
+  "source": "@cms-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cms-us",
+  "type": "DOMAIN",
+  "value": "developer.cms.gov",
+  "options": [],
+  "source": "@cms-us",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cninfo",
+  "type": "DOMAIN",
+  "value": "www.cninfo.com.cn",
+  "options": [],
+  "source": "@cninfo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cninfo",
+  "type": "DOMAIN",
+  "value": "list.cninfo.com.cn",
+  "options": [],
+  "source": "@cninfo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "confluent",
+  "type": "DOMAIN",
+  "value": "www.confluent.io",
+  "options": [],
+  "source": "@confluent",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "confluent",
+  "type": "DOMAIN",
+  "value": "support.confluent.io",
+  "options": [],
+  "source": "@confluent",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "confluent",
+  "type": "DOMAIN",
+  "value": "developer.confluent.io",
+  "options": [],
+  "source": "@confluent",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "confluent",
+  "type": "DOMAIN",
+  "value": "docs.confluent.io",
+  "options": [],
+  "source": "@confluent",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "controld",
+  "type": "DOMAIN",
+  "value": "controld.com",
+  "options": [],
+  "source": "@controld",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "controld",
+  "type": "DOMAIN",
+  "value": "docs.controld.com",
+  "options": [],
+  "source": "@controld",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cosco-shipping",
+  "type": "DOMAIN",
+  "value": "www.coscoshipping.com",
+  "options": [],
+  "source": "@cosco-shipping",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "coze-global",
+  "type": "DOMAIN",
+  "value": "www.coze.com",
+  "options": [],
+  "source": "@coze-global",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "crcgas",
+  "type": "DOMAIN",
+  "value": "www.crcgas.com",
+  "options": [],
+  "source": "@crcgas",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "crunchyroll",
+  "type": "DOMAIN",
+  "value": "www.crunchyroll.com",
+  "options": [],
+  "source": "@crunchyroll",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "curiositystream",
+  "type": "DOMAIN",
+  "value": "curiositystream.com",
+  "options": [],
+  "source": "@curiositystream",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "curiositystream",
+  "type": "DOMAIN",
+  "value": "help.curiositystream.com",
+  "options": [],
+  "source": "@curiositystream",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dashlane",
+  "type": "DOMAIN",
+  "value": "www.dashlane.com",
+  "options": [],
+  "source": "@dashlane",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dashlane",
+  "type": "DOMAIN",
+  "value": "universal.dashlane.com",
+  "options": [],
+  "source": "@dashlane",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dashlane",
+  "type": "DOMAIN",
+  "value": "support.dashlane.com",
+  "options": [],
+  "source": "@dashlane",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "datadog",
+  "type": "DOMAIN",
+  "value": "www.datadoghq.com",
+  "options": [],
+  "source": "@datadog",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "datadog",
+  "type": "DOMAIN",
+  "value": "docs.datadoghq.com",
+  "options": [],
+  "source": "@datadog",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "datadog",
+  "type": "DOMAIN",
+  "value": "app.datadoghq.com",
+  "options": [],
+  "source": "@datadog",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dbs",
+  "type": "DOMAIN",
+  "value": "www.dbs.com",
+  "options": [],
+  "source": "@dbs",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deepinfra",
+  "type": "DOMAIN",
+  "value": "deepinfra.com",
+  "options": [],
+  "source": "@deepinfra",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deepinfra",
+  "type": "DOMAIN",
+  "value": "docs.deepinfra.com",
+  "options": [],
+  "source": "@deepinfra",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deliveroo",
+  "type": "DOMAIN",
+  "value": "deliveroo.co.uk",
+  "options": [],
+  "source": "@deliveroo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deno",
+  "type": "DOMAIN",
+  "value": "deno.com",
+  "options": [],
+  "source": "@deno",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deno",
+  "type": "DOMAIN",
+  "value": "docs.deno.com",
+  "options": [],
+  "source": "@deno",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deno",
+  "type": "DOMAIN",
+  "value": "console.deno.com",
+  "options": [],
+  "source": "@deno",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "deno",
+  "type": "DOMAIN",
+  "value": "deno.land",
+  "options": [],
+  "source": "@deno",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dexcom",
+  "type": "DOMAIN",
+  "value": "www.dexcom.com",
+  "options": [],
+  "source": "@dexcom",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dexcom",
+  "type": "DOMAIN",
+  "value": "developer.dexcom.com",
+  "options": [],
+  "source": "@dexcom",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dify",
+  "type": "DOMAIN",
+  "value": "dify.ai",
+  "options": [],
+  "source": "@dify",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dify",
+  "type": "DOMAIN",
+  "value": "docs.dify.ai",
+  "options": [],
+  "source": "@dify",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dify",
+  "type": "DOMAIN",
+  "value": "cloud.dify.ai",
+  "options": [],
+  "source": "@dify",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "dify",
+  "type": "DOMAIN",
+  "value": "api.dify.ai",
+  "options": [],
+  "source": "@dify",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "drugs-com",
+  "type": "DOMAIN",
+  "value": "www.drugs.com",
+  "options": [],
+  "source": "@drugs-com",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eeo",
+  "type": "DOMAIN",
+  "value": "www.eeo.com.cn",
+  "options": [],
+  "source": "@eeo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eightsleep",
+  "type": "DOMAIN",
+  "value": "www.eightsleep.com",
+  "options": [],
+  "source": "@eightsleep",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "elastic",
+  "type": "DOMAIN",
+  "value": "www.elastic.co",
+  "options": [],
+  "source": "@elastic",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "elastic",
+  "type": "DOMAIN",
+  "value": "cloud.elastic.co",
+  "options": [],
+  "source": "@elastic",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "enterprise-rentacar",
+  "type": "DOMAIN",
+  "value": "www.enterprise.com",
+  "options": [],
+  "source": "@enterprise-rentacar",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "eurogamer",
+  "type": "DOMAIN",
+  "value": "www.eurogamer.net",
+  "options": [],
+  "source": "@eurogamer",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ezviz",
+  "type": "DOMAIN",
+  "value": "www.ezviz.com",
+  "options": [],
+  "source": "@ezviz",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ezviz",
+  "type": "DOMAIN",
+  "value": "support.ezviz.com",
+  "options": [],
+  "source": "@ezviz",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastmail",
+  "type": "DOMAIN",
+  "value": "www.fastmail.com",
+  "options": [],
+  "source": "@fastmail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastmail",
+  "type": "DOMAIN",
+  "value": "app.fastmail.com",
+  "options": [],
+  "source": "@fastmail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastmail",
+  "type": "DOMAIN",
+  "value": "imap.fastmail.com",
+  "options": [],
+  "source": "@fastmail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastmail",
+  "type": "DOMAIN",
+  "value": "smtp.fastmail.com",
+  "options": [],
+  "source": "@fastmail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastmail",
+  "type": "DOMAIN",
+  "value": "pop.fastmail.com",
+  "options": [],
+  "source": "@fastmail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastmail",
+  "type": "DOMAIN",
+  "value": "caldav.fastmail.com",
+  "options": [],
+  "source": "@fastmail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fastmail",
+  "type": "DOMAIN",
+  "value": "carddav.fastmail.com",
+  "options": [],
+  "source": "@fastmail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "flixbus",
+  "type": "DOMAIN",
+  "value": "www.flixbus.com",
+  "options": [],
+  "source": "@flixbus",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "flixbus",
+  "type": "DOMAIN",
+  "value": "shop.flixbus.com",
+  "options": [],
+  "source": "@flixbus",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "flixbus",
+  "type": "DOMAIN",
+  "value": "support.flixbus.com",
+  "options": [],
+  "source": "@flixbus",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fortinet",
+  "type": "DOMAIN",
+  "value": "www.fortinet.com",
+  "options": [],
+  "source": "@fortinet",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fortinet",
+  "type": "DOMAIN",
+  "value": "support.fortinet.com",
+  "options": [],
+  "source": "@fortinet",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fortinet",
+  "type": "DOMAIN",
+  "value": "docs.fortinet.com",
+  "options": [],
+  "source": "@fortinet",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fudan",
+  "type": "DOMAIN",
+  "value": "www.fudan.edu.cn",
+  "options": [],
+  "source": "@fudan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fudan",
+  "type": "DOMAIN",
+  "value": "ehall.fudan.edu.cn",
+  "options": [],
+  "source": "@fudan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fudan",
+  "type": "DOMAIN",
+  "value": "gs.fudan.edu.cn",
+  "options": [],
+  "source": "@fudan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gamespot",
+  "type": "DOMAIN",
+  "value": "www.gamespot.com",
+  "options": [],
+  "source": "@gamespot",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gmw",
+  "type": "DOMAIN",
+  "value": "www.gmw.cn",
+  "options": [],
+  "source": "@gmw",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "godot",
+  "type": "DOMAIN",
+  "value": "godotengine.org",
+  "options": [],
+  "source": "@godot",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "godot",
+  "type": "DOMAIN",
+  "value": "docs.godotengine.org",
+  "options": [],
+  "source": "@godot",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gojek",
+  "type": "DOMAIN",
+  "value": "www.gojek.com",
+  "options": [],
+  "source": "@gojek",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "goodrx",
+  "type": "DOMAIN",
+  "value": "www.goodrx.com",
+  "options": [],
+  "source": "@goodrx",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "goodrx",
+  "type": "DOMAIN",
+  "value": "support.goodrx.com",
+  "options": [],
+  "source": "@goodrx",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "grab",
+  "type": "DOMAIN",
+  "value": "www.grab.com",
+  "options": [],
+  "source": "@grab",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "grab",
+  "type": "DOMAIN",
+  "value": "help.grab.com",
+  "options": [],
+  "source": "@grab",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "grab",
+  "type": "DOMAIN",
+  "value": "express.grab.com",
+  "options": [],
+  "source": "@grab",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "grab",
+  "type": "DOMAIN",
+  "value": "developer.grab.com",
+  "options": [],
+  "source": "@grab",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gradle",
+  "type": "DOMAIN",
+  "value": "gradle.org",
+  "options": [],
+  "source": "@gradle",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gradle",
+  "type": "DOMAIN",
+  "value": "docs.gradle.org",
+  "options": [],
+  "source": "@gradle",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gradle",
+  "type": "DOMAIN",
+  "value": "services.gradle.org",
+  "options": [],
+  "source": "@gradle",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hangseng",
+  "type": "DOMAIN",
+  "value": "www.hangseng.com",
+  "options": [],
+  "source": "@hangseng",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "healthcare-gov",
+  "type": "DOMAIN",
+  "value": "www.healthcare.gov",
+  "options": [],
+  "source": "@healthcare-gov",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "healthcare-gov",
+  "type": "DOMAIN",
+  "value": "localhelp.healthcare.gov",
+  "options": [],
+  "source": "@healthcare-gov",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hertz",
+  "type": "DOMAIN",
+  "value": "www.hertz.com",
+  "options": [],
+  "source": "@hertz",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hfut",
+  "type": "DOMAIN",
+  "value": "www.hfut.edu.cn",
+  "options": [],
+  "source": "@hfut",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hfut",
+  "type": "DOMAIN",
+  "value": "lib.hfut.edu.cn",
+  "options": [],
+  "source": "@hfut",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "hfut",
+  "type": "DOMAIN",
+  "value": "it.hfut.edu.cn",
+  "options": [],
+  "source": "@hfut",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huanqiu",
+  "type": "DOMAIN",
+  "value": "www.huanqiu.com",
+  "options": [],
+  "source": "@huanqiu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "huolala",
+  "type": "DOMAIN",
+  "value": "www.huolala.cn",
+  "options": [],
+  "source": "@huolala",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iheart",
+  "type": "DOMAIN",
+  "value": "www.iheart.com",
+  "options": [],
+  "source": "@iheart",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iheart",
+  "type": "DOMAIN",
+  "value": "account.iheart.com",
+  "options": [],
+  "source": "@iheart",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imou",
+  "type": "DOMAIN",
+  "value": "www.imoulife.com",
+  "options": [],
+  "source": "@imou",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "imou",
+  "type": "DOMAIN",
+  "value": "www.imou.com",
+  "options": [],
+  "source": "@imou",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jcb",
+  "type": "DOMAIN",
+  "value": "www.global.jcb",
+  "options": [],
+  "source": "@jcb",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jr-east",
+  "type": "DOMAIN",
+  "value": "www.jreast.co.jp",
+  "options": [],
+  "source": "@jr-east",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "jsr",
+  "type": "DOMAIN",
+  "value": "jsr.io",
+  "options": [],
+  "source": "@jsr",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "justeat",
+  "type": "DOMAIN",
+  "value": "www.just-eat.co.uk",
+  "options": [],
+  "source": "@justeat",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kasa",
+  "type": "DOMAIN",
+  "value": "www.kasasmart.com",
+  "options": [],
+  "source": "@kasa",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "keeper",
+  "type": "DOMAIN",
+  "value": "www.keepersecurity.com",
+  "options": [],
+  "source": "@keeper",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kia",
+  "type": "DOMAIN",
+  "value": "www.kia.com",
+  "options": [],
+  "source": "@kia",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kia",
+  "type": "DOMAIN",
+  "value": "owners.kia.com",
+  "options": [],
+  "source": "@kia",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "klook",
+  "type": "DOMAIN",
+  "value": "www.klook.com",
+  "options": [],
+  "source": "@klook",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kobo",
+  "type": "DOMAIN",
+  "value": "www.kobo.com",
+  "options": [],
+  "source": "@kobo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kobo",
+  "type": "DOMAIN",
+  "value": "authorize.kobo.com",
+  "options": [],
+  "source": "@kobo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kobo",
+  "type": "DOMAIN",
+  "value": "kobo.com",
+  "options": [],
+  "source": "@kobo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kroger",
+  "type": "DOMAIN",
+  "value": "www.kroger.com",
+  "options": [],
+  "source": "@kroger",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lalamove",
+  "type": "DOMAIN",
+  "value": "www.lalamove.com",
+  "options": [],
+  "source": "@lalamove",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lexus",
+  "type": "DOMAIN",
+  "value": "www.lexus.com",
+  "options": [],
+  "source": "@lexus",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "libby",
+  "type": "DOMAIN",
+  "value": "libbyapp.com",
+  "options": [],
+  "source": "@libby",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lidl",
+  "type": "DOMAIN",
+  "value": "www.lidl.com",
+  "options": [],
+  "source": "@lidl",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lidl",
+  "type": "DOMAIN",
+  "value": "help.lidl.com",
+  "options": [],
+  "source": "@lidl",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lmstudio",
+  "type": "DOMAIN",
+  "value": "lmstudio.ai",
+  "options": [],
+  "source": "@lmstudio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lucid-motors",
+  "type": "DOMAIN",
+  "value": "www.lucidmotors.com",
+  "options": [],
+  "source": "@lucid-motors",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lucid-motors",
+  "type": "DOMAIN",
+  "value": "lucidmotors.com",
+  "options": [],
+  "source": "@lucid-motors",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lucid-motors",
+  "type": "DOMAIN",
+  "value": "store.lucidmotors.com",
+  "options": [],
+  "source": "@lucid-motors",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mailfence",
+  "type": "DOMAIN",
+  "value": "mailfence.com",
+  "options": [],
+  "source": "@mailfence",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mailfence",
+  "type": "DOMAIN",
+  "value": "kb.mailfence.com",
+  "options": [],
+  "source": "@mailfence",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "malwarebytes",
+  "type": "DOMAIN",
+  "value": "www.malwarebytes.com",
+  "options": [],
+  "source": "@malwarebytes",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "malwarebytes",
+  "type": "DOMAIN",
+  "value": "my.malwarebytes.com",
+  "options": [],
+  "source": "@malwarebytes",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "malwarebytes",
+  "type": "DOMAIN",
+  "value": "help.malwarebytes.com",
+  "options": [],
+  "source": "@malwarebytes",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "malwarebytes",
+  "type": "DOMAIN",
+  "value": "malwarebytes.com",
+  "options": [],
+  "source": "@malwarebytes",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mariadb",
+  "type": "DOMAIN",
+  "value": "mariadb.org",
+  "options": [],
+  "source": "@mariadb",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "medicare",
+  "type": "DOMAIN",
+  "value": "www.medicare.gov",
+  "options": [],
+  "source": "@medicare",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mercedes-benz",
+  "type": "DOMAIN",
+  "value": "www.mercedes-benz.com",
+  "options": [],
+  "source": "@mercedes-benz",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mizuhobank",
+  "type": "DOMAIN",
+  "value": "www.mizuhobank.co.jp",
+  "options": [],
+  "source": "@mizuhobank",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "modelscope",
+  "type": "DOMAIN",
+  "value": "modelscope.cn",
+  "options": [],
+  "source": "@modelscope",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "modelscope",
+  "type": "DOMAIN",
+  "value": "www.modelscope.cn",
+  "options": [],
+  "source": "@modelscope",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mufg",
+  "type": "DOMAIN",
+  "value": "www.mufg.jp",
+  "options": [],
+  "source": "@mufg",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nanoleaf",
+  "type": "DOMAIN",
+  "value": "nanoleaf.me",
+  "options": [],
+  "source": "@nanoleaf",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nanoleaf",
+  "type": "DOMAIN",
+  "value": "support.nanoleaf.me",
+  "options": [],
+  "source": "@nanoleaf",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nationalrail",
+  "type": "DOMAIN",
+  "value": "www.nationalrail.co.uk",
+  "options": [],
+  "source": "@nationalrail",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newrelic",
+  "type": "DOMAIN",
+  "value": "newrelic.com",
+  "options": [],
+  "source": "@newrelic",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newrelic",
+  "type": "DOMAIN",
+  "value": "one.newrelic.com",
+  "options": [],
+  "source": "@newrelic",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newrelic",
+  "type": "DOMAIN",
+  "value": "docs.newrelic.com",
+  "options": [],
+  "source": "@newrelic",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nextdns",
+  "type": "DOMAIN",
+  "value": "nextdns.io",
+  "options": [],
+  "source": "@nextdns",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nextdns",
+  "type": "DOMAIN",
+  "value": "help.nextdns.io",
+  "options": [],
+  "source": "@nextdns",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nextjs",
+  "type": "DOMAIN",
+  "value": "nextjs.org",
+  "options": [],
+  "source": "@nextjs",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nhsbt",
+  "type": "DOMAIN",
+  "value": "www.nhsbt.nhs.uk",
+  "options": [],
+  "source": "@nhsbt",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nju",
+  "type": "DOMAIN",
+  "value": "www.nju.edu.cn",
+  "options": [],
+  "source": "@nju",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nju",
+  "type": "DOMAIN",
+  "value": "ehall.nju.edu.cn",
+  "options": [],
+  "source": "@nju",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nju",
+  "type": "DOMAIN",
+  "value": "itsc.nju.edu.cn",
+  "options": [],
+  "source": "@nju",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nju",
+  "type": "DOMAIN",
+  "value": "njupay.nju.edu.cn",
+  "options": [],
+  "source": "@nju",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nju",
+  "type": "DOMAIN",
+  "value": "hpcc.nju.edu.cn",
+  "options": [],
+  "source": "@nju",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nothing",
+  "type": "DOMAIN",
+  "value": "nothing.tech",
+  "options": [],
+  "source": "@nothing",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nuxt",
+  "type": "DOMAIN",
+  "value": "nuxt.com",
+  "options": [],
+  "source": "@nuxt",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ocbc",
+  "type": "DOMAIN",
+  "value": "www.ocbc.com",
+  "options": [],
+  "source": "@ocbc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ocbc",
+  "type": "DOMAIN",
+  "value": "velocity.ocbc.com",
+  "options": [],
+  "source": "@ocbc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "octopus-hk",
+  "type": "DOMAIN",
+  "value": "www.octopus.com.hk",
+  "options": [],
+  "source": "@octopus-hk",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "octopus-hk",
+  "type": "DOMAIN",
+  "value": "app.octopus.com.hk",
+  "options": [],
+  "source": "@octopus-hk",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "okta",
+  "type": "DOMAIN",
+  "value": "www.okta.com",
+  "options": [],
+  "source": "@okta",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "okta",
+  "type": "DOMAIN",
+  "value": "login.okta.com",
+  "options": [],
+  "source": "@okta",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "okta",
+  "type": "DOMAIN",
+  "value": "developer.okta.com",
+  "options": [],
+  "source": "@okta",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "okta",
+  "type": "DOMAIN",
+  "value": "help.okta.com",
+  "options": [],
+  "source": "@okta",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "omio",
+  "type": "DOMAIN",
+  "value": "www.omio.com",
+  "options": [],
+  "source": "@omio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "oura",
+  "type": "DOMAIN",
+  "value": "ouraring.com",
+  "options": [],
+  "source": "@oura",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "overdrive",
+  "type": "DOMAIN",
+  "value": "www.overdrive.com",
+  "options": [],
+  "source": "@overdrive",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "overdrive",
+  "type": "DOMAIN",
+  "value": "help.overdrive.com",
+  "options": [],
+  "source": "@overdrive",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paloalto",
+  "type": "DOMAIN",
+  "value": "www.paloaltonetworks.com",
+  "options": [],
+  "source": "@paloalto",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paloalto",
+  "type": "DOMAIN",
+  "value": "docs.paloaltonetworks.com",
+  "options": [],
+  "source": "@paloalto",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paloalto",
+  "type": "DOMAIN",
+  "value": "support.paloaltonetworks.com",
+  "options": [],
+  "source": "@paloalto",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pandora",
+  "type": "DOMAIN",
+  "value": "www.pandora.com",
+  "options": [],
+  "source": "@pandora",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paramountplus",
+  "type": "DOMAIN",
+  "value": "www.paramountplus.com",
+  "options": [],
+  "source": "@paramountplus",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paramountplus",
+  "type": "DOMAIN",
+  "value": "help.paramountplus.com",
+  "options": [],
+  "source": "@paramountplus",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paypay-jp",
+  "type": "DOMAIN",
+  "value": "paypay.ne.jp",
+  "options": [],
+  "source": "@paypay-jp",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paypay-jp",
+  "type": "DOMAIN",
+  "value": "developer.paypay.ne.jp",
+  "options": [],
+  "source": "@paypay-jp",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "paypay-jp",
+  "type": "DOMAIN",
+  "value": "dashboard.paypay.ne.jp",
+  "options": [],
+  "source": "@paypay-jp",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "peacock",
+  "type": "DOMAIN",
+  "value": "www.peacocktv.com",
+  "options": [],
+  "source": "@peacock",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "people-cn",
+  "type": "DOMAIN",
+  "value": "www.people.com.cn",
+  "options": [],
+  "source": "@people-cn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "philips-hue",
+  "type": "DOMAIN",
+  "value": "www.philips-hue.com",
+  "options": [],
+  "source": "@philips-hue",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pku",
+  "type": "DOMAIN",
+  "value": "www.pku.edu.cn",
+  "options": [],
+  "source": "@pku",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pku",
+  "type": "DOMAIN",
+  "value": "portal.pku.edu.cn",
+  "options": [],
+  "source": "@pku",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pku",
+  "type": "DOMAIN",
+  "value": "www.lib.pku.edu.cn",
+  "options": [],
+  "source": "@pku",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pku",
+  "type": "DOMAIN",
+  "value": "dean.pku.edu.cn",
+  "options": [],
+  "source": "@pku",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "plaid",
+  "type": "DOMAIN",
+  "value": "plaid.com",
+  "options": [],
+  "source": "@plaid",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "plaid",
+  "type": "DOMAIN",
+  "value": "dashboard.plaid.com",
+  "options": [],
+  "source": "@plaid",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "plaid",
+  "type": "DOMAIN",
+  "value": "my.plaid.com",
+  "options": [],
+  "source": "@plaid",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pnpm",
+  "type": "DOMAIN",
+  "value": "pnpm.io",
+  "options": [],
+  "source": "@pnpm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "polestar",
+  "type": "DOMAIN",
+  "value": "www.polestar.com",
+  "options": [],
+  "source": "@polestar",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postgresql",
+  "type": "DOMAIN",
+  "value": "www.postgresql.org",
+  "options": [],
+  "source": "@postgresql",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postgresql",
+  "type": "DOMAIN",
+  "value": "ftp.postgresql.org",
+  "options": [],
+  "source": "@postgresql",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postman",
+  "type": "DOMAIN",
+  "value": "www.postman.com",
+  "options": [],
+  "source": "@postman",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postman",
+  "type": "DOMAIN",
+  "value": "learning.postman.com",
+  "options": [],
+  "source": "@postman",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postman",
+  "type": "DOMAIN",
+  "value": "support.postman.com",
+  "options": [],
+  "source": "@postman",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postman",
+  "type": "DOMAIN",
+  "value": "identity.getpostman.com",
+  "options": [],
+  "source": "@postman",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "postman",
+  "type": "DOMAIN",
+  "value": "bifrost-desktop-polling-v4.getpostman.com",
+  "options": [],
+  "source": "@postman",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "quad9",
+  "type": "DOMAIN",
+  "value": "www.quad9.net",
+  "options": [],
+  "source": "@quad9",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "quad9",
+  "type": "DOMAIN",
+  "value": "quad9.net",
+  "options": [],
+  "source": "@quad9",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "react",
+  "type": "DOMAIN",
+  "value": "react.dev",
+  "options": [],
+  "source": "@react",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "realme",
+  "type": "DOMAIN",
+  "value": "www.realme.com",
+  "options": [],
+  "source": "@realme",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rivian",
+  "type": "DOMAIN",
+  "value": "rivian.com",
+  "options": [],
+  "source": "@rivian",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rottentomatoes",
+  "type": "DOMAIN",
+  "value": "www.rottentomatoes.com",
+  "options": [],
+  "source": "@rottentomatoes",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "seagate",
+  "type": "DOMAIN",
+  "value": "www.seagate.com",
+  "options": [],
+  "source": "@seagate",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "semgrep",
+  "type": "DOMAIN",
+  "value": "semgrep.dev",
+  "options": [],
+  "source": "@semgrep",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "semgrep",
+  "type": "DOMAIN",
+  "value": "docs.semgrep.dev",
+  "options": [],
+  "source": "@semgrep",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sennheiser",
+  "type": "DOMAIN",
+  "value": "www.sennheiser.com",
+  "options": [],
+  "source": "@sennheiser",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sennheiser",
+  "type": "DOMAIN",
+  "value": "help.sennheiser.com",
+  "options": [],
+  "source": "@sennheiser",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shell",
+  "type": "DOMAIN",
+  "value": "www.shell.com",
+  "options": [],
+  "source": "@shell",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shfe",
+  "type": "DOMAIN",
+  "value": "www.shfe.com.cn",
+  "options": [],
+  "source": "@shfe",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shodan",
+  "type": "DOMAIN",
+  "value": "www.shodan.io",
+  "options": [],
+  "source": "@shodan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shodan",
+  "type": "DOMAIN",
+  "value": "developer.shodan.io",
+  "options": [],
+  "source": "@shodan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shodan",
+  "type": "DOMAIN",
+  "value": "account.shodan.io",
+  "options": [],
+  "source": "@shodan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shodan",
+  "type": "DOMAIN",
+  "value": "help.shodan.io",
+  "options": [],
+  "source": "@shodan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shudder",
+  "type": "DOMAIN",
+  "value": "www.shudder.com",
+  "options": [],
+  "source": "@shudder",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shudder",
+  "type": "DOMAIN",
+  "value": "watch.shudder.com",
+  "options": [],
+  "source": "@shudder",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "shudder",
+  "type": "DOMAIN",
+  "value": "support.shudder.com",
+  "options": [],
+  "source": "@shudder",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siliconflow",
+  "type": "DOMAIN",
+  "value": "www.siliconflow.cn",
+  "options": [],
+  "source": "@siliconflow",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siliconflow",
+  "type": "DOMAIN",
+  "value": "api-docs.siliconflow.cn",
+  "options": [],
+  "source": "@siliconflow",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siliconflow",
+  "type": "DOMAIN",
+  "value": "account.siliconflow.cn",
+  "options": [],
+  "source": "@siliconflow",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siliconflow",
+  "type": "DOMAIN",
+  "value": "cloud.siliconflow.cn",
+  "options": [],
+  "source": "@siliconflow",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siliconflow",
+  "type": "DOMAIN",
+  "value": "docs.siliconflow.cn",
+  "options": [],
+  "source": "@siliconflow",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siliconflow",
+  "type": "DOMAIN",
+  "value": "api.siliconflow.cn",
+  "options": [],
+  "source": "@siliconflow",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siriusxm",
+  "type": "DOMAIN",
+  "value": "www.siriusxm.com",
+  "options": [],
+  "source": "@siriusxm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siriusxm",
+  "type": "DOMAIN",
+  "value": "care.siriusxm.com",
+  "options": [],
+  "source": "@siriusxm",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sjtu",
+  "type": "DOMAIN",
+  "value": "www.sjtu.edu.cn",
+  "options": [],
+  "source": "@sjtu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sleepcycle",
+  "type": "DOMAIN",
+  "value": "www.sleepcycle.com",
+  "options": [],
+  "source": "@sleepcycle",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sleepcycle",
+  "type": "DOMAIN",
+  "value": "sleepcycle.com",
+  "options": [],
+  "source": "@sleepcycle",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sleepcycle",
+  "type": "DOMAIN",
+  "value": "support.sleepcycle.com",
+  "options": [],
+  "source": "@sleepcycle",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snyk",
+  "type": "DOMAIN",
+  "value": "snyk.io",
+  "options": [],
+  "source": "@snyk",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snyk",
+  "type": "DOMAIN",
+  "value": "docs.snyk.io",
+  "options": [],
+  "source": "@snyk",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snyk",
+  "type": "DOMAIN",
+  "value": "support.snyk.io",
+  "options": [],
+  "source": "@snyk",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "snyk",
+  "type": "DOMAIN",
+  "value": "app.snyk.io",
+  "options": [],
+  "source": "@snyk",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sonarsource",
+  "type": "DOMAIN",
+  "value": "www.sonarsource.com",
+  "options": [],
+  "source": "@sonarsource",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sonarsource",
+  "type": "DOMAIN",
+  "value": "docs.sonarsource.com",
+  "options": [],
+  "source": "@sonarsource",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sonos",
+  "type": "DOMAIN",
+  "value": "www.sonos.com",
+  "options": [],
+  "source": "@sonos",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sonos",
+  "type": "DOMAIN",
+  "value": "support.sonos.com",
+  "options": [],
+  "source": "@sonos",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sonos",
+  "type": "DOMAIN",
+  "value": "developer.sonos.com",
+  "options": [],
+  "source": "@sonos",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sqlite",
+  "type": "DOMAIN",
+  "value": "sqlite.org",
+  "options": [],
+  "source": "@sqlite",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sse",
+  "type": "DOMAIN",
+  "value": "www.sse.com.cn",
+  "options": [],
+  "source": "@sse",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sse",
+  "type": "DOMAIN",
+  "value": "one.sse.com.cn",
+  "options": [],
+  "source": "@sse",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sse",
+  "type": "DOMAIN",
+  "value": "pujiang.sse.com.cn",
+  "options": [],
+  "source": "@sse",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "stability-ai",
+  "type": "DOMAIN",
+  "value": "stability.ai",
+  "options": [],
+  "source": "@stability-ai",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "stability-ai",
+  "type": "DOMAIN",
+  "value": "platform.stability.ai",
+  "options": [],
+  "source": "@stability-ai",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "stability-ai",
+  "type": "DOMAIN",
+  "value": "kb.stability.ai",
+  "options": [],
+  "source": "@stability-ai",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "stcn",
+  "type": "DOMAIN",
+  "value": "www.stcn.com",
+  "options": [],
+  "source": "@stcn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "stepfun",
+  "type": "DOMAIN",
+  "value": "www.stepfun.com",
+  "options": [],
+  "source": "@stepfun",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "svelte",
+  "type": "DOMAIN",
+  "value": "svelte.dev",
+  "options": [],
+  "source": "@svelte",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "szse",
+  "type": "DOMAIN",
+  "value": "www.szse.cn",
+  "options": [],
+  "source": "@szse",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "szse",
+  "type": "DOMAIN",
+  "value": "biz.szse.cn",
+  "options": [],
+  "source": "@szse",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "szse",
+  "type": "DOMAIN",
+  "value": "sso.szse.cn",
+  "options": [],
+  "source": "@szse",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tapo",
+  "type": "DOMAIN",
+  "value": "www.tapo.com",
+  "options": [],
+  "source": "@tapo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "teladoc-health",
+  "type": "DOMAIN",
+  "value": "www.teladochealth.com",
+  "options": [],
+  "source": "@teladoc-health",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "thunderbird",
+  "type": "DOMAIN",
+  "value": "www.thunderbird.net",
+  "options": [],
+  "source": "@thunderbird",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tonghuashun",
+  "type": "DOMAIN",
+  "value": "www.10jqka.com.cn",
+  "options": [],
+  "source": "@tonghuashun",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tonghuashun",
+  "type": "DOMAIN",
+  "value": "download.10jqka.com.cn",
+  "options": [],
+  "source": "@tonghuashun",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "toyota",
+  "type": "DOMAIN",
+  "value": "www.toyota.com",
+  "options": [],
+  "source": "@toyota",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tplink",
+  "type": "DOMAIN",
+  "value": "www.tp-link.com",
+  "options": [],
+  "source": "@tplink",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tsinghua",
+  "type": "DOMAIN",
+  "value": "www.tsinghua.edu.cn",
+  "options": [],
+  "source": "@tsinghua",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "tsinghua",
+  "type": "DOMAIN",
+  "value": "yz.tsinghua.edu.cn",
+  "options": [],
+  "source": "@tsinghua",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "uob",
+  "type": "DOMAIN",
+  "value": "www.uobgroup.com",
+  "options": [],
+  "source": "@uob",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "urlscan",
+  "type": "DOMAIN",
+  "value": "urlscan.io",
+  "options": [],
+  "source": "@urlscan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "urlscan",
+  "type": "DOMAIN",
+  "value": "docs.urlscan.io",
+  "options": [],
+  "source": "@urlscan",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ustc",
+  "type": "DOMAIN",
+  "value": "www.ustc.edu.cn",
+  "options": [],
+  "source": "@ustc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ustc",
+  "type": "DOMAIN",
+  "value": "gradschool.ustc.edu.cn",
+  "options": [],
+  "source": "@ustc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "virustotal",
+  "type": "DOMAIN",
+  "value": "www.virustotal.com",
+  "options": [],
+  "source": "@virustotal",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "virustotal",
+  "type": "DOMAIN",
+  "value": "docs.virustotal.com",
+  "options": [],
+  "source": "@virustotal",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vite",
+  "type": "DOMAIN",
+  "value": "vite.dev",
+  "options": [],
+  "source": "@vite",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "volkswagen",
+  "type": "DOMAIN",
+  "value": "www.vw.com",
+  "options": [],
+  "source": "@volkswagen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "volkswagen",
+  "type": "DOMAIN",
+  "value": "vw.com",
+  "options": [],
+  "source": "@volkswagen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vuejs",
+  "type": "DOMAIN",
+  "value": "vuejs.org",
+  "options": [],
+  "source": "@vuejs",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "vuejs",
+  "type": "DOMAIN",
+  "value": "v2.vuejs.org",
+  "options": [],
+  "source": "@vuejs",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walgreens",
+  "type": "DOMAIN",
+  "value": "www.walgreens.com",
+  "options": [],
+  "source": "@walgreens",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "whu",
+  "type": "DOMAIN",
+  "value": "www.whu.edu.cn",
+  "options": [],
+  "source": "@whu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wolt",
+  "type": "DOMAIN",
+  "value": "wolt.com",
+  "options": [],
+  "source": "@wolt",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wolt",
+  "type": "DOMAIN",
+  "value": "merchant.wolt.com",
+  "options": [],
+  "source": "@wolt",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wolt",
+  "type": "DOMAIN",
+  "value": "developer.wolt.com",
+  "options": [],
+  "source": "@wolt",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xinhuanet",
+  "type": "DOMAIN",
+  "value": "www.xinhuanet.com",
+  "options": [],
+  "source": "@xinhuanet",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yarn",
+  "type": "DOMAIN",
+  "value": "yarnpkg.com",
+  "options": [],
+  "source": "@yarn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yarn",
+  "type": "DOMAIN",
+  "value": "v4.yarnpkg.com",
+  "options": [],
+  "source": "@yarn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yicai",
+  "type": "DOMAIN",
+  "value": "www.yicai.com",
+  "options": [],
+  "source": "@yicai",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yubico",
+  "type": "DOMAIN",
+  "value": "www.yubico.com",
+  "options": [],
+  "source": "@yubico",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yubico",
+  "type": "DOMAIN",
+  "value": "support.yubico.com",
+  "options": [],
+  "source": "@yubico",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yubico",
+  "type": "DOMAIN",
+  "value": "docs.yubico.com",
+  "options": [],
+  "source": "@yubico",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yunmanman",
+  "type": "DOMAIN",
+  "value": "www.ymm56.com",
+  "options": [],
+  "source": "@yunmanman",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "yunmanman",
+  "type": "DOMAIN",
+  "value": "qiye.ymm56.com",
+  "options": [],
+  "source": "@yunmanman",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zed",
+  "type": "DOMAIN",
+  "value": "zed.dev",
+  "options": [],
+  "source": "@zed",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zju",
+  "type": "DOMAIN",
+  "value": "www.zju.edu.cn",
+  "options": [],
+  "source": "@zju",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zocdoc",
+  "type": "DOMAIN",
+  "value": "www.zocdoc.com",
+  "options": [],
+  "source": "@zocdoc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zocdoc",
+  "type": "DOMAIN",
+  "value": "developer.zocdoc.com",
+  "options": [],
+  "source": "@zocdoc",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "abc-au",
+  "type": "DOMAIN",
+  "value": "www.abc.net.au",
+  "options": [],
+  "source": "@abc-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "airalo",
+  "type": "DOMAIN",
+  "value": "www.airalo.com",
+  "options": [],
+  "source": "@airalo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amboss",
+  "type": "DOMAIN",
+  "value": "www.amboss.com",
+  "options": [],
+  "source": "@amboss",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amboss",
+  "type": "DOMAIN",
+  "value": "next.amboss.com",
+  "options": [],
+  "source": "@amboss",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "amboss",
+  "type": "DOMAIN",
+  "value": "support.amboss.com",
+  "options": [],
+  "source": "@amboss",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "backblaze",
+  "type": "DOMAIN",
+  "value": "www.backblaze.com",
+  "options": [],
+  "source": "@backblaze",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "backblaze",
+  "type": "DOMAIN",
+  "value": "secure.backblaze.com",
+  "options": [],
+  "source": "@backblaze",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "backblaze",
+  "type": "DOMAIN",
+  "value": "help.backblaze.com",
+  "options": [],
+  "source": "@backblaze",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "biorender",
+  "type": "DOMAIN",
+  "value": "www.biorender.com",
+  "options": [],
+  "source": "@biorender",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "biorender",
+  "type": "DOMAIN",
+  "value": "app.biorender.com",
+  "options": [],
+  "source": "@biorender",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "biorender",
+  "type": "DOMAIN",
+  "value": "help.biorender.com",
+  "options": [],
+  "source": "@biorender",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "box-cloud",
+  "type": "DOMAIN",
+  "value": "www.box.com",
+  "options": [],
+  "source": "@box-cloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "box-cloud",
+  "type": "DOMAIN",
+  "value": "developer.box.com",
+  "options": [],
+  "source": "@box-cloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "box-cloud",
+  "type": "DOMAIN",
+  "value": "cloud.app.box.com",
+  "options": [],
+  "source": "@box-cloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "box-cloud",
+  "type": "DOMAIN",
+  "value": "account.box.com",
+  "options": [],
+  "source": "@box-cloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "box-cloud",
+  "type": "DOMAIN",
+  "value": "support.box.com",
+  "options": [],
+  "source": "@box-cloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "box-cloud",
+  "type": "DOMAIN",
+  "value": "docs.box.com",
+  "options": [],
+  "source": "@box-cloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bunny-net",
+  "type": "DOMAIN",
+  "value": "bunny.net",
+  "options": [],
+  "source": "@bunny-net",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bunny-net",
+  "type": "DOMAIN",
+  "value": "dash.bunny.net",
+  "options": [],
+  "source": "@bunny-net",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bunny-net",
+  "type": "DOMAIN",
+  "value": "support.bunny.net",
+  "options": [],
+  "source": "@bunny-net",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "canon-medical",
+  "type": "DOMAIN",
+  "value": "global.medical.canon",
+  "options": [],
+  "source": "@canon-medical",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "canon-medical",
+  "type": "DOMAIN",
+  "value": "manuals.app.medical.canon",
+  "options": [],
+  "source": "@canon-medical",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "exoscale",
+  "type": "DOMAIN",
+  "value": "www.exoscale.com",
+  "options": [],
+  "source": "@exoscale",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "exoscale",
+  "type": "DOMAIN",
+  "value": "portal.exoscale.com",
+  "options": [],
+  "source": "@exoscale",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "fido-ca",
+  "type": "DOMAIN",
+  "value": "www.fido.ca",
+  "options": [],
+  "source": "@fido-ca",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "filen",
+  "type": "DOMAIN",
+  "value": "filen.io",
+  "options": [],
+  "source": "@filen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "filen",
+  "type": "DOMAIN",
+  "value": "app.filen.io",
+  "options": [],
+  "source": "@filen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "filen",
+  "type": "DOMAIN",
+  "value": "docs.filen.io",
+  "options": [],
+  "source": "@filen",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "frontiers",
+  "type": "DOMAIN",
+  "value": "www.frontiersin.org",
+  "options": [],
+  "source": "@frontiers",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ge-healthcare",
+  "type": "DOMAIN",
+  "value": "www.gehealthcare.com",
+  "options": [],
+  "source": "@ge-healthcare",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ge-healthcare",
+  "type": "DOMAIN",
+  "value": "services.gehealthcare.com",
+  "options": [],
+  "source": "@ge-healthcare",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "gumroad",
+  "type": "DOMAIN",
+  "value": "gumroad.com",
+  "options": [],
+  "source": "@gumroad",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "holafly",
+  "type": "DOMAIN",
+  "value": "esim.holafly.com",
+  "options": [],
+  "source": "@holafly",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "idrive",
+  "type": "DOMAIN",
+  "value": "www.idrive.com",
+  "options": [],
+  "source": "@idrive",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "indiegogo",
+  "type": "DOMAIN",
+  "value": "www.indiegogo.com",
+  "options": [],
+  "source": "@indiegogo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "joinmastodon",
+  "type": "DOMAIN",
+  "value": "joinmastodon.org",
+  "options": [],
+  "source": "@joinmastodon",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "joinmastodon",
+  "type": "DOMAIN",
+  "value": "docs.joinmastodon.org",
+  "options": [],
+  "source": "@joinmastodon",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kenhub",
+  "type": "DOMAIN",
+  "value": "www.kenhub.com",
+  "options": [],
+  "source": "@kenhub",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "keycdn",
+  "type": "DOMAIN",
+  "value": "www.keycdn.com",
+  "options": [],
+  "source": "@keycdn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "keycdn",
+  "type": "DOMAIN",
+  "value": "app.keycdn.com",
+  "options": [],
+  "source": "@keycdn",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "kickstarter",
+  "type": "DOMAIN",
+  "value": "www.kickstarter.com",
+  "options": [],
+  "source": "@kickstarter",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "koodo",
+  "type": "DOMAIN",
+  "value": "www.koodomobile.com",
+  "options": [],
+  "source": "@koodo",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lebara",
+  "type": "DOMAIN",
+  "value": "www.lebara.com",
+  "options": [],
+  "source": "@lebara",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lecturio",
+  "type": "DOMAIN",
+  "value": "www.lecturio.com",
+  "options": [],
+  "source": "@lecturio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "lecturio",
+  "type": "DOMAIN",
+  "value": "app.lecturio.com",
+  "options": [],
+  "source": "@lecturio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mattermost",
+  "type": "DOMAIN",
+  "value": "mattermost.com",
+  "options": [],
+  "source": "@mattermost",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mattermost",
+  "type": "DOMAIN",
+  "value": "docs.mattermost.com",
+  "options": [],
+  "source": "@mattermost",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mattermost",
+  "type": "DOMAIN",
+  "value": "support.mattermost.com",
+  "options": [],
+  "source": "@mattermost",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mattermost",
+  "type": "DOMAIN",
+  "value": "customers.mattermost.com",
+  "options": [],
+  "source": "@mattermost",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mdpi",
+  "type": "DOMAIN",
+  "value": "www.mdpi.com",
+  "options": [],
+  "source": "@mdpi",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "medicalnewstoday",
+  "type": "DOMAIN",
+  "value": "www.medicalnewstoday.com",
+  "options": [],
+  "source": "@medicalnewstoday",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meetup",
+  "type": "DOMAIN",
+  "value": "www.meetup.com",
+  "options": [],
+  "source": "@meetup",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "meetup",
+  "type": "DOMAIN",
+  "value": "help.meetup.com",
+  "options": [],
+  "source": "@meetup",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mewe",
+  "type": "DOMAIN",
+  "value": "mewe.com",
+  "options": [],
+  "source": "@mewe",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newscientist",
+  "type": "DOMAIN",
+  "value": "www.newscientist.com",
+  "options": [],
+  "source": "@newscientist",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "newscientist",
+  "type": "DOMAIN",
+  "value": "subscription.newscientist.com",
+  "options": [],
+  "source": "@newscientist",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nextdoor",
+  "type": "DOMAIN",
+  "value": "nextdoor.com",
+  "options": [],
+  "source": "@nextdoor",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nomad-esim",
+  "type": "DOMAIN",
+  "value": "www.getnomad.app",
+  "options": [],
+  "source": "@nomad-esim",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "nomad-esim",
+  "type": "DOMAIN",
+  "value": "www.nomadesim.com",
+  "options": [],
+  "source": "@nomad-esim",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "onlyoffice",
+  "type": "DOMAIN",
+  "value": "www.onlyoffice.com",
+  "options": [],
+  "source": "@onlyoffice",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "onlyoffice",
+  "type": "DOMAIN",
+  "value": "helpcenter.onlyoffice.com",
+  "options": [],
+  "source": "@onlyoffice",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "osirix",
+  "type": "DOMAIN",
+  "value": "www.osirix-viewer.com",
+  "options": [],
+  "source": "@osirix",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "osmosis",
+  "type": "DOMAIN",
+  "value": "www.osmosis.org",
+  "options": [],
+  "source": "@osmosis",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ovhcloud",
+  "type": "DOMAIN",
+  "value": "www.ovhcloud.com",
+  "options": [],
+  "source": "@ovhcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ovhcloud",
+  "type": "DOMAIN",
+  "value": "us.ovhcloud.com",
+  "options": [],
+  "source": "@ovhcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ovhcloud",
+  "type": "DOMAIN",
+  "value": "console.us.ovhcloud.com",
+  "options": [],
+  "source": "@ovhcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ovhcloud",
+  "type": "DOMAIN",
+  "value": "docs.us.ovhcloud.com",
+  "options": [],
+  "source": "@ovhcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ovhcloud",
+  "type": "DOMAIN",
+  "value": "developers.us.ovhcloud.com",
+  "options": [],
+  "source": "@ovhcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "party12371",
+  "type": "DOMAIN",
+  "value": "www.12371.cn",
+  "options": [],
+  "source": "@party12371",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pcloud",
+  "type": "DOMAIN",
+  "value": "www.pcloud.com",
+  "options": [],
+  "source": "@pcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pcloud",
+  "type": "DOMAIN",
+  "value": "my.pcloud.com",
+  "options": [],
+  "source": "@pcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pcloud",
+  "type": "DOMAIN",
+  "value": "help.pcloud.com",
+  "options": [],
+  "source": "@pcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "pcloud",
+  "type": "DOMAIN",
+  "value": "docs.pcloud.com",
+  "options": [],
+  "source": "@pcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "propublica",
+  "type": "DOMAIN",
+  "value": "www.propublica.org",
+  "options": [],
+  "source": "@propublica",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "radiant-viewer",
+  "type": "DOMAIN",
+  "value": "www.radiantviewer.com",
+  "options": [],
+  "source": "@radiant-viewer",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rclone",
+  "type": "DOMAIN",
+  "value": "rclone.org",
+  "options": [],
+  "source": "@rclone",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "researchsquare",
+  "type": "DOMAIN",
+  "value": "www.researchsquare.com",
+  "options": [],
+  "source": "@researchsquare",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "researchsquare",
+  "type": "DOMAIN",
+  "value": "support.researchsquare.com",
+  "options": [],
+  "source": "@researchsquare",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "resilio",
+  "type": "DOMAIN",
+  "value": "www.resilio.com",
+  "options": [],
+  "source": "@resilio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "resilio",
+  "type": "DOMAIN",
+  "value": "help.resilio.com",
+  "options": [],
+  "source": "@resilio",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rocket-chat",
+  "type": "DOMAIN",
+  "value": "www.rocket.chat",
+  "options": [],
+  "source": "@rocket-chat",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rocket-chat",
+  "type": "DOMAIN",
+  "value": "rocketchat.com",
+  "options": [],
+  "source": "@rocket-chat",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rocket-chat",
+  "type": "DOMAIN",
+  "value": "docs.rocket.chat",
+  "options": [],
+  "source": "@rocket-chat",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "rocket-chat",
+  "type": "DOMAIN",
+  "value": "developer.rocket.chat",
+  "options": [],
+  "source": "@rocket-chat",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sbs-au",
+  "type": "DOMAIN",
+  "value": "www.sbs.com.au",
+  "options": [],
+  "source": "@sbs-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sbs-au",
+  "type": "DOMAIN",
+  "value": "myaccount.sbs.com.au",
+  "options": [],
+  "source": "@sbs-au",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "scientificamerican",
+  "type": "DOMAIN",
+  "value": "www.scientificamerican.com",
+  "options": [],
+  "source": "@scientificamerican",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "siemens-healthineers",
+  "type": "DOMAIN",
+  "value": "www.siemens-healthineers.com",
+  "options": [],
+  "source": "@siemens-healthineers",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "statnews",
+  "type": "DOMAIN",
+  "value": "www.statnews.com",
+  "options": [],
+  "source": "@statnews",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sync-com",
+  "type": "DOMAIN",
+  "value": "www.sync.com",
+  "options": [],
+  "source": "@sync-com",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sync-com",
+  "type": "DOMAIN",
+  "value": "cp.sync.com",
+  "options": [],
+  "source": "@sync-com",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "sync-com",
+  "type": "DOMAIN",
+  "value": "help.sync.com",
+  "options": [],
+  "source": "@sync-com",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "syncthing",
+  "type": "DOMAIN",
+  "value": "syncthing.net",
+  "options": [],
+  "source": "@syncthing",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "syncthing",
+  "type": "DOMAIN",
+  "value": "docs.syncthing.net",
+  "options": [],
+  "source": "@syncthing",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "upcloud",
+  "type": "DOMAIN",
+  "value": "upcloud.com",
+  "options": [],
+  "source": "@upcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "upcloud",
+  "type": "DOMAIN",
+  "value": "hub.upcloud.com",
+  "options": [],
+  "source": "@upcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "upcloud",
+  "type": "DOMAIN",
+  "value": "developers.upcloud.com",
+  "options": [],
+  "source": "@upcloud",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wetransfer",
+  "type": "DOMAIN",
+  "value": "wetransfer.com",
+  "options": [],
+  "source": "@wetransfer",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "wormhole",
+  "type": "DOMAIN",
+  "value": "wormhole.app",
+  "options": [],
+  "source": "@wormhole",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "zulip",
+  "type": "DOMAIN",
+  "value": "zulip.com",
+  "options": [],
+  "source": "@zulip",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahrcu",
+  "type": "DOMAIN",
+  "value": "www.ahrcu.com",
+  "options": [],
+  "source": "@ahrcu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "ahrcu",
+  "type": "DOMAIN",
+  "value": "ebr.ahrcu.com",
+  "options": [],
+  "source": "@ahrcu",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bank-qingdao",
+  "type": "DOMAIN",
+  "value": "www.qdccb.com",
+  "options": [],
+  "source": "@bank-qingdao",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bank-qingdao",
+  "type": "DOMAIN",
+  "value": "life.qdccb.com",
+  "options": [],
+  "source": "@bank-qingdao",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bank-qingdao",
+  "type": "DOMAIN",
+  "value": "inetpublic.qdccb.com",
+  "options": [],
+  "source": "@bank-qingdao",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bank-qingdao",
+  "type": "DOMAIN",
+  "value": "corporbank.qdccb.com",
+  "options": [],
+  "source": "@bank-qingdao",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bank-qingdao",
+  "type": "DOMAIN",
+  "value": "tms.qdccb.com",
+  "options": [],
+  "source": "@bank-qingdao",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bank-tianjin",
+  "type": "DOMAIN",
+  "value": "www.bankoftianjin.com",
+  "options": [],
+  "source": "@bank-tianjin",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "bank-tianjin",
+  "type": "DOMAIN",
+  "value": "jyyh.bankoftianjin.com",
+  "options": [],
+  "source": "@bank-tianjin",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "citizens-bank",
+  "type": "DOMAIN",
+  "value": "www.citizensbank.com",
+  "options": [],
+  "source": "@citizens-bank",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "mybank",
+  "type": "DOMAIN",
+  "value": "www.mybank.cn",
+  "options": [],
+  "source": "@mybank",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "qilu-bank",
+  "type": "DOMAIN",
+  "value": "www.qlbchina.com",
+  "options": [],
+  "source": "@qilu-bank",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "qilu-bank",
+  "type": "DOMAIN",
+  "value": "ebank.qlbchina.com",
+  "options": [],
+  "source": "@qilu-bank",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
+  "owner": "webank",
+  "type": "DOMAIN",
+  "value": "www.webank.com",
+  "options": [],
+  "source": "@webank",
+  "version": "2026-12-20T12:31Z",
+  "status": "reviewed"
+ },
+ {
   "owner": "cern",
   "type": "DOMAIN",
   "value": "repository.cern",
@@ -99537,6 +104019,762 @@
   "options": [],
   "source": "@exact-geetest-static.geevisit.com",
   "version": "2026-12-29",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "origin-tracker.githubusercontent.com",
+  "options": [],
+  "source": "@exact-github-copilot-origin-tracker.githubusercontent.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "copilot-reports.github.com",
+  "options": [],
+  "source": "@exact-github-copilot-copilot-reports.github.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "production-copilot-host-centralus.webpubsub.azure.com",
+  "options": [],
+  "source": "@exact-github-copilot-production-copilot-host-centralus.webpubsub.azure.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "production-copilot-host-centralus-02.webpubsub.azure.com",
+  "options": [],
+  "source": "@exact-github-copilot-production-copilot-host-centralus-02.webpubsub.azure.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "production-copilot-host-eastasia.webpubsub.azure.com",
+  "options": [],
+  "source": "@exact-github-copilot-production-copilot-host-eastasia.webpubsub.azure.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "production-copilot-host-austriaeast.webpubsub.azure.com",
+  "options": [],
+  "source": "@exact-github-copilot-production-copilot-host-austriaeast.webpubsub.azure.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "production-copilot-host-westus3.webpubsub.azure.com",
+  "options": [],
+  "source": "@exact-github-copilot-production-copilot-host-westus3.webpubsub.azure.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github-copilot",
+  "type": "DOMAIN",
+  "value": "production-copilot-host.webpubsub.azure.com",
+  "options": [],
+  "source": "@exact-github-copilot-production-copilot-host.webpubsub.azure.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "xiaomi-iot",
+  "type": "DOMAIN",
+  "value": "api.io.mi.com",
+  "options": [],
+  "source": "@exact-xiaomi-iot-api.io.mi.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "volcengine",
+  "type": "DOMAIN",
+  "value": "ark.cn-beijing.volces.com",
+  "options": [],
+  "source": "@exact-volcengine-ark.cn-beijing.volces.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "volcengine",
+  "type": "DOMAIN",
+  "value": "mcp.ark-doc-resources.cn",
+  "options": [],
+  "source": "@exact-volcengine-mcp.ark-doc-resources.cn",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.ca",
+  "options": [],
+  "source": "@exact-costco-www.costco.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.co.uk",
+  "options": [],
+  "source": "@exact-costco-www.costco.co.uk",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.com.mx",
+  "options": [],
+  "source": "@exact-costco-www.costco.com.mx",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.co.kr",
+  "options": [],
+  "source": "@exact-costco-www.costco.co.kr",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.com.tw",
+  "options": [],
+  "source": "@exact-costco-www.costco.com.tw",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.co.jp",
+  "options": [],
+  "source": "@exact-costco-www.costco.co.jp",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.com.au",
+  "options": [],
+  "source": "@exact-costco-www.costco.com.au",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.is",
+  "options": [],
+  "source": "@exact-costco-www.costco.is",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.fr",
+  "options": [],
+  "source": "@exact-costco-www.costco.fr",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.es",
+  "options": [],
+  "source": "@exact-costco-www.costco.es",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.co.nz",
+  "options": [],
+  "source": "@exact-costco-www.costco.co.nz",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "www.costco.se",
+  "options": [],
+  "source": "@exact-costco-www.costco.se",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "customerservice.costco.ca",
+  "options": [],
+  "source": "@exact-costco-customerservice.costco.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "customercare.costco.co.uk",
+  "options": [],
+  "source": "@exact-costco-customercare.costco.co.uk",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "costco",
+  "type": "DOMAIN",
+  "value": "atencionalsocio.costco.com.mx",
+  "options": [],
+  "source": "@exact-costco-atencionalsocio.costco.com.mx",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "reuters",
+  "type": "DOMAIN",
+  "value": "www.reutersconnect.com",
+  "options": [],
+  "source": "@exact-reuters-www.reutersconnect.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "reuters",
+  "type": "DOMAIN",
+  "value": "www.reutersagency.com",
+  "options": [],
+  "source": "@exact-reuters-www.reutersagency.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "reuters",
+  "type": "DOMAIN",
+  "value": "reutersagency.com",
+  "options": [],
+  "source": "@exact-reuters-reutersagency.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unionpay",
+  "type": "DOMAIN",
+  "value": "partner.95516.com",
+  "options": [],
+  "source": "@exact-unionpay-partner.95516.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unionpay",
+  "type": "DOMAIN",
+  "value": "mall.95516.com",
+  "options": [],
+  "source": "@exact-unionpay-mall.95516.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unionpay",
+  "type": "DOMAIN",
+  "value": "static.95516.com",
+  "options": [],
+  "source": "@exact-unionpay-static.95516.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unionpay",
+  "type": "DOMAIN",
+  "value": "open.95516.com",
+  "options": [],
+  "source": "@exact-unionpay-open.95516.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "unionpay",
+  "type": "DOMAIN",
+  "value": "wallet.95516.com",
+  "options": [],
+  "source": "@exact-unionpay-wallet.95516.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart",
+  "type": "DOMAIN",
+  "value": "walmart.ca",
+  "options": [],
+  "source": "@exact-walmart-walmart.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart",
+  "type": "DOMAIN",
+  "value": "www.walmart.ca",
+  "options": [],
+  "source": "@exact-walmart-www.walmart.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart",
+  "type": "DOMAIN",
+  "value": "walmart.com.mx",
+  "options": [],
+  "source": "@exact-walmart-walmart.com.mx",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart",
+  "type": "DOMAIN",
+  "value": "www.walmart.com.mx",
+  "options": [],
+  "source": "@exact-walmart-www.walmart.com.mx",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart",
+  "type": "DOMAIN",
+  "value": "i5.walmartimages.ca",
+  "options": [],
+  "source": "@exact-walmart-i5.walmartimages.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN",
+  "value": "walmart.ca",
+  "options": [],
+  "source": "@exact-walmart-retail-overseas-walmart.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.walmart.ca",
+  "options": [],
+  "source": "@exact-walmart-retail-overseas-www.walmart.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN",
+  "value": "walmart.com.mx",
+  "options": [],
+  "source": "@exact-walmart-retail-overseas-walmart.com.mx",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN",
+  "value": "www.walmart.com.mx",
+  "options": [],
+  "source": "@exact-walmart-retail-overseas-www.walmart.com.mx",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "walmart-retail-overseas",
+  "type": "DOMAIN",
+  "value": "i5.walmartimages.ca",
+  "options": [],
+  "source": "@exact-walmart-retail-overseas-i5.walmartimages.ca",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iflytek",
+  "type": "DOMAIN",
+  "value": "hdns.openspeech.cn",
+  "options": [],
+  "source": "@exact-iflytek-hdns.openspeech.cn",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iflytek",
+  "type": "DOMAIN",
+  "value": "scs.openspeech.cn",
+  "options": [],
+  "source": "@exact-iflytek-scs.openspeech.cn",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iflytek",
+  "type": "DOMAIN",
+  "value": "open.xf-yun.com",
+  "options": [],
+  "source": "@exact-iflytek-open.xf-yun.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iflytek",
+  "type": "DOMAIN",
+  "value": "dev.voicecloud.cn",
+  "options": [],
+  "source": "@exact-iflytek-dev.voicecloud.cn",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "iflytek",
+  "type": "DOMAIN",
+  "value": "sdk.openspeech.cn",
+  "options": [],
+  "source": "@exact-iflytek-sdk.openspeech.cn",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "docker",
+  "type": "DOMAIN",
+  "value": "docker-pinata-support.s3.amazonaws.com",
+  "options": [],
+  "source": "@exact-docker-docker-pinata-support.s3.amazonaws.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "docker",
+  "type": "DOMAIN",
+  "value": "dhi.io",
+  "options": [],
+  "source": "@exact-docker-dhi.io",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "github",
+  "type": "DOMAIN",
+  "value": "github-cloud.s3.amazonaws.com",
+  "options": [],
+  "source": "@exact-github-github-cloud.s3.amazonaws.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cnn",
+  "type": "DOMAIN",
+  "value": "cnnarabic.com",
+  "options": [],
+  "source": "@exact-cnn-cnnarabic.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "steam",
+  "type": "DOMAIN",
+  "value": "steamcdn-a.akamaihd.net",
+  "options": [],
+  "source": "@exact-steam-steamcdn-a.akamaihd.net",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "cmb",
+  "type": "DOMAIN",
+  "value": "www.8008205555.com",
+  "options": [],
+  "source": "@exact-cmb-www.8008205555.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "boc",
+  "type": "DOMAIN",
+  "value": "www.bank-of-china.com",
+  "options": [],
+  "source": "@exact-boc-www.bank-of-china.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "springer",
+  "type": "DOMAIN",
+  "value": "apress.com",
+  "options": [],
+  "source": "@exact-springer-apress.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "elsevier",
+  "type": "DOMAIN",
+  "value": "www.cell.com",
+  "options": [],
+  "source": "@exact-elsevier-www.cell.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "elsevier",
+  "type": "DOMAIN",
+  "value": "www.thelancet.com",
+  "options": [],
+  "source": "@exact-elsevier-www.thelancet.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "elsevier",
+  "type": "DOMAIN",
+  "value": "www.scival.com",
+  "options": [],
+  "source": "@exact-elsevier-www.scival.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "elsevier",
+  "type": "DOMAIN",
+  "value": "www.reaxys.com",
+  "options": [],
+  "source": "@exact-elsevier-www.reaxys.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "ims-na1.adobelogin.com",
+  "options": [],
+  "source": "@exact-adobe-ims-na1.adobelogin.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "ims-prod06.adobelogin.com",
+  "options": [],
+  "source": "@exact-adobe-ims-prod06.adobelogin.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "ims-prod07.adobelogin.com",
+  "options": [],
+  "source": "@exact-adobe-ims-prod07.adobelogin.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "static.adobelogin.com",
+  "options": [],
+  "source": "@exact-adobe-static.adobelogin.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "delegated.adobelogin.com",
+  "options": [],
+  "source": "@exact-adobe-delegated.adobelogin.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "ad.adobe-identity.com",
+  "options": [],
+  "source": "@exact-adobe-ad.adobe-identity.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "adobelogin.prod.ims.adobejanus.com",
+  "options": [],
+  "source": "@exact-adobe-adobelogin.prod.ims.adobejanus.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "services.prod.ims.adobejanus.com",
+  "options": [],
+  "source": "@exact-adobe-services.prod.ims.adobejanus.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "www-prod.adobesunbreak.com",
+  "options": [],
+  "source": "@exact-adobe-www-prod.adobesunbreak.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "api-cna01.adobe-services.com",
+  "options": [],
+  "source": "@exact-adobe-api-cna01.adobe-services.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "acc.adobeoobe.com",
+  "options": [],
+  "source": "@exact-adobe-acc.adobeoobe.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "prod.adobeccstatic.com",
+  "options": [],
+  "source": "@exact-adobe-prod.adobeccstatic.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "public.adobecc.com",
+  "options": [],
+  "source": "@exact-adobe-public.adobecc.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "scss.adobesc.com",
+  "options": [],
+  "source": "@exact-adobe-scss.adobesc.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "ss-prod-ue1-notif-16.aws.adobess.com",
+  "options": [],
+  "source": "@exact-adobe-ss-prod-ue1-notif-16.aws.adobess.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "cdn-sharing.adobecc.com",
+  "options": [],
+  "source": "@exact-adobe-cdn-sharing.adobecc.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "design-assets.adobeprojectm.com",
+  "options": [],
+  "source": "@exact-adobe-design-assets.adobeprojectm.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "ccext.adobecces.com",
+  "options": [],
+  "source": "@exact-adobe-ccext.adobecces.com",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "slp-statics.astockcdn.net",
+  "options": [],
+  "source": "@exact-adobe-slp-statics.astockcdn.net",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "t3.ftcdn.net",
+  "options": [],
+  "source": "@exact-adobe-t3.ftcdn.net",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "t4.ftcdn.net",
+  "options": [],
+  "source": "@exact-adobe-t4.ftcdn.net",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "adobe",
+  "type": "DOMAIN",
+  "value": "v.ftcdn.net",
+  "options": [],
+  "source": "@exact-adobe-v.ftcdn.net",
+  "version": "2027-01-02",
+  "status": "reviewed"
+ },
+ {
+  "owner": "protonmail",
+  "type": "DOMAIN",
+  "value": "mail.proton.me",
+  "options": [],
+  "source": "@exact-protonmail-mail.proton.me",
+  "version": "2027-01-02",
   "status": "reviewed"
  }
 ]
