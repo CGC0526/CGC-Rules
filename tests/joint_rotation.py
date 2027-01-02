@@ -109,7 +109,7 @@ def compare_candidate(a,b,base,candidate):
         x,y=load(base/'dist'/p),load(candidate/'dist'/p)
         need(x.pop('releaseVersion',None)=='5.0.2' and y.pop('releaseVersion',None)=='5.0.3' and x==y,
              'AI change beyond release version: '+p)
-    print('JOINT candidate contrast: 0 rule bytes, 0 source bytes, 0 new/removed paths; version-only AI metadata:',len(changed))
+    print('JOINT versioned control vs main: 0 rule bytes, 0 source bytes, 0 new/removed paths; version-only AI metadata:',len(changed))
 
 
 def mutation_commits(ref, workspace):
@@ -171,6 +171,15 @@ def mutation_commits(ref, workspace):
     p=set(raw(ref,'overrides/protect.txt').decode().splitlines())
     args=(canonical(old),canonical(new),oldreg,reg,oldraw,vals,p)
     need(gate.bulk_rotation(*args),'real rotation semantic failure')
+    mainrow=json.loads(raw(gate.JOINT_MAIN,gate.BULK_LOCK))
+    mainreg=json.loads(raw(gate.JOINT_MAIN,gate.COMPAT_LOCK))
+    mainraw=gzip.decompress(raw(gate.JOINT_MAIN,gate.BULK_DATA))
+    need(gate.bulk_rotation(canonical(mainrow),canonical(new),mainreg,reg,mainraw,vals,p),
+         'separate observed source rotation semantic failure')
+    oldhosts,_=parse(mainraw)
+    need(len(set(hosts)-set(oldhosts))==790 and len(set(oldhosts)-set(hosts))==429,
+         'unexpected refreshed source selector changes')
+    print('JOINT alternate exact source rotation vs main: +790/-429, protected 0')
     need(not gate.bulk_rotation(*args[:-1],p|{hosts[0]}),'actual protected host accepted')
     need(not gate.bulk_rotation(*args[:-2],vals+b'fixture.invalid\n',p),'actual raw corruption accepted')
     need(not gate.bulk_rotation(canonical(old),canonical(new),oldreg,badother,oldraw,vals,p),'actual other lock accepted')
@@ -203,7 +212,7 @@ def receipt_negative(candidate, ref, workspace):
 def run():
     head=gate.git('rev-parse','HEAD')
     need(gate.joint_tree_digest(head)==gate.JOINT_TREE_SHA256,'not the exact reviewed joint tree')
-    for ref in (gate.BULK_GRAPH,gate.DUAL_GRAPH,gate.JOINT_ROTATION,gate.JOINT_MAIN,gate.DUAL_PRIOR):
+    for ref in (gate.BULK_GRAPH,gate.DUAL_GRAPH,gate.JOINT_ROTATION,gate.JOINT_MAIN,gate.DUAL_PRIOR,gate.JOINT_REFRESH_FROM):
         gate.ensure_commit(ref)
     need(gate.baseline(gate.DUAL_PRIOR)['changedFamilies']==['bulk'],'joint structure did not isolate bulk')
     proof=gate.baseline(gate.DUAL_PRIOR)['dualSourceProof']
@@ -214,16 +223,22 @@ def run():
     need(not gate.dual_tree(gate.BULK_GRAPH,head,'0'*40,gate.DUAL_PATHS,True),'wrong Stable accepted')
     with tempfile.TemporaryDirectory(prefix='cgc-joint-') as tmp:
         root=Path(tmp)
-        on,off,candidate=(root/k for k in ('rotated','control','candidate'))
+        on,off,candidate,versioned=(root/k for k in ('rotated','control','candidate','versioned-control'))
         archive(gate.JOINT_MAIN,on)
         archive(gate.JOINT_MAIN,off)
         archive(head,candidate)
-        for p in gate.DUAL_PATHS:(off/p).write_bytes(raw(gate.BULK_GRAPH,p))
+        archive(head,versioned)
+        for p in gate.DUAL_PATHS:
+            (off/p).write_bytes(raw(gate.BULK_GRAPH,p))
+            (versioned/p).write_bytes(raw(gate.JOINT_MAIN,p))
         a=compile_tree(on,gate.JOINT_MAIN)
         b=compile_tree(off,gate.JOINT_MAIN)
         c=compile_tree(candidate,head)
+        d=compile_tree(versioned,head)
         compare_rotation(on,off,a,b)
-        compare_candidate(a,c,on,candidate)
+        compare_candidate(a,d,on,versioned)
+        compare_rotation(candidate,versioned,c,d)
+        print('JOINT actual alternate vs versioned control: only optional HaGeZi 18 rule/short paths + 6 metadata')
         mutation_commits(head,root)
         receipt_negative(candidate,head,root)
     print('JOINT exact 5.0.3 dependency and independent rebuild proof passed')

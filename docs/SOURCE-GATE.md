@@ -125,3 +125,29 @@ ads-hagezi-light；所有其他独立 ID、规则、GeoX、保护、优先级和
 身份、GPL、README、来源图、镜像同字节、保护、唯一 alias/86 其他锁、已知漂移和
 critical/unknown/区域/异常运行门禁均保持原实现。线上漂移绝不通过该结构证据消除，
 即使工程全部成功，只有真实 strict source gate 通过且获 CGC 单独批准后才能冻结与发布。
+
+### 单次固定快照替代候选：实际 strict 漂移后独立列示
+
+原零源改动 draft #76 HEAD `871465cd03f2c0400ab0ecfae8adb5030b0257a4` /
+tree `c1ded9ac950da6c1df122ef1f0135d26bac834cd` 保持原证据与草稿。
+其真实 Verify 53284741884 observations ZIP 18460067858 SHA-256
+`d366d3a898fd8f2f42a64de596c82f0571d3d7802d22af97babc373b1b405375`（84/84 CRC）；
+complete=true，releaseGatePassed=false，联合结构证明成立，GeoX retain；
+bulk 与 compat 因真实 HaGeZi 同步漂移缺少 data 确认而 block。未改变或重跑原 CI。
+旧锁 101969 exact / 2027.0101.1900.36 / SHA-256
+`83357821f07c9b364530815f50ada84ce63f4adfb7849f3b7b449c16946b8573` 保留于 main 和 #76。
+首次本地及真实 CI 同时实证新主、镜像实时数据一致，权威固定与实时身份/许可/README/
+来源图均通过。单次查得与该首次实取完全同字节的不可变提交：
+GitHub `22d13df35cf650f947a26eeb7ffd62a26185a2d1`、
+GitLab `daf416dead027bb77ae8a6a00e335a9eef149ec0`；
+固定双源独立复核同 SHA-256
+`0e89f0fec88b6e0a34922261082df2f1dc09d9a52b76f2d78933392e6f77cd3d`，
+102330 exact / 2027.0102.0751.57，较 main +790/-429，真实保护域交集 0。
+GPL、源图、转换策略不改，双端 README 仅经原严格 authority 方法验证；
+所有其他 86 兼容锁、其余项目、GeoX 输入、保护和配置保持原字节。
+本替代候选只旋转上述四个源路径；新指纹精确绑定 #76 对照和本次固定快照，
+不允许未来滚动候选自动采用，也不扩大 source family、信号、发布门禁。
+四棵树独立重建：原 main、旧正式源控制、替代候选、替代候选恢复 main 四源控制；
+先证明版本控制相对 main 0 非 AI 元数据字节，再证明新源相对该控制仅同一可选
+HaGeZi 9 canonical/9 short alias 及 6 相关元数据变化，并复核实际新增/去除精确选择器。
+若该唯一快照真实 CI 仍漂移，保持阻断，不再追逐新数据；无生产写入、合并或发布授权。

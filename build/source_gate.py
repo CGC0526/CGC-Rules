@@ -210,7 +210,14 @@ DUAL_CODE = {'build/bulk.py','build/bulk_watch.py','build/compat.py','build/sour
 JOINT_ROTATION = '463ea1a7d7ef500dc1d2c35397fe1d6c72893043'
 JOINT_MAIN = '1fb5e0765d1998e7e0eedc35a5e50395ec3a47d5'
 JOINT_BASE_TREE = 'eb90d686619ed3542bfe6218886e717cd7bc36c9'
-JOINT_TREE_SHA256 = '654c097c39d6cd2febec7a25d97e148828ad1c58de60adb723cab28c477b17d4'
+# The zero-source-change draft is retained as the control. The alternate
+# draft uses exactly ONE separately captured immutable synchronized rotation.
+JOINT_REFRESH_FROM = '871465cd03f2c0400ab0ecfae8adb5030b0257a4'
+JOINT_REFRESH_TREE = 'c1ded9ac950da6c1df122ef1f0135d26bac834cd'
+JOINT_REFRESH_PIN = ('22d13df35cf650f947a26eeb7ffd62a26185a2d1',
+                     'daf416dead027bb77ae8a6a00e335a9eef149ec0',
+                     '0e89f0fec88b6e0a34922261082df2f1dc09d9a52b76f2d78933392e6f77cd3d')
+JOINT_TREE_SHA256 = 'ece9254c9c50dcc6bac29777f7afaceb3b080798f36c71db0a9ff2e36d95179d'
 JOINT_VERSION = ('5.0.2','5.0.3')
 JOINT_PROOF_PATHS = {'build/source_gate.py','tests/architecture.py',
                      'tests/joint_rotation.py','docs/SOURCE-GATE.md','VERSION'}
@@ -257,7 +264,7 @@ def joint_tree(current, modified, versions):
         if joint_tree_digest(current)!=JOINT_TREE_SHA256:return False
     except (subprocess.CalledProcessError,ValueError,OSError):
         return False
-    for ref in (JOINT_ROTATION,JOINT_MAIN):
+    for ref in (JOINT_ROTATION,JOINT_MAIN,JOINT_REFRESH_FROM):
         ensure_commit(ref)
     if git('rev-parse',JOINT_MAIN+'^{tree}')!=JOINT_BASE_TREE:
         return False
@@ -265,10 +272,17 @@ def joint_tree(current, modified, versions):
         return False
     if git('diff','--no-renames','--name-only',JOINT_ROTATION,JOINT_MAIN,'--','sources','LICENSE'):
         return False
-    # Exactly the proof implementation, its regression and documentation,
-    # and the separately authorized VERSION change. The complete fingerprint
-    # above binds their actual bytes (not merely these names).
-    return modified(JOINT_MAIN,current,{'tests/joint_rotation.py'})==JOINT_PROOF_PATHS
+    # The previous draft is an immutable control, not an approval. This
+    # separately reviewed alternate tree permits precisely the four observed
+    # source blobs plus proof/test/documentation, never arbitrary rotations.
+    if git('rev-parse',JOINT_REFRESH_FROM+'^{tree}')!=JOINT_REFRESH_TREE:
+        return False
+    if modified(JOINT_REFRESH_FROM,current)!=DUAL_PATHS|{'build/source_gate.py','tests/joint_rotation.py','docs/SOURCE-GATE.md'}:
+        return False
+    row=json.loads(git('show',current+':'+BULK_LOCK))
+    if (row['commit'],row['authority']['mirror']['commit'],row['sha256'])!=JOINT_REFRESH_PIN:
+        return False
+    return modified(JOINT_MAIN,current,{'tests/joint_rotation.py'})==JOINT_PROOF_PATHS|DUAL_PATHS
 
 
 def dual_tree(old,current,prior,paths,initial):
@@ -365,7 +379,8 @@ def dual_structure(old,current,prior,paths):
         try:
             if joint_tree_digest(current)==JOINT_TREE_SHA256:
                 proof['jointProof']=dict(rotation=JOINT_ROTATION,main=JOINT_MAIN,baseTree=JOINT_BASE_TREE,
-                                         treeSha256=JOINT_TREE_SHA256,version=JOINT_VERSION[1])
+                                         treeSha256=JOINT_TREE_SHA256,version=JOINT_VERSION[1],
+                                         control=JOINT_REFRESH_FROM,refreshPin=list(JOINT_REFRESH_PIN))
         except (subprocess.CalledProcessError,ValueError,OSError):
             pass  # Existing non-joint proof remains valid, never grants joint scope.
     return proof
