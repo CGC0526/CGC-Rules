@@ -2260,5 +2260,29 @@
     "https://security.bilibili.com/static/docs/BILISRC_V1.0.pdf",
     "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/bilibili",
     "https://github.com/v2fly/domain-list-community/blob/091604b5a3d20aa5793bbb8fc92033f9c9f59208/data/bilibili-cdn"
+  ],
+  "@exact-github-copilot-origin-tracker.githubusercontent.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "@exact-github-copilot-copilot-reports.github.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "@exact-github-copilot-production-copilot-host-centralus.webpubsub.azure.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "@exact-github-copilot-production-copilot-host-centralus-02.webpubsub.azure.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "@exact-github-copilot-production-copilot-host-eastasia.webpubsub.azure.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "@exact-github-copilot-production-copilot-host-austriaeast.webpubsub.azure.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "@exact-github-copilot-production-copilot-host-westus3.webpubsub.azure.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "@exact-github-copilot-production-copilot-host.webpubsub.azure.com": [
+    "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
   ]
 }

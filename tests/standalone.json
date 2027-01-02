@@ -1933,5 +1933,51 @@
       "unrelated.akamaized.net",
       "iqiyi.com"
     ]
+  ],
+  "github-copilot": [
+    [
+      "api.githubcopilot.com",
+      "copilot-proxy.githubusercontent.com",
+      "production-copilot-host-westus.webpubsub.azure.com",
+      "origin-tracker.githubusercontent.com",
+      "copilot-reports.github.com",
+      "production-copilot-host-centralus.webpubsub.azure.com",
+      "production-copilot-host-centralus-02.webpubsub.azure.com",
+      "production-copilot-host-eastasia.webpubsub.azure.com",
+      "production-copilot-host-austriaeast.webpubsub.azure.com",
+      "production-copilot-host-westus3.webpubsub.azure.com",
+      "production-copilot-host.webpubsub.azure.com"
+    ],
+    [
+      "api.github.com",
+      "copilot-telemetry.githubusercontent.com",
+      "copilot-telemetry-service.githubusercontent.com",
+      "other.webpubsub.azure.com",
+      "default.exp-tas.com",
+      "sub.origin-tracker.githubusercontent.com",
+      "origin-tracker.githubusercontent.com.invalid",
+      "notorigin-tracker.githubusercontent.com",
+      "sub.copilot-reports.github.com",
+      "copilot-reports.github.com.invalid",
+      "notcopilot-reports.github.com",
+      "sub.production-copilot-host-centralus.webpubsub.azure.com",
+      "production-copilot-host-centralus.webpubsub.azure.com.invalid",
+      "notproduction-copilot-host-centralus.webpubsub.azure.com",
+      "sub.production-copilot-host-centralus-02.webpubsub.azure.com",
+      "production-copilot-host-centralus-02.webpubsub.azure.com.invalid",
+      "notproduction-copilot-host-centralus-02.webpubsub.azure.com",
+      "sub.production-copilot-host-eastasia.webpubsub.azure.com",
+      "production-copilot-host-eastasia.webpubsub.azure.com.invalid",
+      "notproduction-copilot-host-eastasia.webpubsub.azure.com",
+      "sub.production-copilot-host-austriaeast.webpubsub.azure.com",
+      "production-copilot-host-austriaeast.webpubsub.azure.com.invalid",
+      "notproduction-copilot-host-austriaeast.webpubsub.azure.com",
+      "sub.production-copilot-host-westus3.webpubsub.azure.com",
+      "production-copilot-host-westus3.webpubsub.azure.com.invalid",
+      "notproduction-copilot-host-westus3.webpubsub.azure.com",
+      "sub.production-copilot-host.webpubsub.azure.com",
+      "production-copilot-host.webpubsub.azure.com.invalid",
+      "notproduction-copilot-host.webpubsub.azure.com"
+    ]
   ]
 }

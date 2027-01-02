@@ -122,5 +122,63 @@
       "reviewed": "2026-12-29",
       "ownership": "dedicated"
     }
+  ],
+  "github-copilot": [
+    {
+      "host": "origin-tracker.githubusercontent.com",
+      "purpose": "Copilot suggestions and public code detection",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "copilot-reports.github.com",
+      "purpose": "Copilot usage report downloads",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-centralus.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-centralus-02.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-eastasia.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-austriaeast.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host-westus3.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "production-copilot-host.webpubsub.azure.com",
+      "purpose": "Copilot cloud session WebSocket",
+      "proof": "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
   ]
 }
