@@ -36,10 +36,46 @@ def analyze(older,newer):
         changes['removedProvenanceOwners']=sorted(lost)
         changes['review'].append('retired service')
     return changes
+def client_delta(before,after,fetch):
+    """Changed payloads only. Line counts measure emitted rows, not coverage."""
+    from collections import Counter
+    def describe(m,path):
+        row=m['files'].get(path)
+        if not row:return None
+        original=row.get('aliasOf',path)
+        owner=m['files'][original]
+        if not owner.get('client'):return None
+        require(row['sha256']==owner['sha256'] and row['bytes']==owner['bytes'],('alias mismatch',path))
+        return dict(id=owner['id'],client=owner['client'],format=owner['format'],
+                    canonical=original,sha256=row['sha256'],count=owner.get('count'))
+    def lines(side,path,desc):
+        if not desc:return Counter()
+        data=fetch(side,path)
+        require(hashlib.sha256(data).hexdigest()==desc['sha256'],('payload hash',path))
+        return Counter(s.strip() for s in data.decode('utf8').splitlines()
+                       if s.strip() and s.strip()!='payload:' and not s.lstrip().startswith('#'))
+    changes=[]
+    other=[]
+    for path in sorted(before['files'].keys()|after['files'].keys()):
+        a,b=describe(before,path),describe(after,path)
+        if a==b:
+            if a is None and before['files'].get(path)!=after['files'].get(path):other.append(path)
+            continue
+        x,y=lines('old',path,a),lines('new',path,b)
+        changes.append(dict(path=path,old=a,new=b,
+            action='add' if not a else 'delete' if not b else 'modify',
+            addedRows=sum((y-x).values()),removedRows=sum((x-y).values()),
+            retirement=after.get('retiredPaths',{}).get(path)))
+    return dict(schema=1,previousSource=before['source'],source=after['source'],
+                paths=changes,nonClientChanges=other,
+                provenance=[m['files']['provenance.json']['sha256'] for m in (before,after)])
+
+
 def main(argv=None):
     parser=argparse.ArgumentParser()
     parser.add_argument('prior_provenance',type=P)
     parser.add_argument('--prior-manifest',type=P,help='defaults to prior.json beside the prior provenance')
+    parser.add_argument('--prior-product')
     parser.add_argument('--gate',action='store_true')
     args=parser.parse_args(argv)
     prior=args.prior_manifest or args.prior_provenance.with_name('prior.json')
@@ -51,6 +87,15 @@ def main(argv=None):
         earlier,now,hashlib.sha256(prior_raw).hexdigest(),out=dist)
     diff=analyze(manifest_provenance(earlier,args.prior_provenance),
                  manifest_provenance(now,dist/'provenance.json'))
+    if args.prior_product:
+        import re,subprocess
+        require(re.fullmatch('[a-f0-9]{40}',args.prior_product),'invalid prior product')
+        def fetch(side,path):
+            if side=='new':return (dist/path).read_bytes()
+            return subprocess.check_output(['git','show',args.prior_product+':'+path])
+        require(fetch('old','manifest.json')==prior_raw,'prior product mismatch')
+        diff['clients']=client_delta(earlier,now,fetch)
+        diff['clients']['priorProduct']=args.prior_product
     touched={row[0] for row in diff['added']+diff['removed']}
     old=earlier['services']
     new=now['services']

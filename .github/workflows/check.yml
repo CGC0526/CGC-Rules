@@ -55,10 +55,11 @@ jobs:
           CGC_MIHOMO_DIAGNOSTICS_DIR: ${{ runner.temp }}/cgc-mihomo-diagnostics
         run: |
           git fetch -q --depth=1 https://github.com/CGC0526/CGC-Rules.git stable
+          prior_product=$(git rev-parse FETCH_HEAD)
           git show FETCH_HEAD:manifest.json > "$RUNNER_TEMP/prior.json"
           git show FETCH_HEAD:provenance.json > "$RUNNER_TEMP/prior-rules.json"
           python tests/continuity.py --prior "$RUNNER_TEMP/prior.json"
-          python build/report.py "$RUNNER_TEMP/prior-rules.json" --prior-manifest "$RUNNER_TEMP/prior.json"
+          python build/report.py "$RUNNER_TEMP/prior-rules.json" --prior-manifest "$RUNNER_TEMP/prior.json" --prior-product "$prior_product"
           python tests/fixed_retirement.py --fetch-fixed
           /usr/bin/time -v -o "$RUNNER_TEMP/core-time" bash tests/core.sh
           python build/metrics.py "$RUNNER_TEMP/prior.json" "$RUNNER_TEMP/core-time"
