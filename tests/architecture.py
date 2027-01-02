@@ -210,6 +210,29 @@ class Architecture(unittest.TestCase):
                         candidate=rotated
             finally:os.chdir(start)
 
+    def test_client_delta(self):
+        from build.report import client_delta
+        sha=lambda b:hashlib.sha256(b).hexdigest()
+        old=b'DOMAIN,a.example\nDOMAIN,b.example\n'
+        new=b'DOMAIN,b.example\nDOMAIN,c.example\n'
+        def manifest(data,alias):
+            row=dict(client='Surge',id='demo',format='combined',count=2,
+                     bytes=len(data),sha256=sha(data))
+            return dict(source='fixture',files={'canonical':row,
+                alias:dict(aliasOf='canonical',bytes=len(data),sha256=sha(data)),
+                'provenance.json':dict(sha256=sha(data))},retiredPaths={})
+        a,b=manifest(old,'short'),manifest(new,'replacement')
+        b['retiredPaths']['short']=dict(canonical='canonical',replacement='replacement')
+        changes=client_delta(a,b,lambda side,path:old if side=='old' else new)
+        mod,added,removed=changes['paths']
+        self.assertEqual((mod['addedRows'],mod['removedRows']),(1,1))
+        self.assertEqual(added['new']['canonical'],'canonical')
+        self.assertEqual(removed['retirement']['replacement'],'replacement')
+        self.assertEqual(changes['nonClientChanges'],['provenance.json'])
+        with self.assertRaises(ValueError):client_delta(a,b,lambda *_:b'corrupt')
+        b['files']['replacement']['sha256']='0'*64
+        with self.assertRaises(ValueError):client_delta(a,b,lambda side,path:old if side=='old' else new)
+
     def test_published_rotation(self):
         import rotation_test
         rotation_test.run(self)
