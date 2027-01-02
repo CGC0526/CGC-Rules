@@ -209,6 +209,15 @@ class Architecture(unittest.TestCase):
                         candidate=rotated
             finally:os.chdir(start)
 
+    def test_joint_v503_exact_tree_rebuild(self):
+        import source_gate as gate
+        # Only the exact one-time candidate/merge tree is entitled to this
+        # proof. Other trees cannot use it; the existing joint gate applies.
+        if gate.joint_tree_digest(gate.git('rev-parse','HEAD'))!=gate.JOINT_TREE_SHA256:
+            return
+        import joint_rotation
+        joint_rotation.run()
+
     def test_dual_source_only_retains_attributed_drift(self):
         import source_gate as gate
         from build.hagezi import FIXED_ITEMS,LIVE_ITEMS

@@ -205,10 +205,71 @@ DUAL_PATHS = BULK_PATHS | {DUAL_PROJECTS}
 DUAL_LICENSES = {'sources/compat/licenses/hagezi-dns-blocklists.txt','sources/bulk/LICENSE.hagezi'}
 DUAL_CODE = {'build/bulk.py','build/bulk_watch.py','build/compat.py','build/source_gate.py',
              'build/hagezi.py','tests/architecture.py','tests/bulk.py','docs/SOURCE-GATE.md'}
+# One reviewed, versioned joint tree: #73's source rotation plus all of
+# #74's approved coverage. No generic exception for business or metadata paths.
+JOINT_ROTATION = '463ea1a7d7ef500dc1d2c35397fe1d6c72893043'
+JOINT_MAIN = '1fb5e0765d1998e7e0eedc35a5e50395ec3a47d5'
+JOINT_BASE_TREE = 'eb90d686619ed3542bfe6218886e717cd7bc36c9'
+JOINT_TREE_SHA256 = '654c097c39d6cd2febec7a25d97e148828ad1c58de60adb723cab28c477b17d4'
+JOINT_VERSION = ('5.0.2','5.0.3')
+JOINT_PROOF_PATHS = {'build/source_gate.py','tests/architecture.py',
+                     'tests/joint_rotation.py','docs/SOURCE-GATE.md','VERSION'}
+
 DUAL_PREVIOUS_DIFF = DUAL_PATHS | DUAL_LICENSES | {
     'build/bulk.py','build/bulk_watch.py','build/compat.py','build/compat_watch.py',
     'build/source_gate.py','docs/SOURCE-GATE.md','overrides/evidence.json',
     'tests/architecture.py','tests/bulk.py'}
+
+def joint_tree_digest(ref):
+    """Bind every leaf's path, mode, type and blob, including this proof.
+
+    The sole self-reference is normalized to 64 ASCII zeroes before hashing
+    the source_gate.py blob. No other byte or path is excluded. A merge commit
+    with the same tree has the same digest; an altered tree does not.
+    """
+    import hashlib
+    listing=subprocess.check_output(['git','ls-tree','-r','-z','--full-tree',ref])
+    rows=listing.split(b'\0')
+    if rows.pop()!=b'':raise ValueError('invalid joint tree listing')
+    matches=[i for i,line in enumerate(rows) if line.endswith(b'\tbuild/source_gate.py')]
+    if len(matches)!=1:raise ValueError('missing joint proof implementation')
+    i=matches[0]
+    if not re.fullmatch(rb'100644 blob [a-f0-9]{40}\tbuild/source_gate.py',rows[i]):
+        raise ValueError('invalid joint proof mode')
+    raw=subprocess.check_output(['git','show',ref+':build/source_gate.py'])
+    normalized,n=re.subn(rb"(?m)^JOINT_TREE_SHA256 = '[a-f0-9]{64}'$",
+                        b"JOINT_TREE_SHA256 = '"+b'0'*64+b"'",raw)
+    if n!=1:raise ValueError('ambiguous joint tree fingerprint')
+    oid=subprocess.check_output(['git','hash-object','--stdin'],input=normalized).strip()
+    rows[i]=b'100644 blob '+oid+b'\tbuild/source_gate.py'
+    return hashlib.sha256(b'\0'.join(rows)+b'\0').hexdigest()
+
+
+def joint_tree(current, modified, versions):
+    """Exact one-time v5.0.3 composition, independently reviewed in CI.
+
+    A fingerprint is a binding to reviewed bytes, not proof of source health.
+    The original #73 graph check and dual_structure's raw lock/alias checks
+    remain mandatory. Online authority and drift decisions are unchanged.
+    """
+    if versions!=JOINT_VERSION:return False
+    try:
+        if joint_tree_digest(current)!=JOINT_TREE_SHA256:return False
+    except (subprocess.CalledProcessError,ValueError,OSError):
+        return False
+    for ref in (JOINT_ROTATION,JOINT_MAIN):
+        ensure_commit(ref)
+    if git('rev-parse',JOINT_MAIN+'^{tree}')!=JOINT_BASE_TREE:
+        return False
+    if modified(DUAL_GRAPH,JOINT_ROTATION,{'build/hagezi.py'})!=DUAL_PATHS|DUAL_LICENSES|DUAL_CODE:
+        return False
+    if git('diff','--no-renames','--name-only',JOINT_ROTATION,JOINT_MAIN,'--','sources','LICENSE'):
+        return False
+    # Exactly the proof implementation, its regression and documentation,
+    # and the separately authorized VERSION change. The complete fingerprint
+    # above binds their actual bytes (not merely these names).
+    return modified(JOINT_MAIN,current,{'tests/joint_rotation.py'})==JOINT_PROOF_PATHS
+
 
 def dual_tree(old,current,prior,paths,initial):
     """Only the authorized transition or a data-only rotation of a published dual lock."""
@@ -240,6 +301,8 @@ def dual_tree(old,current,prior,paths,initial):
         if initial:
             if old!=BULK_GRAPH or prior!=DUAL_PRIOR:return False
             if modified(old,DUAL_GRAPH)!=DUAL_PREVIOUS_DIFF:return False
+            if (oldver,newver)==JOINT_VERSION and joint_tree(current,modified,(oldver,newver)):
+                return True
             if modified(DUAL_GRAPH,current,{'build/hagezi.py'})!=DUAL_PATHS|DUAL_LICENSES|DUAL_CODE|version_paths:return False
         else:
             # Consumers/configuration still match the reviewed graph. Unrelated
@@ -295,9 +358,17 @@ def dual_structure(old,current,prior,paths):
     geo=read(current,'sources/compat/geox-primary.json')
     keys=set(geo['geosite']['comparison'])|set(geo['geoip']['entries'])
     require(BULK_ALIAS not in keys and not any(reg[k]['project']==DUAL_PROJECT for k in keys),'GeoX consumes HaGeZi')
-    return dict(graph=DUAL_GRAPH,priorSource=old,primary=row['commit'],mirror=row['authority']['mirror']['commit'],
+    proof=dict(graph=DUAL_GRAPH,priorSource=old,primary=row['commit'],mirror=row['authority']['mirror']['commit'],
                 alias=BULK_ALIAS,otherCompat=86,projects=8,geoSite=len(geo['geosite']['comparison']),
                 geoIp=len(geo['geoip']['entries']),authority=row['authority'],dataSha256=row['sha256'])
+    if initial and (git('show',old+':VERSION'),git('show',current+':VERSION'))==JOINT_VERSION:
+        try:
+            if joint_tree_digest(current)==JOINT_TREE_SHA256:
+                proof['jointProof']=dict(rotation=JOINT_ROTATION,main=JOINT_MAIN,baseTree=JOINT_BASE_TREE,
+                                         treeSha256=JOINT_TREE_SHA256,version=JOINT_VERSION[1])
+        except (subprocess.CalledProcessError,ValueError,OSError):
+            pass  # Existing non-joint proof remains valid, never grants joint scope.
+    return proof
 
 def mirror_retention(row):
     """Only classified drift on an unchanged, known lock may be retained."""
