@@ -2643,5 +2643,710 @@
   "@china-southern-power-grid": [
     "https://www.csg.cn/",
     "https://www.szlh.gov.cn/zwfw/lhqyjsfwcjjczq/yycszxyjs/cjwt/content/post_12361636.html"
+  ],
+  "@adyen": [
+    "https://www.adyen.com/",
+    "https://docs.adyen.com/about-our-customer-area/"
+  ],
+  "@ahmu": [
+    "https://www.ahmu.edu.cn/"
+  ],
+  "@ahnu": [
+    "https://www.ahnu.edu.cn/"
+  ],
+  "@aldi-us": [
+    "https://www.aldi.us/"
+  ],
+  "@alihealth": [
+    "https://www.alihealth.cn/"
+  ],
+  "@apache-foundation": [
+    "https://www.apache.org/"
+  ],
+  "@audi": [
+    "https://www.audi.com/"
+  ],
+  "@audible": [
+    "https://www.audible.com/"
+  ],
+  "@avis": [
+    "https://www.avis.com/"
+  ],
+  "@bjsubway": [
+    "https://www.bjsubway.com/"
+  ],
+  "@bookwalker": [
+    "https://bookwalker.jp/"
+  ],
+  "@bose": [
+    "https://www.bose.com/"
+  ],
+  "@britbox": [
+    "https://www.britbox.com/"
+  ],
+  "@bucm": [
+    "https://www.bucm.edu.cn/"
+  ],
+  "@bun": [
+    "https://bun.sh/"
+  ],
+  "@caddy": [
+    "https://caddyserver.com/"
+  ],
+  "@caixin": [
+    "https://www.caixin.com/"
+  ],
+  "@changan": [
+    "https://www.changan.com.cn/"
+  ],
+  "@chargepoint": [
+    "https://www.chargepoint.com/"
+  ],
+  "@china-cdc": [
+    "https://www.chinacdc.cn/"
+  ],
+  "@chinaclear": [
+    "https://www.chinaclear.cn/"
+  ],
+  "@chinadaily": [
+    "https://www.chinadaily.com.cn/"
+  ],
+  "@chinamoney": [
+    "https://www.chinamoney.com.cn/"
+  ],
+  "@citymapper": [
+    "https://citymapper.com/"
+  ],
+  "@clickhouse": [
+    "https://clickhouse.com/"
+  ],
+  "@cms-us": [
+    "https://www.cms.gov/"
+  ],
+  "@cninfo": [
+    "https://www.cninfo.com.cn/"
+  ],
+  "@confluent": [
+    "https://www.confluent.io/"
+  ],
+  "@controld": [
+    "https://controld.com/"
+  ],
+  "@cosco-shipping": [
+    "https://www.coscoshipping.com/"
+  ],
+  "@coze-global": [
+    "https://www.coze.com/"
+  ],
+  "@crcgas": [
+    "https://www.crcgas.com/"
+  ],
+  "@crunchyroll": [
+    "https://www.crunchyroll.com/"
+  ],
+  "@curiositystream": [
+    "https://curiositystream.com/"
+  ],
+  "@dashlane": [
+    "https://www.dashlane.com/"
+  ],
+  "@datadog": [
+    "https://www.datadoghq.com/"
+  ],
+  "@dbs": [
+    "https://www.dbs.com/"
+  ],
+  "@deepinfra": [
+    "https://deepinfra.com/"
+  ],
+  "@deliveroo": [
+    "https://deliveroo.co.uk/"
+  ],
+  "@deno": [
+    "https://deno.com/",
+    "https://docs.deno.com/runtime/getting_started/installation/"
+  ],
+  "@dexcom": [
+    "https://www.dexcom.com/"
+  ],
+  "@dify": [
+    "https://dify.ai/",
+    "https://docs.dify.ai/en/api-reference/guides/get-started"
+  ],
+  "@drugs-com": [
+    "https://www.drugs.com/"
+  ],
+  "@eeo": [
+    "https://www.eeo.com.cn/"
+  ],
+  "@eightsleep": [
+    "https://www.eightsleep.com/"
+  ],
+  "@elastic": [
+    "https://www.elastic.co/"
+  ],
+  "@enterprise-rentacar": [
+    "https://www.enterprise.com/"
+  ],
+  "@eurogamer": [
+    "https://www.eurogamer.net/"
+  ],
+  "@ezviz": [
+    "https://www.ezviz.com/"
+  ],
+  "@fastmail": [
+    "https://www.fastmail.com/",
+    "https://www.fastmail.com/help/articles/1500000278342/"
+  ],
+  "@flixbus": [
+    "https://www.flixbus.com/"
+  ],
+  "@fortinet": [
+    "https://www.fortinet.com/"
+  ],
+  "@fudan": [
+    "https://www.fudan.edu.cn/"
+  ],
+  "@gamespot": [
+    "https://www.gamespot.com/"
+  ],
+  "@gmw": [
+    "https://www.gmw.cn/"
+  ],
+  "@godot": [
+    "https://godotengine.org/"
+  ],
+  "@gojek": [
+    "https://www.gojek.com/"
+  ],
+  "@goodrx": [
+    "https://www.goodrx.com/"
+  ],
+  "@grab": [
+    "https://www.grab.com/"
+  ],
+  "@gradle": [
+    "https://gradle.org/",
+    "https://docs.gradle.org/current/userguide/gradle_wrapper.html"
+  ],
+  "@hangseng": [
+    "https://www.hangseng.com/"
+  ],
+  "@healthcare-gov": [
+    "https://www.healthcare.gov/"
+  ],
+  "@hertz": [
+    "https://www.hertz.com/"
+  ],
+  "@hfut": [
+    "https://www.hfut.edu.cn/"
+  ],
+  "@huanqiu": [
+    "https://www.huanqiu.com/"
+  ],
+  "@huolala": [
+    "https://www.huolala.cn/"
+  ],
+  "@iheart": [
+    "https://www.iheart.com/"
+  ],
+  "@imou": [
+    "https://www.imoulife.com/"
+  ],
+  "@jcb": [
+    "https://www.global.jcb/"
+  ],
+  "@jr-east": [
+    "https://www.jreast.co.jp/"
+  ],
+  "@jsr": [
+    "https://jsr.io/"
+  ],
+  "@justeat": [
+    "https://www.just-eat.co.uk/"
+  ],
+  "@kasa": [
+    "https://www.kasasmart.com/"
+  ],
+  "@keeper": [
+    "https://www.keepersecurity.com/"
+  ],
+  "@kia": [
+    "https://www.kia.com/"
+  ],
+  "@klook": [
+    "https://www.klook.com/"
+  ],
+  "@kobo": [
+    "https://www.kobo.com/"
+  ],
+  "@kroger": [
+    "https://www.kroger.com/"
+  ],
+  "@lalamove": [
+    "https://www.lalamove.com/"
+  ],
+  "@lexus": [
+    "https://www.lexus.com/"
+  ],
+  "@libby": [
+    "https://libbyapp.com/"
+  ],
+  "@lidl": [
+    "https://www.lidl.com/"
+  ],
+  "@lmstudio": [
+    "https://lmstudio.ai/"
+  ],
+  "@lucid-motors": [
+    "https://www.lucidmotors.com/"
+  ],
+  "@mailfence": [
+    "https://mailfence.com/"
+  ],
+  "@malwarebytes": [
+    "https://www.malwarebytes.com/"
+  ],
+  "@mariadb": [
+    "https://mariadb.org/"
+  ],
+  "@medicare": [
+    "https://www.medicare.gov/"
+  ],
+  "@mercedes-benz": [
+    "https://www.mercedes-benz.com/"
+  ],
+  "@mizuhobank": [
+    "https://www.mizuhobank.co.jp/"
+  ],
+  "@modelscope": [
+    "https://modelscope.cn/"
+  ],
+  "@mufg": [
+    "https://www.mufg.jp/"
+  ],
+  "@nanoleaf": [
+    "https://nanoleaf.me/"
+  ],
+  "@nationalrail": [
+    "https://www.nationalrail.co.uk/"
+  ],
+  "@newrelic": [
+    "https://newrelic.com/"
+  ],
+  "@nextdns": [
+    "https://nextdns.io/"
+  ],
+  "@nextjs": [
+    "https://nextjs.org/"
+  ],
+  "@nhsbt": [
+    "https://www.nhsbt.nhs.uk/"
+  ],
+  "@nju": [
+    "https://www.nju.edu.cn/"
+  ],
+  "@nothing": [
+    "https://nothing.tech/"
+  ],
+  "@nuxt": [
+    "https://nuxt.com/"
+  ],
+  "@ocbc": [
+    "https://www.ocbc.com/"
+  ],
+  "@octopus-hk": [
+    "https://www.octopus.com.hk/"
+  ],
+  "@okta": [
+    "https://www.okta.com/"
+  ],
+  "@omio": [
+    "https://www.omio.com/"
+  ],
+  "@oura": [
+    "https://ouraring.com/"
+  ],
+  "@overdrive": [
+    "https://www.overdrive.com/"
+  ],
+  "@paloalto": [
+    "https://www.paloaltonetworks.com/"
+  ],
+  "@pandora": [
+    "https://www.pandora.com/"
+  ],
+  "@paramountplus": [
+    "https://www.paramountplus.com/"
+  ],
+  "@paypay-jp": [
+    "https://paypay.ne.jp/"
+  ],
+  "@peacock": [
+    "https://www.peacocktv.com/"
+  ],
+  "@people-cn": [
+    "https://www.people.com.cn/"
+  ],
+  "@philips-hue": [
+    "https://www.philips-hue.com/"
+  ],
+  "@pku": [
+    "https://www.pku.edu.cn/"
+  ],
+  "@plaid": [
+    "https://plaid.com/"
+  ],
+  "@pnpm": [
+    "https://pnpm.io/"
+  ],
+  "@polestar": [
+    "https://www.polestar.com/"
+  ],
+  "@postgresql": [
+    "https://www.postgresql.org/",
+    "https://www.postgresql.org/ftp/"
+  ],
+  "@postman": [
+    "https://www.postman.com/",
+    "https://learning.postman.com/docs/getting-started/installation/firewall"
+  ],
+  "@quad9": [
+    "https://www.quad9.net/"
+  ],
+  "@react": [
+    "https://react.dev/"
+  ],
+  "@realme": [
+    "https://www.realme.com/"
+  ],
+  "@rivian": [
+    "https://rivian.com/"
+  ],
+  "@rottentomatoes": [
+    "https://www.rottentomatoes.com/"
+  ],
+  "@seagate": [
+    "https://www.seagate.com/"
+  ],
+  "@semgrep": [
+    "https://semgrep.dev/"
+  ],
+  "@sennheiser": [
+    "https://www.sennheiser.com/"
+  ],
+  "@shell": [
+    "https://www.shell.com/"
+  ],
+  "@shfe": [
+    "https://www.shfe.com.cn/"
+  ],
+  "@shodan": [
+    "https://www.shodan.io/"
+  ],
+  "@shudder": [
+    "https://www.shudder.com/"
+  ],
+  "@siliconflow": [
+    "https://www.siliconflow.cn/",
+    "https://docs.siliconflow.cn/docs/userguide/quickstart"
+  ],
+  "@siriusxm": [
+    "https://www.siriusxm.com/"
+  ],
+  "@sjtu": [
+    "https://www.sjtu.edu.cn/"
+  ],
+  "@sleepcycle": [
+    "https://www.sleepcycle.com/"
+  ],
+  "@snyk": [
+    "https://snyk.io/"
+  ],
+  "@sonarsource": [
+    "https://www.sonarsource.com/"
+  ],
+  "@sonos": [
+    "https://www.sonos.com/"
+  ],
+  "@sqlite": [
+    "https://sqlite.org/"
+  ],
+  "@sse": [
+    "https://www.sse.com.cn/"
+  ],
+  "@stability-ai": [
+    "https://stability.ai/"
+  ],
+  "@stcn": [
+    "https://www.stcn.com/"
+  ],
+  "@stepfun": [
+    "https://www.stepfun.com/"
+  ],
+  "@svelte": [
+    "https://svelte.dev/"
+  ],
+  "@szse": [
+    "https://www.szse.cn/"
+  ],
+  "@tapo": [
+    "https://www.tapo.com/"
+  ],
+  "@teladoc-health": [
+    "https://www.teladochealth.com/"
+  ],
+  "@thunderbird": [
+    "https://www.thunderbird.net/"
+  ],
+  "@tonghuashun": [
+    "https://www.10jqka.com.cn/"
+  ],
+  "@toyota": [
+    "https://www.toyota.com/"
+  ],
+  "@tplink": [
+    "https://www.tp-link.com/"
+  ],
+  "@tsinghua": [
+    "https://www.tsinghua.edu.cn/"
+  ],
+  "@uob": [
+    "https://www.uobgroup.com/"
+  ],
+  "@urlscan": [
+    "https://urlscan.io/"
+  ],
+  "@ustc": [
+    "https://www.ustc.edu.cn/"
+  ],
+  "@virustotal": [
+    "https://www.virustotal.com/",
+    "https://docs.virustotal.com/reference/file-info"
+  ],
+  "@vite": [
+    "https://vite.dev/"
+  ],
+  "@volkswagen": [
+    "https://www.vw.com/"
+  ],
+  "@vuejs": [
+    "https://vuejs.org/"
+  ],
+  "@walgreens": [
+    "https://www.walgreens.com/"
+  ],
+  "@whu": [
+    "https://www.whu.edu.cn/"
+  ],
+  "@wolt": [
+    "https://wolt.com/"
+  ],
+  "@xinhuanet": [
+    "https://www.xinhuanet.com/"
+  ],
+  "@yarn": [
+    "https://yarnpkg.com/"
+  ],
+  "@yicai": [
+    "https://www.yicai.com/"
+  ],
+  "@yubico": [
+    "https://www.yubico.com/"
+  ],
+  "@yunmanman": [
+    "https://www.ymm56.com/"
+  ],
+  "@zed": [
+    "https://zed.dev/"
+  ],
+  "@zju": [
+    "https://www.zju.edu.cn/"
+  ],
+  "@zocdoc": [
+    "https://www.zocdoc.com/"
+  ],
+  "@abc-au": [
+    "https://www.abc.net.au/"
+  ],
+  "@airalo": [
+    "https://www.airalo.com/"
+  ],
+  "@amboss": [
+    "https://www.amboss.com/"
+  ],
+  "@backblaze": [
+    "https://www.backblaze.com/"
+  ],
+  "@biorender": [
+    "https://www.biorender.com/"
+  ],
+  "@box-cloud": [
+    "https://www.box.com/"
+  ],
+  "@bunny-net": [
+    "https://bunny.net/"
+  ],
+  "@canon-medical": [
+    "https://global.medical.canon/"
+  ],
+  "@exoscale": [
+    "https://www.exoscale.com/"
+  ],
+  "@fido-ca": [
+    "https://www.fido.ca/"
+  ],
+  "@filen": [
+    "https://filen.io/"
+  ],
+  "@frontiers": [
+    "https://www.frontiersin.org/"
+  ],
+  "@ge-healthcare": [
+    "https://www.gehealthcare.com/"
+  ],
+  "@gumroad": [
+    "https://gumroad.com/"
+  ],
+  "@holafly": [
+    "https://esim.holafly.com/"
+  ],
+  "@idrive": [
+    "https://www.idrive.com/"
+  ],
+  "@indiegogo": [
+    "https://www.indiegogo.com/"
+  ],
+  "@joinmastodon": [
+    "https://joinmastodon.org/"
+  ],
+  "@kenhub": [
+    "https://www.kenhub.com/"
+  ],
+  "@keycdn": [
+    "https://www.keycdn.com/"
+  ],
+  "@kickstarter": [
+    "https://www.kickstarter.com/"
+  ],
+  "@koodo": [
+    "https://www.koodomobile.com/"
+  ],
+  "@lebara": [
+    "https://www.lebara.com/"
+  ],
+  "@lecturio": [
+    "https://www.lecturio.com/"
+  ],
+  "@mattermost": [
+    "https://mattermost.com/"
+  ],
+  "@mdpi": [
+    "https://www.mdpi.com/"
+  ],
+  "@medicalnewstoday": [
+    "https://www.medicalnewstoday.com/"
+  ],
+  "@meetup": [
+    "https://www.meetup.com/"
+  ],
+  "@mewe": [
+    "https://mewe.com/"
+  ],
+  "@newscientist": [
+    "https://www.newscientist.com/"
+  ],
+  "@nextdoor": [
+    "https://nextdoor.com/"
+  ],
+  "@nomad-esim": [
+    "https://www.getnomad.app/"
+  ],
+  "@onlyoffice": [
+    "https://www.onlyoffice.com/"
+  ],
+  "@osirix": [
+    "https://www.osirix-viewer.com/"
+  ],
+  "@osmosis": [
+    "https://www.osmosis.org/"
+  ],
+  "@ovhcloud": [
+    "https://www.ovhcloud.com/"
+  ],
+  "@party12371": [
+    "https://www.12371.cn/"
+  ],
+  "@pcloud": [
+    "https://www.pcloud.com/"
+  ],
+  "@propublica": [
+    "https://www.propublica.org/"
+  ],
+  "@radiant-viewer": [
+    "https://www.radiantviewer.com/"
+  ],
+  "@rclone": [
+    "https://rclone.org/"
+  ],
+  "@researchsquare": [
+    "https://www.researchsquare.com/"
+  ],
+  "@resilio": [
+    "https://www.resilio.com/"
+  ],
+  "@rocket-chat": [
+    "https://www.rocket.chat/"
+  ],
+  "@sbs-au": [
+    "https://www.sbs.com.au/"
+  ],
+  "@scientificamerican": [
+    "https://www.scientificamerican.com/"
+  ],
+  "@siemens-healthineers": [
+    "https://www.siemens-healthineers.com/"
+  ],
+  "@statnews": [
+    "https://www.statnews.com/"
+  ],
+  "@sync-com": [
+    "https://www.sync.com/"
+  ],
+  "@syncthing": [
+    "https://syncthing.net/"
+  ],
+  "@upcloud": [
+    "https://upcloud.com/"
+  ],
+  "@wetransfer": [
+    "https://wetransfer.com/"
+  ],
+  "@wormhole": [
+    "https://wormhole.app/"
+  ],
+  "@zulip": [
+    "https://zulip.com/"
+  ],
+  "@ahrcu": [
+    "https://www.ahrcu.com/"
+  ],
+  "@bank-qingdao": [
+    "https://www.qdccb.com/"
+  ],
+  "@bank-tianjin": [
+    "https://www.bankoftianjin.com/"
+  ],
+  "@citizens-bank": [
+    "https://www.citizensbank.com/"
+  ],
+  "@mybank": [
+    "https://www.mybank.cn/"
+  ],
+  "@qilu-bank": [
+    "https://www.qlbchina.com/"
+  ],
+  "@webank": [
+    "https://www.webank.com/"
   ]
 }

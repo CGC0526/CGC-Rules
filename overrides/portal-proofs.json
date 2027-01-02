@@ -793,5 +793,151 @@
   "wustl": {
     "homepage": "washu.edu",
     "endpoints": {}
+  },
+  "ahmu": {
+    "homepage": "www.ahmu.edu.cn",
+    "endpoints": {
+      "gjs.ahmu.edu.cn": "https://www.ahmu.edu.cn/",
+      "rwyx.ahmu.edu.cn": "https://www.ahmu.edu.cn/"
+    }
+  },
+  "ahnu": {
+    "homepage": "www.ahnu.edu.cn",
+    "endpoints": {
+      "gs.ahnu.edu.cn": "https://www.ahnu.edu.cn/"
+    }
+  },
+  "bucm": {
+    "homepage": "www.bucm.edu.cn",
+    "endpoints": {
+      "slib.bucm.edu.cn": "https://www.bucm.edu.cn/"
+    }
+  },
+  "chinaclear": {
+    "homepage": "www.chinaclear.cn",
+    "endpoints": {
+      "uums.chinaclear.cn": "https://www.chinaclear.cn/",
+      "custodian.chinaclear.cn": "https://www.chinaclear.cn/"
+    }
+  },
+  "chinamoney": {
+    "homepage": "www.chinamoney.com.cn",
+    "endpoints": {}
+  },
+  "cms-us": {
+    "homepage": "www.cms.gov",
+    "endpoints": {
+      "assisters.cms.gov": "https://www.cms.gov/",
+      "developer.cms.gov": "https://www.cms.gov/"
+    }
+  },
+  "cninfo": {
+    "homepage": "www.cninfo.com.cn",
+    "endpoints": {
+      "list.cninfo.com.cn": "https://www.cninfo.com.cn/"
+    }
+  },
+  "dbs": {
+    "homepage": "www.dbs.com",
+    "endpoints": {}
+  },
+  "fudan": {
+    "homepage": "www.fudan.edu.cn",
+    "endpoints": {
+      "ehall.fudan.edu.cn": "https://www.fudan.edu.cn/",
+      "gs.fudan.edu.cn": "https://www.fudan.edu.cn/"
+    }
+  },
+  "hangseng": {
+    "homepage": "www.hangseng.com",
+    "endpoints": {}
+  },
+  "hfut": {
+    "homepage": "www.hfut.edu.cn",
+    "endpoints": {
+      "lib.hfut.edu.cn": "https://www.hfut.edu.cn/",
+      "it.hfut.edu.cn": "https://www.hfut.edu.cn/"
+    }
+  },
+  "mizuhobank": {
+    "homepage": "www.mizuhobank.co.jp",
+    "endpoints": {}
+  },
+  "mufg": {
+    "homepage": "www.mufg.jp",
+    "endpoints": {}
+  },
+  "nhsbt": {
+    "homepage": "www.nhsbt.nhs.uk",
+    "endpoints": {}
+  },
+  "nju": {
+    "homepage": "www.nju.edu.cn",
+    "endpoints": {
+      "ehall.nju.edu.cn": "https://www.nju.edu.cn/",
+      "itsc.nju.edu.cn": "https://www.nju.edu.cn/",
+      "njupay.nju.edu.cn": "https://www.nju.edu.cn/",
+      "hpcc.nju.edu.cn": "https://www.nju.edu.cn/"
+    }
+  },
+  "ocbc": {
+    "homepage": "www.ocbc.com",
+    "endpoints": {
+      "velocity.ocbc.com": "https://www.ocbc.com/"
+    }
+  },
+  "pku": {
+    "homepage": "www.pku.edu.cn",
+    "endpoints": {
+      "portal.pku.edu.cn": "https://www.pku.edu.cn/",
+      "www.lib.pku.edu.cn": "https://www.pku.edu.cn/",
+      "dean.pku.edu.cn": "https://www.pku.edu.cn/"
+    }
+  },
+  "shfe": {
+    "homepage": "www.shfe.com.cn",
+    "endpoints": {}
+  },
+  "sjtu": {
+    "homepage": "www.sjtu.edu.cn",
+    "endpoints": {}
+  },
+  "sse": {
+    "homepage": "www.sse.com.cn",
+    "endpoints": {
+      "one.sse.com.cn": "https://www.sse.com.cn/",
+      "pujiang.sse.com.cn": "https://www.sse.com.cn/"
+    }
+  },
+  "szse": {
+    "homepage": "www.szse.cn",
+    "endpoints": {
+      "biz.szse.cn": "https://www.szse.cn/",
+      "sso.szse.cn": "https://www.szse.cn/"
+    }
+  },
+  "tsinghua": {
+    "homepage": "www.tsinghua.edu.cn",
+    "endpoints": {
+      "yz.tsinghua.edu.cn": "https://www.tsinghua.edu.cn/"
+    }
+  },
+  "uob": {
+    "homepage": "www.uobgroup.com",
+    "endpoints": {}
+  },
+  "ustc": {
+    "homepage": "www.ustc.edu.cn",
+    "endpoints": {
+      "gradschool.ustc.edu.cn": "https://www.ustc.edu.cn/"
+    }
+  },
+  "whu": {
+    "homepage": "www.whu.edu.cn",
+    "endpoints": {}
+  },
+  "zju": {
+    "homepage": "www.zju.edu.cn",
+    "endpoints": {}
   }
 }

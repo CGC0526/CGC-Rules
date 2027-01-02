@@ -144,5 +144,62 @@
   },
   "worldbank": {
     "api.worldbank.org": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898599-indicator-api-queries"
+  },
+  "ahmu": {
+    "gjs.ahmu.edu.cn": "https://www.ahmu.edu.cn/",
+    "rwyx.ahmu.edu.cn": "https://www.ahmu.edu.cn/"
+  },
+  "ahnu": {
+    "gs.ahnu.edu.cn": "https://www.ahnu.edu.cn/"
+  },
+  "bucm": {
+    "slib.bucm.edu.cn": "https://www.bucm.edu.cn/"
+  },
+  "chinaclear": {
+    "uums.chinaclear.cn": "https://www.chinaclear.cn/",
+    "custodian.chinaclear.cn": "https://www.chinaclear.cn/"
+  },
+  "cms-us": {
+    "assisters.cms.gov": "https://www.cms.gov/",
+    "developer.cms.gov": "https://www.cms.gov/"
+  },
+  "cninfo": {
+    "list.cninfo.com.cn": "https://www.cninfo.com.cn/"
+  },
+  "fudan": {
+    "ehall.fudan.edu.cn": "https://www.fudan.edu.cn/",
+    "gs.fudan.edu.cn": "https://www.fudan.edu.cn/"
+  },
+  "hfut": {
+    "lib.hfut.edu.cn": "https://www.hfut.edu.cn/",
+    "it.hfut.edu.cn": "https://www.hfut.edu.cn/"
+  },
+  "nju": {
+    "ehall.nju.edu.cn": "https://www.nju.edu.cn/",
+    "itsc.nju.edu.cn": "https://www.nju.edu.cn/",
+    "njupay.nju.edu.cn": "https://www.nju.edu.cn/",
+    "hpcc.nju.edu.cn": "https://www.nju.edu.cn/"
+  },
+  "ocbc": {
+    "velocity.ocbc.com": "https://www.ocbc.com/"
+  },
+  "pku": {
+    "portal.pku.edu.cn": "https://www.pku.edu.cn/",
+    "www.lib.pku.edu.cn": "https://www.pku.edu.cn/",
+    "dean.pku.edu.cn": "https://www.pku.edu.cn/"
+  },
+  "sse": {
+    "one.sse.com.cn": "https://www.sse.com.cn/",
+    "pujiang.sse.com.cn": "https://www.sse.com.cn/"
+  },
+  "szse": {
+    "biz.szse.cn": "https://www.szse.cn/",
+    "sso.szse.cn": "https://www.szse.cn/"
+  },
+  "tsinghua": {
+    "yz.tsinghua.edu.cn": "https://www.tsinghua.edu.cn/"
+  },
+  "ustc": {
+    "gradschool.ustc.edu.cn": "https://www.ustc.edu.cn/"
   }
 }

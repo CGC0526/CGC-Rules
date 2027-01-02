@@ -1881,5 +1881,933 @@
   "mercado-libre": {
     "role": "海外消费零售专用站点",
     "related": []
+  },
+  "adyen": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "ahmu": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "ahnu": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "aldi-us": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "alihealth": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "apache-foundation": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "audi": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "audible": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "avis": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "bjsubway": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "bookwalker": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "bose": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "britbox": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "bucm": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "bun": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "caddy": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "caixin": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "changan": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "chargepoint": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "china-cdc": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "chinaclear": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "chinadaily": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "chinamoney": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "citymapper": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "clickhouse": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "cms-us": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "cninfo": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "confluent": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "controld": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "cosco-shipping": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "coze-global": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "crcgas": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "crunchyroll": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "curiositystream": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "dashlane": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "datadog": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "dbs": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "deepinfra": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "deliveroo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "deno": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "dexcom": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "dify": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "drugs-com": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "eeo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "eightsleep": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "elastic": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "enterprise-rentacar": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "eurogamer": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ezviz": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "fastmail": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "flixbus": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "fortinet": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "fudan": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "gamespot": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "gmw": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "godot": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "gojek": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "goodrx": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "grab": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "gradle": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "hangseng": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "healthcare-gov": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "hertz": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "hfut": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "huanqiu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "huolala": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "iheart": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "imou": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "jcb": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "jr-east": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "jsr": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "justeat": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "kasa": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "keeper": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "kia": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "klook": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "kobo": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "kroger": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lalamove": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lexus": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "libby": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lidl": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "lmstudio": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lucid-motors": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "mailfence": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "malwarebytes": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "mariadb": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "medicare": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "mercedes-benz": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "mizuhobank": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "modelscope": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "mufg": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nanoleaf": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "nationalrail": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "newrelic": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "nextdns": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "nextjs": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nhsbt": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nju": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "nothing": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nuxt": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ocbc": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "octopus-hk": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "okta": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "omio": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "oura": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "overdrive": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "paloalto": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "pandora": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "paramountplus": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "paypay-jp": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "peacock": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "people-cn": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "philips-hue": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "pku": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "plaid": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "pnpm": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "polestar": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "postgresql": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "postman": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "quad9": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "react": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "realme": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "rivian": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "rottentomatoes": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "seagate": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "semgrep": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "sennheiser": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "shell": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "shfe": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "shodan": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "shudder": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "siliconflow": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "siriusxm": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "sjtu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "sleepcycle": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "snyk": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "sonarsource": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "sonos": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "sqlite": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "sse": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "stability-ai": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "stcn": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "stepfun": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "svelte": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "szse": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "tapo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "teladoc-health": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "thunderbird": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "tonghuashun": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "toyota": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "tplink": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "tsinghua": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "uob": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "urlscan": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "ustc": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "virustotal": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "vite": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "volkswagen": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "vuejs": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "walgreens": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "whu": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "wolt": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "xinhuanet": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "yarn": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "yicai": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "yubico": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "yunmanman": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "zed": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "zju": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "zocdoc": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "abc-au": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "airalo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "amboss": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "backblaze": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "biorender": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "box-cloud": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "bunny-net": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "canon-medical": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "exoscale": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "fido-ca": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "filen": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "frontiers": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ge-healthcare": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "gumroad": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "holafly": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "idrive": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "indiegogo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "joinmastodon": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "kenhub": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "keycdn": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "kickstarter": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "koodo": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lebara": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "lecturio": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "mattermost": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "mdpi": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "medicalnewstoday": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "meetup": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "mewe": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "newscientist": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "nextdoor": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "nomad-esim": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "onlyoffice": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "osirix": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "osmosis": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ovhcloud": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "party12371": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "pcloud": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "propublica": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "radiant-viewer": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "rclone": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "researchsquare": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "resilio": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "rocket-chat": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "sbs-au": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "scientificamerican": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "siemens-healthineers": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "statnews": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "sync-com": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "syncthing": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "upcloud": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "wetransfer": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "wormhole": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "zulip": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "ahrcu": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "bank-qingdao": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "bank-tianjin": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "citizens-bank": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "mybank": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
+  },
+  "qilu-bank": {
+    "role": "官网、文档及已证实的精确功能主机",
+    "related": []
+  },
+  "webank": {
+    "role": "官网入口（仅精确主机）",
+    "related": []
   }
 }
