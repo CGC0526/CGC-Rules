@@ -319,13 +319,10 @@ def dual_tree(old,current,prior,paths,initial):
                 return True
             if modified(DUAL_GRAPH,current,{'build/hagezi.py'})!=DUAL_PATHS|DUAL_LICENSES|DUAL_CODE|version_paths:return False
         else:
-            # Consumers/configuration still match the reviewed graph. Unrelated
-            # source rotations in *previous* releases do not invalidate it.
-            for ref in (old,current):
-                diff=git('diff','--no-renames','--name-only',DUAL_GRAPH,ref,'--',
-                         'build','rules','profiles','overrides','LICENSE').splitlines()
-                if set(diff)-DUAL_CODE:return False
-            if modified(old,current)!=DUAL_PATHS|version_paths:return False
+            import rotation_anchor
+            rotation_anchor.check(old,current,prior,DUAL_PATHS)
+            if prior != rotation_anchor.PRODUCT and modified(old,current)!=DUAL_PATHS|version_paths:
+                return False
         return True
     except (subprocess.CalledProcessError,ValueError,OSError,UnicodeError):
         return False
@@ -383,6 +380,9 @@ def dual_structure(old,current,prior,paths):
                                          control=JOINT_REFRESH_FROM,refreshPin=list(JOINT_REFRESH_PIN))
         except (subprocess.CalledProcessError,ValueError,OSError):
             pass  # Existing non-joint proof remains valid, never grants joint scope.
+    if not initial:
+        proof['graph'] = old
+        proof['publishedAnchor'] = dict(product=prior,source=old)
     return proof
 
 def mirror_retention(row):
@@ -422,9 +422,10 @@ def baseline(prior):
     dual_error=None
     # Only attempt isolation for a changed dual-source bulk. A failed proof
     # leaves the ordinary joint gate in force; it is not authority evidence.
-    if BULK_LOCK in paths:
+    if BULK_LOCK in paths or BULK_DATA in paths:
         try:
-            if 'authority' in json.loads(git('show',current+':'+BULK_LOCK)):
+            if ('authority' in json.loads(git('show',old+':'+BULK_LOCK))
+                    or 'authority' in json.loads(git('show',current+':'+BULK_LOCK))):
                 dual=dual_structure(old,current,prior,paths)
         except Exception as exc:
             dual_error=type(exc).__name__+': '+str(exc)[:240]
@@ -434,7 +435,7 @@ def baseline(prior):
         changed = {'network'}
     elif bulk_independent:
         changed = {'bulk'}
-    context=dict(dependencyProof=DUAL_GRAPH if dual else GRAPH if independent else BULK_GRAPH if bulk_independent else None,
+    context=dict(dependencyProof=old if dual and dual.get("publishedAnchor") else DUAL_GRAPH if dual else GRAPH if independent else BULK_GRAPH if bulk_independent else None,
                  priorStable=prior,priorSource=old,candidateSource=current,
                  changedPaths=paths,changedFamilies=sorted(changed))
     if dual:context['dualSourceProof']=dual

@@ -1,0 +1,11 @@
+{
+  "catalog_sha256": "6a8e15fd2765c44e168ae1e1ec5c85f593423175720d53b9bb2e2702f6145192",
+  "manifest_sha256": "fb48271643cf8cd2ead6022e8df012d7053971859091d8b6d7facb2f870f94bd",
+  "package_sha256": "5f730f86a0a71d50bcdac53695ad9b98f02a26cd74388f8c6d9a9881547b2afa",
+  "prior_stable": "504c8f68ea805eeceef6c71f23dd9d9a3e0d9208",
+  "product": "f627e64fe6c576cecb75e1fb03ad3e58585b74b3",
+  "schema": 1,
+  "source": "0275f7935272c4461bceb63073bc3cf608b96d50",
+  "tree": "5319368294d0c6e4b57a3b16c2a0daf0b279d014",
+  "version": "5.0.3"
+}

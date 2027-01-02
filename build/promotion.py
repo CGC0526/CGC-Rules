@@ -308,7 +308,7 @@ def ensure_ref(ref, obj):
     require(refs().get(ref) == obj, 'ref read-back mismatch: ' + ref)
 
 
-def release_assets(tag, expected, product, create):
+def release_assets(tag, expected, product, create, *, preflight=False):
     def lookup():
         releases = json.loads(cmd('gh', 'api', '--paginate', '--slurp', f'repos/{REPO}/releases?per_page=100'))
         selected = [r for page in releases for r in page if r['tag_name'] == tag]
@@ -332,6 +332,20 @@ def release_assets(tag, expected, product, create):
         raise ValueError(error)
 
     rel = lookup()
+    if preflight:
+        # Detect denied reads and partial/conflicting retries before creating refs.
+        # Recheck all assets after upload as the remote can change meanwhile.
+        if rel:
+            for name, digest in [('catalog.csv', expected),
+                                 ('receipt.json', os.environ['REVIEWED_RECEIPT'].strip().lower())]:
+                matches = [item for item in rel['assets'] if item['name'] == name]
+                if not matches:
+                    continue
+                require(len(matches) == 1 and matches[0]['state'] == 'uploaded', 'conflicting asset: ' + name)
+                with tempfile.TemporaryDirectory() as tmp:
+                    run('gh','release','download',tag,'--repo',REPO,'--pattern',name,'--dir',tmp)
+                    require(sha(Path(tmp)/name) == digest, 'existing asset mismatch: ' + name)
+        return
     if not rel:
         require(create, 'release not found after Stable changed')
         run('gh', 'release', 'create', tag, '--repo', REPO, '--verify-tag', '--title', 'CGC Rules ' + tag,
@@ -349,6 +363,20 @@ def release_assets(tag, expected, product, create):
         require(sha(Path(tmp) / 'catalog.csv') == expected, 'downloaded catalog digest mismatch')
 
 
+    # Preserve the approved, attested receipt beyond Actions artifact expiry.
+    local = PACKAGE/'receipt.json'
+    require(sha(local) == os.environ['REVIEWED_RECEIPT'].strip().lower(), 'receipt changed before attachment')
+    receipts = [a for a in lookup()['assets'] if a['name'] == 'receipt.json']
+    require(len(receipts) <= 1, 'ambiguous release receipt')
+    if not receipts:
+        require(create, 'missing release receipt')
+        run('gh','release','upload',tag,str(PACKAGE/'receipt.json'),'--repo',REPO)
+    poll(lambda: [a for a in lookup()['assets'] if a['name']=='receipt.json'],
+         lambda rows: len(rows)==1 and rows[0]['state']=='uploaded', 'receipt upload incomplete')
+    with tempfile.TemporaryDirectory() as tmp:
+        run('gh','release','download',tag,'--repo',REPO,'--pattern','receipt.json','--dir',tmp)
+        require(sha(Path(tmp)/'receipt.json') == sha(PACKAGE/'receipt.json'), 'release receipt mismatch')
+
 def promote():
     r = parse_receipt(PACKAGE / 'receipt.json')
     require(sha(PACKAGE / 'receipt.json') == os.environ['REVIEWED_RECEIPT'].strip().lower()
@@ -363,11 +391,15 @@ def promote():
         require(remote.get('refs/heads/main') == r['source'], 'main moved since this candidate was prepared')
     require(remote.get(stable) in (prior, obj), 'Stable moved independently; prepare again')
     require(all(remote.get(ref) in (None, obj) for ref in (candidate, verified, tag)), 'same-version ref conflict')
-    run('gh', 'attestation', 'verify', str(DIST / 'manifest.json'), '--repo', REPO,
-        '--signer-workflow', REPO + '/.github/workflows/release.yml',
-        '--source-ref', 'refs/heads/main', '--source-digest', r['source'])
+    for subject in (DIST / 'manifest.json', PACKAGE / 'receipt.json'):
+        run('gh', 'attestation', 'verify', str(subject), '--repo', REPO,
+            '--signer-workflow', REPO + '/.github/workflows/release.yml',
+            '--source-ref', 'refs/heads/main', '--source-digest', r['source'])
     if remote[stable] == prior:
         run(sys.executable, 'build/upstream.py', '--prior-stable', prior)
+        release_assets('v' + v, r['catalog_sha256'], obj, create=False, preflight=True)
+        require(sha(PACKAGE/'receipt.json') == os.environ['REVIEWED_RECEIPT'].strip().lower(),
+                'receipt changed during preflight')
         ensure_ref(candidate, obj)
         run(sys.executable, 'build/verify.py', obj)
         ensure_ref(verified, obj)

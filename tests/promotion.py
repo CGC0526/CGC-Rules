@@ -89,6 +89,84 @@ class Candidate(unittest.TestCase):
 
 
 class Promotion(unittest.TestCase):
+    def test_real_promotion_order_and_retry(self):
+        """Exercise promote, ensure_ref and release_assets. Only external I/O is simulated."""
+        import hashlib
+        from approval import approve
+        sha=lambda data:hashlib.sha256(data).hexdigest()
+        for fault in ('receipt.json','manifest.json','owner','trigger','ref','source','digest',
+                      'missing','conflict','denied','duplicate','starter','bad-existing',
+                      'upload-response','corrupt-readback','success'):
+            with self.subTest(fault=fault), tempfile.TemporaryDirectory() as tmp:
+                root=Path(tmp)
+                receipt=dict(schema=1,source=SRC,prior_stable=PRIOR,tree=TREE,product=OBJ,
+                             version='3.2.1',manifest_sha256=sha(b'm'),catalog_sha256=sha(b'csv'),
+                             package_sha256='e'*64)
+                data=json.dumps(receipt).encode()
+                if fault!='missing':(root/'receipt.json').write_bytes(data)
+                (root/'manifest.json').write_bytes(b'm')
+                remote={MAIN:SRC,STABLE:PRIOR}
+                if fault=='conflict':remote[VERSION_REFS[2]]=PRIOR
+                writes=[]; verified=[]; releases=[]; assets={}
+                def add_release():
+                    releases.append(dict(tag_name='v3.2.1',draft=False,prerelease=False,assets=[]))
+                if fault in ('duplicate','starter','bad-existing'):
+                    add_release()
+                    assets['receipt.json']=b'bad'
+                    releases[0]['assets']=[dict(name='receipt.json',state='starter' if fault=='starter' else 'uploaded')]*(2 if fault=='duplicate' else 1)
+                def api(*args):
+                    if fault=='denied':raise PermissionError()
+                    self.assertEqual(args[:2],('gh','api'))
+                    return json.dumps([releases])
+                def call(*args):
+                    if args[:3]==('gh','attestation','verify'):
+                        name=Path(args[3]).name
+                        self.assertEqual(args[4:],('--repo',p.REPO,'--signer-workflow',p.REPO+'/.github/workflows/release.yml',
+                                                   '--source-ref',MAIN,'--source-digest',SRC))
+                        if fault==name:raise subprocess.CalledProcessError(1,args)
+                        verified.append(name)
+                    elif args[:2]==('git','push'):
+                        ref=args[-1].split(':')[1]
+                        writes.append(ref);remote[ref]=OBJ
+                    elif args[:3]==('gh','release','create'):
+                        writes.append('release');add_release()
+                    elif args[:3]==('gh','release','upload'):
+                        name=Path(args[4]).name
+                        self.assertNotIn(name,assets)
+                        writes.append(name);assets[name]=data if name=='receipt.json' else b'csv'
+                        releases[0]['assets'].append(dict(name=name,state='uploaded'))
+                        if fault=='upload-response' and name=='receipt.json':raise TimeoutError()
+                    elif args[:3]==('gh','release','download'):
+                        name=args[args.index('--pattern')+1]
+                        (Path(args[-1])/name).write_bytes(b'bad' if fault=='corrupt-readback' and name=='receipt.json' else assets[name])
+                    else:self.assertIn(args[1],('build/upstream.py','build/verify.py'))
+                def invoke():
+                    approve('wrong' if fault=='owner' else 'CGC0526','wrong' if fault=='trigger' else 'CGC0526',
+                            'refs/heads/other' if fault=='ref' else MAIN,SRC,SRC)
+                    p.promote()
+                with patch.multiple(p,PACKAGE=root,DIST=root,AUDIT=root,refs=lambda:dict(remote),
+                                    verify_files=lambda *args:None,product_objects=lambda *args:(TREE,OBJ),
+                                    run=call,cmd=api),patch.object(p.time,'sleep'),patch.dict(os.environ,
+                                    GITHUB_SHA=PRIOR if fault=='source' else SRC,
+                                    REVIEWED_RECEIPT='0'*64 if fault=='digest' else sha(data)):
+                    if fault!='success':
+                        with self.assertRaises((OSError,ValueError,subprocess.CalledProcessError)):invoke()
+                        print('promotion fixture',fault,'writes',writes)
+                        self.assertEqual(remote[STABLE],PRIOR)
+                        if fault not in ('upload-response','corrupt-readback'):
+                            self.assertEqual(writes,[])
+                            continue
+                        if fault=='corrupt-readback':
+                            previous=list(writes)
+                            with self.assertRaises(ValueError):invoke()
+                            self.assertEqual(writes,previous)
+                            fault='recovered'
+                    invoke()
+                    self.assertEqual(verified[:2],['manifest.json','receipt.json'])
+                    self.assertEqual(writes,[*VERSION_REFS,'release','catalog.csv','receipt.json',STABLE])
+                    invoke()
+                    self.assertEqual(len(writes),7)
+
     def scenario(self, remote, fail_catalog=False, fail_readback=False, fail_source=False):
         calls = []
         receipt = {'source': SRC, 'prior_stable': PRIOR, 'version': '3.2.1', 'tree': TREE,
@@ -101,7 +179,8 @@ class Promotion(unittest.TestCase):
                 remote[STABLE] = OBJ
             if args[-2:] == ('build/verify.py', 'stable') and fail_readback:
                 raise subprocess.CalledProcessError(1, args)
-        def release(*args, create):
+        def release(*args, create, preflight=False):
+            if preflight:return
             calls.append(('catalog', create))
             if fail_catalog:
                 raise ValueError('bad catalog')

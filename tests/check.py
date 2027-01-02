@@ -470,6 +470,69 @@ class IndependentContract(unittest.TestCase):
         path=detail['formats'][client][fmt]
         return decode(path,(root/path).read_bytes())
 
+    def test_subscription_contracts(self):
+        from fnmatch import fnmatchcase
+        files=self.manifest['files']
+        for key,hosts in {
+            'adobe':['ad.adobe-identity.com','api-cna01.adobe-services.com','ccext.adobecces.com',
+                     'slp-statics.astockcdn.net','www-prod.adobesunbreak.com'],
+            'docker':['dhi.io']}.items():
+            compat='compat-geox-'+key+'-rules'
+            originals=[p for p,v in files.items() if v.get('id')==compat]
+            self.assertEqual({files[p]['client'] for p in originals},
+                             {'Surge','Loon','Shadowrocket','Stash','mihomo'})
+            for p in originals:
+                client=files[p]['client']
+                core=self.isolated(key,client)
+                upstream=decode(p,(root/p).read_bytes())
+                if client in ('Surge','Loon'):
+                    alias=client+'/short/combined/'+key+'.list'
+                    self.assertEqual(files[alias]['aliasOf'],p)
+                    self.assertEqual((root/p).read_bytes(),(root/alias).read_bytes())
+                for h in hosts:
+                    self.assertIn(('DOMAIN',h),core)
+                    self.assertFalse(hit(core,h+'.invalid'))
+                    self.assertFalse(hit(upstream,h),(p,h,'reassess distinct compatibility ID'))
+        alias='Surge/combined/ad-reject.list'
+        original=files[alias]['aliasOf']
+        self.assertEqual(files[original]['id'],'compat-sukka-reject-rules')
+        self.assertEqual((root/alias).read_bytes(),(root/original).read_bytes())
+        self.assertNotIn('Loon/combined/ad-reject.list',files)
+        golden=set(P('overrides/protect.txt').read_text().splitlines())
+        golden.update(read('tests/routes.json').keys())
+        for positives,_ in read('tests/standalone.json').values():
+            golden.update(positives)
+        golden.add('weatherkit.apple.com')
+        matches=set()
+        keywords=[]
+        for line in (root/original).read_text().splitlines():
+            if not line.startswith('DOMAIN'):continue
+            kind,value=line.split(',',1)
+            self.assertIn(kind,('DOMAIN','DOMAIN-SUFFIX','DOMAIN-WILDCARD','DOMAIN-KEYWORD'))
+            if kind=='DOMAIN-KEYWORD':keywords.append(value)
+            for h in golden:
+                if parsed_address(h) is not None:continue
+                yes=(value in h if kind=='DOMAIN-KEYWORD' else fnmatchcase(h,value)
+                     if kind=='DOMAIN-WILDCARD' else hit([(kind,value)],h))
+                if yes:matches.add((h,line))
+        print('Surge static keywords',len(keywords),'short <=5',sorted(k for k in keywords if len(k)<=5),
+              'golden',len(golden),'hits',sorted(matches))
+        self.assertIn('adspace',keywords)
+        self.assertIn('adspace',[k for k in keywords if k in 'deadspacegame.com'])
+        # Fixed v5.0.3 intersections remain visible. No general owner exemption.
+        prior={
+            ('admob.xiaomi.com','DOMAIN-KEYWORD,admob'):'ads-xiaomi-endpoints',
+            ('incoming.telemetry.mozilla.org','DOMAIN-SUFFIX,telemetry.mozilla.org'):'tracking-mozilla-endpoints',
+            ('incoming-telemetry.thunderbird.net','DOMAIN-SUFFIX,incoming-telemetry.thunderbird.net'):'tracking-mozilla-endpoints',
+            ('httpdns.bilivideo.com','DOMAIN,httpdns.bilivideo.com'):'httpdns'}
+        routes=read('tests/routes.json')
+        protected=set(P('overrides/protect.txt').read_text().splitlines())
+        self.assertFalse({h for h,_ in matches} & protected)
+        for pair in matches:
+            self.assertIn(pair,prior,'new static intersection requires independent review')
+            self.assertEqual(routes[pair[0]],prior[pair])
+        print('STATIC REVIEW ONLY: adspace / deadspacegame.com; HTTPDNS functional impact unresolved')
+
     def test_single_subscription(self):
         for key,(positive,negative) in read('tests/standalone.json').items():
             for client in self.catalog['ids'][key]['selection']['supported']:
