@@ -203,6 +203,326 @@
       "basis": "Bandcamp官网、官方帮助站及条款确认专属帮助业务；Intercom自定义域说明仅佐证托管方式，不扩共享平台。",
       "scope": "independent-exact-regional",
       "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.ca",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E001",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.ca/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.co.uk",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E002",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.com.au/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.com.mx",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E003",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.com.mx/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.co.kr",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E004",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.co.kr/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.com.tw",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E005",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.com.tw/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.co.jp",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E006",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.co.jp/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.com.au",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E007",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.com.au/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.is",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E008",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.is/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.fr",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E009",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.fr/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.es",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E010",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.es/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.co.nz",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E011",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.co.nz/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.costco.se",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E012",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://www.costco.se/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "customerservice.costco.ca",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E013",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.ca/",
+        "https://customerservice.costco.ca/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "customercare.costco.co.uk",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E014",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.co.uk/",
+        "https://customercare.costco.co.uk/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "atencionalsocio.costco.com.mx",
+      "owner": "costco",
+      "region": "overseas-regional",
+      "ownerRoot": "costco.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E015",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.costco.com.mx/",
+        "https://atencionalsocio.costco.com.mx/"
+      ],
+      "basis": "Costco official country selector and current regional storefront/customer support. Overseas retail business only; no physical server location inference.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.walmart.ca",
+      "owner": "walmart",
+      "region": "overseas-regional",
+      "ownerRoot": "walmart.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E016",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://corporate.walmart.com/about/international/markets/canada",
+        "https://www.walmart.ca/"
+      ],
+      "basis": "Walmart corporate current Canada/Mexico retail page and live storefront, exact official storefront or image host; no blanket parent namespace.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.walmart.com.mx",
+      "owner": "walmart",
+      "region": "overseas-regional",
+      "ownerRoot": "walmart.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E017",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://corporate.walmart.com/about/international/markets/mexico",
+        "https://www.walmart.com.mx/"
+      ],
+      "basis": "Walmart corporate current Canada/Mexico retail page and live storefront, exact official storefront or image host; no blanket parent namespace.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "i5.walmartimages.ca",
+      "owner": "walmart",
+      "region": "overseas-regional",
+      "ownerRoot": "walmart.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E018",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://corporate.walmart.com/about/international/markets/canada",
+        "https://www.walmart.ca/"
+      ],
+      "basis": "Walmart corporate current Canada/Mexico retail page and live storefront, exact official storefront or image host; no blanket parent namespace.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "www.reutersconnect.com",
+      "owner": "reuters",
+      "region": "overseas-regional",
+      "ownerRoot": "reuters.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E019",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.reuters.com/media-center/reuters-connect-now-single-destination-license-visual-content-2026-07-28/",
+        "https://www.reutersconnect.com/"
+      ],
+      "basis": "Reuters international editorial content business independently documented; exact portal, not actual server geography.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "reutersagency.com",
+      "owner": "reuters",
+      "region": "overseas-regional",
+      "ownerRoot": "reuters.com",
+      "evidenceId": "CGC-20270102-COVERAGE-E020",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.reuters.com/media-center/reuters-connect-now-single-destination-license-visual-content-2026-07-28/",
+        "https://www.reutersagency.com/"
+      ],
+      "basis": "Reuters international editorial content business independently documented; exact portal, not actual server geography.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
     }
   ]
 }

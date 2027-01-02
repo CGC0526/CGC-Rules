@@ -3415,6 +3415,12 @@
   ],
   [
     "walmart",
+    "i5.walmartimages.ca",
+    "walmart-retail-overseas",
+    "i5.walmartimages.ca"
+  ],
+  [
+    "walmart",
     "wal-mart.com",
     "walmart-retail-overseas",
     "wal-mart.com"
@@ -3427,15 +3433,39 @@
   ],
   [
     "walmart",
+    "walmart.ca",
+    "walmart-retail-overseas",
+    "walmart.ca"
+  ],
+  [
+    "walmart",
     "walmart.com",
     "walmart-retail-overseas",
     "walmart.com"
   ],
   [
     "walmart",
+    "walmart.com.mx",
+    "walmart-retail-overseas",
+    "walmart.com.mx"
+  ],
+  [
+    "walmart",
     "walmartimages.com",
     "walmart-retail-overseas",
     "walmartimages.com"
+  ],
+  [
+    "walmart",
+    "www.walmart.ca",
+    "walmart-retail-overseas",
+    "www.walmart.ca"
+  ],
+  [
+    "walmart",
+    "www.walmart.com.mx",
+    "walmart-retail-overseas",
+    "www.walmart.com.mx"
   ],
   [
     "wechat-pay-api",
@@ -3478,6 +3508,12 @@
     "grok.x.com",
     "twitter",
     "x.com"
+  ],
+  [
+    "xiaomi-iot",
+    "api.io.mi.com",
+    "xiaomi",
+    "mi.com"
   ],
   [
     "xiaomi-iot",

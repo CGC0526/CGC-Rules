@@ -180,5 +180,271 @@
       "reviewed": "2027-01-02",
       "ownership": "dedicated"
     }
+  ],
+  "xiaomi-iot": [
+    {
+      "host": "api.io.mi.com",
+      "purpose": "Xiaomi Home application API",
+      "proof": "https://iot.mi.com/new/doc/accesses/direct-access/extension-development/troubleshooting/packet_capture",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "volcengine": [
+    {
+      "host": "ark.cn-beijing.volces.com",
+      "purpose": "Ark model inference API host",
+      "proof": "https://docs.volcengine.com/docs/ark/base-url-and-authentication?lang=zh",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "mcp.ark-doc-resources.cn",
+      "purpose": "Ark official Docs MCP host",
+      "proof": "https://docs.volcengine.com/docs/ark/tutorials-mcp?lang=zh",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "costco": [
+    {
+      "host": "www.costco.ca",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.uk",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.com.mx",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.kr",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.com.tw",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.jp",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.com.au",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.is",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.fr",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.es",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.co.nz",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.costco.se",
+      "purpose": "Costco official country or region storefront (exact entry only)",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "customerservice.costco.ca",
+      "purpose": "Costco Canada customer support",
+      "proof": "https://www.costco.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "customercare.costco.co.uk",
+      "purpose": "Costco UK customer support",
+      "proof": "https://www.costco.co.uk/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "atencionalsocio.costco.com.mx",
+      "purpose": "Costco Mexico member support",
+      "proof": "https://www.costco.com.mx/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "reuters": [
+    {
+      "host": "www.reutersconnect.com",
+      "purpose": "Reuters editorial content licensing platform",
+      "proof": "https://www.reutersconnect.com/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.reutersagency.com",
+      "purpose": "Reuters news agency customer and partner site",
+      "proof": "https://www.reutersconnect.com/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "reutersagency.com",
+      "purpose": "Reuters agency canonical destination (www redirects to apex)",
+      "proof": "https://www.reutersagency.com/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "unionpay": [
+    {
+      "host": "partner.95516.com",
+      "purpose": "UnionPay official merchant partner portal",
+      "proof": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo-nosub/7885004da382485e8bde5a0ba000fdd3/20200108172411.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "mall.95516.com",
+      "purpose": "UnionPay official app shopping partner portal",
+      "proof": "https://www.unionpay.com/upowhtml/cn/templates/businessServiceCenter/businessServiceCenter.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "static.95516.com",
+      "purpose": "UnionPay online payment user-service endpoint",
+      "proof": "https://www.unionpay.com/upowhtml/cn/templates/newInfo-nosub/bec34c6e2a884eb4b226f42ac6dd572a/20221228103641.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "open.95516.com",
+      "purpose": "UnionPay app OAuth and token API",
+      "proof": "https://open.unionpay.com/upload/tj/file/1542789481110006278.pdf",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "wallet.95516.com",
+      "purpose": "UnionPay app bank-binding endpoint",
+      "proof": "https://open.unionpay.com/upload/tj/file/1544513708793058649.pdf",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "walmart": [
+    {
+      "host": "walmart.ca",
+      "purpose": "Walmart Canada official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/canada",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.ca",
+      "purpose": "Walmart Canada storefront",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "walmart.com.mx",
+      "purpose": "Walmart Mexico official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/mexico",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.com.mx",
+      "purpose": "Walmart Mexico storefront",
+      "proof": "https://www.walmart.com.mx/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "i5.walmartimages.ca",
+      "purpose": "Walmart Canada storefront image CDN",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "walmart-retail-overseas": [
+    {
+      "host": "walmart.ca",
+      "purpose": "Walmart Canada official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/canada",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.ca",
+      "purpose": "Walmart Canada storefront",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "walmart.com.mx",
+      "purpose": "Walmart Mexico official retail entry",
+      "proof": "https://corporate.walmart.com/about/international/markets/mexico",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.walmart.com.mx",
+      "purpose": "Walmart Mexico storefront",
+      "proof": "https://www.walmart.com.mx/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "i5.walmartimages.ca",
+      "purpose": "Walmart Canada storefront image CDN",
+      "proof": "https://www.walmart.ca/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
   ]
 }

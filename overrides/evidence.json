@@ -2284,5 +2284,125 @@
   ],
   "@exact-github-copilot-production-copilot-host.webpubsub.azure.com": [
     "https://docs.github.com/en/copilot/reference/copilot-allowlist-reference"
+  ],
+  "notion": [
+    "https://www.notion.com/en-gb/help/allowlist-ip"
+  ],
+  "slack": [
+    "https://api.slack.com/changelog/2018-02-ssl-certificate-improvements"
+  ],
+  "unionpay": [
+    "https://www.unionpayintl.com/hk/mediaCenter/newsCenter/Statements/3015984.shtml"
+  ],
+  "costco": [
+    "https://www.costco.com/f/-/buy-in-bulk?reloaded=true"
+  ],
+  "@exact-xiaomi-iot-api.io.mi.com": [
+    "https://iot.mi.com/new/doc/accesses/direct-access/extension-development/troubleshooting/packet_capture"
+  ],
+  "@exact-volcengine-ark.cn-beijing.volces.com": [
+    "https://docs.volcengine.com/docs/ark/base-url-and-authentication?lang=zh"
+  ],
+  "@exact-volcengine-mcp.ark-doc-resources.cn": [
+    "https://docs.volcengine.com/docs/ark/tutorials-mcp?lang=zh"
+  ],
+  "@exact-costco-www.costco.ca": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.co.uk": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.com.mx": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.co.kr": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.com.tw": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.co.jp": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.com.au": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.is": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.fr": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.es": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.co.nz": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-www.costco.se": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-customerservice.costco.ca": [
+    "https://www.costco.ca/"
+  ],
+  "@exact-costco-customercare.costco.co.uk": [
+    "https://www.costco.co.uk/"
+  ],
+  "@exact-costco-atencionalsocio.costco.com.mx": [
+    "https://www.costco.com.mx/"
+  ],
+  "@exact-reuters-www.reutersconnect.com": [
+    "https://www.reutersconnect.com/"
+  ],
+  "@exact-reuters-www.reutersagency.com": [
+    "https://www.reutersconnect.com/"
+  ],
+  "@exact-unionpay-partner.95516.com": [
+    "https://cn.unionpay.com/upowhtml/cn/templates/newInfo-nosub/7885004da382485e8bde5a0ba000fdd3/20200108172411.html"
+  ],
+  "@exact-unionpay-mall.95516.com": [
+    "https://www.unionpay.com/upowhtml/cn/templates/businessServiceCenter/businessServiceCenter.html"
+  ],
+  "@exact-unionpay-static.95516.com": [
+    "https://www.unionpay.com/upowhtml/cn/templates/newInfo-nosub/bec34c6e2a884eb4b226f42ac6dd572a/20221228103641.html"
+  ],
+  "@exact-unionpay-open.95516.com": [
+    "https://open.unionpay.com/upload/tj/file/1542789481110006278.pdf"
+  ],
+  "@exact-unionpay-wallet.95516.com": [
+    "https://open.unionpay.com/upload/tj/file/1544513708793058649.pdf"
+  ],
+  "@exact-walmart-walmart.ca": [
+    "https://corporate.walmart.com/about/international/markets/canada"
+  ],
+  "@exact-walmart-www.walmart.ca": [
+    "https://www.walmart.ca/"
+  ],
+  "@exact-walmart-walmart.com.mx": [
+    "https://corporate.walmart.com/about/international/markets/mexico"
+  ],
+  "@exact-walmart-www.walmart.com.mx": [
+    "https://www.walmart.com.mx/"
+  ],
+  "@exact-walmart-i5.walmartimages.ca": [
+    "https://www.walmart.ca/"
+  ],
+  "@exact-walmart-retail-overseas-walmart.ca": [
+    "https://corporate.walmart.com/about/international/markets/canada"
+  ],
+  "@exact-walmart-retail-overseas-www.walmart.ca": [
+    "https://www.walmart.ca/"
+  ],
+  "@exact-walmart-retail-overseas-walmart.com.mx": [
+    "https://corporate.walmart.com/about/international/markets/mexico"
+  ],
+  "@exact-walmart-retail-overseas-www.walmart.com.mx": [
+    "https://www.walmart.com.mx/"
+  ],
+  "@exact-walmart-retail-overseas-i5.walmartimages.ca": [
+    "https://www.walmart.ca/"
+  ],
+  "@exact-reuters-reutersagency.com": [
+    "https://www.reutersagency.com/"
   ]
 }
