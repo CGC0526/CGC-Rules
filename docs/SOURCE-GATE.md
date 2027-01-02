@@ -86,3 +86,68 @@ python build/upstream.py --prior-stable "$prior"
 - build/hagezi.py 独立验证固定证据及实时证据。两端同步的新数据也只进入候选隔离；分歧、不可达、固定哈希不符、文档/依赖/身份/许可变化必须阻断，不能静默切源。GitHub 与 GitLab 项目/所有者 ID 通过真实 API 验证。实时和固定证据的逐端点实际 SHA/大小记录在原始 CI 日志，预期固定 SHA 与结构证明保存在 checks.json。
 - source_gate.dual_structure 仅当已发布源码、#71 已审依赖树、候选精确路径及唯一等价 alias 相符时建立初次独立证明；未来已发布双源基线允许仅数据、bulk lock、alias lock 和该项目记录同步轮换。其他 86 锁、其他项目、GeoX 选择及依赖、保护域、规则/配置/工作流/消费者或非 5.0 同线单次 patch 版本号增量仍走联合严格门禁；证明失败也阻断 bulk。兼容与 GeoX 的已知独立漂移只可 retain，critical、区域固定、未知及运行异常照常阻断。
 - DOT 形成后续候选时，取得双方不可变提交，复核全部固定证据与实时一致性，同步四个数据/锁文件，保护域和五端验收保持不变。bulk_watch --stage 双源漂移时拒绝旧的单源部分 staging，不自动替换锁；不增加调度或新写入任务。正式版本号及发布若需变化须另行批准与复验；结构证明仅允许 VERSION 在同一 5.0 线按一个 patch 递增，不构成批准。
+
+## v5.0.3 一次性联合依赖证据（草稿，2027-01-02）
+
+本次不改变源数据、不批准发布。正式 v5.0.2 Stable
+`504c8f68ea805eeceef6c71f23dd9d9a3e0d9208` 与正式源码
+`871702daf96f1c7f527781b6351bea8961aae399` 仍为唯一发布基线。
+#73 已审源旋转 `463ea1a7d7ef500dc1d2c35397fe1d6c72893043` 的原始结构检查通过，
+但 #74 合并树 `1fb5e0765d1998e7e0eedc35a5e50395ec3a47d5`（tree
+`eb90d686619ed3542bfe6218886e717cd7bc36c9`）的原门禁失败，故不能直接沿用 #73。
+#74 最终候选 Verify 53276155722，review ZIP 18456134872 SHA-256
+`823c8a7f944e42e55bdaa1b407774f651ef151bc5dc64ba5c6eddd2fa9abcf84`，
+upstream ZIP 18455609729 SHA-256
+`80490cd0955d08f3b0e6a058abfca1f14eb4547dc5ff3e2c3a5c3b0c9cb0d2e8`；
+CRC 分别 2/2、84/84。真实来源 complete=true、releaseGatePassed=false，
+bulk/compat/geox block、regional pass、其余 retain，critical=0。主线
+53283317637 工程通过（4074 Mihomo providers、8 MRS），因版本仍是 5.0.2 未冻结候选；
+review ZIP 18459634634 SHA-256
+`5a232129a2f7a14bb49c0eda4ab1b9a4341fb210c4f523d0530585c901655848`（2/2 CRC）。
+旧失败记录保留。
+
+一次性代码证明严格绑定上述 #73、#74、正式基线及仅 `5.0.2→5.0.3`。
+它验证 #73 到已审 #71 的原始精确差异，确认 #73 到 #74 没有源文件变化，
+并固定本次候选的完整递归 Git 树指纹（每个路径、mode、type、blob ID）。
+唯一自引用的 source_gate.py 指纹常量行规范化为 64 个 ASCII 零再计算该 blob ID；
+无其他排除。合并 commit 只有相同树才可沿用此证明。额外代码、数据、配置、文档、
+旧保护规则、锁、未知路径或模式的任意一个字节变化都恢复原联合阻断。不是泛化路径白名单，
+不能扩展到未来另一棵树或日常滚动。未来新发布需另行依赖审查。
+
+`tests/joint_rotation.py` 在原 Verify architecture 测试中对精确候选重建三棵树：
+已合并 main、仅恢复四个正式源字节的对照、versioned 精确候选。
+逐文件实际 SHA/大小核对所有 18608 路径。源旋转仅允许 9 个 HaGeZi canonical 五端输出、
+9 个相同短名 alias、4 个源产物与 2 个 AI 元数据不同，唯一受影响 service 是
+ads-hagezi-light；所有其他独立 ID、规则、GeoX、保护、优先级和 #74 新增均相同，
+2041 ID、300 历史退役、0 路径删除。版本候选相对已审 main 只允许 AI releaseVersion
+变化，不允许任何规则或源字节变化。原字节负例通过临时 Git index/objects，不执行注入代码；
+测试收据仅为本地绑定负例，绝非冻结候选或 promotion 审批。原真实固定/实时 HaGeZi
+身份、GPL、README、来源图、镜像同字节、保护、唯一 alias/86 其他锁、已知漂移和
+critical/unknown/区域/异常运行门禁均保持原实现。线上漂移绝不通过该结构证据消除，
+即使工程全部成功，只有真实 strict source gate 通过且获 CGC 单独批准后才能冻结与发布。
+
+### 单次固定快照替代候选：实际 strict 漂移后独立列示
+
+原零源改动 draft #76 HEAD `871465cd03f2c0400ab0ecfae8adb5030b0257a4` /
+tree `c1ded9ac950da6c1df122ef1f0135d26bac834cd` 保持原证据与草稿。
+其真实 Verify 53284741884 observations ZIP 18460067858 SHA-256
+`d366d3a898fd8f2f42a64de596c82f0571d3d7802d22af97babc373b1b405375`（84/84 CRC）；
+complete=true，releaseGatePassed=false，联合结构证明成立，GeoX retain；
+bulk 与 compat 因真实 HaGeZi 同步漂移缺少 data 确认而 block。未改变或重跑原 CI。
+旧锁 101969 exact / 2027.0101.1900.36 / SHA-256
+`83357821f07c9b364530815f50ada84ce63f4adfb7849f3b7b449c16946b8573` 保留于 main 和 #76。
+首次本地及真实 CI 同时实证新主、镜像实时数据一致，权威固定与实时身份/许可/README/
+来源图均通过。单次查得与该首次实取完全同字节的不可变提交：
+GitHub `22d13df35cf650f947a26eeb7ffd62a26185a2d1`、
+GitLab `daf416dead027bb77ae8a6a00e335a9eef149ec0`；
+固定双源独立复核同 SHA-256
+`0e89f0fec88b6e0a34922261082df2f1dc09d9a52b76f2d78933392e6f77cd3d`，
+102330 exact / 2027.0102.0751.57，较 main +790/-429，真实保护域交集 0。
+GPL、源图、转换策略不改，双端 README 仅经原严格 authority 方法验证；
+所有其他 86 兼容锁、其余项目、GeoX 输入、保护和配置保持原字节。
+本替代候选只旋转上述四个源路径；新指纹精确绑定 #76 对照和本次固定快照，
+不允许未来滚动候选自动采用，也不扩大 source family、信号、发布门禁。
+四棵树独立重建：原 main、旧正式源控制、替代候选、替代候选恢复 main 四源控制；
+先证明版本控制相对 main 0 非 AI 元数据字节，再证明新源相对该控制仅同一可选
+HaGeZi 9 canonical/9 short alias 及 6 相关元数据变化，并复核实际新增/去除精确选择器。
+若该唯一快照真实 CI 仍漂移，保持阻断，不再追逐新数据；无生产写入、合并或发布授权。

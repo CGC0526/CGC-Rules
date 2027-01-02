@@ -145,18 +145,18 @@
   "hagezi/dns-blocklists": {
     "declaredRepositoryLicense": "GPL-3.0",
     "dependencies": [
-      "https://github.com/hagezi/dns-blocklists/blob/57f5edb70f49746f065497b90abd49f6275350a2/sources.md"
+      "https://github.com/hagezi/dns-blocklists/blob/22d13df35cf650f947a26eeb7ffd62a26185a2d1/sources.md"
     ],
-    "documentation": "https://raw.githubusercontent.com/hagezi/dns-blocklists/57f5edb70f49746f065497b90abd49f6275350a2/README.md",
+    "documentation": "https://raw.githubusercontent.com/hagezi/dns-blocklists/22d13df35cf650f947a26eeb7ffd62a26185a2d1/README.md",
     "documentationLiveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/README.md",
-    "documentationSha256": "8339bb03e4c59eb4ab159e58cb379f8b9a3063be0cf84326e888606c2e4b24b1",
+    "documentationSha256": "dde526e74d7c5be3d91d973e65c902140971b982c369fad744d6dfa24261a74d",
     "licenseLiveUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/LICENSE",
     "licensePath": "sources/compat/licenses/hagezi-dns-blocklists.txt",
     "licenseSha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
-    "licenseSourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/57f5edb70f49746f065497b90abd49f6275350a2/LICENSE",
+    "licenseSourceUrl": "https://raw.githubusercontent.com/hagezi/dns-blocklists/22d13df35cf650f947a26eeb7ffd62a26185a2d1/LICENSE",
     "notice": "Preserve original notices; repository code license is not necessarily upstream data license.",
     "refs": {
-      "main": "57f5edb70f49746f065497b90abd49f6275350a2"
+      "main": "22d13df35cf650f947a26eeb7ffd62a26185a2d1"
     },
     "repository": "https://github.com/hagezi/dns-blocklists"
   }
