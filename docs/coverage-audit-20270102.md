@@ -329,7 +329,7 @@
 | uni-portals | 79 | 91 | ahmu, ahnu, bucm, fudan, hfut, nju, pku, sjtu, tsinghua, ustc, whu, zju |
 | markets-portals | 35 | 47 | chinaclear, chinamoney, cninfo, dbs, hangseng, mizuhobank, mufg, ocbc, shfe, sse, szse, uob |
 | public-portals | 25 | 25 | — |
-| news | 74 | 86 | caixin, chinadaily, eeo, gmw, huanqiu, people-cn, stcn, xinhuanet, yicai, abc-au, propublica, sbs-au |
+| news | 74 | 77 | abc-au, propublica, sbs-au |
 | shopping-overseas | 64 | 67 | aldi-us, kroger, lidl |
 | utilities-cn | 2 | 3 | crcgas |
 
@@ -338,3 +338,7 @@
 - [逐项库存](coverage-audit-20270102-inventory.tsv)：全 ID 清单，已有主分类、组合、核心选择器类型、证据数量与核验边界。
 - [原始取证索引](coverage-audit-20270102-evidence.tsv)：每个试探站点、响应身份、内容 SHA、接受/拒绝、实际官方功能链接、文档取证和区域静态命中。非 2xx 或识别不足不等于业务停服。
 - CI 必须在本次新 HEAD 实际完成，真实 source preview 必须检查各族门禁。工程验证、来源发布审批分别记录。禁止发版、改 Stable 或 main、改历史结果，未经过 CGC 批准禁止合并。
+
+### DOT 独立范围纠正
+
+对第二轮候选核对 news 的既定海外新闻与宏观财经范围：9 个新国内媒体仅保留在 news-cn 和独立订阅，不纳入 news。原 74 成员顺序不变，新增海外 3 项后为 77 成员。原有核心服务、所有独立路径、区域规则、来源锁及其他组合保持。

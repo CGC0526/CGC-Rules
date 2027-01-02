@@ -670,7 +670,11 @@
       "www.usatoday.com",
       "www.telegraph.co.uk",
       "france24.com",
-      "rfi.fr"
+      "rfi.fr",
+      "www.abc.net.au",
+      "www.propublica.org",
+      "www.sbs.com.au",
+      "myaccount.sbs.com.au"
     ],
     [
       "www.bloomberg.com.invalid",
@@ -695,7 +699,41 @@
       "www.nine.com.au",
       "www.dowjones.com",
       "trade.tradingview.com",
-      "www.investing.com"
+      "www.investing.com",
+      "www.caixin.com",
+      "mobile.caixin.com",
+      "mall.caixin.com",
+      "download.caixin.com",
+      "www.chinadaily.com.cn",
+      "www.eeo.com.cn",
+      "www.gmw.cn",
+      "www.huanqiu.com",
+      "www.people.com.cn",
+      "www.stcn.com",
+      "www.xinhuanet.com",
+      "www.yicai.com"
+    ]
+  ],
+  "news-cn": [
+    [
+      "www.caixin.com",
+      "mobile.caixin.com",
+      "mall.caixin.com",
+      "download.caixin.com",
+      "www.chinadaily.com.cn",
+      "www.eeo.com.cn",
+      "www.gmw.cn",
+      "www.huanqiu.com",
+      "www.people.com.cn",
+      "www.stcn.com",
+      "www.xinhuanet.com",
+      "www.yicai.com"
+    ],
+    [
+      "www.abc.net.au",
+      "www.propublica.org",
+      "www.sbs.com.au",
+      "myaccount.sbs.com.au"
     ]
   ],
   "shopping-overseas": [

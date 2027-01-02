@@ -290,7 +290,7 @@ bytedance-services	bytedance-services	字节跳动国内业务精选	aggregate	6
 c-span	news-intl	国际资讯	service	2	0	2	0	0	news-intl,global-reviewed-expanded,news		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 caddy	devtools	开发工具	service	1	1	0	0	1	devtools	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 cainiao	logistics	物流快递	service	3	0	3	0	0	logistics,mainland-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
-caixin	news-cn	中文资讯	service	4	4	0	0	1	news-cn,news	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
+caixin	news-cn	中文资讯	service	4	4	0	0	1	news-cn	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
 calendly	office-tools	办公协作	service	1	0	1	0	2	office-tools		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 caltech	uni-portals	高校官网	service	1	1	0	0	1	uni-portals	website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 cambridge	education	教育科研	service	1	0	1	0	0	education,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
@@ -338,7 +338,7 @@ china-cdc	medicine	医学健康与临床	service	2	2	0	0	1	medicine	documented-e
 china-southern-power-grid	utilities-cn	国内公用事业	service	1	0	1	0	2	utilities-cn	website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 chinabroadnet	telecom	通信运营商	service	2	0	2	0	0	telecom		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 chinaclear	markets-portals	经济数据与金融机构官网	service	3	3	0	0	1	markets-portals	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
-chinadaily	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+chinadaily	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 chinaeastern	airlines	航空公司	service	1	0	1	0	2	travel,airlines		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 chinalife	payments	金融支付	service	4	0	4	0	2	payments	financial-service	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 chinamobile	telecom	通信运营商	service	2	0	2	0	0	telecom		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
@@ -619,7 +619,7 @@ education	education	教育科研	aggregate	127	0	0	0				existing; selector, ID, 
 eduhk	education	教育科研	service	2	0	2	0	0	education,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 edx	education	教育科研	service	1	0	1	0	0	education,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 ee	telecom	通信运营商	service	1	0	1	0	1	telecom		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
-eeo	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+eeo	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 egghead	education	教育科研	service	1	0	1	0	0	education,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 eia	markets-portals	经济数据与金融机构官网	service	2	2	0	0	2	markets-portals	documented-endpoints	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 eightsleep	fitness-wellness	运动健身	service	1	1	0	0	1	fitness-wellness	website-entry-only	new live official evidence (website/document/links; not device)	new exact
@@ -780,7 +780,7 @@ globalvoices	news-intl	国际资讯	service	2	0	2	0	0	news-intl,global-reviewed-
 globo	streaming	海外影音	service	5	0	5	0	0	streaming,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 glyphs	creative	创意设计	service	1	0	1	0	0	creative,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 gmail	mail-more	电子邮件	service	1	0	1	0	0	email,google-suite,google-family,mail-more,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
-gmw	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+gmw	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 godaddy	network	网络服务	service	2	0	2	0	0	network,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 godot	gaming-games	游戏平台	service	2	2	0	0	1	gaming-games	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
 gofundme	payments	金融支付	service	1	0	1	0	0	payments	financial-service	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
@@ -878,7 +878,7 @@ hpe	hardware	设备厂商	service	1	0	1	0	0	hardware,global-reviewed-expanded		e
 hsbc	payments	金融支付	service	9	0	9	0	0	payments	financial-service	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 hsbc-cn	payments	金融支付	service	3	0	3	0	0	payments	financial-service	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 httpdns	filter-special	PCDN 拦截专项	special	7	7	0	0	0		optional-special	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
-huanqiu	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+huanqiu	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 huawei	hardware	设备厂商	service	2	0	2	0	0	mainland,hardware		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 huaweicloud	cloud-host	云服务	service	3	0	3	0	0	cloud-host	shared-infrastructure	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 huffpost	news-intl	国际资讯	service	6	0	6	0	0	news-intl,global-reviewed-expanded,news		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
@@ -1253,7 +1253,7 @@ neuralink	research	科研文献	service	1	0	1	0	0	research		existing; selector, 
 newegg	shopping	电商购物	service	2	0	2	0	0	shopping,shopping-overseas		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 newgrounds	gaming-games	游戏平台	service	2	0	2	0	0	gaming-games,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 newrelic	devtools	开发工具	service	3	3	0	0	1	devtools	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
-news	news	海外新闻与宏观财经	aggregate	152	0	0	0			documented-endpoints,policy-sensitive,website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
+news	news	海外新闻与宏观财经	aggregate	140	0	0	0			documented-endpoints,policy-sensitive,website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 news-cn	news-cn	中文资讯	aggregate	36	0	0	0			documented-endpoints,policy-sensitive,website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 news-intl	news-intl	国际资讯	aggregate	125	0	0	0			documented-endpoints,website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 newscientist	research	科研文献	service	2	2	0	0	1	research	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
@@ -1391,7 +1391,7 @@ pchome	shopping	电商购物	service	4	0	4	0	0	shopping,global-reviewed-expanded
 pcloud	storage	存储与传输	service	4	4	0	0	1	storage	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
 peacock	streaming	海外影音	service	1	1	0	0	1	streaming	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 pearson	education	教育科研	service	9	0	9	0	0	education,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
-people-cn	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+people-cn	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 perl	devtools	开发工具	service	2	0	2	0	0	devtools,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 perplexity	ai-tools	AI 工具及平台	service	2	0	2	0	0	ai-tools,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 petrochina	automotive	汽车服务	service	3	0	3	0	0	automotive,mainland-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
@@ -1655,7 +1655,7 @@ startpage	search	搜索服务	service	1	0	1	0	0	search,global-reviewed-expanded	
 state-grid-cn	utilities-cn	国内公用事业	service	3	3	0	0	3	utilities-cn	website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 staticfile	cdn-platform	内容分发	service	2	0	2	0	0	cdn-platform	shared-infrastructure	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 statnews	medicine	医学健康与临床	service	1	1	0	0	1	medicine	website-entry-only	new live official evidence (website/document/links; not device)	new exact
-stcn	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+stcn	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 steam	gaming-games	游戏平台	service	15	1	14	0	0	game,gaming-games		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 steemit	social	社交	service	1	0	1	0	0	social,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 stepfun	ai-tools	AI 工具及平台	service	1	1	0	0	1	ai-tools	website-entry-only	new live official evidence (website/document/links; not device)	new exact
@@ -1981,7 +1981,7 @@ xiaomi-ai	ai-tools	AI 工具及平台	service	3	0	3	0	0	ai-tools,mainland-review
 xiaomi-iot	iot	智能家居	service	4	1	3	0	0	iot		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 xiaoyuzhou	audio	音乐播客	service	3	0	3	0	0	audio,mainland-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 ximalaya	audio	音乐播客	service	2	0	2	0	0	audio,mainland-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
-xinhuanet	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+xinhuanet	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 xmind	office-tools	办公协作	service	1	0	1	0	2	office-tools		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 xpeng	automotive	汽车服务	service	1	0	1	0	1	automotive	website-entry-only	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 xtom	cloud-host	云服务	service	9	0	9	0	0	cloud-host	shared-infrastructure	existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
@@ -1994,7 +1994,7 @@ yahoo-shopping-jp	shopping-overseas	海外购物与海淘	service	1	1	0	0	1	shop
 yandex	search	搜索服务	service	9	0	9	0	0	search,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 yarn	devtools	开发工具	service	2	2	0	0	1	devtools	documented-endpoints	new live official evidence (website/document/links; not device)	new exact
 ycombinator	devtools	开发工具	service	2	0	2	0	0	devtools,global-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
-yicai	news-cn	中文资讯	service	1	1	0	0	1	news-cn,news	website-entry-only	new live official evidence (website/document/links; not device)	new exact
+yicai	news-cn	中文资讯	service	1	1	0	0	1	news-cn	website-entry-only	new live official evidence (website/document/links; not device)	new exact
 yiigle	medicine	医学健康与临床	service	1	0	1	0	2	medicine,research		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 ynet	news-cn	中文资讯	service	3	0	3	0	0	news-cn,mainland-reviewed-expanded		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
 yomiuri	news-intl	国际资讯	service	1	0	1	0	0	news-intl,global-reviewed-expanded,news		existing; selector, ID, category, membership inventory only; not freshly runtime verified	retained from prior draft
