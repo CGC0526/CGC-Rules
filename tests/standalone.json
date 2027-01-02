@@ -711,7 +711,9 @@
       "www.people.com.cn",
       "www.stcn.com",
       "www.xinhuanet.com",
-      "www.yicai.com"
+      "www.yicai.com",
+      "abcnews.com.invalid",
+      "notcbsnews.com"
     ]
   ],
   "news-cn": [
@@ -897,7 +899,10 @@
       "www.adidas.cn",
       "www.mercadopago.com",
       "www.paypal.com",
-      "www.etsy.com.invalid"
+      "www.etsy.com.invalid",
+      "s3.amazonaws.com",
+      "notamazon.com",
+      "amazon.com.invalid"
     ]
   ],
   "amazon-retail-overseas": [
@@ -5840,6 +5845,34 @@
       "sub.www.webank.com",
       "www.webank.com.invalid",
       "notwww.webank.com"
+    ]
+  ],
+  "aws": [
+    [
+      "s3.amazonaws.com",
+      "ec2.amazonaws.com"
+    ],
+    [
+      "notamazonaws.com",
+      "s3.amazonaws.com.invalid"
+    ]
+  ],
+  "media-global": [
+    [
+      "youtube.com"
+    ],
+    [
+      "abcnews.com",
+      "cbsnews.com"
+    ]
+  ],
+  "stream-us-selected": [
+    [
+      "netflix.com"
+    ],
+    [
+      "abcnews.com",
+      "cbsnews.com"
     ]
   ]
 }

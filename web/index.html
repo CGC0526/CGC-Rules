@@ -307,6 +307,9 @@ function card(p,d){
  if(im.kind)ico.title=kind==='category'?'类别标记 · '+(im.category||im.name||''):kind==='brand'?'关联品牌图标 · '+im.name:kind==='product'?'同一应用图标 · '+im.name:'暂未有对应图标 · '+(im.category||'');
  if(icons[k]?.startsWith('https://raw.githubusercontent.com/CGC0526/CGC-Icons/')){let img=new Image();img.alt='';img.loading='lazy';img.referrerPolicy='no-referrer';img.onerror=()=>img.remove();img.src=icons[k];ico.append(img)}
  const named=m.shortPaths?.[p]||p;
+ const serviceHint={'compat-geox-adobe-rules':'adobe','compat-geox-docker-rules':'docker'}[k];
+ if(serviceHint)box.append(node('p','上游兼容原版 · 与 '+serviceHint+' 独立服务覆盖不同。需要完整服务覆盖时请选择 '+serviceHint+'（核对 ID）。'));
+ if(k==='compat-sukka-reject-rules')box.append(node('p','固定上游原版含关键词匹配，可能误拦正常域名。启用前请复核。'));
  labels.append(node('strong',pretty(k)),node('small',named.split('/').at(-1)));title.append(ico,labels);line.append(title,node('em',d.count+' 条'));
  box.append(line,node('p',(risk(k)?'按需启用 · ':'')+({domain:'域名',ip:'IP',ipcidr:'IP','non-ip':'域名规则'}[d.format]||'规则集')+(v.members?' · '+members.length+' 个服务':'')));
  let actions=node('div',''),detail=node('details','');actions.className='actions';detail.append(node('summary','查看规则、链接与摘要'));
