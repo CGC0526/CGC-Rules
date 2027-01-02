@@ -39,6 +39,15 @@ def run(case):
                 with patch.object(promotion,'refs',return_value={**refs,key:'0'*40}):
                     case.assertIn('dualSourceProofError',g.baseline(a.PRODUCT))
                     print('rejected',key)
+            lock=json.loads(Path(g.BULK_LOCK).read_bytes())
+            del lock['authority']
+            Path(g.BULK_LOCK).write_text(json.dumps(lock))
+            commit()
+            invalid=g.baseline(a.PRODUCT)
+            case.assertIn('dualSourceProofError',invalid)
+            case.assertNotIn('dualSourceProof',invalid)
+            print('rejected removed authority')
+            g.git('reset','--hard',replay)
             for path in ('docs/v503-receipt.json','build/compile.py','build/new_consumer.py',
                          'overrides/protect.txt','sources/compat/geox-primary.json',
                          'sources/network-lock.json','.github/workflows/check.yml','VERSION'):

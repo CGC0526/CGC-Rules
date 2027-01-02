@@ -422,9 +422,10 @@ def baseline(prior):
     dual_error=None
     # Only attempt isolation for a changed dual-source bulk. A failed proof
     # leaves the ordinary joint gate in force; it is not authority evidence.
-    if BULK_LOCK in paths:
+    if BULK_LOCK in paths or BULK_DATA in paths:
         try:
-            if 'authority' in json.loads(git('show',current+':'+BULK_LOCK)):
+            if ('authority' in json.loads(git('show',old+':'+BULK_LOCK))
+                    or 'authority' in json.loads(git('show',current+':'+BULK_LOCK))):
                 dual=dual_structure(old,current,prior,paths)
         except Exception as exc:
             dual_error=type(exc).__name__+': '+str(exc)[:240]
