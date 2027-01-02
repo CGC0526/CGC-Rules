@@ -45,6 +45,7 @@
     "iot",
     "network",
     "automotive",
+    "utilities-cn",
     "work-cn",
     "search",
     "mail-more",
@@ -340,6 +341,87 @@
     ],
     "tencent-meeting-cn": [
       "policy-sensitive"
+    ],
+    "strava": [
+      "website-entry-only"
+    ],
+    "garmin": [
+      "website-entry-only"
+    ],
+    "withings": [
+      "website-entry-only"
+    ],
+    "polar": [
+      "website-entry-only"
+    ],
+    "suunto": [
+      "website-entry-only"
+    ],
+    "coros": [
+      "website-entry-only"
+    ],
+    "komoot": [
+      "website-entry-only"
+    ],
+    "alltrails": [
+      "website-entry-only"
+    ],
+    "amazfit-zepp": [
+      "website-entry-only"
+    ],
+    "runkeeper": [
+      "website-entry-only"
+    ],
+    "trainingpeaks": [
+      "website-entry-only"
+    ],
+    "myfitnesspal": [
+      "website-entry-only"
+    ],
+    "fitbit": [
+      "website-entry-only"
+    ],
+    "wahoo-fitness": [
+      "website-entry-only"
+    ],
+    "byd": [
+      "website-entry-only"
+    ],
+    "nio": [
+      "website-entry-only"
+    ],
+    "xpeng": [
+      "website-entry-only"
+    ],
+    "li-auto": [
+      "website-entry-only"
+    ],
+    "geely": [
+      "website-entry-only"
+    ],
+    "saic-motor": [
+      "website-entry-only"
+    ],
+    "guazi": [
+      "website-entry-only"
+    ],
+    "tuhu": [
+      "website-entry-only"
+    ],
+    "gwm": [
+      "website-entry-only"
+    ],
+    "waze": [
+      "website-entry-only"
+    ],
+    "tomtom": [
+      "website-entry-only"
+    ],
+    "state-grid-cn": [
+      "website-entry-only"
+    ],
+    "china-southern-power-grid": [
+      "website-entry-only"
     ]
   },
   "reviewCategories": {

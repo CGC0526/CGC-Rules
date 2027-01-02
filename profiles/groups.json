@@ -1009,7 +1009,9 @@
     "delta",
     "kayak",
     "chinaeastern",
-    "chinasouthern"
+    "chinasouthern",
+    "waze",
+    "tomtom"
   ],
   "logistics": [
     "cainiao",
@@ -1399,7 +1401,16 @@
     "petrochina",
     "sinopec",
     "theboringcompany",
-    "teld"
+    "teld",
+    "byd",
+    "nio",
+    "xpeng",
+    "li-auto",
+    "geely",
+    "saic-motor",
+    "guazi",
+    "tuhu",
+    "gwm"
   ],
   "work-cn": [
     "51job",
@@ -1633,7 +1644,21 @@
   ],
   "fitness-wellness": [
     "keep",
-    "technogym"
+    "technogym",
+    "strava",
+    "garmin",
+    "withings",
+    "polar",
+    "suunto",
+    "coros",
+    "komoot",
+    "alltrails",
+    "amazfit-zepp",
+    "runkeeper",
+    "trainingpeaks",
+    "myfitnesspal",
+    "fitbit",
+    "wahoo-fitness"
   ],
   "crypto-services": [
     "coinbase",
@@ -2800,5 +2825,9 @@
     "liverpool-mx",
     "lazada",
     "mercado-libre"
+  ],
+  "utilities-cn": [
+    "state-grid-cn",
+    "china-southern-power-grid"
   ]
 }

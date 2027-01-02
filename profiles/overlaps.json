@@ -2070,6 +2070,12 @@
     "61.188.0.0/14"
   ],
   [
+    "docker",
+    "docker-pinata-support.s3.amazonaws.com",
+    "aws",
+    "amazonaws.com"
+  ],
+  [
     "dropbox",
     "dropbox.zendesk.com",
     "zendesk",
@@ -2080,6 +2086,12 @@
     "paper-attachments.s3.amazonaws.com",
     "aws",
     "amazonaws.com"
+  ],
+  [
+    "elsevier",
+    "www.thelancet.com",
+    "lancet",
+    "thelancet.com"
   ],
   [
     "farfetch",
@@ -2368,6 +2380,12 @@
     "generativelanguage.googleapis.com",
     "shared-google",
     "googleapis.com"
+  ],
+  [
+    "github",
+    "github-cloud.s3.amazonaws.com",
+    "aws",
+    "amazonaws.com"
   ],
   [
     "github-copilot",
@@ -2972,6 +2990,12 @@
   [
     "journals",
     "www.thelancet.com",
+    "elsevier",
+    "www.thelancet.com"
+  ],
+  [
+    "journals",
+    "www.thelancet.com",
     "lancet",
     "thelancet.com"
   ],
@@ -3322,6 +3346,12 @@
     "news.sky.com",
     "sky",
     "sky.com"
+  ],
+  [
+    "steam",
+    "steamcdn-a.akamaihd.net",
+    "akamai",
+    "akamaihd.net"
   ],
   [
     "supercell",

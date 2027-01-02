@@ -523,6 +523,70 @@
       "basis": "Reuters international editorial content business independently documented; exact portal, not actual server geography.",
       "scope": "independent-exact-regional",
       "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "hdns.openspeech.cn",
+      "owner": "iflytek",
+      "region": "mainland-regional",
+      "ownerRoot": "iflytek.com",
+      "evidenceId": "CGC-20270102-EXPANDED-013",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+        "https://www.xfyun.cn/doc/tts/online_tts/Linux-SDK.html"
+      ],
+      "basis": "official iFLYTEK SDK DNS endpoint; official service affiliation, not server geolocation; exact only.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "scs.openspeech.cn",
+      "owner": "iflytek",
+      "region": "mainland-regional",
+      "ownerRoot": "iflytek.com",
+      "evidenceId": "CGC-20270102-EXPANDED-014",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+        "https://www.xfyun.cn/doc/tts/online_tts/Linux-SDK.html"
+      ],
+      "basis": "official iFLYTEK speech SDK endpoint; official service affiliation, not server geolocation; exact only.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "sdk.openspeech.cn",
+      "owner": "iflytek",
+      "region": "mainland-regional",
+      "ownerRoot": "iflytek.com",
+      "evidenceId": "CGC-20270102-EXPANDED-017",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://www.xfyun.cn/doc/voiceservice/ise/iOS-SDK.html",
+        "https://www.xfyun.cn/doc/tts/online_tts/Windows-SDK.html"
+      ],
+      "basis": "official iFLYTEK SDK example service; official service affiliation, not server geolocation; exact only.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
+    },
+    {
+      "type": "DOMAIN",
+      "host": "dhi.io",
+      "owner": "docker",
+      "region": "overseas-regional",
+      "ownerRoot": "docker.com",
+      "evidenceId": "CGC-20270102-EXPANDED-019",
+      "reviewed": "2027-01-02",
+      "proof": [
+        "https://docs.docker.com/desktop/enterprise/allow-list/",
+        "https://github.com/docker-hardened-images/catalog"
+      ],
+      "basis": "Docker Hardened Images official registry; official service affiliation, not server geolocation; exact only.",
+      "scope": "independent-exact-regional",
+      "status": "reviewed-dev"
     }
   ]
 }

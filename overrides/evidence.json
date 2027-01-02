@@ -719,7 +719,9 @@
     "https://asana.com/"
   ],
   "@miro": [
-    "https://miro.com/"
+    "https://miro.com/",
+    "https://help.miro.com/hc/en-us/articles/20857452690706-Miro-domains-reference",
+    "https://help.miro.com/hc/en-us/articles/360011781980-How-to-change-your-email"
   ],
   "@obsidian": [
     "https://obsidian.md/"
@@ -1931,7 +1933,33 @@
     "https://www.cac.gov.cn/2024-05/22/c_1718054910848581.htm",
     "https://gjzwfw.www.gov.cn/col/col486/index.html",
     "https://www.samr.gov.cn/xw/zj/art/2026/art_1cec66e5a262467b8204601429f874b2.html",
-    "https://www.nhsa.gov.cn/art/2022/3/10/art_140_8553.html"
+    "https://www.nhsa.gov.cn/art/2022/3/10/art_140_8553.html",
+    "https://wjw.xuancheng.gov.cn/Content/show/1739364.html",
+    "https://www.bjdx.gov.cn/bjsdxqrmzf/zwfw/tzgg/2390375/index.html",
+    "https://xcswjw.xuchang.gov.cn/tzgg/20260212/953aab17-bb7c-4537-8dfa-f7acfe3583f0.html",
+    "https://wjw.shanxi.gov.cn/zfxxgk/fdzdgknr/gggs/202601/t20260129_10051049.shtml",
+    "https://wjw.nmg.gov.cn/zfxxgk/fdzdgknr/wjzt/202602/t20260202_2857564.html",
+    "https://app.www.gov.cn/govdata/gov/201807/06/426444/article.html",
+    "https://www.shanghai.gov.cn/nw17239/20260608/edbd38dd8f02455f9f15069d64ed84cf.html",
+    "https://gaokao.chsi.com.cn/",
+    "https://www.moe.gov.cn/srcsite/A15/s7063/202610/t20261010_1453481.html",
+    "https://zgs.chsi.com.cn/",
+    "https://www.moe.gov.cn/srcsite/A08/s5672/202607/t20260731_1445670.html",
+    "https://cy.ncss.cn/",
+    "https://www.ncss.cn/",
+    "https://fx.xwapp.moe.gov.cn/article/202212/6390b3d46ada004457c8c193.html",
+    "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202601/t20260108_4410059.html",
+    "https://wjw.huangshi.gov.cn/xxgk_21/fdzdgknr/zkly/202611/t20261127_1377198.html",
+    "https://wjw.hubei.gov.cn/zfxxgk/zc/gkwj/ywh/202611/t20261125_6134607.shtml",
+    "https://www.bjtzh.gov.cn/bjtz/zwgk/tzgg/2026120414074399665/index.html",
+    "https://www.bjwsrc.cn/content/2026/tzgg/10891.html",
+    "https://yz.chsi.com.cn/kyzx/other/202609/20260927/2293973606.html",
+    "https://www.moe.gov.cn/srcsite/A15/moe_778/s3113/202209/t20220906_658894.html",
+    "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202610/t20261026_4919148.html",
+    "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261224_5014908.html",
+    "https://www.guangde.gov.cn/OpennessContent/show/3781380.html",
+    "https://edu.xuancheng.gov.cn/News/show/1726145.html",
+    "https://www.luan.gov.cn/bmrl/10764735.html"
   ],
   "@samsclub-cn": [
     "https://www.samsclub.cn/",
@@ -2404,5 +2432,216 @@
   ],
   "@exact-reuters-reutersagency.com": [
     "https://www.reutersagency.com/"
+  ],
+  "@exact-iflytek-hdns.openspeech.cn": [
+    "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html"
+  ],
+  "@exact-iflytek-scs.openspeech.cn": [
+    "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html"
+  ],
+  "@exact-iflytek-open.xf-yun.com": [
+    "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html"
+  ],
+  "@exact-iflytek-dev.voicecloud.cn": [
+    "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html"
+  ],
+  "@exact-iflytek-sdk.openspeech.cn": [
+    "https://www.xfyun.cn/doc/voiceservice/ise/iOS-SDK.html"
+  ],
+  "@exact-docker-docker-pinata-support.s3.amazonaws.com": [
+    "https://docs.docker.com/desktop/enterprise/allow-list/"
+  ],
+  "@exact-docker-dhi.io": [
+    "https://docs.docker.com/desktop/enterprise/allow-list/"
+  ],
+  "@exact-github-github-cloud.s3.amazonaws.com": [
+    "https://docs.github.com/en/actions/reference/runners/github-hosted-runners"
+  ],
+  "booking": [
+    "https://developers.booking.com/connectivity/docs/photo-api/photo-api-self-assessment-tutorial"
+  ],
+  "@exact-cnn-cnnarabic.com": [
+    "https://cnnpressroom.blogs.cnn.com/cnn-fact-sheet/"
+  ],
+  "@exact-steam-steamcdn-a.akamaihd.net": [
+    "https://help.steampowered.com/en/?text=download"
+  ],
+  "@exact-cmb-www.8008205555.com": [
+    "https://cc.cmbchina.com/notice/gz.htm"
+  ],
+  "@exact-boc-www.bank-of-china.com": [
+    "https://www.boc.cn/custserv/cs1/200812/t20081212_257687.html"
+  ],
+  "@exact-springer-apress.com": [
+    "https://support.springernature.com/en/support/solutions/articles/6000281876-springer-nature-brand-websites-are-moving-to-springer-nature-link"
+  ],
+  "@exact-elsevier-www.cell.com": [
+    "https://www.elsevier.com/librarian/usage-reports"
+  ],
+  "@exact-elsevier-www.thelancet.com": [
+    "https://www.elsevier.com/librarian/usage-reports"
+  ],
+  "@exact-elsevier-www.scival.com": [
+    "https://dev.elsevier.com/tecdoc_attribution_scival.html"
+  ],
+  "@exact-elsevier-www.reaxys.com": [
+    "https://supportcontent.elsevier.com/RightNow%20Next%20Gen/Reaxys/Reaxys%20Link-In%20User%20Guide.pdf"
+  ],
+  "@exact-adobe-ims-na1.adobelogin.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-ims-prod06.adobelogin.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-ims-prod07.adobelogin.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-static.adobelogin.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-delegated.adobelogin.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-ad.adobe-identity.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-adobelogin.prod.ims.adobejanus.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-services.prod.ims.adobejanus.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-www-prod.adobesunbreak.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-api-cna01.adobe-services.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-acc.adobeoobe.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-prod.adobeccstatic.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-public.adobecc.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-scss.adobesc.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-ss-prod-ue1-notif-16.aws.adobess.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-cdn-sharing.adobecc.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-design-assets.adobeprojectm.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-ccext.adobecces.com": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-slp-statics.astockcdn.net": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-t3.ftcdn.net": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-t4.ftcdn.net": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-adobe-v.ftcdn.net": [
+    "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html"
+  ],
+  "@exact-protonmail-mail.proton.me": [
+    "https://proton.me/support/mail"
+  ],
+  "@strava": [
+    "https://www.strava.com/"
+  ],
+  "@garmin": [
+    "https://connect.garmin.com/"
+  ],
+  "@withings": [
+    "https://www.withings.com/"
+  ],
+  "@polar": [
+    "https://www.polar.com/"
+  ],
+  "@suunto": [
+    "https://www.suunto.com/"
+  ],
+  "@coros": [
+    "https://www.coros.com/"
+  ],
+  "@komoot": [
+    "https://www.komoot.com/"
+  ],
+  "@alltrails": [
+    "https://www.alltrails.com/"
+  ],
+  "@amazfit-zepp": [
+    "https://www.amazfit.com/",
+    "https://www.zepp.com/"
+  ],
+  "@runkeeper": [
+    "https://www.runkeeper.com/"
+  ],
+  "@trainingpeaks": [
+    "https://www.trainingpeaks.com/"
+  ],
+  "@myfitnesspal": [
+    "https://support.myfitnesspal.com/hc/en-us/articles/4403019743885-Be-Aware-of-Phishing-Attempts",
+    "https://support.myfitnesspal.com/hc/en-us/articles/360032623131-Using-your-MyFitnessPal-account-on-the-website"
+  ],
+  "@fitbit": [
+    "https://developers.google.com/health/migration/data-access",
+    "https://dev.fitbit.com/build/reference/web-api/"
+  ],
+  "@wahoo-fitness": [
+    "https://www.wahoofitness.com/",
+    "https://support.wahoofitness.com/hc/en-us/articles/5183721299090-Wahoo-Frequently-Asked-Questions"
+  ],
+  "@byd": [
+    "https://www.byd.com/"
+  ],
+  "@nio": [
+    "https://www.nio.com/"
+  ],
+  "@xpeng": [
+    "https://www.xiaopeng.com/"
+  ],
+  "@li-auto": [
+    "https://www.lixiang.com/"
+  ],
+  "@geely": [
+    "https://www.geely.com/"
+  ],
+  "@saic-motor": [
+    "https://www.saicmotor.com/"
+  ],
+  "@guazi": [
+    "https://www.guazi.com/"
+  ],
+  "@tuhu": [
+    "https://www.tuhu.cn/"
+  ],
+  "@gwm": [
+    "https://www.gwm.com.cn/"
+  ],
+  "@waze": [
+    "https://www.waze.com/"
+  ],
+  "@tomtom": [
+    "https://www.tomtom.com/"
+  ],
+  "@state-grid-cn": [
+    "https://www.95598.cn/",
+    "https://searchs.hunan.gov.cn/zqt/zcsd/202610/t20261030_34091337.html",
+    "https://fgw.sh.gov.cn/fgw_gsgg/20261030/b48eede788cb4370a65bd4eb73753cda.html"
+  ],
+  "@china-southern-power-grid": [
+    "https://www.csg.cn/",
+    "https://www.szlh.gov.cn/zwfw/lhqyjsfwcjjczq/yycszxyjs/cjwt/content/post_12361636.html"
   ]
 }

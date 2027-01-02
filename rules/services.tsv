@@ -480,7 +480,7 @@ ctrip 携程 ctrip ctrip.com ctrip.cn ctrip.com.hk ctrip.my ctrip.sg ctrip.co.id
 meituan 美团 meituan meituan.com meituan.net
 eleme 饿了么 eleme elemecdn.com eleme.cn elemecdn.cn eleme.io
 airbnb Airbnb airbnb airbnb.com airbnb.cn airbnb.org airbnb.com.co airbnb.de airbnb.fr airbnb.co.uk airbnb.jp airbnb.me
-booking Booking booking booking.com booking.cn
+booking Booking booking booking.com booking.cn bstatic.com
 uber Uber uber uber.com uber-assets.com
 airchina Airchina airchina airchina.com airchinagroup.com airchina.cn airchina.com.cn airchina.de airchina.fr airchina.co.uk airchina.jp airchina.us
 hainanairlines Hainanairlines hainanairlines hainanairlines.com hnair.com
@@ -1180,7 +1180,7 @@ clickup ClickUp @clickup clickup.com
 airtable Airtable @airtable airtable.com
 monday Monday @monday monday.com
 asana Asana @asana asana.com
-miro Miro @miro miro.com
+miro Miro @miro miro.com mirostatic.com realtimeboard.com =onlinewhiteboard.com =webwhiteboard.com
 obsidian Obsidian @obsidian obsidian.md
 craft Craft @craft craft.do
 todoist Todoist @todoist todoist.com
@@ -1513,7 +1513,7 @@ leiden 莱顿大学|www.universiteitleiden.nl @leiden =www.universiteitleiden.nl
 uu-nl 乌得勒支大学|www.uu.nl @uu-nl =www.uu.nl
 erasmus 鹿特丹伊拉斯姆斯大学|www.eur.nl @erasmus =www.eur.nl
 kth 瑞典皇家理工学院|www.kth.se @kth =www.kth.se
-government-cn 中国政务|政务服务|皖事通|中国税务|交管12123|国家医保|掌上12333 @government-cn gov.cn =www.12315.cn =tsgs.12315.cn =www.12377.cn
+government-cn 中国政务|政务服务|皖事通|中国税务|交管12123|国家医保|掌上12333 @government-cn gov.cn =www.12315.cn =tsgs.12315.cn =www.12377.cn =www.21wecan.com =www.nmec.org.cn =www.tcmtest.org.cn =www.chsi.com.cn =my.chsi.com.cn =gaokao.chsi.com.cn =zgs.chsi.com.cn =cy.ncss.cn =www.ncss.cn =ntce.neea.edu.cn =t1.hbwsrc.cn =www.bjwsrc.cn =yz.chsi.com.cn =www.bjeea.cn =www.ahzsks.cn =zk.ahzsks.cn
 samsclub-cn 山姆中国|山姆会员商店|SamsClubChina @samsclub-cn samsclub.cn
 yonghui 永辉超市|永辉生活 @yonghui yonghui.com.cn
 teld 特来电|TELD @teld teld.cn
@@ -1607,3 +1607,30 @@ magazine-luiza MagazineLuiza @magazine-luiza =www.magazineluiza.com.br =magazine
 liverpool-mx LiverpoolMexico @liverpool-mx =www.liverpool.com.mx =liverpool.com.mx
 lazada Lazada @lazada =www.lazada.sg =www.lazada.com.my =www.lazada.co.th =www.lazada.com.ph =www.lazada.co.id =www.lazada.vn =lazada.sg =lazada.com.my =lazada.co.th =lazada.com.ph =lazada.co.id =lazada.vn
 mercado-libre MercadoLibre @mercado-libre =www.mercadolibre.com.mx =www.mercadolibre.com.ar =www.mercadolivre.com.br
+strava Strava @strava strava.com
+garmin 佳明|Garmin @garmin garmin.com
+withings Withings @withings withings.com
+polar Polar @polar polar.com
+suunto 颂拓|Suunto @suunto suunto.com
+coros 高驰|COROS @coros coros.com
+komoot Komoot @komoot komoot.com
+alltrails AllTrails @alltrails alltrails.com
+amazfit-zepp 华米|Amazfit|Zepp @amazfit-zepp amazfit.com zepp.com
+runkeeper Runkeeper @runkeeper runkeeper.com
+trainingpeaks TrainingPeaks @trainingpeaks trainingpeaks.com
+myfitnesspal MyFitnessPal @myfitnesspal myfitnesspal.com
+fitbit Fitbit @fitbit =www.fitbit.com =api.fitbit.com =dev.fitbit.com
+wahoo-fitness WahooFitness @wahoo-fitness wahoofitness.com
+byd 比亚迪|BYD @byd byd.com
+nio 蔚来|NIO @nio nio.com
+xpeng 小鹏汽车|XPeng @xpeng xiaopeng.com
+li-auto 理想汽车|LiAuto @li-auto lixiang.com
+geely 吉利汽车|Geely @geely geely.com
+saic-motor 上汽集团|SAICMotor @saic-motor saicmotor.com
+guazi 瓜子二手车|Guazi @guazi guazi.com =image-pub.guazistatic.com
+tuhu 途虎养车|Tuhu @tuhu tuhu.cn
+gwm 长城汽车|GWM @gwm gwm.com.cn haval.com.cn wey.com oraev.com
+waze Waze @waze waze.com
+tomtom TomTom @tomtom tomtom.com
+state-grid-cn 国家电网|网上国网|95598 @state-grid-cn =www.95598.cn =95598.cn =sgnec.sgcc.com.cn
+china-southern-power-grid 南方电网|南网在线 @china-southern-power-grid csg.cn

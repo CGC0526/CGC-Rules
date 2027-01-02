@@ -446,5 +446,307 @@
       "reviewed": "2027-01-02",
       "ownership": "dedicated"
     }
+  ],
+  "iflytek": [
+    {
+      "host": "hdns.openspeech.cn",
+      "purpose": "official iFLYTEK SDK DNS endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "scs.openspeech.cn",
+      "purpose": "official iFLYTEK speech SDK endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "open.xf-yun.com",
+      "purpose": "official iFLYTEK speech SDK endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "dev.voicecloud.cn",
+      "purpose": "official iFLYTEK speech SDK endpoint",
+      "proof": "https://www.xfyun.cn/doc/asr/voicedictation/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "sdk.openspeech.cn",
+      "purpose": "official iFLYTEK SDK example service",
+      "proof": "https://www.xfyun.cn/doc/voiceservice/ise/iOS-SDK.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "docker": [
+    {
+      "host": "docker-pinata-support.s3.amazonaws.com",
+      "purpose": "Docker Desktop troubleshooting dedicated bucket",
+      "proof": "https://docs.docker.com/desktop/enterprise/allow-list/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "dhi.io",
+      "purpose": "Docker Hardened Images official registry",
+      "proof": "https://docs.docker.com/desktop/enterprise/allow-list/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "github": [
+    {
+      "host": "github-cloud.s3.amazonaws.com",
+      "purpose": "GitHub Large File Storage dedicated bucket",
+      "proof": "https://docs.github.com/en/actions/reference/runners/github-hosted-runners",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "cnn": [
+    {
+      "host": "cnnarabic.com",
+      "purpose": "CNN Arabic official newsroom",
+      "proof": "https://cnnpressroom.blogs.cnn.com/cnn-fact-sheet/",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "steam": [
+    {
+      "host": "steamcdn-a.akamaihd.net",
+      "purpose": "Valve dedicated Steam support/CDN",
+      "proof": "https://help.steampowered.com/en/?text=download",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "cmb": [
+    {
+      "host": "www.8008205555.com",
+      "purpose": "official credit card site legacy redirect",
+      "proof": "https://cc.cmbchina.com/notice/gz.htm",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "boc": [
+    {
+      "host": "www.bank-of-china.com",
+      "purpose": "BOC explicitly designated global portal",
+      "proof": "https://www.boc.cn/custserv/cs1/200812/t20081212_257687.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "springer": [
+    {
+      "host": "apress.com",
+      "purpose": "Springer Nature brand migration entry",
+      "proof": "https://support.springernature.com/en/support/solutions/articles/6000281876-springer-nature-brand-websites-are-moving-to-springer-nature-link",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "elsevier": [
+    {
+      "host": "www.cell.com",
+      "purpose": "Cell Press journal branded full-text access",
+      "proof": "https://www.elsevier.com/librarian/usage-reports",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.thelancet.com",
+      "purpose": "The Lancet journal branded full-text access",
+      "proof": "https://www.elsevier.com/librarian/usage-reports",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.scival.com",
+      "purpose": "Elsevier SciVal metrics portal",
+      "proof": "https://dev.elsevier.com/tecdoc_attribution_scival.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www.reaxys.com",
+      "purpose": "Reaxys research database and institutional login",
+      "proof": "https://supportcontent.elsevier.com/RightNow%20Next%20Gen/Reaxys/Reaxys%20Link-In%20User%20Guide.pdf",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "adobe": [
+    {
+      "host": "ims-na1.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ims-prod06.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ims-prod07.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "static.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "delegated.adobelogin.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ad.adobe-identity.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "adobelogin.prod.ims.adobejanus.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "services.prod.ims.adobejanus.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "www-prod.adobesunbreak.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "api-cna01.adobe-services.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "acc.adobeoobe.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "prod.adobeccstatic.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "public.adobecc.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "scss.adobesc.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ss-prod-ue1-notif-16.aws.adobess.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "cdn-sharing.adobecc.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "design-assets.adobeprojectm.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "ccext.adobecces.com",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "slp-statics.astockcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "t3.ftcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "t4.ftcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    },
+    {
+      "host": "v.ftcdn.net",
+      "purpose": "Adobe published Creative Cloud login, sync or content endpoint",
+      "proof": "https://helpx.adobe.com/business/enterprise/manage-services/configure-services/network-endpoints.html",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
+  ],
+  "protonmail": [
+    {
+      "host": "mail.proton.me",
+      "purpose": "Proton Mail current web mailbox entry",
+      "proof": "https://proton.me/support/mail",
+      "reviewed": "2027-01-02",
+      "ownership": "dedicated"
+    }
   ]
 }
